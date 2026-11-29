@@ -1,6 +1,42 @@
 {
  "quizzes": [
   {
+   "slug": "sorveteria",
+   "url": "/q/?s=sorveteria",
+   "criado_em": "2026-11-29",
+   "categoria": "comida",
+   "mascote": "M",
+   "titulo": {
+    "pt": "Que bolha você é na sorveteria?",
+    "en": "What's your bubble at the ice cream shop?",
+    "zh": "冰淇淋店里你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "pintar-a-parede",
+   "url": "/q/?s=pintar-a-parede",
+   "criado_em": "2026-11-29",
+   "categoria": "casa",
+   "mascote": "A",
+   "titulo": {
+    "pt": "Que bolha você é pintando a parede?",
+    "en": "What's your bubble when painting a wall?",
+    "zh": "刷墙时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "corretor-automatico",
+   "url": "/q/?s=corretor-automatico",
+   "criado_em": "2026-11-29",
+   "categoria": "celular",
+   "mascote": "F",
+   "titulo": {
+    "pt": "Que bolha você é com o corretor automático?",
+    "en": "What's your bubble with autocorrect?",
+    "zh": "面对自动纠错，你是哪个泡泡？"
+   }
+  },
+  {
    "slug": "ferias-em-familia",
    "url": "/q/?s=ferias-em-familia",
    "criado_em": "2026-11-28",

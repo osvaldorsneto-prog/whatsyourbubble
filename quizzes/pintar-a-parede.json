@@ -1,0 +1,384 @@
+{
+  "slug": "pintar-a-parede",
+  "criado_em": "2026-11-29",
+  "categoria": "casa",
+  "mascote": "A",
+  "pt": {
+    "titulo": "Que bolha você é pintando a parede?",
+    "lead": "Uma lata de tinta e uma parede revelam muita coisa. Qual é a sua?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você mede a parede antes de abrir a lata.",
+        "Pra você, pintura boa começa com fita crepe e conta feita. Você sabe quantas demãos, quanto de tinta e por onde começar. Por isso a sua parede fica lisinha.",
+        "Calcular a tinta sem sobrar nem faltar.",
+        "Planejar tanto que a parede fica pra semana que vem.",
+        "Primeiro a fita, depois o rolo."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhuma falha escapa da sua lanterna.",
+        "Você confere a cor na luz do dia, passa a mão procurando bolinha e olha de lado pra ver marca do rolo. Ninguém acha a falha antes de você. Graças a você, a parede fica sem manchinha.",
+        "Achar a falha que ninguém viu.",
+        "Retocar tanto que a tinta nunca seca.",
+        "Olha de lado. Tá vendo aquela marca?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você pinta, troca a música e orienta a turma ao mesmo tempo.",
+        "Você divide as paredes, cuida do lanche, protege o sofá e ainda mantém todo mundo animado. Enquanto os outros pintam um canto, você toca a obra inteira.",
+        "Transformar pintura em mutirão animado.",
+        "Abrir mil frentes e pisar na bandeja de tinta.",
+        "Você no teto, você no rodapé, eu na playlist."
+      ],
+      "F": [
+        "O Finalizador",
+        "Parede pintada é melhor que parede perfeita.",
+        "Você não espera o plano ideal nem a fita perfeita. Abre a lata, passa o rolo e em duas horas está pronto. Enquanto os outros escolhem o tom, você já está lavando o pincel.",
+        "Terminar a pintura no mesmo dia.",
+        "Deixar uns pingos no chão.",
+        "Mais uma demão e acabou!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a obra pede: planeja quando a parede é grande, confere quando a luz entrega tudo, organiza quando tem ajuda e acelera quando o domingo está acabando.",
+        "Ser o que a pintura precisa naquele momento.",
+        "Ninguém saber se te entrega o rolo ou a lista.",
+        "Depende. Qual parede é a próxima?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo medido antes.",
+      "D": "você não deixa nenhuma falha passar.",
+      "M": "você toca a obra inteira ao mesmo tempo.",
+      "F": "na hora certa, você pega o rolo e vai."
+    },
+    "Q": [
+      [
+        "A lata dizia \"areia\". Na parede, parece gema de ovo. Você...",
+        {
+          "A": "Eu testei num cantinho antes",
+          "D": "Comparo com a amostra na luz",
+          "M": "Pergunto pra todo mundo da casa",
+          "F": "Digo que ficou ótimo e sigo"
+        }
+      ],
+      [
+        "Na loja de tintas, você...",
+        {
+          "A": "Levo a medida de cada parede",
+          "D": "Comparo rendimento e acabamento de cada lata",
+          "M": "Compro tinta, rolo, fita e lanche pra turma",
+          "F": "Pego a cor mais parecida e vou embora"
+        }
+      ],
+      [
+        "Antes de começar, você...",
+        {
+          "A": "Cubro o chão e passo fita em tudo",
+          "D": "Confiro se a parede tem furo ou rachadura",
+          "M": "Tiro os móveis enquanto explico o plano pra turma",
+          "F": "Arrasto o sofá um pouco e começo"
+        }
+      ],
+      [
+        "Pingou tinta no chão. Você...",
+        {
+          "A": "Forrei o chão justamente por isso",
+          "D": "Procuro se pingou em mais algum lugar",
+          "M": "Limpo com uma mão e pinto com a outra",
+          "F": "Limpo depois, agora é pintar"
+        }
+      ],
+      [
+        "Alguém diz \"acho que precisa de outra demão\". Você pensa:",
+        {
+          "A": "\"Claro, já estava no plano\"",
+          "D": "\"Deixa eu ver na luz da janela\"",
+          "M": "\"Ótimo, já divido quem faz o quê\"",
+          "F": "\"Então bora, rapidinho\""
+        }
+      ],
+      [
+        "A tinta acaba faltando um pedaço. Você...",
+        {
+          "A": "Impossível, eu comprei com sobra",
+          "D": "Volto na loja com a lata pra achar o mesmo tom",
+          "M": "Peço pra alguém comprar enquanto adianto o resto",
+          "F": "Puxo o armário pra frente daquele pedaço"
+        }
+      ],
+      [
+        "Seu maior defeito pintando parede:",
+        {
+          "A": "Planejo tanto que só pinto no outro fim de semana",
+          "D": "Retoco tanto que nunca termina",
+          "M": "Faço mil coisas e piso na bandeja",
+          "F": "Deixo uns pingos no rodapé"
+        }
+      ],
+      [
+        "Parede pronta. Você...",
+        {
+          "A": "Anoto o código da cor pra próxima vez",
+          "D": "Confiro cada canto com a lanterna do celular",
+          "M": "Já pergunto qual cômodo é o próximo",
+          "F": "Lavo o rolo e deito no sofá"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble when painting a wall?",
+    "lead": "A tin of paint and a blank wall say a lot about you. What do they say?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You measure the wall before opening the tin.",
+        "For you, good painting starts with masking tape and maths. You know how many coats, how much paint and where to start. That's why your walls come out smooth.",
+        "Buying exactly the right amount of paint.",
+        "Planning so long the wall waits until next week.",
+        "Tape first, roller second."
+      ],
+      "D": [
+        "The Detective",
+        "No missed spot escapes your torch.",
+        "You check the colour in daylight, run your hand along it looking for bumps and look from the side for roller marks. Nobody spots a flaw before you do. Thanks to you, the wall ends up spotless.",
+        "Finding the patch everyone else missed.",
+        "Touching up so much the paint never dries.",
+        "Look from the side. See that mark?"
+      ],
+      "M": [
+        "The Maestro",
+        "You paint, change the music and direct the crew at once.",
+        "You split the walls between people, sort the snacks, cover the sofa and keep everyone in good spirits. While others paint one corner, you're running the whole job.",
+        "Turning a paint job into a fun group effort.",
+        "Juggling so much you step in the paint tray.",
+        "You on the ceiling, you on the skirting, me on the playlist."
+      ],
+      "F": [
+        "The Finisher",
+        "A painted wall beats a perfect wall.",
+        "You don't wait for the ideal plan or perfect taping. Open the tin, load the roller and two hours later it's done. While others pick the shade, you're already washing the brush.",
+        "Finishing the job the same day.",
+        "Leaving the odd drip on the floor.",
+        "One more coat and we're done!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the job needs: you plan when the wall is huge, check when the light shows everything, organise when there are helpers and speed up when Sunday is running out.",
+        "Being whatever the paint job needs right now.",
+        "Nobody knowing whether to hand you a roller or a list.",
+        "Depends. Which wall is next?"
+      ]
+    },
+    "S2": {
+      "A": "you still like everything measured first.",
+      "D": "you don't let a single missed spot through.",
+      "M": "you run the whole job at once.",
+      "F": "when it counts, you grab the roller and go."
+    },
+    "Q": [
+      [
+        "The tin said \"sand\". On the wall it looks like egg yolk. You...",
+        {
+          "A": "I tested a corner first",
+          "D": "Compare it to the sample in daylight",
+          "M": "Ask everyone in the house",
+          "F": "Say it looks great, keep going"
+        }
+      ],
+      [
+        "At the paint shop, you...",
+        {
+          "A": "Bring the size of every wall",
+          "D": "Compare coverage and finish on every tin",
+          "M": "Buy paint, rollers, tape and snacks for everyone",
+          "F": "Grab the closest colour and leave"
+        }
+      ],
+      [
+        "Before starting, you...",
+        {
+          "A": "Cover the floor and tape everything",
+          "D": "Check the wall for holes and cracks",
+          "M": "Move furniture while explaining the plan to everyone",
+          "F": "Shove the sofa over a bit and start"
+        }
+      ],
+      [
+        "Paint drips on the floor. You...",
+        {
+          "A": "That's exactly why I covered it",
+          "D": "Look for any other drips",
+          "M": "Wipe with one hand and paint with the other",
+          "F": "I'll clean it later, painting now"
+        }
+      ],
+      [
+        "Someone says \"I think it needs another coat\". You think:",
+        {
+          "A": "\"Of course, it was in the plan\"",
+          "D": "\"Let me check it by the window\"",
+          "M": "\"Great, I'll split up who does what\"",
+          "F": "\"Then let's go, quick one\""
+        }
+      ],
+      [
+        "The paint runs out with a patch left. You...",
+        {
+          "A": "Impossible, I bought extra",
+          "D": "Take the tin back to match the exact shade",
+          "M": "Send someone to buy more while I carry on",
+          "F": "Push the wardrobe in front of that patch"
+        }
+      ],
+      [
+        "Your biggest flaw when painting:",
+        {
+          "A": "I plan so much I paint the following weekend",
+          "D": "I touch up so much it never ends",
+          "M": "I do a hundred things and step in the tray",
+          "F": "I leave a few drips on the skirting"
+        }
+      ],
+      [
+        "The wall's done. You...",
+        {
+          "A": "Note the colour code for next time",
+          "D": "Check every corner with my phone torch",
+          "M": "Already ask which room is next",
+          "F": "Wash the roller and collapse on the sofa"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "刷墙时你是哪个泡泡？",
+    "lead": "一桶漆、一面墙，就能看出你是谁。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "还没开漆桶，你就先量好了墙。",
+        "对你来说，刷墙从美纹纸和计算开始。你知道要刷几遍、要多少漆、从哪儿下手。所以你刷的墙总是平平整整。",
+        "把油漆买得不多不少。",
+        "计划太久，墙拖到下周才刷。",
+        "先贴纸，再上滚筒。"
+      ],
+      "D": [
+        "侦探",
+        "没有一处漏刷能逃过你的手电筒。",
+        "你会在白天的光线下看颜色，用手摸有没有颗粒，还从侧面看有没有滚筒印。谁都没你先发现问题。有你在，墙面一点瑕疵都没有。",
+        "找到别人都没看到的漏刷。",
+        "补得太多，漆永远干不了。",
+        "从侧面看，看到那道印子了吗？"
+      ],
+      "M": [
+        "指挥家",
+        "你一边刷墙，一边换歌，还一边指挥大家。",
+        "你给大家分好墙面，准备零食，盖好沙发，还让所有人保持好心情。别人在刷一个角落，你在掌控整个工程。",
+        "把刷墙变成热闹的集体活动。",
+        "同时管太多，一脚踩进漆盘。",
+        "你刷天花板，你刷踢脚线，我管歌单。"
+      ],
+      "F": [
+        "终结者",
+        "刷完的墙胜过完美的墙。",
+        "你不等完美的计划，也不等贴好每一条纸。开桶、上滚筒，两个小时就搞定。别人还在挑颜色，你已经在洗刷子了。",
+        "当天就把墙刷完。",
+        "地上留下几滴漆。",
+        "再刷一遍就收工！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据情况切换角色：墙大时做计划，光线把一切照得清清楚楚时仔细检查，有帮手时分工安排，周末快结束时加快速度。",
+        "成为这次刷墙最需要的人。",
+        "别人不知道该递给你滚筒还是清单。",
+        "看情况。下一面墙是哪面？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢先把一切量好。",
+      "D": "你不会放过任何一处漏刷。",
+      "M": "你能同时掌控整个工程。",
+      "F": "关键时刻，你拿起滚筒就上。"
+    },
+    "Q": [
+      [
+        "漆桶上写着“沙色”，刷上墙却像蛋黄。你……",
+        {
+          "A": "我先在角落试过了",
+          "D": "在日光下和色卡对比",
+          "M": "问家里每一个人的意见",
+          "F": "说挺好看的，继续刷"
+        }
+      ],
+      [
+        "在油漆店，你……",
+        {
+          "A": "带着每面墙的尺寸",
+          "D": "比较每桶漆的覆盖率和效果",
+          "M": "给大家买漆、滚筒、胶带和零食",
+          "F": "拿最接近的颜色就走"
+        }
+      ],
+      [
+        "开始之前，你……",
+        {
+          "A": "铺好地面，到处贴好美纹纸",
+          "D": "检查墙上有没有洞和裂缝",
+          "M": "一边搬家具一边给大家讲计划",
+          "F": "把沙发推开一点就开刷"
+        }
+      ],
+      [
+        "漆滴到地上了。你……",
+        {
+          "A": "就是为了这个我才铺了地",
+          "D": "看看别的地方还有没有滴",
+          "M": "一只手擦，一只手继续刷",
+          "F": "等会儿再擦，先刷完"
+        }
+      ],
+      [
+        "有人说“好像还要再刷一遍”。你心想：",
+        {
+          "A": "“当然，本来就在计划里”",
+          "D": "“让我到窗边看看”",
+          "M": "“好，我来分配谁刷哪儿”",
+          "F": "“那就快点刷”"
+        }
+      ],
+      [
+        "漆用完了，还剩一块没刷。你……",
+        {
+          "A": "不可能，我多买了",
+          "D": "拿着漆桶回店里配同样的颜色",
+          "M": "派人去买，我先刷别的",
+          "F": "把衣柜挪过去挡住"
+        }
+      ],
+      [
+        "你刷墙时最大的毛病：",
+        {
+          "A": "计划太多，下个周末才开始刷",
+          "D": "补来补去，永远刷不完",
+          "M": "同时做太多事，踩进漆盘",
+          "F": "踢脚线上留了几滴漆"
+        }
+      ],
+      [
+        "墙刷好了。你……",
+        {
+          "A": "记下色号，下次用",
+          "D": "用手机手电筒检查每个角落",
+          "M": "马上问下一个房间是哪间",
+          "F": "洗好滚筒，瘫在沙发上"
+        }
+      ]
+    ]
+  }
+}

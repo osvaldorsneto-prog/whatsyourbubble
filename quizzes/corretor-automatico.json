@@ -1,0 +1,384 @@
+{
+  "slug": "corretor-automatico",
+  "criado_em": "2026-11-29",
+  "categoria": "celular",
+  "mascote": "F",
+  "pt": {
+    "titulo": "Que bolha você é com o corretor automático?",
+    "lead": "O corretor do celular apronta com todo mundo. Como você lida com ele?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você revisa a mensagem antes do corretor ter ideias.",
+        "Pra você, mensagem boa é pensada antes de enviar. Você escreve com calma, já sabe quais palavras o corretor adora trocar e até cadastrou as gírias da turma no dicionário.",
+        "Mandar mensagem sem nenhum vexame.",
+        "Revisar tanto que a conversa já mudou de assunto.",
+        "Calma, deixa eu reler antes de mandar."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhuma palavra trocada passa pelo seu radar.",
+        "Você relê cada frase, percebe quando \"reunião\" virou \"refeição\" e corrige antes de alguém notar. Se tem erro na conversa, você acha. Graças a você, o grupo entende o que foi dito.",
+        "Achar a palavra trocada na hora.",
+        "Corrigir até a mensagem dos outros.",
+        "*reunião. Não refeição."
+      ],
+      "M": [
+        "O Maestro",
+        "Você responde cinco conversas e o corretor que se vire.",
+        "Você está no grupo do trabalho, no da família e em mais três conversas ao mesmo tempo. O corretor troca uma palavra aqui e outra ali, mas você mantém tudo andando e todo mundo respondido.",
+        "Dar conta de todas as conversas juntas.",
+        "Mandar a mensagem certa no grupo errado.",
+        "Peraí, respondi isso onde?"
+      ],
+      "F": [
+        "O Finalizador",
+        "Mensagem enviada é melhor que mensagem perfeita.",
+        "Você digita, aperta enviar e segue a vida. Se o corretor aprontou, a pessoa entende pelo contexto. Enquanto os outros revisam, você já resolveu o assunto.",
+        "Resolver qualquer coisa por mensagem em segundos.",
+        "Deixar o corretor falar por você de vez em quando.",
+        "Entendeu, né? Então tá."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a conversa pede: revisa quando é mensagem pro chefe, confere quando é importante, dá conta de tudo quando o celular não para e manda logo quando é só pra combinar o rolê.",
+        "Ser o que a conversa precisa naquele momento.",
+        "Ninguém saber se você vai mandar texto ou áudio.",
+        "Depende. Pra quem é a mensagem?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de reler antes de enviar.",
+      "D": "você não deixa nenhuma palavra trocada passar.",
+      "M": "você dá conta de várias conversas ao mesmo tempo.",
+      "F": "na hora certa, você só aperta enviar."
+    },
+    "Q": [
+      [
+        "O corretor trocou \"chego já\" por \"chego jacaré\". Você...",
+        {
+          "A": "Releio tudo antes de enviar",
+          "D": "Mando \"*já\" na hora",
+          "M": "Corrijo depois, tô em 5 chats",
+          "F": "Deixo, entenderam igual"
+        }
+      ],
+      [
+        "Mensagem importante pro chefe. Você...",
+        {
+          "A": "Escrevo no bloco de notas antes",
+          "D": "Leio três vezes procurando erro",
+          "M": "Escrevo enquanto respondo o grupo da família",
+          "F": "Digito rápido e envio"
+        }
+      ],
+      [
+        "O corretor insiste em mudar o seu nome. Você...",
+        {
+          "A": "Cadastro meu nome no dicionário",
+          "D": "Investigo por que ele faz isso",
+          "M": "Arrumo o celular de todo mundo da casa",
+          "F": "Aceito o nome novo, fazer o quê"
+        }
+      ],
+      [
+        "Você mandou a palavra errada no grupo. Você...",
+        {
+          "A": "Isso não acontece, eu revisei",
+          "D": "Mando a correção com asterisco em 2 segundos",
+          "M": "Corrijo, explico e já mudo de assunto",
+          "F": "Ninguém viu. Sigo a conversa"
+        }
+      ],
+      [
+        "Alguém manda uma mensagem toda trocada. Você...",
+        {
+          "A": "Sugiro que a pessoa ajuste o dicionário",
+          "D": "Decifro palavra por palavra",
+          "M": "Respondo o que entendi e pergunto o resto",
+          "F": "Respondo \"beleza\" e pronto"
+        }
+      ],
+      [
+        "Dá pra desligar o corretor. Você...",
+        {
+          "A": "Ajusto as configurações uma por uma",
+          "D": "Testo com e sem pra ver qual erra menos",
+          "M": "Desligo num app e deixo no outro",
+          "F": "Deixo como está, funciona"
+        }
+      ],
+      [
+        "Seu maior defeito com o corretor:",
+        {
+          "A": "Reviso tanto que respondo uma hora depois",
+          "D": "Corrijo até erro dos outros",
+          "M": "Mando a mensagem certa na conversa errada",
+          "F": "Envio sem ler e o corretor fala por mim"
+        }
+      ],
+      [
+        "Fim do dia, celular cheio de conversas. Você...",
+        {
+          "A": "Organizo as conversas por prioridade",
+          "D": "Releio o que mandei pra ver se saiu certo",
+          "M": "Ainda respondo mais três antes de dormir",
+          "F": "Arquivo tudo e vou dormir"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble with autocorrect?",
+    "lead": "Autocorrect gets everyone eventually. How do you deal with it?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You proofread before autocorrect gets any ideas.",
+        "For you, a good message is thought through before it's sent. You type calmly, you know which words autocorrect loves to swap and you've even added your friends' slang to the dictionary.",
+        "Sending messages with zero embarrassment.",
+        "Proofreading so long the chat has moved on.",
+        "Hang on, let me reread it before sending."
+      ],
+      "D": [
+        "The Detective",
+        "No swapped word gets past your radar.",
+        "You reread every line, spot when \"meeting\" turned into \"meatball\" and fix it before anyone notices. If there's a mistake in the chat, you'll find it. Thanks to you, the group knows what was actually said.",
+        "Catching the swapped word instantly.",
+        "Correcting other people's messages too.",
+        "*meeting. Not meatball."
+      ],
+      "M": [
+        "The Maestro",
+        "You answer five chats at once and autocorrect can cope.",
+        "You're in the work chat, the family chat and three other conversations at the same time. Autocorrect swaps a word here and there, but you keep everything moving and everyone answered.",
+        "Keeping up with every chat at once.",
+        "Sending the right message to the wrong chat.",
+        "Wait, where did I reply to that?"
+      ],
+      "F": [
+        "The Finisher",
+        "A sent message beats a perfect message.",
+        "You type, hit send and move on. If autocorrect messed up, people will get it from context. While others are proofreading, you've already sorted it out.",
+        "Sorting anything out by text in seconds.",
+        "Letting autocorrect speak for you now and then.",
+        "You get what I mean, right? Cool."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the chat needs: you proofread for the boss, double-check what matters, juggle everything when your phone won't stop and fire off a quick one when it's just plans with friends.",
+        "Being whatever the conversation needs right now.",
+        "Nobody knowing if you'll send a text or a voice note.",
+        "Depends. Who's it for?"
+      ]
+    },
+    "S2": {
+      "A": "you still like to reread before sending.",
+      "D": "you never let a swapped word slip through.",
+      "M": "you handle several chats at once.",
+      "F": "when it counts, you just hit send."
+    },
+    "Q": [
+      [
+        "Autocorrect turned \"on my way\" into \"on my whale\". You...",
+        {
+          "A": "Reread everything first",
+          "D": "Send \"*way\" instantly",
+          "M": "Fix it later, I'm in 5 chats",
+          "F": "Leave it, they'll get it"
+        }
+      ],
+      [
+        "Important message to your boss. You...",
+        {
+          "A": "Draft it in my notes app first",
+          "D": "Read it three times looking for typos",
+          "M": "Write it while replying to the family chat",
+          "F": "Type it fast and send"
+        }
+      ],
+      [
+        "Autocorrect keeps changing your name. You...",
+        {
+          "A": "Add my name to the dictionary",
+          "D": "Investigate why it does that",
+          "M": "Fix it on everyone's phone at home",
+          "F": "Accept my new name, whatever"
+        }
+      ],
+      [
+        "You sent the wrong word to the group. You...",
+        {
+          "A": "Doesn't happen, I proofread",
+          "D": "Send the asterisk fix in 2 seconds",
+          "M": "Fix it, explain and change the subject",
+          "F": "Nobody noticed. Moving on"
+        }
+      ],
+      [
+        "Someone sends a totally garbled message. You...",
+        {
+          "A": "Suggest they sort out their dictionary",
+          "D": "Decode it word by word",
+          "M": "Reply to what I understood and ask about the rest",
+          "F": "Reply \"sounds good\" and that's it"
+        }
+      ],
+      [
+        "You can turn autocorrect off. You...",
+        {
+          "A": "Go through the settings one by one",
+          "D": "Test with and without to see which is worse",
+          "M": "Turn it off in one app and keep it in another",
+          "F": "Leave it, it works"
+        }
+      ],
+      [
+        "Your biggest flaw with autocorrect:",
+        {
+          "A": "I proofread so much I reply an hour later",
+          "D": "I correct other people's typos too",
+          "M": "I send the right message to the wrong chat",
+          "F": "I send without reading and autocorrect talks for me"
+        }
+      ],
+      [
+        "End of the day, phone full of chats. You...",
+        {
+          "A": "Sort the chats by priority",
+          "D": "Reread what I sent to check it came out right",
+          "M": "Answer three more before bed",
+          "F": "Archive everything and go to sleep"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "面对自动纠错，你是哪个泡泡？",
+    "lead": "手机的自动纠错谁都坑过。你是怎么对付它的？",
+    "T": {
+      "A": [
+        "建筑师",
+        "自动纠错还没动手，你就先检查好了。",
+        "对你来说，好消息要先想好再发。你慢慢打字，知道纠错最爱改哪些词，还把朋友们的口头禅都加进了词库。",
+        "发消息从不翻车。",
+        "检查太久，大家早就换话题了。",
+        "等一下，我再读一遍再发。"
+      ],
+      "D": [
+        "侦探",
+        "没有一个被改错的词能逃过你的雷达。",
+        "你会重读每一句，发现“开会”变成了“开胃”，在别人注意到之前就改好。群里有错，你一定能找到。有你在，大家才知道到底说了什么。",
+        "第一时间抓到被改错的词。",
+        "连别人的消息也要纠正。",
+        "*开会，不是开胃。"
+      ],
+      "M": [
+        "指挥家",
+        "你同时回五个对话，自动纠错随它去吧。",
+        "你同时在工作群、家族群和另外三个聊天里。纠错这里改一个词、那里改一个词，但你让所有对话都顺利进行，每个人都有回复。",
+        "同时搞定所有聊天。",
+        "把对的消息发到错的群。",
+        "等等，我刚才回到哪个群了？"
+      ],
+      "F": [
+        "终结者",
+        "发出去的消息胜过完美的消息。",
+        "你打完字，点发送，继续过日子。纠错捣乱了？对方看上下文也能懂。别人还在检查，你已经把事情搞定了。",
+        "几秒钟就用消息解决问题。",
+        "偶尔让自动纠错替你说话。",
+        "懂我意思吧？那就行。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据对话切换角色：给老板发消息时仔细检查，重要的事反复确认，手机响个不停时同时应付，只是约朋友出去就秒发。",
+        "成为这段对话最需要的人。",
+        "没人知道你会发文字还是语音。",
+        "看情况。发给谁的？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢发之前再读一遍。",
+      "D": "你不会放过任何一个被改错的词。",
+      "M": "你能同时应付好几个对话。",
+      "F": "关键时刻，你直接点发送。"
+    },
+    "Q": [
+      [
+        "自动纠错把“马上到”改成了“马上倒”。你……",
+        {
+          "A": "发之前我都会重读",
+          "D": "立刻补一句“*到”",
+          "M": "等会儿改，我在聊5个群",
+          "F": "不管了，他们看得懂"
+        }
+      ],
+      [
+        "要给老板发一条重要消息。你……",
+        {
+          "A": "先在备忘录里写好",
+          "D": "读三遍找错字",
+          "M": "一边写一边回家族群",
+          "F": "快速打完直接发"
+        }
+      ],
+      [
+        "自动纠错总是改你的名字。你……",
+        {
+          "A": "把名字加进词库",
+          "D": "研究它为什么这么改",
+          "M": "顺便帮全家人的手机都设置好",
+          "F": "接受新名字，随便吧"
+        }
+      ],
+      [
+        "你在群里发错了一个词。你……",
+        {
+          "A": "不会的，我检查过",
+          "D": "2秒内补上星号更正",
+          "M": "改好、解释一下，顺便换个话题",
+          "F": "没人看到，继续聊"
+        }
+      ],
+      [
+        "有人发来一条全被改乱的消息。你……",
+        {
+          "A": "建议他调一下词库设置",
+          "D": "一个词一个词地破译",
+          "M": "先回我看懂的部分，再问其他的",
+          "F": "回一句“好的”就完事"
+        }
+      ],
+      [
+        "可以关闭自动纠错。你……",
+        {
+          "A": "把设置一项一项调好",
+          "D": "开关都试一遍，看哪个错得少",
+          "M": "这个应用关掉，那个应用留着",
+          "F": "就这样吧，能用就行"
+        }
+      ],
+      [
+        "你面对自动纠错最大的毛病：",
+        {
+          "A": "检查太久，一小时后才回复",
+          "D": "连别人的错字也要纠正",
+          "M": "把对的消息发到错的群",
+          "F": "不看就发，让纠错替我说话"
+        }
+      ],
+      [
+        "一天结束，手机里全是聊天。你……",
+        {
+          "A": "按优先级整理对话",
+          "D": "重读自己发的消息，看有没有错",
+          "M": "睡前再回三条",
+          "F": "全部归档，睡觉"
+        }
+      ]
+    ]
+  }
+}

@@ -1,0 +1,384 @@
+{
+  "slug": "sorveteria",
+  "criado_em": "2026-11-29",
+  "categoria": "comida",
+  "mascote": "M",
+  "pt": {
+    "titulo": "Que bolha você é na sorveteria?",
+    "lead": "Na frente do balcão de sorvete, cada um mostra quem é. E você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você escolhe o sabor antes de sair de casa.",
+        "Pra você, sorvete bom começa com um plano. Você já viu o cardápio, sabe a combinação certa e até qual cobertura combina. A fila anda e você pede sem gaguejar.",
+        "Montar a combinação perfeita de sabores.",
+        "Planejar tanto que esquece de aproveitar.",
+        "Pistache embaixo, limão em cima. Confia."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhuma colherzinha de prova fica sem uso.",
+        "Você prova, compara, olha o preço da bola e confere se o de morango tem fruta de verdade. Ninguém te vende um sabor ruim. Graças a você, a turma sempre acerta.",
+        "Achar o melhor sabor da casa.",
+        "Provar tanto que a fila começa a suspirar.",
+        "Posso provar só mais esse?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você pede pra você, pra turma e ainda segura os guardanapos.",
+        "Você anota o pedido de todo mundo, lembra quem não quer granulado e ainda acha a mesa livre. Enquanto cada um pensa no próprio copinho, você cuida da sorveteria inteira.",
+        "Fazer o pedido da turma toda sair certo.",
+        "Cuidar de todo mundo e o seu sorvete derreter.",
+        "Quem pediu o de flocos? Pega aqui."
+      ],
+      "F": [
+        "O Finalizador",
+        "Sorvete escolhido é sorvete na mão.",
+        "Você não fica dez minutos olhando o balcão. Chega, aponta, paga e já está comendo. Enquanto os outros ainda decidem, você já está na segunda colherada.",
+        "Sair da fila em tempo recorde.",
+        "Pedir o de sempre e perder o sabor novo.",
+        "Chocolate. Casquinha. Valeu!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a sorveteria pede: planeja quando o cardápio é enorme, prova quando tem sabor novo, organiza quando a turma é grande e decide rápido quando a fila aperta.",
+        "Ser o que a sorveteria precisa naquele momento.",
+        "Ninguém conseguir adivinhar o que você vai pedir.",
+        "Depende. Qual é o sabor do dia?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de escolher com calma e com plano.",
+      "D": "você não pede nada sem provar antes.",
+      "M": "você cuida do pedido de todo mundo.",
+      "F": "na hora certa, você aponta e pede."
+    },
+    "Q": [
+      [
+        "A atendente diz \"pode provar quantos quiser\". Você...",
+        {
+          "A": "Já sei os 3 que quero",
+          "D": "Provo todos, um por um",
+          "M": "Monto o pedido da turma",
+          "F": "Peço chocolate e pronto"
+        }
+      ],
+      [
+        "O cardápio tem 40 sabores. Você...",
+        {
+          "A": "Leio por categoria antes de escolher",
+          "D": "Procuro os que têm fruta de verdade",
+          "M": "Peço sugestão pra três pessoas ao mesmo tempo",
+          "F": "Escolho o primeiro que me chamou atenção"
+        }
+      ],
+      [
+        "Copinho ou casquinha?",
+        {
+          "A": "Depende do sabor, eu já tinha pensado nisso",
+          "D": "Copinho, a casquinha às vezes está murcha",
+          "M": "Um de cada, pra dividir com a turma",
+          "F": "O que sair mais rápido"
+        }
+      ],
+      [
+        "O sorvete começa a escorrer pela sua mão. Você...",
+        {
+          "A": "Eu sabia, por isso pedi copinho",
+          "D": "Procuro de onde está escorrendo primeiro",
+          "M": "Pego guardanapo, seguro o do amigo e sigo comendo",
+          "F": "Termino em três mordidas"
+        }
+      ],
+      [
+        "Lançaram um sabor novo e esquisito. Você...",
+        {
+          "A": "Pesquiso o que vai nele antes",
+          "D": "Peço pra provar e analiso cada colherada",
+          "M": "Pego um pra turma toda experimentar",
+          "F": "Peço logo, por que não?"
+        }
+      ],
+      [
+        "Na hora de pagar, você...",
+        {
+          "A": "Já sabia o valor e separei o dinheiro",
+          "D": "Confiro se cobraram a cobertura certa",
+          "M": "Junto o dinheiro de todo mundo",
+          "F": "Pago tudo e acerto depois"
+        }
+      ],
+      [
+        "Seu maior defeito na sorveteria:",
+        {
+          "A": "Planejo tanto que a fila passa na minha frente",
+          "D": "Provo tanto que a atendente cansa",
+          "M": "Cuido de todo mundo e o meu derrete",
+          "F": "Peço sempre o mesmo sabor"
+        }
+      ],
+      [
+        "Acabou o sorvete. Você...",
+        {
+          "A": "Anoto a combinação pra repetir",
+          "D": "Comparo com a sorveteria da semana passada",
+          "M": "Já combino o próximo passeio",
+          "F": "Jogo o copinho fora e sigo o passeio"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble at the ice cream shop?",
+    "lead": "At the ice cream counter, everyone shows who they really are. And you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You pick your flavour before leaving the house.",
+        "For you, great ice cream starts with a plan. You've seen the menu, you know the right combo and even which topping goes with it. The queue moves and you order without a pause.",
+        "Building the perfect flavour combo.",
+        "Planning so much you forget to enjoy it.",
+        "Pistachio at the bottom, lemon on top. Trust me."
+      ],
+      "D": [
+        "The Detective",
+        "No tasting spoon goes unused.",
+        "You taste, compare, check the price per scoop and whether the strawberry has real fruit in it. Nobody sells you a dud flavour. Thanks to you, the group always picks well.",
+        "Finding the best flavour in the shop.",
+        "Tasting so much the queue starts sighing.",
+        "Can I try just one more?"
+      ],
+      "M": [
+        "The Maestro",
+        "You order for you, the group, and still hold the napkins.",
+        "You take everyone's order, remember who doesn't want sprinkles and still find a free table. While everyone thinks about their own cup, you're running the whole shop.",
+        "Getting the whole group's order right.",
+        "Looking after everyone while yours melts.",
+        "Who ordered cookies and cream? Here you go."
+      ],
+      "F": [
+        "The Finisher",
+        "Chosen ice cream is ice cream in hand.",
+        "You don't spend ten minutes staring at the counter. You walk in, point, pay and start eating. While others are still deciding, you're on your second spoonful.",
+        "Getting out of the queue in record time.",
+        "Ordering the usual and missing the new flavour.",
+        "Chocolate. Cone. Thanks!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the shop needs: you plan when the menu is huge, taste when there's something new, organise when the group is big and decide fast when the queue gets long.",
+        "Being whatever the ice cream run needs right now.",
+        "Nobody can guess what you'll order.",
+        "Depends. What's the flavour of the day?"
+      ]
+    },
+    "S2": {
+      "A": "you still like to choose calmly, with a plan.",
+      "D": "you never order without tasting first.",
+      "M": "you take care of everyone's order.",
+      "F": "when it counts, you just point and order."
+    },
+    "Q": [
+      [
+        "The server says \"try as many as you like\". You...",
+        {
+          "A": "Already know my 3 picks",
+          "D": "Try every single one",
+          "M": "Sort out the group's order",
+          "F": "Say chocolate, done"
+        }
+      ],
+      [
+        "The menu has 40 flavours. You...",
+        {
+          "A": "Read it section by section before choosing",
+          "D": "Look for the ones with real fruit",
+          "M": "Ask three people for suggestions at once",
+          "F": "Pick the first one that catches my eye"
+        }
+      ],
+      [
+        "Cup or cone?",
+        {
+          "A": "Depends on the flavour, I'd already thought about it",
+          "D": "Cup, cones are sometimes stale",
+          "M": "One of each, to share with the group",
+          "F": "Whichever comes faster"
+        }
+      ],
+      [
+        "Your ice cream starts running down your hand. You...",
+        {
+          "A": "Knew it, that's why I got a cup",
+          "D": "Work out where it's dripping from first",
+          "M": "Grab napkins, hold a friend's cone and keep eating",
+          "F": "Finish it in three bites"
+        }
+      ],
+      [
+        "There's a weird new flavour. You...",
+        {
+          "A": "Look up what's in it first",
+          "D": "Ask for a taste and analyse every bit",
+          "M": "Get one for the whole group to try",
+          "F": "Order it straight away, why not"
+        }
+      ],
+      [
+        "Time to pay. You...",
+        {
+          "A": "Already knew the price and had it ready",
+          "D": "Check they charged for the right topping",
+          "M": "Collect everyone's money",
+          "F": "Pay for it all and sort it out later"
+        }
+      ],
+      [
+        "Your biggest flaw at the ice cream shop:",
+        {
+          "A": "I plan so long people order ahead of me",
+          "D": "I taste so much the server gets tired",
+          "M": "I look after everyone and mine melts",
+          "F": "I always order the same flavour"
+        }
+      ],
+      [
+        "The ice cream's gone. You...",
+        {
+          "A": "Note the combo to repeat it",
+          "D": "Compare it with last week's shop",
+          "M": "Already plan the next outing",
+          "F": "Bin the cup and carry on walking"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "冰淇淋店里你是哪个泡泡？",
+    "lead": "站在冰淇淋柜台前，每个人都会露出本色。你呢？",
+    "T": {
+      "A": [
+        "建筑师",
+        "出门前你就已经选好口味了。",
+        "对你来说，好吃的冰淇淋从计划开始。你看过菜单，知道最佳搭配，连配什么酱都想好了。队伍一动，你就流利点单。",
+        "搭配出完美的口味组合。",
+        "计划太多，忘了享受。",
+        "开心果打底，柠檬在上。相信我。"
+      ],
+      "D": [
+        "侦探",
+        "每一把试吃小勺你都不浪费。",
+        "你会试吃、比较、看每球价格，还会确认草莓味里有没有真水果。谁也别想卖给你难吃的口味。有你在，大家总能选对。",
+        "找到店里最好吃的口味。",
+        "试吃太多，后面的人开始叹气。",
+        "能再试一个吗？"
+      ],
+      "M": [
+        "指挥家",
+        "你帮自己点、帮大家点，手里还拿着纸巾。",
+        "你记下每个人要什么，记得谁不要彩针，还能找到空桌。别人只想着自己那一杯，你照顾着整家店。",
+        "让全队的单都点对。",
+        "照顾完所有人，自己的化了。",
+        "谁点的曲奇味？拿好。"
+      ],
+      "F": [
+        "终结者",
+        "选好的冰淇淋，就该马上到手。",
+        "你不会盯着柜台看十分钟。进门、指一下、付钱、开吃。别人还在纠结，你已经吃第二口了。",
+        "用最快速度离开队伍。",
+        "总点老口味，错过新品。",
+        "巧克力，蛋筒，谢谢！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据情况切换角色：菜单太长时做计划，有新口味时认真试吃，人多时帮大家点单，排队太长时迅速决定。",
+        "成为这趟冰淇淋之行最需要的人。",
+        "没人猜得到你会点什么。",
+        "看情况。今天的推荐口味是什么？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢有计划地慢慢选。",
+      "D": "你从来不试吃就不点单。",
+      "M": "你会照顾好每个人的单。",
+      "F": "关键时刻，你指一下就点好了。"
+    },
+    "Q": [
+      [
+        "店员说“想试几个都可以”。你……",
+        {
+          "A": "我早就想好要哪3个",
+          "D": "每个都试一遍",
+          "M": "先帮大家把单点好",
+          "F": "巧克力，搞定"
+        }
+      ],
+      [
+        "菜单上有40种口味。你……",
+        {
+          "A": "按分类看完再选",
+          "D": "找有真水果的那几种",
+          "M": "同时问三个人推荐",
+          "F": "选第一个吸引我的"
+        }
+      ],
+      [
+        "杯装还是蛋筒？",
+        {
+          "A": "看口味，我早就想过了",
+          "D": "杯装，蛋筒有时候不脆",
+          "M": "各来一个，跟大家分",
+          "F": "哪个快要哪个"
+        }
+      ],
+      [
+        "冰淇淋开始化到手上了。你……",
+        {
+          "A": "早料到了，所以我点杯装",
+          "D": "先找出是从哪儿滴下来的",
+          "M": "拿纸巾、帮朋友拿着，自己继续吃",
+          "F": "三口吃完"
+        }
+      ],
+      [
+        "出了个奇怪的新口味。你……",
+        {
+          "A": "先查查里面有什么",
+          "D": "要一勺试吃，仔细分析",
+          "M": "买一个让大家都尝尝",
+          "F": "直接点，试试再说"
+        }
+      ],
+      [
+        "付钱的时候，你……",
+        {
+          "A": "早知道价格，钱都准备好了",
+          "D": "核对酱料有没有算对",
+          "M": "收齐大家的钱",
+          "F": "先全付了，回头再算"
+        }
+      ],
+      [
+        "你在冰淇淋店最大的毛病：",
+        {
+          "A": "计划太久，别人都点完了",
+          "D": "试吃太多，店员都累了",
+          "M": "照顾所有人，自己的化了",
+          "F": "永远点同一个口味"
+        }
+      ],
+      [
+        "冰淇淋吃完了。你……",
+        {
+          "A": "记下这个组合，下次再点",
+          "D": "跟上周那家比一比",
+          "M": "马上约好下次出来",
+          "F": "扔掉杯子，继续逛"
+        }
+      ]
+    ]
+  }
+}
