@@ -1,0 +1,384 @@
+{
+  "slug": "figurinhas",
+  "criado_em": "2026-11-30",
+  "categoria": "celular",
+  "mascote": "M",
+  "pt": {
+    "titulo": "Que bolha você é com figurinhas no chat?",
+    "lead": "Tem gente que responde com texto. Você responde com figurinha. Qual é o seu estilo?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Sua coleção de figurinhas tem pasta, tema e ordem.",
+        "Você sabe onde está cada figurinha e tem uma pronta pra cada situação. Quando a conversa pede, você acha a perfeita em dois segundos.",
+        "Ter a figurinha certa pra cada momento.",
+        "Organizar tanto que a piada perde a hora.",
+        "Espera, tenho uma pra isso."
+      ],
+      "D": [
+        "O Detetive",
+        "Você dá zoom em toda figurinha antes de mandar.",
+        "Você confere se a figurinha combina, se a imagem tá boa e se ninguém vai entender errado. Por isso as suas nunca saem fora de contexto.",
+        "Nunca mandar figurinha fora de hora.",
+        "Conferir tanto que a conversa já mudou de assunto.",
+        "Peraí, essa é a certa?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você responde cinco chats com uma figurinha só.",
+        "Você conversa em vários grupos ao mesmo tempo e mantém todos animados. Uma figurinha aqui, outra ali, e ninguém fica no vácuo.",
+        "Manter todos os grupos vivos.",
+        "Mandar a figurinha no chat errado.",
+        "Pera, isso era pra outro grupo."
+      ],
+      "F": [
+        "O Finalizador",
+        "Uma figurinha resolve qualquer conversa.",
+        "Você não perde tempo digitando. Uma figurinha bem escolhida e pronto, assunto encerrado. Enquanto os outros escrevem, você já respondeu.",
+        "Responder em um segundo.",
+        "Responder até pergunta séria com figurinha.",
+        "Figurinha enviada. Próximo."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de estilo conforme a conversa: organiza, confere, anima o grupo ou resolve tudo com uma figurinha só.",
+        "Achar a resposta certa pra cada conversa.",
+        "Ninguém saber se vem texto ou figurinha.",
+        "Depende do grupo."
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta das figurinhas organizadas.",
+      "D": "você confere antes de mandar.",
+      "M": "você anima vários chats de uma vez.",
+      "F": "quando precisa, você resolve com uma figurinha."
+    },
+    "Q": [
+      [
+        "2 mil figurinhas salvas e nenhuma é a certa. Você...",
+        {
+          "A": "Organizo tudo em pastas",
+          "D": "Rolo até achar a exata",
+          "M": "Mando 3 parecidas",
+          "F": "Mando a primeira"
+        }
+      ],
+      [
+        "De onde vêm as suas figurinhas?",
+        {
+          "A": "Eu mesmo faço, com tema e tudo",
+          "D": "Só salvo depois de ver se a imagem tá nítida",
+          "M": "Salvo de todos os grupos em que eu tô",
+          "F": "Salvo qualquer uma que me fez rir"
+        }
+      ],
+      [
+        "Mandaram uma figurinha que você não entendeu. Você...",
+        {
+          "A": "Penso numa resposta à altura antes de mandar",
+          "D": "Dou zoom pra entender cada detalhe",
+          "M": "Respondo com outra enquanto converso em mais 3 chats",
+          "F": "Mando \"kkkk\" e sigo a vida"
+        }
+      ],
+      [
+        "Sua figurinha favorita é...",
+        {
+          "A": "Uma que eu fiz pra uma situação bem específica",
+          "D": "Uma bem nítida, sem nenhum pixel estourado",
+          "M": "Uma que serve pra qualquer conversa",
+          "F": "A de \"ok\" que eu uso pra tudo"
+        }
+      ],
+      [
+        "O grupo tá parado há 2 dias. Você...",
+        {
+          "A": "Guardo a figurinha perfeita pro momento certo",
+          "D": "Confiro se o grupo ainda existe",
+          "M": "Mando figurinha e já puxo três assuntos",
+          "F": "Mando uma figurinha e pronto, grupo vivo"
+        }
+      ],
+      [
+        "Você mandou uma figurinha no grupo do trabalho sem querer. Você...",
+        {
+          "A": "Eu já tinha separado as figurinhas \"de trabalho\"",
+          "D": "Apago rápido e confiro se alguém viu",
+          "M": "Mando outra pra disfarçar e sigo a conversa",
+          "F": "Assumo: \"foi sem querer, mas é verdade\""
+        }
+      ],
+      [
+        "Seu maior defeito com figurinhas:",
+        {
+          "A": "Passo horas organizando e não mando nenhuma",
+          "D": "Penso demais e a hora da piada passa",
+          "M": "Mando a mesma em todos os chats ao mesmo tempo",
+          "F": "Respondo tudo só com figurinha"
+        }
+      ],
+      [
+        "Alguém pede: \"me passa essa figurinha?\". Você...",
+        {
+          "A": "Mando o pacote inteiro, organizado",
+          "D": "Pergunto qual delas, exatamente",
+          "M": "Mando essa e mais umas dez",
+          "F": "Encaminho na hora"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble with chat stickers?",
+    "lead": "Some people reply with words. You reply with a sticker. What's your style?",
+    "T": {
+      "A": [
+        "The Architect",
+        "Your sticker collection has folders, themes and order.",
+        "You know where every sticker lives and have one ready for any situation. When the chat calls for it, you find the perfect one in two seconds.",
+        "Having the right sticker for every moment.",
+        "Organising so long the joke goes stale.",
+        "Hold on, I've got one for this."
+      ],
+      "D": [
+        "The Detective",
+        "You zoom into every sticker before you send it.",
+        "You check it fits, the image is sharp and nobody will take it the wrong way. That's why yours never land out of context.",
+        "Never sending a sticker at the wrong time.",
+        "Checking so long the chat has moved on.",
+        "Wait, is this the right one?"
+      ],
+      "M": [
+        "The Maestro",
+        "You answer five chats with a single sticker.",
+        "You're in loads of group chats at once and keep them all lively. A sticker here, another there, and nobody's left on read.",
+        "Keeping every group chat alive.",
+        "Sending the sticker to the wrong chat.",
+        "Oops, that was for the other group."
+      ],
+      "F": [
+        "The Finisher",
+        "One sticker settles any conversation.",
+        "You don't waste time typing. One well-chosen sticker and done, topic closed. While others are still typing, you've already replied.",
+        "Replying in one second.",
+        "Answering even serious questions with a sticker.",
+        "Sticker sent. Next."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch styles with the chat: organise, double-check, liven up the group or settle it all with one sticker.",
+        "Finding the right reply for every chat.",
+        "Nobody knowing if you'll send words or a sticker.",
+        "Depends on the group."
+      ]
+    },
+    "S2": {
+      "A": "you still like your stickers organised.",
+      "D": "you check before you send.",
+      "M": "you keep loads of chats going at once.",
+      "F": "when it counts, one sticker does the job."
+    },
+    "Q": [
+      [
+        "2,000 stickers saved and none is the right one. You...",
+        {
+          "A": "Sort them all into folders",
+          "D": "Scroll till I find the one",
+          "M": "Send 3 similar ones",
+          "F": "Send the first one"
+        }
+      ],
+      [
+        "Where do your stickers come from?",
+        {
+          "A": "I make my own, themed and everything",
+          "D": "I only save them once I've checked the image is sharp",
+          "M": "I save them from every group I'm in",
+          "F": "I save anything that made me laugh"
+        }
+      ],
+      [
+        "Someone sends a sticker you don't get. You...",
+        {
+          "A": "Think up a worthy reply before sending anything",
+          "D": "Zoom in to understand every detail",
+          "M": "Reply with another while chatting in 3 other chats",
+          "F": "Send \"haha\" and move on"
+        }
+      ],
+      [
+        "Your favourite sticker is...",
+        {
+          "A": "One I made for a very specific situation",
+          "D": "A crisp one, not a single blurry pixel",
+          "M": "One that works in any conversation",
+          "F": "The \"ok\" one I use for everything"
+        }
+      ],
+      [
+        "The group chat has been silent for 2 days. You...",
+        {
+          "A": "Save the perfect sticker for the right moment",
+          "D": "Check the group still exists",
+          "M": "Send a sticker and start three topics",
+          "F": "Send one sticker and boom, the group's alive"
+        }
+      ],
+      [
+        "You sent a sticker to the work chat by mistake. You...",
+        {
+          "A": "I'd already set aside my \"work\" stickers",
+          "D": "Delete it fast and check if anyone saw",
+          "M": "Send another to cover it and keep chatting",
+          "F": "Own it: \"wrong chat, but still true\""
+        }
+      ],
+      [
+        "Your biggest sticker flaw:",
+        {
+          "A": "I spend hours organising and never send any",
+          "D": "I overthink and the moment for the joke passes",
+          "M": "I send the same one to every chat at once",
+          "F": "I reply to everything with stickers only"
+        }
+      ],
+      [
+        "Someone asks: \"can you send me that sticker?\". You...",
+        {
+          "A": "Send the whole pack, neatly organised",
+          "D": "Ask which one, exactly",
+          "M": "Send that one plus ten more",
+          "F": "Forward it instantly"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "发表情包时你是哪个泡泡？",
+    "lead": "有人回消息打字，你回消息发表情包。你是什么风格？",
+    "T": {
+      "A": [
+        "建筑师",
+        "你的表情包有分类、有主题、有顺序。",
+        "你知道每个表情包放在哪，任何场合都有现成的。聊天需要时，两秒就能找到最合适的那张。",
+        "每个时刻都有对的表情包。",
+        "整理太久，笑点都过了。",
+        "等等，我有一张正好用。"
+      ],
+      "D": [
+        "侦探",
+        "每张表情包你都要放大看一遍才发。",
+        "你会确认它合不合适、清不清楚、会不会被误会。所以你的表情包从来不会用错场合。",
+        "从不在错的时机发表情包。",
+        "检查太久，话题都换了。",
+        "等下，是这张吗？"
+      ],
+      "M": [
+        "指挥家",
+        "一张表情包，你能回五个群。",
+        "你同时在好几个群里聊天，还能让每个群都热热闹闹。这里一张，那里一张，没人被晾着。",
+        "让每个群都活跃起来。",
+        "把表情包发错群。",
+        "等等，这是发给另一个群的。"
+      ],
+      "F": [
+        "终结者",
+        "一张表情包就能结束任何对话。",
+        "你不浪费时间打字。挑一张合适的表情包，话题结束。别人还在打字，你已经回完了。",
+        "一秒回复。",
+        "连正经问题都用表情包回。",
+        "表情包已发送，下一个。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你跟着聊天切换风格：整理、检查、活跃气氛，或者一张表情包搞定一切。",
+        "每个对话都找到对的回复。",
+        "没人知道你会打字还是发图。",
+        "看是哪个群。"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢把表情包整理好。",
+      "D": "你发之前一定会检查。",
+      "M": "你能同时让好几个群热闹起来。",
+      "F": "关键时刻，一张表情包就搞定。"
+    },
+    "Q": [
+      [
+        "存了两千个表情包，却没一个合适。你……",
+        {
+          "A": "全部分类整理",
+          "D": "一直翻到找到为止",
+          "M": "连发3张差不多的",
+          "F": "直接发第一张"
+        }
+      ],
+      [
+        "你的表情包都是从哪来的？",
+        {
+          "A": "自己做的，还分了主题",
+          "D": "确认图片清晰了才保存",
+          "M": "从我在的每个群里存",
+          "F": "只要让我笑了就存"
+        }
+      ],
+      [
+        "有人发了一张你看不懂的表情包。你……",
+        {
+          "A": "先想一个配得上的回复再发",
+          "D": "放大研究每个细节",
+          "M": "回一张，同时在另外3个群聊天",
+          "F": "回个“哈哈哈”继续过日子"
+        }
+      ],
+      [
+        "你最喜欢的表情包是……",
+        {
+          "A": "我为某个特定场合做的那张",
+          "D": "超清晰、一个像素都不糊的那张",
+          "M": "什么对话都能用的那张",
+          "F": "什么都回的那张“好的”"
+        }
+      ],
+      [
+        "群里已经安静两天了。你……",
+        {
+          "A": "把完美的表情包留到对的时机",
+          "D": "看看这个群还在不在",
+          "M": "发张表情包，再开三个话题",
+          "F": "发一张表情包，群就活了"
+        }
+      ],
+      [
+        "你不小心把表情包发到了工作群。你……",
+        {
+          "A": "我早就准备好了“工作专用”表情包",
+          "D": "赶紧撤回，看看有没有人看到",
+          "M": "再发一张掩护一下，继续聊",
+          "F": "大方承认：“发错了，但说得没错”"
+        }
+      ],
+      [
+        "你用表情包最大的毛病：",
+        {
+          "A": "整理好几个小时，一张都没发",
+          "D": "想太多，笑点都过了",
+          "M": "同一张同时发到所有群",
+          "F": "什么都只用表情包回"
+        }
+      ],
+      [
+        "有人问：“那张表情包能发我吗？”你……",
+        {
+          "A": "整包发过去，分类好的",
+          "D": "问清楚到底是哪一张",
+          "M": "发这张，再附送十张",
+          "F": "马上转发"
+        }
+      ]
+    ]
+  }
+}

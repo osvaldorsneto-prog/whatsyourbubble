@@ -1,0 +1,384 @@
+{
+  "slug": "aula-de-natacao",
+  "criado_em": "2026-11-30",
+  "categoria": "esporte",
+  "mascote": "A",
+  "pt": {
+    "titulo": "Que bolha você é na aula de natação?",
+    "lead": "Touca, óculos e aquela água gelada. Quem é você na piscina?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você chega na piscina com o treino já desenhado.",
+        "Você sabe quantas piscinas vai nadar, em que ordem e com qual pausa. Por isso sua evolução é a mais constante da turma.",
+        "Evoluir um pouco a cada aula.",
+        "Planejar tanto que a aula acaba.",
+        "Hoje são 20 piscinas, já anotei."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhum detalhe da braçada passa despercebido.",
+        "Você confere a técnica, o ritmo e até a vedação do óculos. Ninguém percebe um erro de respiração tão rápido quanto você.",
+        "Corrigir o detalhe que faz diferença.",
+        "Parar tanto pra conferir que esfria.",
+        "Peraí, a mão entra assim mesmo?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você nada, conversa e ainda organiza a raia.",
+        "Você cuida do seu treino, ajuda o colega novo e combina o lanche da turma, tudo na mesma aula. A piscina fica mais animada quando você tá lá.",
+        "Fazer a aula inteira funcionar junto.",
+        "Conversar e perder a conta das piscinas.",
+        "Quem vai depois de mim? Bora!"
+      ],
+      "F": [
+        "O Finalizador",
+        "Água gelada não te para.",
+        "Enquanto os outros testam a água com o pé, você já tá na segunda piscina. Você não espera o momento ideal: entra e nada.",
+        "Cair na água sem enrolação.",
+        "Nadar rápido e deixar a técnica pra depois.",
+        "Tá gelada? Pula logo!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda conforme a aula pede: planeja o treino, confere a técnica, anima a turma ou só pula e nada.",
+        "Ser o que a raia precisa naquele dia.",
+        "Ninguém saber se você vai pular ou testar a água.",
+        "Depende. Qual é a série de hoje?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta do treino planejado.",
+      "D": "você confere cada detalhe da braçada.",
+      "M": "você cuida da turma inteira.",
+      "F": "na hora H, você pula na água."
+    },
+    "Q": [
+      [
+        "A água tá gelada e o professor manda entrar. Você...",
+        {
+          "A": "Conto até 3, como planejei",
+          "D": "Testo a água com o pé",
+          "M": "Entro puxando a turma",
+          "F": "Pulo de uma vez"
+        }
+      ],
+      [
+        "Arrumando a mochila pra aula, você...",
+        {
+          "A": "Sigo a lista: touca, óculos, toalha, chinelo",
+          "D": "Confiro duas vezes se o óculos não tá rachado",
+          "M": "Arrumo a minha e lembro os amigos de arrumar a deles",
+          "F": "Jogo tudo dentro e saio, se faltar algo eu me viro"
+        }
+      ],
+      [
+        "O óculos embaça no meio da piscina. Você...",
+        {
+          "A": "Eu trouxe um de reserva",
+          "D": "Paro pra descobrir se é a lente ou a vedação",
+          "M": "Ajeito sem parar de nadar nem de conversar",
+          "F": "Nado de olho fechado e sigo"
+        }
+      ],
+      [
+        "O professor passa uma série nova. Você...",
+        {
+          "A": "Decoro a série inteira antes de começar",
+          "D": "Pergunto de novo pra ter certeza",
+          "M": "Explico pra quem tá na raia do lado",
+          "F": "Já saio nadando"
+        }
+      ],
+      [
+        "Sua raia tá cheia. Você...",
+        {
+          "A": "Combino uma ordem com todo mundo",
+          "D": "Observo o ritmo de cada um antes de entrar",
+          "M": "Organizo a fila e ainda puxo assunto",
+          "F": "Encaixo e vou"
+        }
+      ],
+      [
+        "Hora do nado borboleta. Você pensa:",
+        {
+          "A": "\"Vou treinar o movimento por partes\"",
+          "D": "\"Deixa eu ver alguém fazendo primeiro\"",
+          "M": "\"Dá pra nadar e cronometrar o colega junto\"",
+          "F": "\"Vou do jeito que der\""
+        }
+      ],
+      [
+        "Seu maior defeito na natação:",
+        {
+          "A": "Planejo tanto o treino que a aula acaba",
+          "D": "Paro toda hora pra conferir a técnica",
+          "M": "Converso tanto que perco a conta das piscinas",
+          "F": "Nado rápido e esqueço a técnica"
+        }
+      ],
+      [
+        "Fim da aula. Você...",
+        {
+          "A": "Anoto quantas piscinas fiz",
+          "D": "Confiro se não esqueci nada no vestiário",
+          "M": "Já combino o lanche com a turma",
+          "F": "Toalha, mochila e tchau"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble at swimming lessons?",
+    "lead": "Swim cap, goggles and that freezing water. Who are you at the pool?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You arrive at the pool with your session already mapped out.",
+        "You know how many lengths you'll swim, in what order and with what rest. That's why you improve more steadily than anyone in the class.",
+        "Getting a bit better every lesson.",
+        "Planning so long the lesson ends.",
+        "Twenty lengths today, I've written it down."
+      ],
+      "D": [
+        "The Detective",
+        "No detail of your stroke goes unnoticed.",
+        "You check your technique, your pace and even the seal on your goggles. Nobody spots a breathing mistake faster than you.",
+        "Fixing the detail that makes the difference.",
+        "Stopping to check so often you get cold.",
+        "Wait, is my hand meant to go in like that?"
+      ],
+      "M": [
+        "The Maestro",
+        "You swim, chat and run the lane at once.",
+        "You handle your own session, help the new person and plan the class snack, all in one lesson. The pool is livelier when you're there.",
+        "Making the whole class work together.",
+        "Chatting and losing count of your lengths.",
+        "Who's after me? Let's go!"
+      ],
+      "F": [
+        "The Finisher",
+        "Cold water won't stop you.",
+        "While others dip a toe in, you're already on your second length. You don't wait for the perfect moment: you get in and swim.",
+        "Getting in the water, no fuss.",
+        "Swimming fast and leaving technique for later.",
+        "Cold? Just jump in!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You change with the lesson: plan the session, check your technique, rally the class or just jump in and swim.",
+        "Being what the lane needs that day.",
+        "Nobody knowing if you'll jump or test the water.",
+        "Depends. What's today's set?"
+      ]
+    },
+    "S2": {
+      "A": "you still like a planned session.",
+      "D": "you check every detail of your stroke.",
+      "M": "you look after the whole class.",
+      "F": "when it counts, you jump right in."
+    },
+    "Q": [
+      [
+        "The water's freezing and the coach says get in. You...",
+        {
+          "A": "Count to 3, as planned",
+          "D": "Test it with my toe",
+          "M": "Get in, dragging the class",
+          "F": "Jump straight in"
+        }
+      ],
+      [
+        "Packing your bag for the lesson, you...",
+        {
+          "A": "Follow the list: cap, goggles, towel, flip-flops",
+          "D": "Check twice that my goggles aren't cracked",
+          "M": "Pack mine and remind my friends to pack theirs",
+          "F": "Throw it all in and go, I'll manage if I forget something"
+        }
+      ],
+      [
+        "Your goggles fog up mid-length. You...",
+        {
+          "A": "I brought a spare pair",
+          "D": "Stop to work out if it's the lens or the seal",
+          "M": "Fix them without stopping swimming or chatting",
+          "F": "Swim with my eyes shut and carry on"
+        }
+      ],
+      [
+        "The coach gives a new set. You...",
+        {
+          "A": "Memorise the whole set before starting",
+          "D": "Ask again to be sure",
+          "M": "Explain it to the person in the next lane",
+          "F": "Just start swimming"
+        }
+      ],
+      [
+        "Your lane is packed. You...",
+        {
+          "A": "Agree an order with everyone",
+          "D": "Watch everyone's pace before getting in",
+          "M": "Sort out the queue and start a chat",
+          "F": "Squeeze in and go"
+        }
+      ],
+      [
+        "Time for butterfly. You think:",
+        {
+          "A": "\"I'll practise the movement in parts\"",
+          "D": "\"Let me watch someone do it first\"",
+          "M": "\"I can swim and time my mate at once\"",
+          "F": "\"I'll just do what I can\""
+        }
+      ],
+      [
+        "Your biggest swimming flaw:",
+        {
+          "A": "I plan the session so long the lesson ends",
+          "D": "I keep stopping to check my technique",
+          "M": "I chat so much I lose count of my lengths",
+          "F": "I swim fast and forget the technique"
+        }
+      ],
+      [
+        "The lesson's over. You...",
+        {
+          "A": "Write down how many lengths I did",
+          "D": "Check I didn't leave anything in the changing room",
+          "M": "Plan a snack with the class",
+          "F": "Towel, bag, bye"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "游泳课上你是哪个泡泡？",
+    "lead": "泳帽、泳镜，还有冰凉的池水。在泳池里你是谁？",
+    "T": {
+      "A": [
+        "建筑师",
+        "你到泳池时，训练计划早就画好了。",
+        "你知道要游几个来回、什么顺序、休息多久。所以你是全班进步最稳定的人。",
+        "每节课都进步一点。",
+        "计划太久，课都上完了。",
+        "今天游20个，我记下来了。"
+      ],
+      "D": [
+        "侦探",
+        "划水的任何细节都逃不过你的眼睛。",
+        "你会检查技术、节奏，连泳镜的密封都不放过。谁换气出错，你第一个发现。",
+        "纠正关键的那个细节。",
+        "停下来检查太多次，身体都凉了。",
+        "等等，手是这样入水的吗？"
+      ],
+      "M": [
+        "指挥家",
+        "你一边游、一边聊，还顺便管好整条泳道。",
+        "你照顾自己的训练，帮新同学，还约好全班的下午茶，全在一节课里。有你在，泳池都热闹了。",
+        "让整节课一起运转起来。",
+        "聊着聊着忘了游了几个来回。",
+        "谁在我后面？出发！"
+      ],
+      "F": [
+        "终结者",
+        "冷水挡不住你。",
+        "别人还在用脚试水温，你已经游第二个来回了。你不等完美时机：下水就游。",
+        "二话不说就下水。",
+        "游得快，技术以后再说。",
+        "冷？跳下去就好了！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你跟着课程切换：计划训练、检查技术、带动全班，或者直接跳下去游。",
+        "成为泳道当天最需要的人。",
+        "没人知道你是要跳还是先试水。",
+        "看情况。今天练什么？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢有计划的训练。",
+      "D": "你检查每一下划水的细节。",
+      "M": "你照顾着全班同学。",
+      "F": "关键时刻，你直接跳下水。"
+    },
+    "Q": [
+      [
+        "水冰得要命，教练喊下水。你……",
+        {
+          "A": "按计划数到3",
+          "D": "先用脚试水温",
+          "M": "拉着全班一起下",
+          "F": "直接跳下去"
+        }
+      ],
+      [
+        "收拾游泳包的时候，你……",
+        {
+          "A": "按清单来：泳帽、泳镜、毛巾、拖鞋",
+          "D": "检查两遍泳镜有没有裂",
+          "M": "收拾好自己的，再提醒朋友收拾",
+          "F": "全塞进去就走，少了什么再说"
+        }
+      ],
+      [
+        "游到一半泳镜起雾了。你……",
+        {
+          "A": "我带了备用的",
+          "D": "停下来看是镜片还是密封的问题",
+          "M": "边游边聊边调整，一刻不停",
+          "F": "闭着眼继续游"
+        }
+      ],
+      [
+        "教练布置了新的训练组。你……",
+        {
+          "A": "开始前先把整组背下来",
+          "D": "再问一遍确认清楚",
+          "M": "给隔壁泳道的人讲解",
+          "F": "直接开游"
+        }
+      ],
+      [
+        "你的泳道人满了。你……",
+        {
+          "A": "跟大家商量好顺序",
+          "D": "先观察每个人的节奏再下水",
+          "M": "安排好排队，顺便聊上了",
+          "F": "挤进去就游"
+        }
+      ],
+      [
+        "练蝶泳的时候到了。你心想：",
+        {
+          "A": "“我分解动作来练”",
+          "D": "“先看别人游一遍”",
+          "M": "“我可以边游边给同学计时”",
+          "F": "“能游成啥样就啥样”"
+        }
+      ],
+      [
+        "你游泳最大的毛病：",
+        {
+          "A": "训练计划做太久，课都结束了",
+          "D": "老是停下来检查技术",
+          "M": "聊太多，忘了游了几个来回",
+          "F": "游得快，忘了技术"
+        }
+      ],
+      [
+        "下课了。你……",
+        {
+          "A": "记下今天游了几个来回",
+          "D": "检查更衣室有没有落东西",
+          "M": "马上跟同学约下午茶",
+          "F": "毛巾、背包，拜拜"
+        }
+      ]
+    ]
+  }
+}

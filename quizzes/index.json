@@ -1,6 +1,42 @@
 {
  "quizzes": [
   {
+   "slug": "geladeira-vazia",
+   "url": "/q/?s=geladeira-vazia",
+   "criado_em": "2026-11-30",
+   "categoria": "comida",
+   "mascote": "F",
+   "titulo": {
+    "pt": "Que bolha você é com a geladeira vazia?",
+    "en": "What's your bubble with an empty fridge?",
+    "zh": "冰箱空空时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "figurinhas",
+   "url": "/q/?s=figurinhas",
+   "criado_em": "2026-11-30",
+   "categoria": "celular",
+   "mascote": "M",
+   "titulo": {
+    "pt": "Que bolha você é com figurinhas no chat?",
+    "en": "What's your bubble with chat stickers?",
+    "zh": "发表情包时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "aula-de-natacao",
+   "url": "/q/?s=aula-de-natacao",
+   "criado_em": "2026-11-30",
+   "categoria": "esporte",
+   "mascote": "A",
+   "titulo": {
+    "pt": "Que bolha você é na aula de natação?",
+    "en": "What's your bubble at swimming lessons?",
+    "zh": "游泳课上你是哪个泡泡？"
+   }
+  },
+  {
    "slug": "sorveteria",
    "url": "/q/?s=sorveteria",
    "criado_em": "2026-11-29",

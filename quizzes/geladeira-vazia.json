@@ -1,0 +1,384 @@
+{
+  "slug": "geladeira-vazia",
+  "criado_em": "2026-11-30",
+  "categoria": "comida",
+  "mascote": "F",
+  "pt": {
+    "titulo": "Que bolha você é com a geladeira vazia?",
+    "lead": "Abriu a geladeira e só tem meio limão e um pote misterioso. E agora?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Sua geladeira nunca fica vazia por acaso.",
+        "Você tem lista, cardápio da semana e sabe o que acaba primeiro. Quando a geladeira esvazia, já existe um plano pronto pra encher de novo.",
+        "Nunca ficar sem o básico.",
+        "Planejar o cardápio enquanto a fome aperta.",
+        "Calma, tá tudo na lista."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhum pote misterioso escapa da sua investigação.",
+        "Você confere a validade, cheira o leite e lembra exatamente de quando é aquela sobra. Graças a você, ninguém come o que não deve.",
+        "Descobrir o que ainda dá pra comer.",
+        "Desconfiar até do iogurte de ontem.",
+        "Isso aqui é de quando?"
+      ],
+      "M": [
+        "O Maestro",
+        "Com três ingredientes, você faz um banquete.",
+        "Você abre a geladeira, liga o fogo, responde mensagem e ainda ajuda quem chegou. Com quase nada, sai jantar pra todo mundo.",
+        "Transformar sobras em jantar pra quatro.",
+        "Esquecer uma panela no fogo.",
+        "Pega um prato que já sai."
+      ],
+      "F": [
+        "O Finalizador",
+        "Fome resolvida é melhor que receita perfeita.",
+        "Você não fica parado olhando a geladeira. Pão, ovo, o que tiver: em cinco minutos tá comendo. Enquanto os outros pensam, você já lavou o prato.",
+        "Resolver a fome em minutos.",
+        "Jantar pão com pão de novo.",
+        "Tem pão? Então tá resolvido."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda conforme a geladeira pede: planeja a compra, confere a validade, cozinha pra todo mundo ou só resolve rápido.",
+        "Ser o que a cozinha precisa naquela hora.",
+        "Ninguém saber se você vai cozinhar ou pedir.",
+        "Depende. O que tem aí?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de ter lista e plano.",
+      "D": "você confere tudo antes de comer.",
+      "M": "você dá conta de mil coisas na cozinha.",
+      "F": "quando a fome aperta, você resolve na hora."
+    },
+    "Q": [
+      [
+        "5ª vez abrindo a geladeira. Continua vazia. Você...",
+        {
+          "A": "Já faço a lista do mercado",
+          "D": "Investigo o pote misterioso",
+          "M": "Invento 3 pratos com sobras",
+          "F": "Como pão puro e pronto"
+        }
+      ],
+      [
+        "Tem um pote sem etiqueta lá no fundo. Você...",
+        {
+          "A": "Anoto: da próxima vez, etiqueta com data",
+          "D": "Cheiro, olho a cor e tento lembrar de quando é",
+          "M": "Abro enquanto a água ferve e respondo o grupo",
+          "F": "Sem cheiro estranho? Vira almoço"
+        }
+      ],
+      [
+        "Mercado agora ou pedir comida?",
+        {
+          "A": "Mercado, com a lista separada por corredor",
+          "D": "Comparo o preço da entrega com o do mercado",
+          "M": "Peço a comida e já faço a compra do mercado junto",
+          "F": "O que chegar primeiro"
+        }
+      ],
+      [
+        "Seu jantar de geladeira vazia é...",
+        {
+          "A": "Aquela marmita que eu deixei congelada pra isso",
+          "D": "Algo que eu conferi a validade duas vezes",
+          "M": "Um pouco de tudo, cada coisa numa panela",
+          "F": "Macarrão instantâneo em 3 minutos"
+        }
+      ],
+      [
+        "Alguém em casa pergunta: \"tem o que pra comer?\". Você responde:",
+        {
+          "A": "\"Tem um plano: mercado amanhã às 10h\"",
+          "D": "\"Tem ovo, mas confere a data\"",
+          "M": "\"Pega a panela que eu já vou\"",
+          "F": "\"Tem pão. Resolve.\""
+        }
+      ],
+      [
+        "Você chega do mercado. Guardar as compras é...",
+        {
+          "A": "Cada coisa no seu lugar, as novas atrás",
+          "D": "Conferir a nota e a validade de tudo",
+          "M": "Guardar, pôr água no fogo e atender o telefone",
+          "F": "Enfiar onde couber e fechar a porta rápido"
+        }
+      ],
+      [
+        "Seu maior defeito com a geladeira:",
+        {
+          "A": "Planejo tanto o cardápio que fico com fome esperando",
+          "D": "Jogo fora coisa boa por desconfiança",
+          "M": "Começo três receitas e esqueço uma no fogo",
+          "F": "Como qualquer coisa só pra resolver logo"
+        }
+      ],
+      [
+        "Geladeira cheia de novo. Você...",
+        {
+          "A": "Tira foto pra lembrar o que comprou",
+          "D": "Organiza pela validade, o que vence primeiro na frente",
+          "M": "Já chama gente pra jantar",
+          "F": "Fecha a porta. Missão cumprida"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble with an empty fridge?",
+    "lead": "You open the fridge: half a lemon and a mystery tub. Now what?",
+    "T": {
+      "A": [
+        "The Architect",
+        "Your fridge never runs empty by accident.",
+        "You've got a list, a weekly menu and you know what runs out first. When the fridge empties, there's already a plan to fill it back up.",
+        "Never running out of the basics.",
+        "Planning the menu while your stomach growls.",
+        "Relax, it's all on the list."
+      ],
+      "D": [
+        "The Detective",
+        "No mystery tub escapes your investigation.",
+        "You check the dates, sniff the milk and remember exactly when those leftovers are from. Thanks to you, nobody eats what they shouldn't.",
+        "Working out what's still edible.",
+        "Suspecting even yesterday's yogurt.",
+        "How old is this, exactly?"
+      ],
+      "M": [
+        "The Maestro",
+        "Three ingredients and you make a feast.",
+        "You open the fridge, turn on the hob, answer a text and help whoever just walked in. Out of almost nothing, there's dinner for everyone.",
+        "Turning leftovers into dinner for four.",
+        "Forgetting a pan on the hob.",
+        "Grab a plate, it's nearly ready."
+      ],
+      "F": [
+        "The Finisher",
+        "A fed stomach beats a perfect recipe.",
+        "You don't stand there staring into the fridge. Bread, eggs, whatever's there: five minutes later you're eating. While others think, you've already done the washing up.",
+        "Sorting out hunger in minutes.",
+        "Having toast for dinner. Again.",
+        "Is there bread? Sorted."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You change with whatever the fridge needs: plan the shop, check the dates, cook for everyone or just sort it fast.",
+        "Being what the kitchen needs right now.",
+        "Nobody knowing if you'll cook or order in.",
+        "Depends. What's in there?"
+      ]
+    },
+    "S2": {
+      "A": "you still like a list and a plan.",
+      "D": "you check everything before eating it.",
+      "M": "you juggle a thousand things in the kitchen.",
+      "F": "when hunger hits, you sort it on the spot."
+    },
+    "Q": [
+      [
+        "5th time opening the fridge. Still empty. You...",
+        {
+          "A": "Start the shopping list",
+          "D": "Inspect the mystery tub",
+          "M": "Invent 3 meals from scraps",
+          "F": "Eat plain bread. Done."
+        }
+      ],
+      [
+        "There's an unlabelled tub at the back. You...",
+        {
+          "A": "Make a note: next time, label it with a date",
+          "D": "Sniff it, check the colour and try to remember when it's from",
+          "M": "Open it while the water boils and reply to the group chat",
+          "F": "Smells fine? That's lunch"
+        }
+      ],
+      [
+        "Go shopping now or order food?",
+        {
+          "A": "Shopping, with the list sorted by aisle",
+          "D": "Compare the delivery price with the shop",
+          "M": "Order food and put in the grocery order at the same time",
+          "F": "Whatever arrives first"
+        }
+      ],
+      [
+        "Your empty-fridge dinner is...",
+        {
+          "A": "The meal I froze for exactly this",
+          "D": "Something I checked the date on twice",
+          "M": "A bit of everything, each in its own pan",
+          "F": "Instant noodles in 3 minutes"
+        }
+      ],
+      [
+        "Someone at home asks: \"what is there to eat?\". You say:",
+        {
+          "A": "\"There's a plan: shopping tomorrow at 10\"",
+          "D": "\"There are eggs, but check the date\"",
+          "M": "\"Grab a pan, I'm coming\"",
+          "F": "\"There's bread. Problem solved.\""
+        }
+      ],
+      [
+        "You're back from the shops. Putting it away means...",
+        {
+          "A": "Everything in its place, new stuff at the back",
+          "D": "Checking the receipt and every date",
+          "M": "Unpacking, boiling water and answering the phone",
+          "F": "Shoving it wherever it fits and shutting the door fast"
+        }
+      ],
+      [
+        "Your biggest fridge flaw:",
+        {
+          "A": "I plan the menu so long I end up starving",
+          "D": "I bin perfectly good food out of suspicion",
+          "M": "I start three recipes and forget one on the hob",
+          "F": "I'll eat anything just to get it over with"
+        }
+      ],
+      [
+        "The fridge is full again. You...",
+        {
+          "A": "Take a photo to remember what you bought",
+          "D": "Sort it by date, what expires first goes at the front",
+          "M": "Invite people over for dinner",
+          "F": "Close the door. Mission accomplished"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "冰箱空空时你是哪个泡泡？",
+    "lead": "打开冰箱：半个柠檬，还有一盒不明物体。现在怎么办？",
+    "T": {
+      "A": [
+        "建筑师",
+        "你的冰箱从来不会意外变空。",
+        "你有购物清单、一周菜单，还知道什么东西最先吃完。冰箱一空，补货计划早就准备好了。",
+        "基本食材永远不断货。",
+        "饿着肚子还在排菜单。",
+        "别急，都在清单上。"
+      ],
+      "D": [
+        "侦探",
+        "没有一盒不明物体能逃过你的调查。",
+        "你会看保质期、闻闻牛奶，还清楚记得那盒剩菜是哪天的。有你在，谁也不会吃错东西。",
+        "判断什么还能吃。",
+        "连昨天的酸奶都怀疑。",
+        "这是哪天的？"
+      ],
+      "M": [
+        "指挥家",
+        "三样食材，你也能变出一桌菜。",
+        "你一边开冰箱、开火，一边回消息，还顺手帮刚进门的人。几乎什么都没有，也能让大家吃上晚饭。",
+        "把剩菜变成四人份晚餐。",
+        "忘了灶上还有一口锅。",
+        "拿个盘子，马上就好。"
+      ],
+      "F": [
+        "终结者",
+        "吃饱比完美的菜谱更重要。",
+        "你不会对着冰箱发呆。面包、鸡蛋，有什么吃什么：五分钟后就开吃。别人还在想，你已经洗完碗了。",
+        "几分钟解决饥饿。",
+        "晚饭又是面包配面包。",
+        "有面包？那就搞定了。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你跟着冰箱的状况切换：计划采购、检查日期、给大家做饭，或者快速解决。",
+        "成为厨房此刻最需要的人。",
+        "没人知道你是要做饭还是点外卖。",
+        "看情况。里面还有什么？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢有清单、有计划。",
+      "D": "你吃东西前一定要检查。",
+      "M": "你能在厨房同时搞定一千件事。",
+      "F": "一饿起来，你马上就解决。"
+    },
+    "Q": [
+      [
+        "第五次打开冰箱，还是空的。你……",
+        {
+          "A": "开始列购物清单",
+          "D": "研究那盒不明物体",
+          "M": "用剩菜变出三道菜",
+          "F": "啃块面包，搞定"
+        }
+      ],
+      [
+        "冰箱最里面有一盒没贴标签的东西。你……",
+        {
+          "A": "记下来：下次贴上日期标签",
+          "D": "闻一闻、看颜色，努力回想是哪天的",
+          "M": "一边烧水一边打开，顺便回群消息",
+          "F": "没怪味？那就是午饭了"
+        }
+      ],
+      [
+        "现在去超市，还是点外卖？",
+        {
+          "A": "去超市，清单按货架分好",
+          "D": "比较外卖和超市哪个划算",
+          "M": "点外卖的同时顺便下超市订单",
+          "F": "哪个先到吃哪个"
+        }
+      ],
+      [
+        "冰箱空空时，你的晚饭是……",
+        {
+          "A": "专门为这种时候冻好的便当",
+          "D": "一样我检查过两次日期的东西",
+          "M": "什么都来一点，每样一口锅",
+          "F": "三分钟泡面"
+        }
+      ],
+      [
+        "家里有人问：“有什么吃的吗？”你回答：",
+        {
+          "A": "“有计划：明早十点去超市”",
+          "D": "“有鸡蛋，不过先看看日期”",
+          "M": "“拿口锅，我马上来”",
+          "F": "“有面包，自己解决”"
+        }
+      ],
+      [
+        "买菜回来了。把东西放好就是……",
+        {
+          "A": "各归其位，新的放后面",
+          "D": "核对小票和每样东西的日期",
+          "M": "一边收拾一边烧水还接电话",
+          "F": "哪里有空塞哪里，赶紧关门"
+        }
+      ],
+      [
+        "你对冰箱最大的毛病：",
+        {
+          "A": "菜单规划太久，结果饿得不行",
+          "D": "疑心太重，把好好的东西扔了",
+          "M": "同时开三道菜，忘了一道在火上",
+          "F": "随便吃点只为赶紧搞定"
+        }
+      ],
+      [
+        "冰箱又满了。你……",
+        {
+          "A": "拍张照记住买了什么",
+          "D": "按日期排好，先过期的放前面",
+          "M": "马上约朋友来吃饭",
+          "F": "关上门，任务完成"
+        }
+      ]
+    ]
+  }
+}
