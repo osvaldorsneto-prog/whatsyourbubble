@@ -1,0 +1,384 @@
+{
+  "slug": "fila-do-microondas",
+  "criado_em": "2026-12-01",
+  "categoria": "trabalho",
+  "mascote": "M",
+  "pt": {
+    "titulo": "Que bolha você é na fila do micro-ondas?",
+    "lead": "Meio-dia no escritório, uma fila e um micro-ondas só. Qual é a sua?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você esquenta a marmita antes de a fila existir.",
+        "Você conhece o horário de pico do micro-ondas melhor que ninguém. Chega 11h50, esquenta, senta e almoça em paz enquanto a fila começa a se formar.",
+        "Fugir do horário de pico com precisão.",
+        "Almoçar tão cedo que dá fome às três.",
+        "Às 11h50 o micro-ondas é todo meu."
+      ],
+      "D": [
+        "O Detetive",
+        "Você sabe de quem é cada pote na fila.",
+        "Você repara em tudo: quem esquentou demais, quem deixou molho espirrado, de quem é o pote sem tampa. Nada acontece naquela copa sem você perceber.",
+        "Resolver o mistério do pote esquecido.",
+        "Investigar tanto que a sua comida esfria.",
+        "Esse pote azul tá aqui desde segunda."
+      ],
+      "M": [
+        "O Maestro",
+        "Você organiza a fila, a mesa e a conversa.",
+        "Com você, a fila do micro-ondas vira evento social. Você combina a ordem, guarda lugar na mesa, puxa assunto e ainda lembra quem não come cebola.",
+        "Transformar a fila no melhor momento do dia.",
+        "Organizar todo mundo e esquentar a sua por último.",
+        "Gente, vai na ordem: dois minutos cada!"
+      ],
+      "F": [
+        "O Finalizador",
+        "Comida quente, morna ou fria: comida é comida.",
+        "Você não tem paciência pra fila. Se tá grande, come frio. Se tá livre, um minuto e pronto. Enquanto os outros esperam, você já tá no cafezinho.",
+        "Almoçar sem perder tempo.",
+        "Comer o meio da lasanha ainda gelado.",
+        "Um minuto tá ótimo. Bora."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de jeito conforme o dia: planeja quando a semana aperta, confere quando o pote some, organiza quando a fila trava e come frio quando precisa.",
+        "Ser o que a copa precisa naquele momento.",
+        "Ninguém saber a que horas você almoça.",
+        "Depende da fila. Quanto tempo falta?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo no horário certo.",
+      "D": "você repara em cada detalhe da copa.",
+      "M": "você cuida de mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você esquenta e come."
+    },
+    "Q": [
+      [
+        "Tem 5 marmitas na fila e você é a última. E aí?",
+        {
+          "A": "Já tinha esquentado às 11h",
+          "D": "Confiro de quem é cada pote",
+          "M": "Arrumo a fila e puxo papo",
+          "F": "Como fria mesmo"
+        }
+      ],
+      [
+        "Sua marmita do dia foi...",
+        {
+          "A": "Preparada no domingo, junto com as da semana",
+          "D": "Conferida: tampa, validade e se não vazou",
+          "M": "Montada com a sobra do jantar de todo mundo",
+          "F": "A primeira coisa que achei na geladeira"
+        }
+      ],
+      [
+        "Alguém esquentou peixe no micro-ondas. Você...",
+        {
+          "A": "Já tinha planejado almoçar fora hoje",
+          "D": "Descobre quem foi em dois minutos",
+          "M": "Abre a janela e muda todo mundo de mesa",
+          "F": "Esquenta a sua e segue a vida"
+        }
+      ],
+      [
+        "Quanto tempo você põe no micro-ondas?",
+        {
+          "A": "O tempo exato que eu testei semana passada",
+          "D": "Paro na metade pra conferir a temperatura",
+          "M": "Dois minutos, e nesse meio-tempo lavo um copo",
+          "F": "O máximo, sem pensar"
+        }
+      ],
+      [
+        "Alguém pergunta \"posso passar na frente? É só um minutinho\". Você...",
+        {
+          "A": "Explico que a fila tem uma ordem",
+          "D": "Pergunto quanto tempo exatamente",
+          "M": "Reorganizo a fila inteira pra caber todo mundo",
+          "F": "Deixo, porque assim ninguém discute"
+        }
+      ],
+      [
+        "O micro-ondas apitou e o dono do pote sumiu. Você...",
+        {
+          "A": "Proponho um aviso com as regras da copa",
+          "D": "Olho o nome na tampa e vou atrás",
+          "M": "Tiro o pote, deixo do lado e já ponho o próximo",
+          "F": "Tiro e coloco o meu"
+        }
+      ],
+      [
+        "Seu maior defeito na copa:",
+        {
+          "A": "Almoço tão cedo que fico com fome à tarde",
+          "D": "Fico de olho em todos os potes",
+          "M": "Ajudo todo mundo e almoço por último",
+          "F": "Como frio pra não esperar"
+        }
+      ],
+      [
+        "Fim do almoço. Você...",
+        {
+          "A": "Já pensa na marmita de amanhã",
+          "D": "Confere se o micro-ondas ficou limpo",
+          "M": "Chama todo mundo pro café",
+          "F": "Lava o pote e volta pra mesa"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble in the microwave queue?",
+    "lead": "Lunchtime at the office, one queue and one microwave. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You heat your lunch before the queue even exists.",
+        "You know the microwave's rush hour better than anyone. You show up at 11:50, heat up, sit down and eat in peace while the queue starts to form.",
+        "Dodging rush hour with precision.",
+        "Eating so early you're starving by three.",
+        "At 11:50 the microwave is all mine."
+      ],
+      "D": [
+        "The Detective",
+        "You know whose box is whose in the queue.",
+        "You notice everything: who overheated, who left sauce splattered, whose box has no lid. Nothing happens in that kitchen without you clocking it.",
+        "Solving the mystery of the forgotten box.",
+        "Investigating so long your lunch goes cold.",
+        "That blue box has been here since Monday."
+      ],
+      "M": [
+        "The Maestro",
+        "You run the queue, the table and the chat.",
+        "With you, the microwave queue turns into a social event. You sort the order, save seats, start conversations and still remember who can't stand onions.",
+        "Making the queue the best part of the day.",
+        "Organising everyone and heating yours last.",
+        "Okay team, in order: two minutes each!"
+      ],
+      "F": [
+        "The Finisher",
+        "Hot, warm or cold: lunch is lunch.",
+        "You've got no patience for queues. Long line? Eat it cold. Free microwave? One minute, done. While others wait, you're already on your coffee.",
+        "Having lunch without wasting time.",
+        "Eating lasagne that's still frozen in the middle.",
+        "One minute is fine. Let's go."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You change with the day: you plan when the week gets busy, investigate when a box goes missing, organise when the queue jams and eat cold when you have to.",
+        "Being what the office kitchen needs right now.",
+        "Nobody knowing what time you have lunch.",
+        "Depends on the queue. How long left?"
+      ]
+    },
+    "S2": {
+      "A": "you still like everything on schedule.",
+      "D": "you notice every detail in the kitchen.",
+      "M": "you juggle a thousand things at once.",
+      "F": "when it counts, you heat it and eat."
+    },
+    "Q": [
+      [
+        "Five lunchboxes in the queue and you're last. Now what?",
+        {
+          "A": "Mine was heated at 11",
+          "D": "I check whose box is whose",
+          "M": "I sort the queue and chat",
+          "F": "I eat it cold"
+        }
+      ],
+      [
+        "Today's lunchbox was...",
+        {
+          "A": "Prepped on Sunday with the rest of the week's",
+          "D": "Checked: lid, date and no leaks",
+          "M": "Built from everyone's dinner leftovers",
+          "F": "The first thing I found in the fridge"
+        }
+      ],
+      [
+        "Someone heated fish in the microwave. You...",
+        {
+          "A": "Had already planned to eat out today",
+          "D": "Find out who it was in two minutes",
+          "M": "Open the window and move everyone to another table",
+          "F": "Heat yours and move on"
+        }
+      ],
+      [
+        "How long do you set the microwave for?",
+        {
+          "A": "The exact time I tested last week",
+          "D": "I stop halfway to check the temperature",
+          "M": "Two minutes, and I wash a mug meanwhile",
+          "F": "Max time, no thinking"
+        }
+      ],
+      [
+        "Someone asks \"can I jump in? It's just a minute\". You...",
+        {
+          "A": "Explain that the queue has an order",
+          "D": "Ask how long exactly",
+          "M": "Rearrange the whole queue so everyone fits",
+          "F": "Let them, so nobody argues"
+        }
+      ],
+      [
+        "The microwave beeped and the owner vanished. You...",
+        {
+          "A": "Suggest a sign with kitchen rules",
+          "D": "Read the name on the lid and go find them",
+          "M": "Take it out, set it aside and start the next one",
+          "F": "Take it out and put mine in"
+        }
+      ],
+      [
+        "Your biggest flaw in the office kitchen:",
+        {
+          "A": "I eat so early I'm hungry all afternoon",
+          "D": "I keep an eye on every box",
+          "M": "I help everyone and eat last",
+          "F": "I eat cold food to avoid waiting"
+        }
+      ],
+      [
+        "Lunch is over. You...",
+        {
+          "A": "Already think about tomorrow's lunch",
+          "D": "Check the microwave was left clean",
+          "M": "Call everyone for coffee",
+          "F": "Wash the box and get back to your desk"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "排队用微波炉时你是哪个泡泡？",
+    "lead": "中午的办公室，一条队伍，一台微波炉。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "队伍还没排起来，你的饭已经热好了。",
+        "你比谁都清楚微波炉的高峰时段。11点50分到场、加热、坐下，在队伍成形前安安静静吃完午饭。",
+        "精准避开高峰期。",
+        "吃得太早，下午三点就饿了。",
+        "11点50分，微波炉归我。"
+      ],
+      "D": [
+        "侦探",
+        "队伍里每个饭盒是谁的，你都知道。",
+        "你什么都看在眼里：谁热过头了，谁把酱汁溅得到处都是，哪个饭盒没盖子。茶水间里发生的事都逃不过你的眼睛。",
+        "破解“被遗忘的饭盒”之谜。",
+        "调查太久，自己的饭凉了。",
+        "这个蓝色饭盒从周一放到现在了。"
+      ],
+      "M": [
+        "指挥家",
+        "你同时安排队伍、座位和聊天。",
+        "有你在，排队热饭变成了社交活动。你安排顺序、帮人占座、开启话题，还记得谁不吃洋葱。",
+        "让排队成为一天中最开心的时刻。",
+        "帮所有人安排好，自己最后才热。",
+        "大家按顺序来，每人两分钟！"
+      ],
+      "F": [
+        "终结者",
+        "热的、温的、凉的，能吃就行。",
+        "你没耐心排队。人多就直接吃凉的，没人就热一分钟搞定。别人还在等，你已经在喝咖啡了。",
+        "不浪费时间吃完午饭。",
+        "吃到中间还是冰的千层面。",
+        "一分钟够了，走。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你随着每天的情况改变：忙的时候提前规划，饭盒失踪时开始调查，队伍卡住时出来安排，没时间就吃凉的。",
+        "成为茶水间此刻最需要的人。",
+        "谁也不知道你几点吃午饭。",
+        "看队伍。还要等多久？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢一切准时。",
+      "D": "你会注意茶水间的每个细节。",
+      "M": "你能同时照顾一千件事。",
+      "F": "关键时刻，你热完就吃。"
+    },
+    "Q": [
+      [
+        "微波炉前排了5个饭盒，你在最后。怎么办？",
+        {
+          "A": "我11点就热好了",
+          "D": "先看每盒是谁的",
+          "M": "整理队伍顺便聊天",
+          "F": "直接吃凉的"
+        }
+      ],
+      [
+        "你今天的饭盒是……",
+        {
+          "A": "周日和一周的饭一起做好的",
+          "D": "检查过：盖子、日期、没漏",
+          "M": "用全家的剩菜拼出来的",
+          "F": "冰箱里随手拿的第一样"
+        }
+      ],
+      [
+        "有人用微波炉热了鱼。你……",
+        {
+          "A": "今天本来就打算出去吃",
+          "D": "两分钟内查出是谁",
+          "M": "打开窗户，带大家换张桌子",
+          "F": "热完自己的，继续生活"
+        }
+      ],
+      [
+        "你用微波炉热多久？",
+        {
+          "A": "上周测试过的精确时间",
+          "D": "热到一半停下来摸摸温度",
+          "M": "两分钟，顺便洗个杯子",
+          "F": "直接调最长，不想了"
+        }
+      ],
+      [
+        "有人问“我能插个队吗？就一分钟”。你……",
+        {
+          "A": "解释一下队伍是有顺序的",
+          "D": "问到底要几分钟",
+          "M": "重新安排整条队伍，让大家都方便",
+          "F": "让他先，省得争"
+        }
+      ],
+      [
+        "微波炉响了，饭盒主人却不见了。你……",
+        {
+          "A": "提议贴一张茶水间规则",
+          "D": "看盖子上的名字去找人",
+          "M": "拿出来放旁边，让下一个先热",
+          "F": "拿出来，放进我的"
+        }
+      ],
+      [
+        "你在茶水间最大的毛病：",
+        {
+          "A": "吃得太早，下午一直饿",
+          "D": "盯着每一个饭盒",
+          "M": "帮完所有人，自己最后吃",
+          "F": "为了不排队吃凉的"
+        }
+      ],
+      [
+        "午饭结束了。你……",
+        {
+          "A": "已经在想明天带什么",
+          "D": "检查微波炉有没有擦干净",
+          "M": "叫大家一起去喝咖啡",
+          "F": "洗好饭盒回到座位"
+        }
+      ]
+    ]
+  }
+}

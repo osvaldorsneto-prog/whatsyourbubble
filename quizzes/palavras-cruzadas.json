@@ -1,0 +1,384 @@
+{
+  "slug": "palavras-cruzadas",
+  "criado_em": "2026-12-01",
+  "categoria": "jogos",
+  "mascote": "D",
+  "pt": {
+    "titulo": "Que bolha você é nas palavras cruzadas?",
+    "lead": "Caneta na mão, quadradinhos em branco. Qual tipo de jogador você é?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você resolve as palavras cruzadas com estratégia.",
+        "Você não sai chutando. Começa pelas dicas fáceis, preenche as pontas e deixa a grade se montar sozinha. Pra você, o jogo é um projeto.",
+        "Ter um método pra qualquer grade.",
+        "Planejar tanto que o café esfria.",
+        "Primeiro as horizontais curtas. Sempre."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhuma letra entra sem conferir o cruzamento.",
+        "Você confere cada palavra nas duas direções antes de escrever. Uma letra errada não passa por você, e por isso sua grade termina sem rasura.",
+        "Achar o erro escondido na grade.",
+        "Conferir tanto que nunca usa caneta.",
+        "Se essa é com S, a outra não fecha."
+      ],
+      "M": [
+        "O Maestro",
+        "Você faz a casa inteira jogar com você.",
+        "Com você, palavras cruzadas viram jogo coletivo. Você lê a dica em voz alta, divide os cantos, anima quem acertou e mantém todo mundo interessado.",
+        "Transformar um passatempo em programa de família.",
+        "Pedir ajuda tanto que a grade vira de todo mundo.",
+        "Gente! Rio da Europa com quatro letras?"
+      ],
+      "F": [
+        "O Finalizador",
+        "Grade completa é melhor que grade perfeita.",
+        "Você não fica travado numa dica. Se a palavra cabe, ela entra. Enquanto os outros pensam, você já virou a página pro próximo jogo.",
+        "Terminar o que começou.",
+        "Inventar palavra que só existe naquela grade.",
+        "Cabe? Então vai."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de estilo conforme a grade: tem método quando é difícil, confere quando aperta, chama ajuda quando trava e chuta quando é hora de acabar.",
+        "Ser o jogador que a grade precisa.",
+        "Ninguém saber se você tá jogando sério.",
+        "Depende da dica. Lê de novo?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de ter um método.",
+      "D": "você não deixa nenhuma letra passar sem conferir.",
+      "M": "você cuida de mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você para de pensar e escreve."
+    },
+    "Q": [
+      [
+        "Falta UMA palavra e ela tem 14 letras. E agora?",
+        {
+          "A": "Começo pelas letras que já tenho",
+          "D": "Confiro se as outras tão certas",
+          "M": "Pergunto pra casa inteira",
+          "F": "Invento uma que caiba"
+        }
+      ],
+      [
+        "Você pega uma revista nova de palavras cruzadas. Primeiro...",
+        {
+          "A": "Escolho a ordem dos jogos, do fácil pro difícil",
+          "D": "Olho se o gabarito tá no fim",
+          "M": "Chamo alguém pra jogar junto",
+          "F": "Abro em qualquer página e começo"
+        }
+      ],
+      [
+        "Lápis ou caneta?",
+        {
+          "A": "Lápis, depois passo a limpo",
+          "D": "Lápis e borracha, sempre",
+          "M": "O que estiver mais perto, tenho vários",
+          "F": "Caneta, sem medo"
+        }
+      ],
+      [
+        "Uma dica que você não entende nem relendo. Você...",
+        {
+          "A": "Pulo e volto quando tiver mais letras",
+          "D": "Leio palavra por palavra procurando a pegadinha",
+          "M": "Leio em voz alta pra ver se alguém sabe",
+          "F": "Chuto a primeira que vier"
+        }
+      ],
+      [
+        "Você descobre que errou uma palavra lá do começo. Você...",
+        {
+          "A": "Refaço aquele canto todo com calma",
+          "D": "Já sabia, tava desconfiado dela",
+          "M": "Peço ajuda pra arrumar enquanto sigo outra parte",
+          "F": "Escrevo por cima e segue o jogo"
+        }
+      ],
+      [
+        "Olhar o gabarito é...",
+        {
+          "A": "Só no fim, pra conferir o método",
+          "D": "Obrigatório, letra por letra",
+          "M": "Ok se a família toda concordar",
+          "F": "Normal, o importante é terminar"
+        }
+      ],
+      [
+        "Seu maior defeito nas palavras cruzadas:",
+        {
+          "A": "Planejo tanto que demoro pra começar",
+          "D": "Confiro tanto que não avanço",
+          "M": "Chamo tanta gente que viro só o leitor das dicas",
+          "F": "Invento palavras que não existem"
+        }
+      ],
+      [
+        "Grade completa. Você...",
+        {
+          "A": "Já escolho a próxima, um pouco mais difícil",
+          "D": "Confiro tudo com o gabarito",
+          "M": "Mostro pra todo mundo que ajudou",
+          "F": "Viro a página e começo outra"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble at crosswords?",
+    "lead": "Pen in hand, empty squares. What kind of solver are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You solve crosswords with a strategy.",
+        "You don't just guess. You start with the easy clues, fill in the edges and let the grid build itself. For you, the puzzle is a project.",
+        "Having a method for any grid.",
+        "Planning so long your coffee goes cold.",
+        "Short across clues first. Always."
+      ],
+      "D": [
+        "The Detective",
+        "No letter goes in without checking the crossing.",
+        "You check every word in both directions before writing it in. A wrong letter never gets past you, which is why your grid ends up spotless.",
+        "Finding the hidden mistake in the grid.",
+        "Checking so much you never dare use a pen.",
+        "If this one ends in S, the other won't fit."
+      ],
+      "M": [
+        "The Maestro",
+        "You get the whole house solving with you.",
+        "With you, a crossword becomes a team sport. You read clues out loud, split up the corners, cheer whoever gets one and keep everyone hooked.",
+        "Turning a pastime into a family event.",
+        "Asking for help so much the grid belongs to everyone.",
+        "Everyone! European river, four letters?"
+      ],
+      "F": [
+        "The Finisher",
+        "A finished grid beats a perfect one.",
+        "You never get stuck on one clue. If the word fits, it goes in. While others are still thinking, you've already turned to the next puzzle.",
+        "Finishing what you start.",
+        "Inventing words that only exist in that grid.",
+        "Does it fit? Then it's in."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You change style with the grid: methodical when it's hard, careful when it's tight, calling for help when stuck and guessing when it's time to finish.",
+        "Being the solver the grid needs.",
+        "Nobody knowing if you're playing seriously.",
+        "Depends on the clue. Read it again?"
+      ]
+    },
+    "S2": {
+      "A": "you still like having a method.",
+      "D": "you don't let a single letter slip past unchecked.",
+      "M": "you juggle a thousand things at once.",
+      "F": "when it counts, you stop thinking and write."
+    },
+    "Q": [
+      [
+        "ONE word left and it's 14 letters long. Now what?",
+        {
+          "A": "I start from the letters I have",
+          "D": "I check the others are right",
+          "M": "I ask the whole house",
+          "F": "I make one up that fits"
+        }
+      ],
+      [
+        "You get a new crossword book. First you...",
+        {
+          "A": "Pick the order, easiest to hardest",
+          "D": "Check the answers are at the back",
+          "M": "Call someone to solve it with you",
+          "F": "Open any page and start"
+        }
+      ],
+      [
+        "Pencil or pen?",
+        {
+          "A": "Pencil, then I go over it neatly",
+          "D": "Pencil and eraser, always",
+          "M": "Whatever's closest, I've got loads",
+          "F": "Pen, no fear"
+        }
+      ],
+      [
+        "A clue you don't get even after rereading. You...",
+        {
+          "A": "Skip it and come back with more letters",
+          "D": "Read it word by word looking for the trick",
+          "M": "Read it out loud to see if anyone knows",
+          "F": "Guess the first thing that comes to mind"
+        }
+      ],
+      [
+        "You realise a word way back at the start is wrong. You...",
+        {
+          "A": "Redo that whole corner calmly",
+          "D": "Knew it, I was suspicious of that one",
+          "M": "Get help fixing it while I carry on elsewhere",
+          "F": "Write over it and keep going"
+        }
+      ],
+      [
+        "Peeking at the answers is...",
+        {
+          "A": "Only at the end, to check my method",
+          "D": "Mandatory, letter by letter",
+          "M": "Fine if the whole family agrees",
+          "F": "Normal, finishing is what matters"
+        }
+      ],
+      [
+        "Your biggest crossword flaw:",
+        {
+          "A": "I plan so much I'm slow to start",
+          "D": "I check so much I don't move forward",
+          "M": "I call so many people I end up just reading clues",
+          "F": "I invent words that don't exist"
+        }
+      ],
+      [
+        "Grid complete. You...",
+        {
+          "A": "Pick the next one, a bit harder",
+          "D": "Check everything against the answers",
+          "M": "Show everyone who helped",
+          "F": "Turn the page and start another"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "填字游戏里你是哪个泡泡？",
+    "lead": "手里拿着笔，面前一堆空格。你是哪种玩家？",
+    "T": {
+      "A": [
+        "建筑师",
+        "你玩填字游戏讲究策略。",
+        "你从不乱猜。先做简单的提示，再填边角，让整张格子自己慢慢成形。对你来说，填字游戏是一个项目。",
+        "面对任何格子都有方法。",
+        "规划太久，咖啡都凉了。",
+        "先做短的横向词，一向如此。"
+      ],
+      "D": [
+        "侦探",
+        "不检查交叉的字母，一个字都不写。",
+        "每个词你都会横竖两个方向检查后才写下。错的字母逃不过你，所以你的格子从来没有涂改。",
+        "找到格子里藏着的错误。",
+        "检查太多，从来不敢用钢笔。",
+        "如果这个是S结尾，另一个就对不上了。"
+      ],
+      "M": [
+        "指挥家",
+        "你让全家都跟你一起玩。",
+        "有你在，填字游戏变成了团队运动。你大声念提示、分配角落、为猜对的人欢呼，让大家都停不下来。",
+        "把消遣变成家庭活动。",
+        "求助太多，格子变成了大家的。",
+        "大家听着！欧洲的河，四个字母？"
+      ],
+      "F": [
+        "终结者",
+        "填完胜过填得完美。",
+        "你从不卡在一个提示上。只要放得进去，就写上。别人还在想，你已经翻到下一页了。",
+        "有始有终。",
+        "发明只存在于这张格子里的词。",
+        "放得进去？那就写。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你随格子改变风格：难的时候讲方法，紧的时候细检查，卡住时叫人帮忙，该收尾时直接猜。",
+        "成为这张格子需要的玩家。",
+        "没人知道你是不是在认真玩。",
+        "看提示吧。再念一遍？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢有方法。",
+      "D": "你不会让任何一个字母不经检查就过关。",
+      "M": "你能同时照顾一千件事。",
+      "F": "关键时刻，你不再多想，直接写。"
+    },
+    "Q": [
+      [
+        "只剩一个词，而且它有14个字母。怎么办？",
+        {
+          "A": "从已有的字母开始推",
+          "D": "先检查别的对不对",
+          "M": "问全家人",
+          "F": "编一个放得进的"
+        }
+      ],
+      [
+        "你拿到一本新的填字游戏书。首先……",
+        {
+          "A": "排好顺序，从简单到难",
+          "D": "看看答案是不是在最后",
+          "M": "叫人一起玩",
+          "F": "随便翻一页就开始"
+        }
+      ],
+      [
+        "铅笔还是钢笔？",
+        {
+          "A": "铅笔，之后再誊清",
+          "D": "铅笔加橡皮，永远",
+          "M": "离我最近的那支，我有很多",
+          "F": "钢笔，无所畏惧"
+        }
+      ],
+      [
+        "有个提示读了好几遍还是不懂。你……",
+        {
+          "A": "先跳过，等字母多了再回来",
+          "D": "逐字读，找出其中的陷阱",
+          "M": "大声念出来，看谁知道",
+          "F": "想到什么就填什么"
+        }
+      ],
+      [
+        "你发现开头有个词填错了。你……",
+        {
+          "A": "冷静地把那个角落全部重做",
+          "D": "早就知道，我一直怀疑它",
+          "M": "请人帮忙改，我先做别的部分",
+          "F": "直接写在上面，继续"
+        }
+      ],
+      [
+        "偷看答案是……",
+        {
+          "A": "只在最后，用来验证方法",
+          "D": "必须的，一个字母一个字母对",
+          "M": "全家同意就可以",
+          "F": "很正常，填完最重要"
+        }
+      ],
+      [
+        "你玩填字游戏最大的毛病：",
+        {
+          "A": "规划太多，迟迟不开始",
+          "D": "检查太多，一直没进展",
+          "M": "叫太多人，最后只负责念提示",
+          "F": "发明根本不存在的词"
+        }
+      ],
+      [
+        "格子填完了。你……",
+        {
+          "A": "挑下一个，再难一点",
+          "D": "对照答案全部检查",
+          "M": "给所有帮忙的人看",
+          "F": "翻页开始下一个"
+        }
+      ]
+    ]
+  }
+}

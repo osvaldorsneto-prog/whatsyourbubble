@@ -1,0 +1,384 @@
+{
+  "slug": "viagem-de-onibus",
+  "criado_em": "2026-12-01",
+  "categoria": "viagem",
+  "mascote": "A",
+  "pt": {
+    "titulo": "Que bolha você é na viagem de ônibus?",
+    "lead": "Horas de estrada, uma poltrona e uma parada no posto. Qual é a sua?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você planejou a viagem até a parada do lanche.",
+        "Você escolheu a poltrona pela posição do sol, sabe o horário de cada parada e leva o kit completo: travesseiro, lanche, carregador e casaco. Nada te pega de surpresa.",
+        "Ter tudo à mão antes de precisar.",
+        "Levar tanta coisa que a mochila não cabe em cima.",
+        "Poltrona 12, janela, lado da sombra."
+      ],
+      "D": [
+        "O Detetive",
+        "Você confere a placa do ônibus antes de subir.",
+        "Você confere a passagem, o número da poltrona, a placa e se a mala foi mesmo pro bagageiro. Graças a você, ninguém desce na cidade errada.",
+        "Perceber qualquer coisa fora do lugar.",
+        "Conferir a mala em toda parada.",
+        "Esse é o das 22h mesmo? Deixa eu ver a placa."
+      ],
+      "M": [
+        "O Maestro",
+        "Você faz amizade com a fileira inteira.",
+        "Na sua viagem, a fileira vira turma. Você divide lanche, empresta carregador, avisa o grupo da família e ainda descobre a melhor coxinha da rodoviária.",
+        "Deixar qualquer viagem mais leve.",
+        "Conversar tanto que esquece de dormir.",
+        "Alguém quer bolacha? Tenho de dois sabores."
+      ],
+      "F": [
+        "O Finalizador",
+        "Você senta, dorme e acorda no destino.",
+        "Pra você, viagem de ônibus é simples: entrou, encostou a cabeça e dormiu. Quando os outros estão se ajeitando, você já está chegando descansado.",
+        "Chegar sem complicação.",
+        "Dormir tanto que quase passa do ponto.",
+        "Me acorda quando chegar."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de jeito conforme a estrada: planeja quando a viagem é longa, confere quando tem baldeação, puxa conversa quando o clima pede e dorme quando dá.",
+        "Ser o passageiro que a viagem precisa.",
+        "Ninguém saber se você tá dormindo ou planejando.",
+        "Depende da estrada. Quantas horas são?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo planejado.",
+      "D": "você não deixa nada passar sem conferir.",
+      "M": "você cuida de mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você relaxa e chega."
+    },
+    "Q": [
+      [
+        "Parada de 15 minutos no posto. Seu plano?",
+        {
+          "A": "Banheiro, lanche e volta: cronometrado",
+          "D": "Anoto a placa antes de descer",
+          "M": "Lanche pra fileira inteira",
+          "F": "Um pastel e volto em 3 minutos"
+        }
+      ],
+      [
+        "Na hora de escolher a poltrona, você...",
+        {
+          "A": "Vejo de que lado bate o sol na estrada",
+          "D": "Confiro se não é em cima da roda",
+          "M": "Pego perto da galera, pra conversar",
+          "F": "Pego a que tiver"
+        }
+      ],
+      [
+        "O que vai na sua mochila de mão?",
+        {
+          "A": "Travesseiro, casaco, lanche e carregador",
+          "D": "Documento e passagem, conferidos duas vezes",
+          "M": "Lanche pra dividir e um baralho",
+          "F": "Celular e fone. Pronto"
+        }
+      ],
+      [
+        "O passageiro da frente reclina a poltrona até o seu joelho. Você...",
+        {
+          "A": "Já tinha escolhido uma poltrona com espaço",
+          "D": "Confiro se dá pra reclinar tanto assim",
+          "M": "Puxo papo e combinamos um meio-termo",
+          "F": "Reclino a minha também e durmo"
+        }
+      ],
+      [
+        "O ônibus atrasa uma hora. Você...",
+        {
+          "A": "Já tinha uma margem no planejamento",
+          "D": "Acompanho no aplicativo onde ele está",
+          "M": "Aviso todo mundo e organizo quem vai buscar",
+          "F": "Sento no chão da rodoviária e cochilo"
+        }
+      ],
+      [
+        "Durante a viagem, você...",
+        {
+          "A": "Sigo a ordem: filme, lanche, cochilo",
+          "D": "Olho as placas pra ver quanto falta",
+          "M": "Converso com quem tá do lado",
+          "F": "Durmo desde a saída"
+        }
+      ],
+      [
+        "Seu maior defeito no ônibus:",
+        {
+          "A": "Levo coisa demais",
+          "D": "Confiro a mala em toda parada",
+          "M": "Converso demais com quem quer dormir",
+          "F": "Durmo demais e quase perco o ponto"
+        }
+      ],
+      [
+        "Chegou ao destino. Você...",
+        {
+          "A": "Já sei qual saída dá no ponto de táxi",
+          "D": "Confiro se peguei a mala certa",
+          "M": "Me despeço da fileira inteira",
+          "F": "Pego a mala e vou embora"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble on a long bus ride?",
+    "lead": "Hours on the road, one seat and a stop at the services. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You planned the trip right down to the snack stop.",
+        "You picked your seat by where the sun would be, you know every stop's time and you bring the full kit: pillow, snacks, charger and a jumper. Nothing catches you off guard.",
+        "Having everything at hand before you need it.",
+        "Packing so much the bag won't fit overhead.",
+        "Seat 12, window, shady side."
+      ],
+      "D": [
+        "The Detective",
+        "You check the bus number plate before boarding.",
+        "You check the ticket, the seat number, the plate and whether your bag really went in the hold. Thanks to you, nobody gets off in the wrong town.",
+        "Noticing anything out of place.",
+        "Checking your bag at every stop.",
+        "Is this really the 10pm one? Let me check the plate."
+      ],
+      "M": [
+        "The Maestro",
+        "You make friends with the whole row.",
+        "On your trips, the row becomes a gang. You share snacks, lend chargers, update the family chat and still find the best pastry at the station.",
+        "Making any journey feel lighter.",
+        "Chatting so much you forget to sleep.",
+        "Anyone want biscuits? I've got two flavours."
+      ],
+      "F": [
+        "The Finisher",
+        "You sit, sleep and wake up at your stop.",
+        "For you, a bus ride is simple: get on, lean your head back, sleep. While others are still settling in, you're already arriving well rested.",
+        "Getting there without fuss.",
+        "Sleeping so deeply you nearly miss your stop.",
+        "Wake me up when we get there."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You change with the road: you plan on long trips, check when there's a change, chat when the mood is right and sleep whenever you can.",
+        "Being the passenger the trip needs.",
+        "Nobody knowing if you're asleep or planning.",
+        "Depends on the road. How many hours?"
+      ]
+    },
+    "S2": {
+      "A": "you still like everything planned.",
+      "D": "you don't let anything slip past unchecked.",
+      "M": "you juggle a thousand things at once.",
+      "F": "when it counts, you relax and get there."
+    },
+    "Q": [
+      [
+        "15-minute stop at the services. Your plan?",
+        {
+          "A": "Loo, snack, back: timed",
+          "D": "I note the plate before getting off",
+          "M": "Snacks for the whole row",
+          "F": "A pastry and back in 3 minutes"
+        }
+      ],
+      [
+        "When choosing your seat, you...",
+        {
+          "A": "Work out which side gets the sun",
+          "D": "Make sure it's not right over the wheel",
+          "M": "Sit near the group, to chat",
+          "F": "Take whatever's free"
+        }
+      ],
+      [
+        "What's in your hand luggage?",
+        {
+          "A": "Pillow, jumper, snacks and charger",
+          "D": "ID and ticket, checked twice",
+          "M": "Snacks to share and a deck of cards",
+          "F": "Phone and headphones. Done"
+        }
+      ],
+      [
+        "The person in front reclines right into your knees. You...",
+        {
+          "A": "Already chose a seat with legroom",
+          "D": "Check if it's even meant to go that far",
+          "M": "Start chatting and agree on a middle ground",
+          "F": "Recline mine too and sleep"
+        }
+      ],
+      [
+        "The bus is an hour late. You...",
+        {
+          "A": "Already had a buffer in my plan",
+          "D": "Track where it is on the app",
+          "M": "Tell everyone and sort out who's picking me up",
+          "F": "Sit on the station floor and nap"
+        }
+      ],
+      [
+        "During the trip, you...",
+        {
+          "A": "Follow the order: film, snack, nap",
+          "D": "Watch the road signs to see how far is left",
+          "M": "Chat to whoever's next to me",
+          "F": "Sleep from the moment we leave"
+        }
+      ],
+      [
+        "Your biggest flaw on the bus:",
+        {
+          "A": "I bring too much stuff",
+          "D": "I check my bag at every stop",
+          "M": "I chat too much to people who want to sleep",
+          "F": "I sleep so much I nearly miss my stop"
+        }
+      ],
+      [
+        "You've arrived. You...",
+        {
+          "A": "Already know which exit leads to the taxis",
+          "D": "Check I've got the right bag",
+          "M": "Say goodbye to the whole row",
+          "F": "Grab my bag and go"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "坐长途大巴时你是哪个泡泡？",
+    "lead": "几个小时的路程，一个座位，中途还有服务区。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "你连在哪个服务区吃零食都规划好了。",
+        "你根据太阳的方向选座位，知道每一站的时间，还带齐全套装备：枕头、零食、充电器和外套。什么都难不倒你。",
+        "需要之前就把东西准备在手边。",
+        "带太多东西，行李架都放不下。",
+        "12号，靠窗，阴凉那一侧。"
+      ],
+      "D": [
+        "侦探",
+        "上车前你会先核对车牌。",
+        "你会检查车票、座位号、车牌，还有行李是不是真的放进了行李舱。多亏有你，没人会在错误的城市下车。",
+        "发现任何不对劲的地方。",
+        "每到一站都要检查行李。",
+        "真的是晚上10点那班吗？我看看车牌。"
+      ],
+      "M": [
+        "指挥家",
+        "你和整排乘客都成了朋友。",
+        "在你的旅程里，一整排人变成了一伙。你分零食、借充电器、给家人群报平安，还能找到车站里最好吃的点心。",
+        "让任何旅程都变得轻松。",
+        "聊得太开心，忘了睡觉。",
+        "谁要饼干？我有两种口味。"
+      ],
+      "F": [
+        "终结者",
+        "坐下、睡觉、醒来就到了。",
+        "对你来说，坐大巴很简单：上车、靠好、睡着。别人还在找舒服的姿势，你已经精神饱满地到站了。",
+        "轻轻松松到达目的地。",
+        "睡得太沉，差点坐过站。",
+        "到了叫我。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你随着路况改变：长途就规划，要换乘就检查，气氛好就聊天，能睡就睡。",
+        "成为这趟旅程需要的乘客。",
+        "没人知道你是在睡觉还是在规划。",
+        "看路程吧。要几个小时？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢一切都有计划。",
+      "D": "你不会让任何东西不经检查就过关。",
+      "M": "你能同时照顾一千件事。",
+      "F": "关键时刻，你放松下来就到了。"
+    },
+    "Q": [
+      [
+        "服务区停15分钟。你的计划？",
+        {
+          "A": "厕所、零食、回车：掐好时间",
+          "D": "下车前先记住车牌",
+          "M": "给整排人买零食",
+          "F": "买个点心，3分钟回来"
+        }
+      ],
+      [
+        "选座位的时候，你……",
+        {
+          "A": "先看路上哪边晒太阳",
+          "D": "确认不是在车轮正上方",
+          "M": "坐在大家附近，方便聊天",
+          "F": "有什么坐什么"
+        }
+      ],
+      [
+        "你的随身包里有什么？",
+        {
+          "A": "枕头、外套、零食和充电器",
+          "D": "证件和车票，检查了两遍",
+          "M": "分享用的零食和一副扑克",
+          "F": "手机和耳机，完事"
+        }
+      ],
+      [
+        "前排乘客把椅背放到你膝盖上。你……",
+        {
+          "A": "我早就选了腿部空间大的座位",
+          "D": "看看椅背是不是真能放这么低",
+          "M": "聊几句，商量一个折中",
+          "F": "我也放倒椅背，睡觉"
+        }
+      ],
+      [
+        "大巴晚点一小时。你……",
+        {
+          "A": "计划里早就留了余量",
+          "D": "在应用上追踪它到哪了",
+          "M": "通知所有人，安排谁来接我",
+          "F": "坐在车站地上打个盹"
+        }
+      ],
+      [
+        "路上你会……",
+        {
+          "A": "按顺序来：电影、零食、午睡",
+          "D": "看路牌算还剩多远",
+          "M": "和旁边的人聊天",
+          "F": "一出发就睡"
+        }
+      ],
+      [
+        "你坐大巴最大的毛病：",
+        {
+          "A": "带的东西太多",
+          "D": "每一站都检查行李",
+          "M": "和想睡觉的人聊太多",
+          "F": "睡太沉，差点坐过站"
+        }
+      ],
+      [
+        "到站了。你……",
+        {
+          "A": "早就知道哪个出口通往出租车",
+          "D": "确认拿的是自己的行李",
+          "M": "和整排人道别",
+          "F": "拿上行李就走"
+        }
+      ]
+    ]
+  }
+}

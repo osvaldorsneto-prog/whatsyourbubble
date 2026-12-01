@@ -1,6 +1,42 @@
 {
  "quizzes": [
   {
+   "slug": "viagem-de-onibus",
+   "url": "/q/?s=viagem-de-onibus",
+   "criado_em": "2026-12-01",
+   "categoria": "viagem",
+   "mascote": "A",
+   "titulo": {
+    "pt": "Que bolha você é na viagem de ônibus?",
+    "en": "What's your bubble on a long bus ride?",
+    "zh": "坐长途大巴时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "palavras-cruzadas",
+   "url": "/q/?s=palavras-cruzadas",
+   "criado_em": "2026-12-01",
+   "categoria": "jogos",
+   "mascote": "D",
+   "titulo": {
+    "pt": "Que bolha você é nas palavras cruzadas?",
+    "en": "What's your bubble at crosswords?",
+    "zh": "填字游戏里你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "fila-do-microondas",
+   "url": "/q/?s=fila-do-microondas",
+   "criado_em": "2026-12-01",
+   "categoria": "trabalho",
+   "mascote": "M",
+   "titulo": {
+    "pt": "Que bolha você é na fila do micro-ondas?",
+    "en": "What's your bubble in the microwave queue?",
+    "zh": "排队用微波炉时你是哪个泡泡？"
+   }
+  },
+  {
    "slug": "geladeira-vazia",
    "url": "/q/?s=geladeira-vazia",
    "criado_em": "2026-11-30",
