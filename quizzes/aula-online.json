@@ -1,0 +1,384 @@
+{
+  "slug": "aula-online",
+  "criado_em": "2026-12-02",
+  "categoria": "estudos",
+  "mascote": "D",
+  "pt": {
+    "titulo": "Que bolha você é na aula online?",
+    "lead": "Toda aula online tem os mesmos 4 tipos de aluno. Qual deles é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você entra na aula com o caderno aberto na página certa.",
+        "Pra você, aula online boa começa antes do link. Você testa a câmera, separa o material e sabe o horário de cada matéria. Por isso nunca entra perdido.",
+        "Chegar preparado em qualquer aula.",
+        "Arrumar tanto o cantinho que entra atrasado.",
+        "Já deixei tudo aberto: slide, caderno e água."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhum slide passa sem você conferir.",
+        "Você confere se o áudio tá bom, se o link é o certo e se o professor errou a conta no slide 12. Graças a você, a turma não estuda a fórmula errada.",
+        "Achar o erro que ninguém viu.",
+        "Conferir tanto que perde a explicação seguinte.",
+        "Professor, acho que no slide 12 tem um erro."
+      ],
+      "M": [
+        "O Maestro",
+        "Você vê a aula, responde o chat e anota tudo ao mesmo tempo.",
+        "Você cuida de tudo junto: aula, chat da turma, anotações e o grupo de estudos. Enquanto os outros acompanham uma coisa, você mantém a turma inteira por dentro.",
+        "Fazer a turma toda andar junto.",
+        "Abrir tanta aba que perde onde parou.",
+        "Calma, eu mando o resumo no grupo."
+      ],
+      "F": [
+        "O Finalizador",
+        "Aula assistida é melhor que aula perfeita.",
+        "Você não espera o cenário ideal nem a internet perfeita. Entra, presta atenção, entrega a atividade e pronto. Enquanto a turma discute o prazo, você já mandou o trabalho.",
+        "Entregar a atividade antes do prazo.",
+        "Mandar o arquivo antes da última revisada.",
+        "Já entreguei. Próxima?"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a aula pede: planeja quando tem prova, confere quando tem conta, organiza a turma quando o grupo trava e entrega quando é hora.",
+        "Ser o aluno que a aula precisa naquele dia.",
+        "Ninguém saber se te chama pra estudar ou pra entregar.",
+        "Depende. Qual é a matéria de hoje?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de chegar na aula preparado.",
+      "D": "você não deixa nenhum slide passar sem conferir.",
+      "M": "você acompanha a aula e a turma ao mesmo tempo.",
+      "F": "na hora certa, você para de enrolar e entrega."
+    },
+    "Q": [
+      [
+        "O professor te chama e você tá no mudo. E agora?",
+        {
+          "A": "Já tinha a resposta anotada",
+          "D": "Confiro se o mic ligou mesmo",
+          "M": "Respondo no chat e no áudio",
+          "F": "Desmuto e chuto uma resposta"
+        }
+      ],
+      [
+        "Faltam 2 minutos pra aula começar. Você...",
+        {
+          "A": "Já tá com tudo aberto há 10 minutos",
+          "D": "Testa câmera, microfone e o link",
+          "M": "Avisa a turma no grupo que vai começar",
+          "F": "Entra direto, do jeito que tá"
+        }
+      ],
+      [
+        "A internet cai no meio da explicação. Você...",
+        {
+          "A": "Já tinha o material da aula baixado",
+          "D": "Descobre se caiu só pra você ou pra todo mundo",
+          "M": "Pede pra alguém gravar e segue pelo celular",
+          "F": "Volta em 1 minuto pelo 4G e segue"
+        }
+      ],
+      [
+        "Na aula online, seu papel é...",
+        {
+          "A": "Quem sabe a agenda de todas as matérias",
+          "D": "Quem avisa que o áudio tá cortando",
+          "M": "Quem cuida do chat e do grupo da turma",
+          "F": "Quem entrega a atividade primeiro"
+        }
+      ],
+      [
+        "O professor pergunta \"alguma dúvida?\". Você pensa:",
+        {
+          "A": "\"Não, eu li o material antes\"",
+          "D": "\"Tenho três, mas vou conferir de novo\"",
+          "M": "\"Vou juntar as dúvidas da turma toda\"",
+          "F": "\"Nenhuma, pode passar a atividade\""
+        }
+      ],
+      [
+        "Pedem pra todo mundo abrir a câmera. Você...",
+        {
+          "A": "Seu cantinho já tá arrumado pra isso",
+          "D": "Confere o que aparece atrás de você",
+          "M": "Abre a câmera e ajuda quem não consegue",
+          "F": "Abre do jeito que tiver e pronto"
+        }
+      ],
+      [
+        "Seu maior defeito na aula online:",
+        {
+          "A": "Arrumo tanto o cantinho que entro atrasado",
+          "D": "Confiro tanto que perco a explicação",
+          "M": "Abro tanta aba que esqueço onde tava",
+          "F": "Entrego antes de revisar"
+        }
+      ],
+      [
+        "A aula acaba. Você...",
+        {
+          "A": "Já organiza o que estudar amanhã",
+          "D": "Confere se anotou tudo certinho",
+          "M": "Manda o resumo no grupo da turma",
+          "F": "Fecha o notebook e pronto"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble in an online class?",
+    "lead": "Every online class has the same 4 kinds of student. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You join class with your notebook open on the right page.",
+        "For you, a good online class starts before the link. You test the camera, set out your materials and know every lesson's time. That's why you never join lost.",
+        "Turning up ready for any class.",
+        "Tidying your desk so long you join late.",
+        "Got it all open: slides, notes and water."
+      ],
+      "D": [
+        "The Detective",
+        "No slide gets past you unchecked.",
+        "You check the audio, the link and whether the teacher got the sum wrong on slide 12. Thanks to you, the class doesn't learn the wrong formula.",
+        "Finding the mistake nobody saw.",
+        "Checking so much you miss the next bit.",
+        "Sorry, I think there's a mistake on slide 12."
+      ],
+      "M": [
+        "The Maestro",
+        "You watch class, answer the chat and take notes all at once.",
+        "You handle it all together: the lesson, the class chat, notes and the study group. While others follow one thing, you keep the whole class in the loop.",
+        "Keeping the whole class moving together.",
+        "Opening so many tabs you lose your place.",
+        "Don't worry, I'll post a summary in the group."
+      ],
+      "F": [
+        "The Finisher",
+        "A class attended beats a perfect class.",
+        "You don't wait for the ideal setup or perfect Wi-Fi. You join, pay attention, hand in the task, done. While the class debates the deadline, you've already submitted.",
+        "Handing work in before the deadline.",
+        "Submitting before the final check.",
+        "Already handed it in. What's next?"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as class needs: you plan before a test, check when there's maths, sort the class out when the group stalls and submit when it's time.",
+        "Being the student the class needs that day.",
+        "Nobody knowing whether to ask you to study or to deliver.",
+        "Depends. What's today's subject?"
+      ]
+    },
+    "S2": {
+      "A": "you still like turning up prepared.",
+      "D": "you don't let a single slide go unchecked.",
+      "M": "you follow the class and your classmates at once.",
+      "F": "when it counts, you stop stalling and submit."
+    },
+    "Q": [
+      [
+        "The teacher calls on you and you're on mute. Now what?",
+        {
+          "A": "I'd already written the answer down",
+          "D": "I check the mic is really on",
+          "M": "I answer in the chat and out loud",
+          "F": "Unmute and take a wild guess"
+        }
+      ],
+      [
+        "Two minutes until class starts. You...",
+        {
+          "A": "Have had everything open for 10 minutes",
+          "D": "Test the camera, mic and link",
+          "M": "Tell the group chat it's about to start",
+          "F": "Join straight away, just as you are"
+        }
+      ],
+      [
+        "The internet drops mid-explanation. You...",
+        {
+          "A": "Already downloaded the lesson notes",
+          "D": "Find out if it's just you or everyone",
+          "M": "Ask someone to record and follow on your phone",
+          "F": "Are back in a minute on mobile data"
+        }
+      ],
+      [
+        "In an online class, your role is...",
+        {
+          "A": "The one who knows every subject's schedule",
+          "D": "The one saying the audio is cutting out",
+          "M": "The one running the chat and the class group",
+          "F": "The one who hands the task in first"
+        }
+      ],
+      [
+        "The teacher asks \"any questions?\". You think:",
+        {
+          "A": "\"No, I read the material beforehand\"",
+          "D": "\"I've got three, but let me double-check\"",
+          "M": "\"I'll gather everyone's questions\"",
+          "F": "\"None, just give us the task\""
+        }
+      ],
+      [
+        "Everyone's asked to turn their camera on. You...",
+        {
+          "A": "Your corner's already tidy for this",
+          "D": "Check what's showing behind you",
+          "M": "Turn it on and help whoever can't",
+          "F": "Turn it on however things look"
+        }
+      ],
+      [
+        "Your biggest flaw in an online class:",
+        {
+          "A": "I tidy my corner so long I join late",
+          "D": "I check so much I miss the explanation",
+          "M": "I open so many tabs I lose my place",
+          "F": "I submit before checking"
+        }
+      ],
+      [
+        "Class is over. You...",
+        {
+          "A": "Already plan what to study tomorrow",
+          "D": "Check you noted everything down",
+          "M": "Post a summary in the class group",
+          "F": "Close the laptop and that's that"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "上网课时你是哪个泡泡？",
+    "lead": "每节网课都有同样的4种学生。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "上课前，你的笔记本已经翻到正确的那一页。",
+        "对你来说，好的网课从点开链接之前就开始了。你会测试摄像头、准备好资料，还清楚每门课的时间。所以你从来不会一脸懵地进课堂。",
+        "任何课都准备充分。",
+        "收拾书桌太久，结果迟到了。",
+        "都打开了：课件、笔记，还有水。"
+      ],
+      "D": [
+        "侦探",
+        "没有一张课件能逃过你的检查。",
+        "你会检查声音、链接，甚至发现老师在第12页算错了。多亏了你，全班才没背错公式。",
+        "发现别人没看到的错误。",
+        "检查太久，错过了下一段讲解。",
+        "老师，第12页好像有个错误。"
+      ],
+      "M": [
+        "指挥家",
+        "你一边听课，一边回消息，一边记笔记。",
+        "你什么都一起管：上课、班级群、笔记和学习小组。别人只跟着一件事，你让全班都不掉队。",
+        "让全班一起往前走。",
+        "开了太多标签页，找不到刚才看到哪了。",
+        "别急，我会把总结发到群里。"
+      ],
+      "F": [
+        "终结者",
+        "上了课胜过完美的课。",
+        "你不等理想的环境，也不等完美的网速。进课堂、认真听、交作业，搞定。别人还在讨论截止日期，你已经交了。",
+        "提前交作业。",
+        "最后检查之前就交了。",
+        "已经交了。下一个？"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据课堂的需要切换角色：考试前规划，算数时检查，小组卡住时组织大家，该交的时候就交。",
+        "成为那天课堂最需要的学生。",
+        "别人不知道该找你复习还是找你交作业。",
+        "看情况。今天上什么课？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢有备而来。",
+      "D": "你不会让任何一张课件不经检查就过去。",
+      "M": "你能同时跟上课堂和同学。",
+      "F": "关键时刻，你不拖延直接交。"
+    },
+    "Q": [
+      [
+        "老师点你名，你却还开着静音。怎么办？",
+        {
+          "A": "答案我早就写好了",
+          "D": "先确认麦克风真的开了",
+          "M": "聊天框和语音一起回答",
+          "F": "取消静音，随便蒙一个"
+        }
+      ],
+      [
+        "离上课还有2分钟。你……",
+        {
+          "A": "十分钟前就全部打开了",
+          "D": "测试摄像头、麦克风和链接",
+          "M": "在群里提醒大家马上开始",
+          "F": "直接进，现在什么样就什么样"
+        }
+      ],
+      [
+        "讲到一半网断了。你……",
+        {
+          "A": "课程资料早就下载好了",
+          "D": "查查是只有自己断了还是大家都断了",
+          "M": "请同学录屏，先用手机跟着",
+          "F": "一分钟后用流量回来继续"
+        }
+      ],
+      [
+        "上网课时，你的角色是……",
+        {
+          "A": "知道每门课时间安排的那个人",
+          "D": "提醒声音卡了的那个人",
+          "M": "管聊天框和班级群的那个人",
+          "F": "第一个交作业的那个人"
+        }
+      ],
+      [
+        "老师问“有问题吗？”。你心想：",
+        {
+          "A": "“没有，我提前看过资料了”",
+          "D": "“有三个，但我再核对一下”",
+          "M": "“我把大家的问题收集一下”",
+          "F": "“没有，直接布置作业吧”"
+        }
+      ],
+      [
+        "老师让大家都打开摄像头。你……",
+        {
+          "A": "你的角落早就收拾好了",
+          "D": "先检查背后会拍到什么",
+          "M": "打开摄像头，顺便帮打不开的同学",
+          "F": "什么样就什么样，直接开"
+        }
+      ],
+      [
+        "你上网课最大的毛病：",
+        {
+          "A": "收拾角落太久，结果迟到",
+          "D": "检查太多，错过了讲解",
+          "M": "开太多标签页，忘了看到哪",
+          "F": "还没检查就交了"
+        }
+      ],
+      [
+        "下课了。你……",
+        {
+          "A": "马上规划明天学什么",
+          "D": "核对笔记有没有漏",
+          "M": "把总结发到班级群",
+          "F": "合上电脑，完事"
+        }
+      ]
+    ]
+  }
+}

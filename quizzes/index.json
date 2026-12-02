@@ -1,6 +1,42 @@
 {
  "quizzes": [
   {
+   "slug": "festa-a-fantasia",
+   "url": "/q/?s=festa-a-fantasia",
+   "criado_em": "2026-12-02",
+   "categoria": "role",
+   "mascote": "M",
+   "titulo": {
+    "pt": "Que bolha você é na festa à fantasia?",
+    "en": "What's your bubble at a costume party?",
+    "zh": "化装派对上你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "cuidar-dos-sobrinhos",
+   "url": "/q/?s=cuidar-dos-sobrinhos",
+   "criado_em": "2026-12-02",
+   "categoria": "familia",
+   "mascote": "A",
+   "titulo": {
+    "pt": "Que bolha você é cuidando dos sobrinhos?",
+    "en": "What's your bubble minding your nieces and nephews?",
+    "zh": "带侄子侄女时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "aula-online",
+   "url": "/q/?s=aula-online",
+   "criado_em": "2026-12-02",
+   "categoria": "estudos",
+   "mascote": "D",
+   "titulo": {
+    "pt": "Que bolha você é na aula online?",
+    "en": "What's your bubble in an online class?",
+    "zh": "上网课时你是哪个泡泡？"
+   }
+  },
+  {
    "slug": "viagem-de-onibus",
    "url": "/q/?s=viagem-de-onibus",
    "criado_em": "2026-12-01",

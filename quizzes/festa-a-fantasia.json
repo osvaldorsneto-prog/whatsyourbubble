@@ -1,0 +1,384 @@
+{
+  "slug": "festa-a-fantasia",
+  "criado_em": "2026-12-02",
+  "categoria": "role",
+  "mascote": "M",
+  "pt": {
+    "titulo": "Que bolha você é na festa à fantasia?",
+    "lead": "Toda festa à fantasia tem os mesmos 4 tipos de gente. Qual deles é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você escolhe a fantasia um mês antes da festa.",
+        "Pra você, fantasia boa começa no planejamento. Você define a ideia, compra as peças com calma e prova tudo antes. Por isso chega impecável.",
+        "Chegar com a fantasia mais caprichada da festa.",
+        "Mudar de ideia na véspera e refazer tudo.",
+        "Comprei o chapéu em outubro. Faltava só a capa."
+      ],
+      "D": [
+        "O Detetive",
+        "Você descobre quem é quem até de máscara.",
+        "Você confere o tema, o horário e se a capa não vai prender na porta. Também é quem reconhece todo mundo fantasiado. Com você, ninguém chega com o tema errado.",
+        "Reconhecer qualquer pessoa debaixo da máscara.",
+        "Conferir tanto o tema que chega atrasado.",
+        "Peraí, o tema era anos 80 ou filmes?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você monta a sua fantasia e a dos amigos.",
+        "Você cuida de tudo junto: a sua fantasia, a dos amigos, a carona e a foto do grupo. Enquanto os outros se arrumam, você faz o grupo inteiro chegar combinando.",
+        "Fazer o grupo inteiro chegar fantasiado.",
+        "Arrumar todo mundo e esquecer a própria máscara.",
+        "Alguém tem cola quente? Uma capa rasgou."
+      ],
+      "F": [
+        "O Finalizador",
+        "Fantasia feita é melhor que fantasia perfeita.",
+        "Você não espera a peça ideal nem a loja abrir. Um lençol, uma caneta e pronto: virou fantasma. Enquanto os outros ainda se maquiam, você já tá dançando.",
+        "Inventar uma fantasia em cinco minutos.",
+        "Ser o terceiro fantasma de lençol da festa.",
+        "Lençol e dois furos. Bora!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a festa pede: planeja quando o tema é difícil, confere quando tem regra, ajuda o grupo quando falta tempo e improvisa quando é hora.",
+        "Ser o que a festa precisa naquele momento.",
+        "Ninguém saber do que você tá fantasiado.",
+        "Depende. Qual é o tema?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo planejado.",
+      "D": "você não deixa nenhum detalhe passar sem conferir.",
+      "M": "você cuida do grupo todo ao mesmo tempo.",
+      "F": "na hora certa, você improvisa e vai."
+    },
+    "Q": [
+      [
+        "Festa à fantasia hoje e você lembrou agora. E aí?",
+        {
+          "A": "A minha tá pronta há um mês",
+          "D": "Confiro se a festa é hoje mesmo",
+          "M": "Faço a minha e a de 3 amigos",
+          "F": "Lençol com dois furos: fantasma"
+        }
+      ],
+      [
+        "Chega o convite com o tema. Você...",
+        {
+          "A": "Já faz uma lista de ideias e do que comprar",
+          "D": "Lê as regras do tema duas vezes",
+          "M": "Propõe uma fantasia em grupo",
+          "F": "Responde \"vou\" e pensa depois"
+        }
+      ],
+      [
+        "A fantasia rasga uma hora antes. Você...",
+        {
+          "A": "Tinha uma peça reserva separada",
+          "D": "Vê exatamente onde rasgou e se dá pra salvar",
+          "M": "Chama alguém pra costurar e resolve o resto",
+          "F": "Fita adesiva e segue"
+        }
+      ],
+      [
+        "Na festa, seu papel é...",
+        {
+          "A": "Quem veio com a fantasia mais caprichada",
+          "D": "Quem descobre quem é quem",
+          "M": "Quem organiza a foto do grupo",
+          "F": "Quem tá na pista desde o começo"
+        }
+      ],
+      [
+        "Alguém pergunta \"você veio de quê?\". Você pensa:",
+        {
+          "A": "\"Tá na cara, planejei cada detalhe\"",
+          "D": "\"Deixa eu ver se caiu algum acessório\"",
+          "M": "\"Sou de um grupo, cadê os outros três?\"",
+          "F": "\"Do que você achar, tá valendo\""
+        }
+      ],
+      [
+        "Tem concurso de melhor fantasia. Você...",
+        {
+          "A": "Já sabia e caprichou por isso",
+          "D": "Quer saber os critérios antes",
+          "M": "Inscreve o grupo inteiro",
+          "F": "Sobe no palco do jeito que tá"
+        }
+      ],
+      [
+        "Seu maior defeito na festa à fantasia:",
+        {
+          "A": "Mudo de ideia na véspera e refaço tudo",
+          "D": "Confiro tanto o tema que chego atrasado",
+          "M": "Arrumo todo mundo e esqueço minha máscara",
+          "F": "Sou o terceiro fantasma de lençol"
+        }
+      ],
+      [
+        "Fim da festa. Você...",
+        {
+          "A": "Já pensa na fantasia do ano que vem",
+          "D": "Confere se não esqueceu nenhuma peça",
+          "M": "Manda as fotos pra todo mundo",
+          "F": "Tira a fantasia no carro e pronto"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble at a costume party?",
+    "lead": "Every costume party has the same 4 kinds of people. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You pick your costume a month before the party.",
+        "For you, a great costume starts with a plan. You settle the idea, buy the pieces calmly and try it all on beforehand. That's why you arrive spotless.",
+        "Turning up in the best-made costume there.",
+        "Changing your mind the night before and redoing it all.",
+        "Bought the hat in October. Just needed the cape."
+      ],
+      "D": [
+        "The Detective",
+        "You can tell who's who even behind a mask.",
+        "You check the theme, the time and whether the cape will catch in the door. You're also the one who recognises everyone in costume. With you around, nobody turns up with the wrong theme.",
+        "Recognising anyone behind a mask.",
+        "Checking the theme so long you arrive late.",
+        "Hang on, was the theme the 80s or films?"
+      ],
+      "M": [
+        "The Maestro",
+        "You make your costume and your friends' too.",
+        "You handle it all together: your costume, your friends', the lifts and the group photo. While others get ready, you get the whole group there matching.",
+        "Getting the whole group there in costume.",
+        "Sorting everyone out and forgetting your own mask.",
+        "Anyone got some glue? A cape just ripped."
+      ],
+      "F": [
+        "The Finisher",
+        "A costume done beats a costume perfect.",
+        "You don't wait for the perfect piece or for the shop to open. A sheet, a marker and done: you're a ghost. While others are still doing make-up, you're already dancing.",
+        "Inventing a costume in five minutes.",
+        "Being the third bedsheet ghost at the party.",
+        "Sheet, two holes. Let's go!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the party needs: you plan when the theme is tricky, check when there are rules, help the group when time's short and improvise when it's time.",
+        "Being whatever the party needs right now.",
+        "Nobody knowing what you're dressed as.",
+        "Depends. What's the theme?"
+      ]
+    },
+    "S2": {
+      "A": "you still like everything planned.",
+      "D": "you don't let any detail go unchecked.",
+      "M": "you look after the whole group at once.",
+      "F": "when it counts, you improvise and go."
+    },
+    "Q": [
+      [
+        "Costume party tonight and you just remembered. Now what?",
+        {
+          "A": "Mine's been ready for a month",
+          "D": "I check it's really tonight",
+          "M": "I make mine plus 3 friends'",
+          "F": "Sheet with two holes: ghost"
+        }
+      ],
+      [
+        "The invite arrives with the theme. You...",
+        {
+          "A": "Start a list of ideas and what to buy",
+          "D": "Read the theme rules twice",
+          "M": "Suggest a group costume",
+          "F": "Reply \"I'm in\" and think later"
+        }
+      ],
+      [
+        "Your costume rips an hour before. You...",
+        {
+          "A": "Had a spare piece set aside",
+          "D": "Check exactly where it tore and if it's fixable",
+          "M": "Get someone sewing while you sort the rest",
+          "F": "Sticky tape and carry on"
+        }
+      ],
+      [
+        "At the party, your role is...",
+        {
+          "A": "The one in the best-made costume",
+          "D": "The one working out who's who",
+          "M": "The one organising the group photo",
+          "F": "The one on the dance floor from the start"
+        }
+      ],
+      [
+        "Someone asks \"what are you meant to be?\". You think:",
+        {
+          "A": "\"Isn't it obvious? I planned every detail\"",
+          "D": "\"Let me check if a bit fell off\"",
+          "M": "\"I'm in a group, where are the other three?\"",
+          "F": "\"Whatever you reckon, it counts\""
+        }
+      ],
+      [
+        "There's a best costume contest. You...",
+        {
+          "A": "Knew already, that's why you went all out",
+          "D": "Want to know the judging rules first",
+          "M": "Enter the whole group",
+          "F": "Get on stage just as you are"
+        }
+      ],
+      [
+        "Your biggest flaw at a costume party:",
+        {
+          "A": "I change my mind the night before and redo it all",
+          "D": "I check the theme so long I arrive late",
+          "M": "I sort everyone out and forget my own mask",
+          "F": "I'm the third bedsheet ghost"
+        }
+      ],
+      [
+        "The party's over. You...",
+        {
+          "A": "Already plan next year's costume",
+          "D": "Check you haven't left any piece behind",
+          "M": "Send everyone the photos",
+          "F": "Take the costume off in the car, done"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "化装派对上你是哪个泡泡？",
+    "lead": "每场化装派对都有同样的4种人。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "派对前一个月你就选好了装扮。",
+        "对你来说，好的装扮从计划开始。你定好点子，从容地买齐配件，还提前试穿。所以你每次都完美登场。",
+        "穿着全场最用心的装扮出现。",
+        "前一晚改主意，全部重做。",
+        "帽子十月就买了，只差一件披风。"
+      ],
+      "D": [
+        "侦探",
+        "就算戴着面具，你也认得出谁是谁。",
+        "你会确认主题、时间，还有披风会不会被门夹住。你也是那个能认出每个变装朋友的人。有你在，没人会搞错主题。",
+        "认出面具后面的任何人。",
+        "反复确认主题，结果迟到了。",
+        "等等，主题是八十年代还是电影？"
+      ],
+      "M": [
+        "指挥家",
+        "你不光做自己的装扮，还帮朋友做。",
+        "你什么都一起管：自己的装扮、朋友的装扮、谁搭谁的车，还有合照。别人还在打扮，你已经让整组人穿着配套装扮到场。",
+        "让整组人都变装到场。",
+        "帮所有人弄好，却忘了自己的面具。",
+        "谁有热熔胶？有件披风破了。"
+      ],
+      "F": [
+        "终结者",
+        "做完的装扮胜过完美的装扮。",
+        "你不等完美的配件，也不等商店开门。一张床单、一支笔，搞定：你变成了幽灵。别人还在化妆，你已经在跳舞了。",
+        "五分钟想出一套装扮。",
+        "成为派对上第三个床单幽灵。",
+        "床单加两个洞。走吧！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据派对的需要切换角色：主题难时就规划，有规则时就检查，时间紧时帮大家，该即兴时就即兴。",
+        "成为此刻派对最需要的人。",
+        "没人看得出你扮的是什么。",
+        "看情况。主题是什么？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢一切都有计划。",
+      "D": "你不会让任何细节不经检查就过去。",
+      "M": "你能同时照顾整个小组。",
+      "F": "关键时刻，你即兴发挥直接出发。"
+    },
+    "Q": [
+      [
+        "今晚化装派对，你现在才想起来。怎么办？",
+        {
+          "A": "我的装扮一个月前就好了",
+          "D": "先确认派对真的是今晚",
+          "M": "做我的，再帮3个朋友做",
+          "F": "床单挖两个洞：幽灵"
+        }
+      ],
+      [
+        "邀请函和主题来了。你……",
+        {
+          "A": "马上列出点子和要买的东西",
+          "D": "把主题规则读两遍",
+          "M": "提议大家穿一组装扮",
+          "F": "回一句“去”，之后再想"
+        }
+      ],
+      [
+        "出发前一小时装扮破了。你……",
+        {
+          "A": "早就准备了备用配件",
+          "D": "仔细看破在哪，能不能补",
+          "M": "找人帮忙缝，自己去处理别的",
+          "F": "胶带一贴，继续"
+        }
+      ],
+      [
+        "在派对上，你的角色是……",
+        {
+          "A": "装扮最用心的那个人",
+          "D": "猜出谁是谁的那个人",
+          "M": "组织大合照的那个人",
+          "F": "一开场就在舞池里的那个人"
+        }
+      ],
+      [
+        "有人问“你扮的是什么？”。你心想：",
+        {
+          "A": "“这还看不出来？每个细节我都计划过”",
+          "D": "“我看看是不是掉了个配件”",
+          "M": "“我们是一组的，另外三个呢？”",
+          "F": "“你觉得是什么就是什么”"
+        }
+      ],
+      [
+        "有最佳装扮比赛。你……",
+        {
+          "A": "早就知道，所以才这么用心",
+          "D": "先问清楚评分规则",
+          "M": "给整组人报名",
+          "F": "现在什么样就什么样，直接上台"
+        }
+      ],
+      [
+        "你在化装派对上最大的毛病：",
+        {
+          "A": "前一晚改主意，全部重做",
+          "D": "反复确认主题，结果迟到",
+          "M": "帮大家弄好，忘了自己的面具",
+          "F": "成了第三个床单幽灵"
+        }
+      ],
+      [
+        "派对结束了。你……",
+        {
+          "A": "已经在想明年的装扮",
+          "D": "检查有没有落下配件",
+          "M": "把照片发给所有人",
+          "F": "在车上脱下装扮，完事"
+        }
+      ]
+    ]
+  }
+}

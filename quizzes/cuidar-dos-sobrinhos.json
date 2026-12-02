@@ -1,0 +1,384 @@
+{
+  "slug": "cuidar-dos-sobrinhos",
+  "criado_em": "2026-12-02",
+  "categoria": "familia",
+  "mascote": "A",
+  "pt": {
+    "titulo": "Que bolha você é cuidando dos sobrinhos?",
+    "lead": "Todo mundo que cuida dos sobrinhos vira um de 4 tipos. Qual deles é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você chega com a programação da tarde inteira pronta.",
+        "Pra você, tarde com os sobrinhos começa com um plano. Você sabe a hora do lanche, da brincadeira e do banho. Por isso os pais voltam e acham tudo em ordem.",
+        "Fazer a tarde render sem bagunça.",
+        "Planejar tanto que as crianças mudam tudo em 5 minutos.",
+        "Agora é a hora do lanche, depois desenho."
+      ],
+      "D": [
+        "O Detetive",
+        "Nada some da sua vista, nem a última bolacha.",
+        "Você confere se a porta tá fechada, se o lanche tá liberado e quem começou a briga. As crianças não conseguem te enrolar. Com você, ninguém come doce escondido.",
+        "Descobrir quem fez a bagunça em 2 segundos.",
+        "Investigar tanto que vira julgamento.",
+        "Quem pegou a bolacha? Tem farelo aqui."
+      ],
+      "M": [
+        "O Maestro",
+        "Você brinca, dá lanche e responde os pais ao mesmo tempo.",
+        "Você cuida de tudo junto: um no colo, outro no desenho, o lanche no fogo e a mensagem dos pais. Enquanto alguém faria uma coisa por vez, você mantém a casa inteira feliz.",
+        "Dar conta de três crianças ao mesmo tempo.",
+        "Fazer tanta coisa que esquece o lanche no micro-ondas.",
+        "Calma, um de cada vez! Quem quer suco?"
+      ],
+      "F": [
+        "O Finalizador",
+        "Criança feliz é melhor que tarde perfeita.",
+        "Você não perde tempo com regra demais. Choro? Resolve. Fome? Lanche. Tédio? Esconde-esconde. Enquanto os outros consultam o manual, todo mundo já tá rindo.",
+        "Acabar com qualquer choro em segundos.",
+        "Liberar sorvete antes do almoço.",
+        "Pronto, resolvido. Quem quer brincar?"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme as crianças pedem: planeja quando a tarde é longa, confere quando tá silêncio demais, cuida de todo mundo quando vira festa e resolve quando é hora.",
+        "Ser o tio ou a tia que a tarde precisa.",
+        "As crianças nunca saberem qual regra vale hoje.",
+        "Depende. O que vocês aprontaram?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de uma tarde com roteiro.",
+      "D": "você não deixa nenhuma bagunça sem investigar.",
+      "M": "você cuida de todo mundo ao mesmo tempo.",
+      "F": "na hora certa, você para de explicar e resolve."
+    },
+    "Q": [
+      [
+        "Os pais saíram há 5 minutos e já tem choro. E aí?",
+        {
+          "A": "Sigo o roteiro que eu fiz",
+          "D": "Investigo quem começou",
+          "M": "Um no colo, outro no desenho",
+          "F": "Sorvete pra todo mundo"
+        }
+      ],
+      [
+        "Pedem pra você ficar com eles no sábado. Você...",
+        {
+          "A": "Já monta a programação da tarde",
+          "D": "Pergunta as regras: doce, tela e hora de dormir",
+          "M": "Chama os primos e faz um dia de brincadeira",
+          "F": "Diz \"pode deixar\" e aparece"
+        }
+      ],
+      [
+        "Silêncio total na sala. Você...",
+        {
+          "A": "Tava no plano: é a hora do desenho",
+          "D": "Vai correndo ver o que estão aprontando",
+          "M": "Aproveita pra lavar a louça e responder os pais",
+          "F": "Aproveita, silêncio é lucro"
+        }
+      ],
+      [
+        "Seu papel com os sobrinhos é...",
+        {
+          "A": "Quem sabe a hora de tudo",
+          "D": "Quem descobre quem pegou a bolacha",
+          "M": "Quem brinca com todos ao mesmo tempo",
+          "F": "Quem faz o choro parar"
+        }
+      ],
+      [
+        "Um deles diz \"a mamãe deixa\". Você pensa:",
+        {
+          "A": "\"Não tá no que ela me passou\"",
+          "D": "\"Deixa eu confirmar com ela\"",
+          "M": "\"Deixo, mas depois do lanche de todo mundo\"",
+          "F": "\"Se ela deixa, tá deixado\""
+        }
+      ],
+      [
+        "Começa a chover e a praça era o plano. Você...",
+        {
+          "A": "Já tinha o plano B: cabaninha de lençol",
+          "D": "Olha a previsão pra ver se para logo",
+          "M": "Transforma a sala num parquinho",
+          "F": "Galocha, capa de chuva e vamos assim mesmo"
+        }
+      ],
+      [
+        "Seu maior defeito como tio ou tia:",
+        {
+          "A": "Planejo demais e eles mudam tudo",
+          "D": "Investigo tanto que vira julgamento",
+          "M": "Faço mil coisas e esqueço o lanche",
+          "F": "Libero sorvete antes do almoço"
+        }
+      ],
+      [
+        "Os pais voltam. Você...",
+        {
+          "A": "Entrega o relatório da tarde, com horários",
+          "D": "Confere se cada brinquedo voltou pro lugar",
+          "M": "Já combina a próxima tarde",
+          "F": "Devolve as crianças e vai pro sofá"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble minding your nieces and nephews?",
+    "lead": "Anyone looking after their nieces and nephews becomes one of 4 types. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You show up with the whole afternoon already planned.",
+        "For you, an afternoon with the kids starts with a plan. You know when it's snack time, play time and bath time. That's why the parents come home to everything in order.",
+        "Making the afternoon work without chaos.",
+        "Planning so much the kids change it all in 5 minutes.",
+        "Snack time now, then cartoons."
+      ],
+      "D": [
+        "The Detective",
+        "Nothing escapes you, not even the last biscuit.",
+        "You check the door's shut, whether snacks are allowed and who started the squabble. The kids can't fool you. With you around, nobody sneaks sweets.",
+        "Working out who made the mess in 2 seconds.",
+        "Investigating so much it turns into a trial.",
+        "Who took the biscuit? There are crumbs here."
+      ],
+      "M": [
+        "The Maestro",
+        "You play, serve snacks and text the parents all at once.",
+        "You handle it all together: one on your lap, one watching cartoons, snacks on the go and the parents' messages. You keep the whole house happy.",
+        "Handling three kids at the same time.",
+        "Doing so much you forget the snack in the microwave.",
+        "One at a time! Who wants juice?"
+      ],
+      "F": [
+        "The Finisher",
+        "Happy kids beat a perfect afternoon.",
+        "You don't waste time on too many rules. Crying? Sorted. Hungry? Snack. Bored? Hide and seek. While others check the manual, everyone's already laughing.",
+        "Stopping any tears in seconds.",
+        "Handing out ice cream before lunch.",
+        "Right, sorted. Who wants to play?"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the kids need: you plan when the afternoon is long, check when it's too quiet, juggle everyone when it turns into a party and sort it when it's time.",
+        "Being the aunt or uncle the afternoon needs.",
+        "The kids never knowing which rule applies today.",
+        "Depends. What have you lot been up to?"
+      ]
+    },
+    "S2": {
+      "A": "you still like an afternoon with a schedule.",
+      "D": "you don't let any mess go uninvestigated.",
+      "M": "you look after everyone at once.",
+      "F": "when it counts, you stop explaining and sort it."
+    },
+    "Q": [
+      [
+        "The parents left 5 minutes ago and someone's crying. Now what?",
+        {
+          "A": "I follow the plan I made",
+          "D": "I find out who started it",
+          "M": "One on my lap, one on cartoons",
+          "F": "Ice cream for everyone"
+        }
+      ],
+      [
+        "You're asked to mind the kids on Saturday. You...",
+        {
+          "A": "Plan the whole afternoon",
+          "D": "Ask the rules: sweets, screens and bedtime",
+          "M": "Invite the cousins and make it a play day",
+          "F": "Say \"leave it to me\" and show up"
+        }
+      ],
+      [
+        "Total silence in the living room. You...",
+        {
+          "A": "It's in the plan: cartoon time",
+          "D": "Rush to see what they're up to",
+          "M": "Use it to wash up and reply to the parents",
+          "F": "Enjoy it, silence is a win"
+        }
+      ],
+      [
+        "Your role with the kids is...",
+        {
+          "A": "The one who knows when everything happens",
+          "D": "The one who finds out who took the biscuit",
+          "M": "The one playing with everyone at once",
+          "F": "The one who makes the crying stop"
+        }
+      ],
+      [
+        "One of them says \"Mum lets me\". You think:",
+        {
+          "A": "\"That's not in what she told me\"",
+          "D": "\"Let me check with her\"",
+          "M": "\"Fine, but after everyone's had a snack\"",
+          "F": "\"If she lets you, I let you\""
+        }
+      ],
+      [
+        "It starts raining and the park was the plan. You...",
+        {
+          "A": "Had plan B ready: a blanket fort",
+          "D": "Check the forecast to see if it stops soon",
+          "M": "Turn the living room into a playground",
+          "F": "Wellies, raincoats and off we go anyway"
+        }
+      ],
+      [
+        "Your biggest flaw as an aunt or uncle:",
+        {
+          "A": "I over-plan and they change it all",
+          "D": "I investigate so much it becomes a trial",
+          "M": "I do a hundred things and forget the snack",
+          "F": "I hand out ice cream before lunch"
+        }
+      ],
+      [
+        "The parents come back. You...",
+        {
+          "A": "Hand over a report of the afternoon, with times",
+          "D": "Check every toy is back in its place",
+          "M": "Already book the next afternoon",
+          "F": "Hand the kids back and head for the sofa"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "带侄子侄女时你是哪个泡泡？",
+    "lead": "每个带过侄子侄女的人，都会变成这4种之一。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "你一到就带着整个下午的安排。",
+        "对你来说，带孩子的下午从计划开始。你知道几点吃点心、几点玩、几点洗澡。所以爸妈回来时，一切都井井有条。",
+        "让下午过得充实又不乱。",
+        "计划得太细，孩子五分钟就全打乱了。",
+        "现在是点心时间，然后看动画片。"
+      ],
+      "D": [
+        "侦探",
+        "什么都逃不过你的眼睛，连最后一块饼干也一样。",
+        "你会检查门有没有关好、能不能吃零食，还有是谁先吵起来的。孩子们骗不了你。有你在，谁也别想偷吃糖。",
+        "两秒钟查出是谁弄乱的。",
+        "调查太认真，变成了审判。",
+        "谁拿了饼干？这里有饼干屑。"
+      ],
+      "M": [
+        "指挥家",
+        "你一边陪玩、一边喂点心、一边回爸妈消息。",
+        "你什么都一起管：一个抱在怀里，一个看动画片，点心在准备，还要回爸妈的消息。你让整个家都开开心心。",
+        "同时照顾三个孩子。",
+        "事情太多，忘了微波炉里的点心。",
+        "别急，一个一个来！谁要果汁？"
+      ],
+      "F": [
+        "终结者",
+        "孩子开心胜过完美的下午。",
+        "你不在规矩上浪费时间。哭了？搞定。饿了？点心。无聊？捉迷藏。别人还在翻说明书，大家已经笑成一团了。",
+        "几秒钟让哭声停下来。",
+        "午饭前就发冰淇淋。",
+        "好了，搞定。谁要玩？"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据孩子们的需要切换角色：下午很长时就规划，太安静时就检查，变成派对时照顾所有人，该解决时就解决。",
+        "成为这个下午最需要的叔叔或阿姨。",
+        "孩子们永远不知道今天哪条规矩算数。",
+        "看情况。你们又干了什么？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢有安排的下午。",
+      "D": "你不会放过任何一处混乱。",
+      "M": "你能同时照顾所有人。",
+      "F": "关键时刻，你不多解释直接搞定。"
+    },
+    "Q": [
+      [
+        "爸妈才走五分钟，就有人哭了。怎么办？",
+        {
+          "A": "按我做的计划来",
+          "D": "查清楚是谁先开始的",
+          "M": "一个抱着，一个看动画",
+          "F": "每人一个冰淇淋"
+        }
+      ],
+      [
+        "有人请你周六帮忙带孩子。你……",
+        {
+          "A": "马上安排整个下午",
+          "D": "先问规矩：零食、屏幕和睡觉时间",
+          "M": "叫上表兄弟姐妹，办个游戏日",
+          "F": "说一句“交给我”，然后准时出现"
+        }
+      ],
+      [
+        "客厅突然一点声音都没有。你……",
+        {
+          "A": "计划之中：动画片时间",
+          "D": "赶紧去看看他们在干什么",
+          "M": "趁机洗碗、回爸妈消息",
+          "F": "享受就好，安静就是赚到"
+        }
+      ],
+      [
+        "你在孩子们面前的角色是……",
+        {
+          "A": "知道每件事几点做的那个人",
+          "D": "查出谁拿了饼干的那个人",
+          "M": "同时陪所有人玩的那个人",
+          "F": "让哭声停下来的那个人"
+        }
+      ],
+      [
+        "有个孩子说“妈妈都让我这样”。你心想：",
+        {
+          "A": "“她交代的事里可没有这条”",
+          "D": "“我先问问她”",
+          "M": "“可以，但要等大家都吃完点心”",
+          "F": "“她让，那我也让”"
+        }
+      ],
+      [
+        "下雨了，本来计划去公园。你……",
+        {
+          "A": "B计划早就准备好：床单搭帐篷",
+          "D": "看天气预报，看雨会不会很快停",
+          "M": "把客厅变成游乐场",
+          "F": "雨靴、雨衣，照样出发"
+        }
+      ],
+      [
+        "你当叔叔阿姨最大的毛病：",
+        {
+          "A": "计划太多，他们全打乱了",
+          "D": "调查太认真，变成审判",
+          "M": "同时做太多事，忘了点心",
+          "F": "午饭前就发冰淇淋"
+        }
+      ],
+      [
+        "爸妈回来了。你……",
+        {
+          "A": "交上一份带时间的下午报告",
+          "D": "检查每个玩具都放回原位",
+          "M": "已经约好下一个下午",
+          "F": "把孩子交回去，直奔沙发"
+        }
+      ]
+    ]
+  }
+}
