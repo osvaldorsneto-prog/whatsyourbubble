@@ -1,6 +1,42 @@
 {
  "quizzes": [
   {
+   "slug": "pingue-pongue",
+   "url": "/q/?s=pingue-pongue",
+   "criado_em": "2026-12-03",
+   "categoria": "esporte",
+   "mascote": "A",
+   "titulo": {
+    "pt": "Que bolha você é no pingue-pongue?",
+    "en": "What's your bubble at ping-pong?",
+    "zh": "打乒乓球时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "panqueca",
+   "url": "/q/?s=panqueca",
+   "criado_em": "2026-12-03",
+   "categoria": "comida",
+   "mascote": "F",
+   "titulo": {
+    "pt": "Que bolha você é fazendo panqueca?",
+    "en": "What's your bubble when making pancakes?",
+    "zh": "做薄饼时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "escolher-o-filme",
+   "url": "/q/?s=escolher-o-filme",
+   "criado_em": "2026-12-03",
+   "categoria": "casa",
+   "mascote": "D",
+   "titulo": {
+    "pt": "Que bolha você é na hora de escolher o filme?",
+    "en": "What's your bubble when picking a movie?",
+    "zh": "选电影时你是哪个泡泡？"
+   }
+  },
+  {
    "slug": "festa-a-fantasia",
    "url": "/q/?s=festa-a-fantasia",
    "criado_em": "2026-12-02",

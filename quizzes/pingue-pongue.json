@@ -1,0 +1,384 @@
+{
+  "slug": "pingue-pongue",
+  "criado_em": "2026-12-03",
+  "categoria": "esporte",
+  "mascote": "A",
+  "pt": {
+    "titulo": "Que bolha você é no pingue-pongue?",
+    "lead": "Toda mesa de pingue-pongue tem os mesmos 4 tipos de jogador. Qual deles é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você já tem a estratégia antes do primeiro saque.",
+        "Pra você, pingue-pongue é xadrez com raquete. Você estuda o adversário, escolhe o lado da mesa e sabe onde mandar cada bola. Por isso suas jogadas parecem ensaiadas.",
+        "Montar a jogada três bolas antes.",
+        "Pensar tanto que a bola já passou.",
+        "Ele erra de backhand. Vou jogar tudo ali."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhum ponto vale sem você conferir se pegou na mesa.",
+        "Você confere a rede, o placar e se a bola raspou a borda. Ninguém te engana com um ponto duvidoso. É graças a você que o jogo é justo.",
+        "Ver o que ninguém mais viu.",
+        "Parar o jogo pra discutir cada ponto.",
+        "Pegou na borda? Pegou. Eu vi."
+      ],
+      "M": [
+        "O Maestro",
+        "Você joga, conta o placar e organiza a fila ao mesmo tempo.",
+        "Você cuida de tudo junto: a partida, a próxima dupla, o placar e quem está esperando. Enquanto os outros só jogam, você mantém o torneio inteiro andando.",
+        "Fazer todo mundo jogar.",
+        "Organizar tanto que esquece de quem é o saque.",
+        "Quem perder sai! A dupla de lá entra."
+      ],
+      "F": [
+        "O Finalizador",
+        "Bola alta é pra cortar, não pra pensar.",
+        "Você não espera a jogada perfeita nem a bola ideal. Viu a chance, cortou, ponto. Enquanto os outros calculam, você já fechou o set.",
+        "Matar o ponto na hora certa.",
+        "Cortar até a bola que era pra só devolver.",
+        "Subiu? Já era."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme o jogo pede: planeja quando precisa, confere quando vale a pena, organiza quando a fila cresce e corta quando é hora.",
+        "Ser o que a partida precisa naquele momento.",
+        "Ninguém saber se te escala pra jogar ou pra apitar.",
+        "Depende. Me diz quem é o adversário."
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo planejado.",
+      "D": "você não deixa nenhum ponto passar sem conferir.",
+      "M": "você cuida de mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você para de pensar e corta."
+    },
+    "Q": [
+      [
+        "A bolinha caiu embaixo do sofá. Você...",
+        {
+          "A": "Pego a bolinha reserva",
+          "D": "Deito no chão com a lanterna",
+          "M": "Mando buscar e anoto o placar",
+          "F": "Enfio o braço e tiro na hora"
+        }
+      ],
+      [
+        "Chamaram pra uma partida. Você...",
+        {
+          "A": "Já penso em como sacar contra cada um",
+          "D": "Confiro a rede e se a mesa tá nivelada",
+          "M": "Monto as duplas e a ordem da fila",
+          "F": "Pego a raquete e falo \"bora\""
+        }
+      ],
+      [
+        "Na hora do saque, você...",
+        {
+          "A": "Faz o saque que treinou pra esse adversário",
+          "D": "Confere se o outro tá pronto e o placar certo",
+          "M": "Saca enquanto conta o placar em voz alta",
+          "F": "Saca rápido antes de alguém pensar"
+        }
+      ],
+      [
+        "A bola raspou na borda da mesa. Você...",
+        {
+          "A": "Lembro que a regra vale, como combinamos",
+          "D": "Juro que vi e explico com detalhes",
+          "M": "Proponho repetir pra ninguém brigar",
+          "F": "Ponto dado, próxima bola"
+        }
+      ],
+      [
+        "O adversário tá ganhando de lavada. Você pensa:",
+        {
+          "A": "\"Hora de mudar a estratégia\"",
+          "D": "\"Onde ele tá errando?\"",
+          "M": "\"Bora animar a torcida\"",
+          "F": "\"Só preciso de um ponto de cada vez\""
+        }
+      ],
+      [
+        "Seu papel no pingue-pongue é...",
+        {
+          "A": "Quem estuda cada adversário",
+          "D": "Quem é o juiz não oficial",
+          "M": "Quem organiza o torneio",
+          "F": "Quem fecha a partida"
+        }
+      ],
+      [
+        "Seu maior defeito na mesa:",
+        {
+          "A": "Penso tanto que a bola passa",
+          "D": "Paro o jogo pra conferir tudo",
+          "M": "Esqueço de quem é o saque",
+          "F": "Corto até bola que era pra devolver"
+        }
+      ],
+      [
+        "Acabou a partida. Você...",
+        {
+          "A": "Analiso o que dá pra melhorar",
+          "D": "Confiro se o placar final tá certo",
+          "M": "Já chamo a próxima dupla",
+          "F": "Peço revanche na hora"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble at ping-pong?",
+    "lead": "Every ping-pong table has the same 4 kinds of player. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You've got a game plan before the first serve.",
+        "For you, ping-pong is chess with paddles. You study your opponent, pick your side of the table and know where every shot should go. That's why your rallies look rehearsed.",
+        "Setting up the winning shot three balls ahead.",
+        "Thinking so long the ball's already gone.",
+        "Their backhand's weak. Everything goes there."
+      ],
+      "D": [
+        "The Detective",
+        "No point counts until you've checked it hit the table.",
+        "You check the net, the score and whether the ball clipped the edge. Nobody sneaks a dodgy point past you. You're the reason the game stays fair.",
+        "Seeing what nobody else saw.",
+        "Stopping play to argue every point.",
+        "Did it clip the edge? It did. I saw it."
+      ],
+      "M": [
+        "The Maestro",
+        "You play, keep score and run the queue at the same time.",
+        "You handle it all together: the match, the next pair, the score and whoever's waiting. While others just play, you keep the whole tournament moving.",
+        "Making sure everyone gets a game.",
+        "Organising so much you forget whose serve it is.",
+        "Loser's out! You two are up next."
+      ],
+      "F": [
+        "The Finisher",
+        "A high ball is for smashing, not thinking.",
+        "You don't wait for the perfect shot or the ideal ball. You see the chance, you smash it, point. While others calculate, you've already closed the set.",
+        "Killing the point at the right moment.",
+        "Smashing balls you should've just returned.",
+        "It's up? It's gone."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the game needs: you plan when it matters, check when it's worth it, organise when the queue grows and smash when it's time.",
+        "Being whatever the match needs right now.",
+        "Nobody knowing whether to make you play or referee.",
+        "Depends. Who am I playing?"
+      ]
+    },
+    "S2": {
+      "A": "you still like everything planned.",
+      "D": "you never let a point go unchecked.",
+      "M": "you juggle a thousand things at once.",
+      "F": "when it counts, you stop thinking and smash."
+    },
+    "Q": [
+      [
+        "The ball rolled under the sofa. You...",
+        {
+          "A": "Grab the spare ball I brought",
+          "D": "Lie on the floor with a torch",
+          "M": "Send someone for it and note the score",
+          "F": "Shove my arm under and get it"
+        }
+      ],
+      [
+        "Someone asks for a game. You...",
+        {
+          "A": "Already plan how to serve to each player",
+          "D": "Check the net and whether the table's level",
+          "M": "Set up the pairs and the queue",
+          "F": "Grab a paddle and say \"let's go\""
+        }
+      ],
+      [
+        "When serving, you...",
+        {
+          "A": "Use the serve I practised for this opponent",
+          "D": "Check they're ready and the score is right",
+          "M": "Serve while calling out the score",
+          "F": "Serve fast before anyone thinks"
+        }
+      ],
+      [
+        "The ball clipped the edge of the table. You...",
+        {
+          "A": "Remind everyone the rule counts, as agreed",
+          "D": "Swear I saw it and explain in detail",
+          "M": "Suggest replaying it so nobody argues",
+          "F": "Point given, next ball"
+        }
+      ],
+      [
+        "Your opponent is thrashing you. You think:",
+        {
+          "A": "\"Time to change tactics\"",
+          "D": "\"Where are they slipping up?\"",
+          "M": "\"Let's get the crowd going\"",
+          "F": "\"Just one point at a time\""
+        }
+      ],
+      [
+        "Your role at the table is...",
+        {
+          "A": "The one who studies every opponent",
+          "D": "The unofficial referee",
+          "M": "The one running the tournament",
+          "F": "The one who closes out the match"
+        }
+      ],
+      [
+        "Your biggest flaw at the table:",
+        {
+          "A": "I think so long the ball goes past",
+          "D": "I stop play to check everything",
+          "M": "I forget whose serve it is",
+          "F": "I smash balls I should just return"
+        }
+      ],
+      [
+        "The match is over. You...",
+        {
+          "A": "Work out what to improve",
+          "D": "Check the final score is right",
+          "M": "Already call up the next pair",
+          "F": "Demand a rematch right away"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "打乒乓球时你是哪个泡泡？",
+    "lead": "每张乒乓球桌旁都有同样的4种人。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "第一个发球前，你就想好了战术。",
+        "对你来说，乒乓球就是拿着球拍下棋。你研究对手、选好站位，知道每一球该往哪儿打。所以你的每一拍都像排练过。",
+        "提前三拍布好得分的局。",
+        "想太久，球已经过去了。",
+        "他反手弱，全往那边打。"
+      ],
+      "D": [
+        "侦探",
+        "没确认擦没擦到桌，这分就不算。",
+        "你会检查球网、比分，还有球有没有擦边。谁也别想蒙混过一个可疑的分。正因为有你，比赛才公平。",
+        "看见别人没看见的。",
+        "每一分都停下来争论。",
+        "擦边了吗？擦了，我看见了。"
+      ],
+      "M": [
+        "指挥家",
+        "你一边打球，一边记分，一边安排排队。",
+        "你什么都一起管：比赛、下一组、比分，还有在旁边等的人。别人只顾着打，你让整个比赛一直转起来。",
+        "让每个人都有球打。",
+        "安排太多，忘了该谁发球。",
+        "输的下！那边两个上。"
+      ],
+      "F": [
+        "终结者",
+        "高球就是用来扣的，不是用来想的。",
+        "你不等完美的一拍，也不等理想的球。看到机会就扣，得分。别人还在算，你已经拿下这一局。",
+        "在对的时机一板得分。",
+        "连该回球的都扣了。",
+        "球高了？那就结束了。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据比赛的需要切换角色：该规划时规划，该检查时检查，排队的人多了就去安排，该扣杀时就扣杀。",
+        "成为此刻比赛最需要的人。",
+        "别人不知道该让你上场还是当裁判。",
+        "看情况。告诉我对手是谁。"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢一切都有计划。",
+      "D": "你不会让任何一分不经检查就过关。",
+      "M": "你能同时照顾一千件事。",
+      "F": "关键时刻，你少想直接扣。"
+    },
+    "Q": [
+      [
+        "球滚到沙发底下了。你……",
+        {
+          "A": "拿出我带的备用球",
+          "D": "趴在地上打手电找",
+          "M": "让别人去捡，我先记好比分",
+          "F": "直接伸手进去掏出来"
+        }
+      ],
+      [
+        "有人叫你打一局。你……",
+        {
+          "A": "已经在想对每个人怎么发球",
+          "D": "检查球网和桌子平不平",
+          "M": "分好组，排好顺序",
+          "F": "拿起球拍说“来吧”"
+        }
+      ],
+      [
+        "发球的时候，你……",
+        {
+          "A": "用专门为这个对手练的发球",
+          "D": "确认对方准备好了、比分没错",
+          "M": "一边发球一边大声报分",
+          "F": "趁别人还没反应过来赶紧发"
+        }
+      ],
+      [
+        "球擦到桌边了。你……",
+        {
+          "A": "提醒大家按说好的规则算",
+          "D": "发誓我看见了，还详细解释",
+          "M": "提议重打，免得吵架",
+          "F": "算你的分，下一球"
+        }
+      ],
+      [
+        "对手把你打得落花流水。你心想：",
+        {
+          "A": "“该换战术了”",
+          "D": "“他哪里有破绽？”",
+          "M": "“来，让观众热闹起来”",
+          "F": "“一分一分来”"
+        }
+      ],
+      [
+        "你在球桌边的角色是……",
+        {
+          "A": "研究每个对手的那个人",
+          "D": "非官方裁判",
+          "M": "组织比赛的那个人",
+          "F": "拿下比赛的那个人"
+        }
+      ],
+      [
+        "你打球时最大的毛病：",
+        {
+          "A": "想太久，球过去了",
+          "D": "停下来检查一切",
+          "M": "忘了该谁发球",
+          "F": "该回的球也要扣"
+        }
+      ],
+      [
+        "比赛结束了。你……",
+        {
+          "A": "分析哪里可以改进",
+          "D": "核对最终比分对不对",
+          "M": "马上叫下一组上场",
+          "F": "立刻要求再来一局"
+        }
+      ]
+    ]
+  }
+}

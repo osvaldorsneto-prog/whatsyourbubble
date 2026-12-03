@@ -1,0 +1,384 @@
+{
+  "slug": "panqueca",
+  "criado_em": "2026-12-03",
+  "categoria": "comida",
+  "mascote": "F",
+  "pt": {
+    "titulo": "Que bolha você é fazendo panqueca?",
+    "lead": "Toda cozinha com panqueca tem os mesmos 4 tipos de gente. Qual deles é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você separa os ingredientes antes de quebrar o primeiro ovo.",
+        "Pra você, panqueca boa começa com tudo medido e em ordem na bancada. Você sabe quantas dá pra fazer e qual recheio vai em cada uma. Por isso nunca falta massa no meio.",
+        "Acertar a massa na primeira tentativa.",
+        "Medir tanto que a fome bate antes da panqueca.",
+        "Duas xícaras de farinha. Rasas, por favor."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhuma panqueca vira sem você espiar a borda.",
+        "Você confere a temperatura da frigideira, a textura da massa e o ponto de cada lado. Ninguém te engana com panqueca crua por dentro. É graças a você que ninguém come massa mole.",
+        "Perceber o ponto exato de virar.",
+        "Levantar a borda tanto que ela rasga.",
+        "Espera. Deixa eu ver se dourou embaixo."
+      ],
+      "M": [
+        "O Maestro",
+        "Você vira panqueca, faz o recheio e serve a mesa ao mesmo tempo.",
+        "Você cuida de tudo junto: duas frigideiras, o recheio, o café e quem já está com o prato na mão. Enquanto os outros fazem uma panqueca, você abastece a casa inteira.",
+        "Manter a fila de pratos andando.",
+        "Ter tanta frigideira no fogo que uma passa do ponto.",
+        "Quem quer doce? A salgada sai já já."
+      ],
+      "F": [
+        "O Finalizador",
+        "Panqueca torta também mata a fome.",
+        "Você não espera a frigideira perfeita nem o formato redondinho. Despeja, vira, recheia e entrega. Enquanto discutem a receita, todo mundo já está comendo graças a você.",
+        "Fazer a panqueca chegar no prato.",
+        "Virar um pouquinho antes da hora.",
+        "Tá redonda o suficiente. Próxima!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a cozinha pede: mede quando precisa, confere quando vale a pena, cuida de tudo quando a fila cresce e serve quando é hora.",
+        "Ser o que a cozinha precisa naquele momento.",
+        "Ninguém saber se te dá a concha ou a espátula.",
+        "Depende. Me diz o que tá faltando."
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo medido.",
+      "D": "você não vira nada sem conferir.",
+      "M": "você cuida de mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você para de falar e vira."
+    },
+    "Q": [
+      [
+        "A primeira panqueca saiu um desastre. Você...",
+        {
+          "A": "Ajusto o fogo e a massa",
+          "D": "Investigo o que deu errado",
+          "M": "Faço outra na outra frigideira",
+          "F": "Como escondido e sigo"
+        }
+      ],
+      [
+        "Alguém pergunta \"vamos fazer panqueca hoje?\". Você...",
+        {
+          "A": "Confiro a receita e faço a lista",
+          "D": "Vejo se tem ovo e se o leite tá bom",
+          "M": "Chamo todo mundo e divido as tarefas",
+          "F": "Já pego a tigela e a frigideira"
+        }
+      ],
+      [
+        "Na hora de fazer a massa, você...",
+        {
+          "A": "Mede tudo certinho, na ordem da receita",
+          "D": "Prova e confere se não ficou com grumos",
+          "M": "Bate a massa enquanto prepara o recheio",
+          "F": "Vai no olho e mistura até dar liga"
+        }
+      ],
+      [
+        "Hora de virar a panqueca. Você...",
+        {
+          "A": "Espera o tempo que calculou",
+          "D": "Levanta a borda pra espiar antes",
+          "M": "Vira uma enquanto despeja a próxima",
+          "F": "Joga pro alto e confia"
+        }
+      ],
+      [
+        "A panqueca grudou na frigideira. Você pensa:",
+        {
+          "A": "\"Faltou untar, da próxima vez não esqueço\"",
+          "D": "\"Será a frigideira ou a massa?\"",
+          "M": "\"Tudo bem, a outra já tá saindo\"",
+          "F": "\"Raspa, enrola e ninguém vai notar\""
+        }
+      ],
+      [
+        "Seu papel na cozinha é...",
+        {
+          "A": "Quem trouxe a receita",
+          "D": "Quem confere o ponto de cada uma",
+          "M": "Quem cuida do fogão, do recheio e dos pratos",
+          "F": "Quem garante que todo mundo comeu"
+        }
+      ],
+      [
+        "Seu maior defeito fazendo panqueca:",
+        {
+          "A": "Meço tanto que todo mundo fica com fome",
+          "D": "Espio tanto que a panqueca rasga",
+          "M": "Faço mil coisas e uma passa do ponto",
+          "F": "Viro antes da hora"
+        }
+      ],
+      [
+        "Acabou a massa. Você...",
+        {
+          "A": "Anoto a medida certa pra próxima vez",
+          "D": "Confiro se sobrou pra quem chegou atrasado",
+          "M": "Já combino a próxima rodada de panqueca",
+          "F": "Raspo a tigela e faço uma última mini"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble when making pancakes?",
+    "lead": "Every pancake kitchen has the same 4 kinds of people. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You lay out the ingredients before cracking the first egg.",
+        "For you, good pancakes start with everything measured and lined up on the counter. You know how many the batter makes and what goes on each one. That's why the batter never runs out halfway.",
+        "Nailing the batter on the first try.",
+        "Measuring so long everyone gets hungry first.",
+        "Two cups of flour. Level, please."
+      ],
+      "D": [
+        "The Detective",
+        "No pancake gets flipped until you've checked the edge.",
+        "You check the pan temperature, the batter texture and how each side is browning. Nobody fools you with a pancake that's raw in the middle. You're the reason nobody gets a gooey one.",
+        "Spotting the exact moment to flip.",
+        "Lifting the edge so often it tears.",
+        "Hold on. Let me see if it's golden underneath."
+      ],
+      "M": [
+        "The Maestro",
+        "You flip, make toppings and serve the table all at once.",
+        "You handle it all together: two pans, the toppings, the coffee and whoever's already holding a plate. While others make one pancake, you feed the whole house.",
+        "Keeping the plates moving.",
+        "Having so many pans going that one burns.",
+        "Who wants sweet? Savoury's coming right up."
+      ],
+      "F": [
+        "The Finisher",
+        "A wonky pancake still fills you up.",
+        "You don't wait for the perfect pan or the perfect circle. Pour, flip, top, serve. While others debate the recipe, everyone's already eating thanks to you.",
+        "Getting pancakes onto plates.",
+        "Flipping just a bit too early.",
+        "Round enough. Next!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the kitchen needs: you measure when it matters, check when it's worth it, juggle everything when the queue grows and serve when it's time.",
+        "Being whatever the kitchen needs right now.",
+        "Nobody knowing whether to hand you the ladle or the spatula.",
+        "Depends. Tell me what's missing."
+      ]
+    },
+    "S2": {
+      "A": "you still like everything measured.",
+      "D": "you never flip anything unchecked.",
+      "M": "you juggle a thousand things at once.",
+      "F": "when it counts, you stop talking and flip."
+    },
+    "Q": [
+      [
+        "The first pancake came out a total mess. You...",
+        {
+          "A": "Adjust the heat and the batter",
+          "D": "Investigate what went wrong",
+          "M": "Start another one in the second pan",
+          "F": "Eat it secretly and carry on"
+        }
+      ],
+      [
+        "Someone asks \"pancakes today?\". You...",
+        {
+          "A": "Check the recipe and write a list",
+          "D": "See if the eggs and milk are still good",
+          "M": "Call everyone in and hand out jobs",
+          "F": "Grab the bowl and the pan"
+        }
+      ],
+      [
+        "Making the batter, you...",
+        {
+          "A": "Measure everything exactly, in recipe order",
+          "D": "Check it carefully for lumps",
+          "M": "Whisk the batter while making the toppings",
+          "F": "Eyeball it and mix till it looks right"
+        }
+      ],
+      [
+        "Time to flip. You...",
+        {
+          "A": "Wait the exact time you planned",
+          "D": "Lift the edge to peek first",
+          "M": "Flip one while pouring the next",
+          "F": "Toss it in the air and trust it"
+        }
+      ],
+      [
+        "The pancake stuck to the pan. You think:",
+        {
+          "A": "\"Forgot to grease it, won't happen again\"",
+          "D": "\"Is it the pan or the batter?\"",
+          "M": "\"Fine, the next one's nearly done\"",
+          "F": "\"Scrape it, roll it, nobody will notice\""
+        }
+      ],
+      [
+        "Your role in the kitchen is...",
+        {
+          "A": "The one who brought the recipe",
+          "D": "The one checking every pancake",
+          "M": "The one running the stove, toppings and plates",
+          "F": "The one making sure everyone has eaten"
+        }
+      ],
+      [
+        "Your biggest pancake flaw:",
+        {
+          "A": "I measure so long everyone gets hungry",
+          "D": "I peek so much the pancake tears",
+          "M": "I do a hundred things and one burns",
+          "F": "I flip too early"
+        }
+      ],
+      [
+        "The batter's all gone. You...",
+        {
+          "A": "Note the right amounts for next time",
+          "D": "Check there's some left for whoever's late",
+          "M": "Already plan the next pancake morning",
+          "F": "Scrape the bowl for one last mini pancake"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "做薄饼时你是哪个泡泡？",
+    "lead": "每次做薄饼，厨房里都有同样的4种人。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "还没打第一个蛋，你就把材料全摆好了。",
+        "对你来说，好吃的薄饼从量好的材料开始。你知道一盆面糊能做几张、每张放什么馅。所以有你在，面糊从不会做到一半就没了。",
+        "第一次就把面糊调对。",
+        "量得太久，大家都饿了。",
+        "两杯面粉，要平平的一杯。"
+      ],
+      "D": [
+        "侦探",
+        "不看一眼饼边，你绝不翻面。",
+        "你会检查锅的温度、面糊的稠度和每一面的颜色。谁也别想用中间没熟的薄饼糊弄你。正因为有你，没人吃到生面糊。",
+        "找准翻面的最佳时机。",
+        "掀边看太多次，把饼弄破了。",
+        "等等，让我看看底下金黄了没有。"
+      ],
+      "M": [
+        "指挥家",
+        "你同时翻饼、做馅、给大家上菜。",
+        "你什么都一起管：两口锅、馅料、咖啡，还有已经端着盘子等着的人。别人做一张饼，你喂饱一屋子人。",
+        "让盘子里一直有饼。",
+        "锅开太多，总有一张煎过头。",
+        "谁要甜的？咸的马上就好。"
+      ],
+      "F": [
+        "终结者",
+        "歪歪扭扭的薄饼也能吃饱。",
+        "你不等完美的锅，也不追求完美的圆。倒面糊、翻面、加馅、上桌。别人还在讨论配方，大家已经因为你吃上了。",
+        "把薄饼真正送到盘子里。",
+        "翻得稍微早了一点。",
+        "够圆了，下一张！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据厨房的需要切换角色：该量时量，该检查时检查，排队的人多了就什么都管，该上桌时就上桌。",
+        "成为此刻厨房最需要的人。",
+        "别人不知道该递给你汤勺还是锅铲。",
+        "看情况。告诉我还缺什么。"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢一切都量得准准的。",
+      "D": "你不检查就绝不翻面。",
+      "M": "你能同时照顾一千件事。",
+      "F": "关键时刻，你少说话直接翻面。"
+    },
+    "Q": [
+      [
+        "第一张薄饼彻底翻车了。你……",
+        {
+          "A": "调一下火候和面糊",
+          "D": "研究到底哪里出了问题",
+          "M": "另一口锅已经开始做下一张",
+          "F": "偷偷吃掉，继续做"
+        }
+      ],
+      [
+        "有人说“今天做薄饼吧？”你……",
+        {
+          "A": "先查食谱，列个清单",
+          "D": "看看鸡蛋和牛奶还新不新鲜",
+          "M": "叫上所有人，分好工",
+          "F": "直接拿出碗和锅"
+        }
+      ],
+      [
+        "调面糊的时候，你……",
+        {
+          "A": "按食谱顺序把每样都量准",
+          "D": "仔细检查有没有结块",
+          "M": "一边搅面糊一边做馅",
+          "F": "凭感觉倒，搅到差不多就行"
+        }
+      ],
+      [
+        "该翻面了。你……",
+        {
+          "A": "等到算好的时间",
+          "D": "先掀起边看一眼",
+          "M": "翻这张的同时倒下一张",
+          "F": "往空中一抛，相信自己"
+        }
+      ],
+      [
+        "薄饼粘锅了。你心想：",
+        {
+          "A": "“忘了抹油，下次不会了”",
+          "D": "“是锅的问题还是面糊的问题？”",
+          "M": "“没事，下一张快好了”",
+          "F": "“刮下来卷一卷，没人看得出”"
+        }
+      ],
+      [
+        "你在厨房里的角色是……",
+        {
+          "A": "带食谱来的那个人",
+          "D": "检查每张饼的那个人",
+          "M": "同时管灶台、馅料和盘子的那个人",
+          "F": "确保每个人都吃上的那个人"
+        }
+      ],
+      [
+        "你做薄饼时最大的毛病：",
+        {
+          "A": "量太久，大家都饿了",
+          "D": "看太多次，饼都破了",
+          "M": "同时做太多事，有一张煎糊了",
+          "F": "翻得太早"
+        }
+      ],
+      [
+        "面糊用完了。你……",
+        {
+          "A": "记下正确的用量，下次用",
+          "D": "确认给晚到的人留了一份",
+          "M": "马上约好下次的薄饼早餐",
+          "F": "刮干净碗，再做一张迷你的"
+        }
+      ]
+    ]
+  }
+}

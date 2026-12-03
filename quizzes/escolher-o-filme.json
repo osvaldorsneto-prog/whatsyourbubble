@@ -1,0 +1,384 @@
+{
+  "slug": "escolher-o-filme",
+  "criado_em": "2026-12-03",
+  "categoria": "casa",
+  "mascote": "D",
+  "pt": {
+    "titulo": "Que bolha você é na hora de escolher o filme?",
+    "lead": "Toda noite de filme tem os mesmos 4 tipos de gente. Qual deles é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você já sabe o filme de hoje desde terça-feira.",
+        "Pra você, noite de filme começa com uma lista. Você anota as indicações, separa por clima e já chega com três opções prontas. Por isso, quando você escolhe, ninguém fica rolando o catálogo.",
+        "Ter sempre uma boa opção na manga.",
+        "Seguir a lista mesmo quando ninguém está no clima.",
+        "Hoje é o terceiro da lista. Já tá decidido."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhum filme começa sem você ler as avaliações.",
+        "Você confere a nota, a duração, o trailer e se alguém já viu. Ninguém te engana com filme ruim de capa bonita. É graças a você que a noite não vira duas horas perdidas.",
+        "Fugir de filme ruim antes do play.",
+        "Pesquisar tanto que a noite acaba.",
+        "Espera, deixa eu ver a nota desse."
+      ],
+      "M": [
+        "O Maestro",
+        "Você escolhe o filme, faz a pipoca e ajeita o sofá ao mesmo tempo.",
+        "Você cuida de tudo junto: a votação, a pipoca, as cobertas e quem quer ver outra coisa. Enquanto os outros discutem, você deixa a noite inteira pronta.",
+        "Deixar todo mundo feliz com a escolha.",
+        "Organizar tanto que o filme começa sem você.",
+        "Quem quer pipoca? Já vou dar o play."
+      ],
+      "F": [
+        "O Finalizador",
+        "Filme escolhido é melhor que filme perfeito.",
+        "Você não aguenta meia hora de catálogo. Escolhe um, dá o play e pronto. Enquanto os outros ainda leem a sinopse, você já está na metade do filme.",
+        "Acabar com a indecisão do sofá.",
+        "Dar play num filme que ninguém queria.",
+        "Esse aqui. Play!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a noite pede: planeja quando precisa, confere quando vale a pena, organiza quando a sala enche e dá o play quando é hora.",
+        "Ser o que a noite de filme precisa naquele momento.",
+        "Ninguém saber se te dá o controle ou a pipoca.",
+        "Depende. Quem tá no sofá hoje?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo planejado.",
+      "D": "você não dá play sem conferir.",
+      "M": "você cuida de mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você para de falar e dá o play."
+    },
+    "Q": [
+      [
+        "40 minutos no catálogo e nenhum filme escolhido. Você...",
+        {
+          "A": "Tiro um da minha lista pronta",
+          "D": "Leio a nota de só mais um",
+          "M": "Faço uma votação no sofá",
+          "F": "Dou play no próximo que aparecer"
+        }
+      ],
+      [
+        "Alguém fala \"bora ver um filme hoje?\". Você...",
+        {
+          "A": "Já sugiro três da minha lista",
+          "D": "Pergunto o que cada um já viu",
+          "M": "Chamo geral e já penso na pipoca",
+          "F": "Falo \"bora\" e ligo a TV"
+        }
+      ],
+      [
+        "Na hora de escolher, você...",
+        {
+          "A": "Escolhe pelo clima que planejou pra noite",
+          "D": "Assiste ao trailer inteiro antes",
+          "M": "Tenta achar um que agrade todo mundo",
+          "F": "Escolhe pela capa e vai"
+        }
+      ],
+      [
+        "O filme começou e tá meio chato. Você...",
+        {
+          "A": "Espero, porque li que melhora no meio",
+          "D": "Confiro quanto tempo falta",
+          "M": "Ofereço mais pipoca pra animar",
+          "F": "Troco de filme sem cerimônia"
+        }
+      ],
+      [
+        "Depois de 20 minutos, alguém diz \"esse eu já vi\". Você pensa:",
+        {
+          "A": "\"Da próxima vez eu anoto o que cada um já viu\"",
+          "D": "\"Eu perguntei antes, ninguém respondeu\"",
+          "M": "\"Tudo bem, então você faz a pipoca\"",
+          "F": "\"Ótimo, só não conta o final\""
+        }
+      ],
+      [
+        "Seu papel na noite de filme é...",
+        {
+          "A": "Quem tem a lista de indicações",
+          "D": "Quem lê as avaliações",
+          "M": "Quem cuida da pipoca, do sofá e da votação",
+          "F": "Quem aperta o play"
+        }
+      ],
+      [
+        "Seu maior defeito escolhendo filme:",
+        {
+          "A": "Sigo a lista mesmo sem clima",
+          "D": "Pesquiso tanto que fica tarde",
+          "M": "Tento agradar todo mundo e demoro",
+          "F": "Escolho rápido demais"
+        }
+      ],
+      [
+        "Acabou o filme. Você...",
+        {
+          "A": "Risco da lista e já vejo o próximo",
+          "D": "Leio as teorias sobre o final",
+          "M": "Já marco a próxima noite de filme",
+          "F": "Vou dormir, missão cumprida"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble when picking a movie?",
+    "lead": "Every movie night has the same 4 kinds of people. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You've known tonight's movie since Tuesday.",
+        "For you, movie night starts with a list. You save recommendations, sort them by mood and turn up with three options ready. That's why nobody's stuck scrolling when you pick.",
+        "Always having a good option up your sleeve.",
+        "Sticking to the list even when nobody's in the mood.",
+        "It's number three on the list. Already decided."
+      ],
+      "D": [
+        "The Detective",
+        "No movie starts until you've read the reviews.",
+        "You check the rating, the runtime, the trailer and whether anyone's seen it. Nobody fools you with a bad movie behind a nice poster. You're the reason the night isn't two wasted hours.",
+        "Dodging a bad movie before pressing play.",
+        "Researching so long the night's over.",
+        "Wait, let me check the rating on this one."
+      ],
+      "M": [
+        "The Maestro",
+        "You pick the movie, make popcorn and sort the sofa at once.",
+        "You handle it all together: the vote, the popcorn, the blankets and whoever wants something else. While others argue, you get the whole night ready.",
+        "Making everyone happy with the pick.",
+        "Organising so much the movie starts without you.",
+        "Who wants popcorn? I'm pressing play."
+      ],
+      "F": [
+        "The Finisher",
+        "A chosen movie beats a perfect one.",
+        "You can't stand half an hour of scrolling. You pick one, hit play, done. While others are still reading summaries, you're halfway through the film.",
+        "Ending sofa indecision for good.",
+        "Hitting play on something nobody wanted.",
+        "This one. Play!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the night needs: you plan when it matters, check when it's worth it, organise when the room fills up and hit play when it's time.",
+        "Being whatever movie night needs right now.",
+        "Nobody knowing whether to hand you the remote or the popcorn.",
+        "Depends. Who's on the sofa tonight?"
+      ]
+    },
+    "S2": {
+      "A": "you still like everything planned.",
+      "D": "you never hit play without checking.",
+      "M": "you juggle a thousand things at once.",
+      "F": "when it counts, you stop talking and hit play."
+    },
+    "Q": [
+      [
+        "40 minutes of scrolling and still no movie. You...",
+        {
+          "A": "Pull one from my ready-made list",
+          "D": "Check the rating on just one more",
+          "M": "Call a vote on the sofa",
+          "F": "Play the next one that shows up"
+        }
+      ],
+      [
+        "Someone says \"movie tonight?\". You...",
+        {
+          "A": "Suggest three from my list",
+          "D": "Ask what everyone's already seen",
+          "M": "Invite everyone and think about snacks",
+          "F": "Say \"sure\" and turn on the TV"
+        }
+      ],
+      [
+        "When choosing, you...",
+        {
+          "A": "Pick for the mood you planned",
+          "D": "Watch the whole trailer first",
+          "M": "Try to find one everyone likes",
+          "F": "Pick by the poster and go"
+        }
+      ],
+      [
+        "The movie's started and it's a bit dull. You...",
+        {
+          "A": "Wait, I read it gets better halfway",
+          "D": "Check how much is left",
+          "M": "Hand out more popcorn to liven things up",
+          "F": "Switch movies, no ceremony"
+        }
+      ],
+      [
+        "20 minutes in, someone says \"I've seen this\". You think:",
+        {
+          "A": "\"Next time I'll note what everyone's seen\"",
+          "D": "\"I did ask, nobody answered\"",
+          "M": "\"No problem, you're on popcorn duty\"",
+          "F": "\"Great, just don't spoil the ending\""
+        }
+      ],
+      [
+        "Your role on movie night is...",
+        {
+          "A": "The one with the list of picks",
+          "D": "The one reading the reviews",
+          "M": "The one handling popcorn, sofa and the vote",
+          "F": "The one who presses play"
+        }
+      ],
+      [
+        "Your biggest flaw picking a movie:",
+        {
+          "A": "I stick to the list even off-mood",
+          "D": "I research till it's too late",
+          "M": "I try to please everyone and take ages",
+          "F": "I pick too fast"
+        }
+      ],
+      [
+        "The movie's over. You...",
+        {
+          "A": "Tick it off and check the next one",
+          "D": "Read the theories about the ending",
+          "M": "Already set up the next movie night",
+          "F": "Head to bed, mission accomplished"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "选电影时你是哪个泡泡？",
+    "lead": "每个电影之夜都有同样的4种人。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "今晚看什么，你周二就决定好了。",
+        "对你来说，电影之夜从一份片单开始。你记下别人的推荐，按心情分类，来的时候已经准备好三个选项。所以你来选，没人需要一直刷片库。",
+        "手里总有一部好片备着。",
+        "大家没心情也要按片单来。",
+        "今天看片单第三部，已经定了。"
+      ],
+      "D": [
+        "侦探",
+        "没看评分，哪部电影都别想开播。",
+        "你会查评分、片长、预告片，还有谁已经看过。谁也别想用好看的海报骗你看烂片。正因为有你，晚上才不会白白浪费两小时。",
+        "在按播放前躲开烂片。",
+        "查太久，晚上都过去了。",
+        "等等，让我看看这部几分。"
+      ],
+      "M": [
+        "指挥家",
+        "你一边选片，一边做爆米花，一边整理沙发。",
+        "你什么都一起管：投票、爆米花、毯子，还有想看别的的人。别人还在争，你已经把整个晚上都准备好了。",
+        "让每个人都满意。",
+        "安排太多，电影开始了你还没坐下。",
+        "谁要爆米花？我要按播放了。"
+      ],
+      "F": [
+        "终结者",
+        "选好的电影胜过完美的电影。",
+        "你受不了刷半小时片库。挑一部，按播放，完事。别人还在看简介，你已经看到一半了。",
+        "终结沙发上的选择困难。",
+        "放了一部没人想看的片。",
+        "就这部，播放！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据晚上的需要切换角色：该规划时规划，该检查时检查，人多了就去安排，该播放时就按播放。",
+        "成为此刻电影之夜最需要的人。",
+        "别人不知道该递给你遥控器还是爆米花。",
+        "看情况。今晚沙发上都有谁？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢一切都有计划。",
+      "D": "你不检查就不会按播放。",
+      "M": "你能同时照顾一千件事。",
+      "F": "关键时刻，你少说话直接按播放。"
+    },
+    "Q": [
+      [
+        "刷了40分钟片库，还没选好电影。你……",
+        {
+          "A": "从我准备好的片单里挑",
+          "D": "再看一部的评分就好",
+          "M": "在沙发上发起投票",
+          "F": "下一部是什么就放什么"
+        }
+      ],
+      [
+        "有人说“今晚看电影吧？”你……",
+        {
+          "A": "马上推荐片单上的三部",
+          "D": "先问大家都看过什么",
+          "M": "叫上所有人，顺便想想零食",
+          "F": "说“好啊”，打开电视"
+        }
+      ],
+      [
+        "选片的时候，你……",
+        {
+          "A": "按计划好的心情来选",
+          "D": "先把预告片完整看一遍",
+          "M": "努力找一部大家都喜欢的",
+          "F": "看海报顺眼就选"
+        }
+      ],
+      [
+        "电影开始了，有点无聊。你……",
+        {
+          "A": "再等等，我看到说中间会变好",
+          "D": "看看还剩多久",
+          "M": "再发一轮爆米花活跃气氛",
+          "F": "直接换片，毫不犹豫"
+        }
+      ],
+      [
+        "看了20分钟，有人说“这部我看过”。你心想：",
+        {
+          "A": "“下次我先记下大家看过什么”",
+          "D": "“我问过了，没人回答”",
+          "M": "“没事，那你负责爆米花”",
+          "F": "“很好，别剧透结局就行”"
+        }
+      ],
+      [
+        "你在电影之夜的角色是……",
+        {
+          "A": "手握推荐片单的那个人",
+          "D": "看评分的那个人",
+          "M": "管爆米花、沙发和投票的那个人",
+          "F": "按下播放键的那个人"
+        }
+      ],
+      [
+        "你选电影时最大的毛病：",
+        {
+          "A": "没心情也要按片单来",
+          "D": "查太久，时间都晚了",
+          "M": "想让每个人都满意，拖太久",
+          "F": "选得太快"
+        }
+      ],
+      [
+        "电影结束了。你……",
+        {
+          "A": "从片单上划掉，看看下一部",
+          "D": "去看关于结局的各种解读",
+          "M": "马上约好下一次电影之夜",
+          "F": "去睡觉，任务完成"
+        }
+      ]
+    ]
+  }
+}
