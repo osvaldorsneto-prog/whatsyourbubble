@@ -1,6 +1,42 @@
 {
  "quizzes": [
   {
+   "slug": "planilha-compartilhada",
+   "url": "/q/?s=planilha-compartilhada",
+   "criado_em": "2026-12-04",
+   "categoria": "trabalho",
+   "mascote": "A",
+   "titulo": {
+    "pt": "Que bolha você é na planilha compartilhada?",
+    "en": "What's your shared spreadsheet bubble?",
+    "zh": "共享表格里你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "notificacoes",
+   "url": "/q/?s=notificacoes",
+   "criado_em": "2026-12-04",
+   "categoria": "celular",
+   "mascote": "D",
+   "titulo": {
+    "pt": "Que bolha você é com as notificações?",
+    "en": "What's your notification bubble?",
+    "zh": "面对手机通知，你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "dia-de-chuva",
+   "url": "/q/?s=dia-de-chuva",
+   "criado_em": "2026-12-04",
+   "categoria": "casa",
+   "mascote": "M",
+   "titulo": {
+    "pt": "Que bolha você é num dia de chuva?",
+    "en": "What's your rainy day bubble?",
+    "zh": "下雨天你是哪个泡泡？"
+   }
+  },
+  {
    "slug": "pingue-pongue",
    "url": "/q/?s=pingue-pongue",
    "criado_em": "2026-12-03",

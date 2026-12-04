@@ -1,0 +1,384 @@
+{
+  "slug": "notificacoes",
+  "criado_em": "2026-12-04",
+  "categoria": "celular",
+  "mascote": "D",
+  "pt": {
+    "titulo": "Que bolha você é com as notificações?",
+    "lead": "Todo celular apita do mesmo jeito, mas cada um reage de um. Qual é o seu?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Seu celular tem regra até pra hora de apitar.",
+        "Você configurou modo foco, horário de silêncio e prioridade por app. Nada te pega de surpresa, porque você decidiu antes o que merece sua atenção.",
+        "Manter o celular sob controle, e não o contrário.",
+        "Passar meia hora ajustando configuração.",
+        "Esse app não tem permissão pra apitar depois das 22h."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhuma bolinha vermelha fica sem investigação.",
+        "Você abre cada notificação pra ver se é importante, e quase sempre descobre algo que os outros perderam. O boleto, o aviso da escola, a mensagem escondida no grupo: você viu.",
+        "Achar a mensagem importante no meio do barulho.",
+        "Abrir 40 notificações pra achar uma.",
+        "Calma, deixa eu só ver do que se trata."
+      ],
+      "M": [
+        "O Maestro",
+        "Você responde cinco conversas sem perder nenhuma.",
+        "Família, trabalho, amigos e o grupo do condomínio: você dá conta de tudo ao mesmo tempo, com um dedo em cada chat. Com você, ninguém fica sem resposta.",
+        "Manter todas as conversas vivas ao mesmo tempo.",
+        "Mandar a mensagem certa no grupo errado.",
+        "Pera, tô respondendo aqui e já volto pra você."
+      ],
+      "F": [
+        "O Finalizador",
+        "Viu, resolveu, limpou. Próxima.",
+        "Você não deixa notificação acumulando. Responde rápido, apaga o que não interessa e segue a vida. Enquanto os outros têm 300 bolinhas, a sua tela está limpa.",
+        "Zerar as notificações em segundos.",
+        "Limpar tudo e apagar junto algo importante.",
+        "Respondi. Próxima."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de estratégia conforme o dia: organiza quando dá, investiga quando parece sério, responde todo mundo quando o celular explode e limpa tudo quando cansa.",
+        "Saber o que cada notificação merece.",
+        "Ninguém saber se você vai responder em 1 minuto ou em 3 dias.",
+        "Depende de quem mandou."
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo configurado direitinho.",
+      "D": "você não deixa nenhuma mensagem passar sem olhar.",
+      "M": "você dá conta de várias conversas ao mesmo tempo.",
+      "F": "na hora certa, você responde e limpa a tela."
+    },
+    "Q": [
+      [
+        "Você pega o celular: 247 notificações. Você...",
+        {
+          "A": "Separo por app e leio em ordem",
+          "D": "Abro uma por uma, vai saber",
+          "M": "Respondo três chats juntos",
+          "F": "Limpo tudo com um dedo só"
+        }
+      ],
+      [
+        "Um app novo pede pra mandar notificações. Você...",
+        {
+          "A": "Só permito se tiver um bom motivo",
+          "D": "Leio o que exatamente ele vai mandar",
+          "M": "Permito, depois eu vejo",
+          "F": "Toco em \"não\" sem nem ler"
+        }
+      ],
+      [
+        "O grupo da família tem 98 mensagens novas. Você...",
+        {
+          "A": "Leio no fim do dia, num horário certo",
+          "D": "Rolo tudo procurando se falaram de mim",
+          "M": "Reajo, respondo e ainda puxo assunto",
+          "F": "Mando um áudio de 5 segundos e saio"
+        }
+      ],
+      [
+        "Seu celular no modo normal é...",
+        {
+          "A": "Modo foco programado por horário",
+          "D": "Som ligado, pra não perder nada",
+          "M": "Vibrando sem parar no bolso",
+          "F": "Silencioso. Eu vejo quando vejo"
+        }
+      ],
+      [
+        "Chega um \"Oi, tudo bem?\" de número desconhecido. Você...",
+        {
+          "A": "Só respondo se a pessoa disser quem é",
+          "D": "Olho a foto, o status e os grupos em comum",
+          "M": "Respondo enquanto falo com mais três",
+          "F": "\"Quem é?\" e pronto"
+        }
+      ],
+      [
+        "Você está num filme e o celular apita. Você...",
+        {
+          "A": "Não apita: deixei no modo cinema",
+          "D": "Dou só uma espiada pra ver quem é",
+          "M": "Respondo rapidinho e volto pro filme",
+          "F": "Viro a tela pra baixo e sigo"
+        }
+      ],
+      [
+        "Seu maior defeito com notificações:",
+        {
+          "A": "Perco tempo ajustando configuração",
+          "D": "Abro tudo e não consigo parar",
+          "M": "Respondo no grupo errado",
+          "F": "Apago coisa importante sem querer"
+        }
+      ],
+      [
+        "Fim do dia. Sua tela de bloqueio está...",
+        {
+          "A": "Organizada, só com o que importa",
+          "D": "Tudo lido, nada me escapou",
+          "M": "Cheia de conversa ainda rolando",
+          "F": "Zerada. Nem uma bolinha"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your notification bubble?",
+    "lead": "Every phone buzzes the same way, but everyone reacts differently. What about you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "Your phone even has rules for when it's allowed to buzz.",
+        "You've set up focus modes, quiet hours and priorities for every app. Nothing catches you off guard, because you decided in advance what deserves your attention.",
+        "Keeping your phone under control, not the other way round.",
+        "Spending half an hour tweaking settings.",
+        "That app is not allowed to buzz after 10pm."
+      ],
+      "D": [
+        "The Detective",
+        "No red dot goes uninvestigated.",
+        "You open every notification to see if it matters, and you nearly always find something others missed. The bill, the school notice, the message buried in the group chat: you saw it.",
+        "Finding the one important message in all the noise.",
+        "Opening 40 notifications to find one.",
+        "Hang on, let me just see what this is about."
+      ],
+      "M": [
+        "The Maestro",
+        "You reply to five chats without dropping any.",
+        "Family, work, friends and the building group chat: you handle it all at once, one finger in every conversation. With you around, nobody's left on read.",
+        "Keeping every conversation alive at the same time.",
+        "Sending the right message to the wrong group.",
+        "Hold on, just replying to this, back in a sec."
+      ],
+      "F": [
+        "The Finisher",
+        "Seen it, sorted it, cleared it. Next.",
+        "You never let notifications pile up. You reply fast, swipe away what doesn't matter and get on with your day. While others have 300 red dots, your screen is spotless.",
+        "Hitting inbox zero in seconds.",
+        "Clearing everything, including something important.",
+        "Replied. Next."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch strategy depending on the day: you organise when you can, investigate when it looks serious, reply to everyone when your phone blows up and clear it all when you've had enough.",
+        "Knowing what each notification deserves.",
+        "Nobody knowing if you'll reply in a minute or in three days.",
+        "Depends who sent it."
+      ]
+    },
+    "S2": {
+      "A": "you still like everything set up just right.",
+      "D": "you never let a message slip by unchecked.",
+      "M": "you can juggle loads of chats at once.",
+      "F": "when it counts, you reply and clear the screen."
+    },
+    "Q": [
+      [
+        "You pick up your phone: 247 notifications. You...",
+        {
+          "A": "Sort by app and read in order",
+          "D": "Open each one, just in case",
+          "M": "Reply to three chats at once",
+          "F": "Clear them all with one swipe"
+        }
+      ],
+      [
+        "A new app asks to send you notifications. You...",
+        {
+          "A": "Only allow it if there's a good reason",
+          "D": "Read what exactly it's going to send",
+          "M": "Allow it, I'll deal with it later",
+          "F": "Tap \"no\" without even reading"
+        }
+      ],
+      [
+        "The family group chat has 98 new messages. You...",
+        {
+          "A": "Read them at the end of the day, at a set time",
+          "D": "Scroll through checking if they mentioned me",
+          "M": "React, reply and start a new topic",
+          "F": "Send a 5-second voice note and leave"
+        }
+      ],
+      [
+        "Your phone's normal setting is...",
+        {
+          "A": "Focus mode scheduled by the hour",
+          "D": "Sound on, so I don't miss anything",
+          "M": "Buzzing nonstop in my pocket",
+          "F": "Silent. I'll see it when I see it"
+        }
+      ],
+      [
+        "A \"Hi, how are you?\" arrives from an unknown number. You...",
+        {
+          "A": "Only reply once they say who they are",
+          "D": "Check the photo, the status and groups in common",
+          "M": "Reply while chatting to three other people",
+          "F": "\"Who's this?\" and done"
+        }
+      ],
+      [
+        "You're watching a film and your phone buzzes. You...",
+        {
+          "A": "It doesn't: I set cinema mode",
+          "D": "Take a quick peek to see who it is",
+          "M": "Reply quickly and go back to the film",
+          "F": "Flip it face down and carry on"
+        }
+      ],
+      [
+        "Your biggest flaw with notifications:",
+        {
+          "A": "I waste time tweaking settings",
+          "D": "I open everything and can't stop",
+          "M": "I reply in the wrong group",
+          "F": "I accidentally clear something important"
+        }
+      ],
+      [
+        "End of the day. Your lock screen is...",
+        {
+          "A": "Organised, only what matters",
+          "D": "All read, nothing got past me",
+          "M": "Full of chats still going",
+          "F": "Empty. Not a single red dot"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "面对手机通知，你是哪个泡泡？",
+    "lead": "每部手机响起来都一样，但每个人的反应都不同。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "你的手机连什么时候能响都有规定。",
+        "专注模式、免打扰时段、每个应用的优先级，你全都设好了。没有什么能让你措手不及，因为你早就决定了什么值得你关注。",
+        "让你管手机，而不是手机管你。",
+        "花半小时调设置。",
+        "这个应用晚上十点以后不许响。"
+      ],
+      "D": [
+        "侦探",
+        "每一个小红点都逃不过你的调查。",
+        "你会点开每条通知看看重不重要，而且几乎总能发现别人漏掉的东西。账单、学校通知、埋在群聊里的那条消息：你都看到了。",
+        "在一堆噪音里找到真正重要的那条。",
+        "为了找一条，点开了四十条。",
+        "等等，让我先看看是什么事。"
+      ],
+      "M": [
+        "指挥家",
+        "你同时回五个聊天，一个都不落下。",
+        "家人、工作、朋友，还有小区群：你一起搞定，每个对话都有你的身影。有你在，没人会被晾着。",
+        "让所有对话同时保持热度。",
+        "把对的消息发到错的群。",
+        "等一下，我回完这条马上找你。"
+      ],
+      "F": [
+        "终结者",
+        "看到、处理、清空。下一个。",
+        "你从不让通知堆积。快速回复，划掉没用的，继续过日子。别人有三百个小红点，你的屏幕干干净净。",
+        "几秒钟清空所有通知。",
+        "一键清空，连重要的也划掉了。",
+        "回了。下一个。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你会根据当天的情况换策略：有空就整理，看起来严重就调查，手机炸了就挨个回复，烦了就全部清空。",
+        "知道每条通知值得怎样对待。",
+        "没人知道你会一分钟回还是三天后回。",
+        "看是谁发的。"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢把一切设置得妥妥当当。",
+      "D": "你不会让任何消息不看就溜走。",
+      "M": "你能同时应付好多个聊天。",
+      "F": "关键时刻，你回完消息就清屏。"
+    },
+    "Q": [
+      [
+        "拿起手机：247条通知。你……",
+        {
+          "A": "按应用分类，按顺序看",
+          "D": "一条条点开，万一重要呢",
+          "M": "同时回三个聊天",
+          "F": "一划全部清空"
+        }
+      ],
+      [
+        "新应用请求发送通知。你……",
+        {
+          "A": "有充分理由才允许",
+          "D": "先看清楚它到底会发什么",
+          "M": "先允许，以后再说",
+          "F": "看都不看直接点“不允许”"
+        }
+      ],
+      [
+        "家庭群有98条新消息。你……",
+        {
+          "A": "晚上固定时间再看",
+          "D": "往上翻，看有没有人提到我",
+          "M": "点赞、回复，还顺便开个新话题",
+          "F": "发一条5秒语音就撤"
+        }
+      ],
+      [
+        "你的手机平时是……",
+        {
+          "A": "按时间自动切换专注模式",
+          "D": "开着铃声，什么都不想错过",
+          "M": "在口袋里震个不停",
+          "F": "静音。看到再说"
+        }
+      ],
+      [
+        "陌生号码发来一句“在吗？”。你……",
+        {
+          "A": "对方说清是谁才回",
+          "D": "查头像、签名和共同群聊",
+          "M": "一边回一边还在跟另外三个人聊",
+          "F": "“你哪位？”就完事"
+        }
+      ],
+      [
+        "看电影时手机响了。你……",
+        {
+          "A": "不会响：我开了影院模式",
+          "D": "偷瞄一眼看是谁",
+          "M": "快速回一下再接着看",
+          "F": "屏幕朝下扣住，继续看"
+        }
+      ],
+      [
+        "你对待通知最大的毛病：",
+        {
+          "A": "调设置浪费时间",
+          "D": "点开了就停不下来",
+          "M": "回错群",
+          "F": "不小心把重要的也清掉了"
+        }
+      ],
+      [
+        "一天结束了。你的锁屏……",
+        {
+          "A": "整整齐齐，只留重要的",
+          "D": "全部已读，一条没漏",
+          "M": "满屏聊天还在继续",
+          "F": "清零。一个小红点都没有"
+        }
+      ]
+    ]
+  }
+}

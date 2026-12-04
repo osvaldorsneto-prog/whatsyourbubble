@@ -1,0 +1,384 @@
+{
+  "slug": "dia-de-chuva",
+  "criado_em": "2026-12-04",
+  "categoria": "casa",
+  "mascote": "M",
+  "pt": {
+    "titulo": "Que bolha você é num dia de chuva?",
+    "lead": "Choveu e o plano foi por água abaixo. Cada um se vira de um jeito. E você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você tinha um plano B pra chuva antes de chover.",
+        "Você olhou a previsão na véspera, deixou o guarda-chuva na porta e já tinha uma lista de coisas pra fazer em casa. Chuva nenhuma estraga um dia que você planejou.",
+        "Transformar dia cinza em dia produtivo.",
+        "Planejar tanto o dia em casa que nem descansa.",
+        "Tava na previsão. Já separei o que fazer."
+      ],
+      "D": [
+        "O Detetive",
+        "Você sabe a hora exata em que a chuva vai parar.",
+        "Radar, previsão de três apps e uma olhada pela janela a cada dez minutos. Você descobre a brecha entre uma pancada e outra, e é por isso que chega seco quando todo mundo chega encharcado.",
+        "Achar a janela perfeita pra sair.",
+        "Passar o dia conferindo o radar em vez de aproveitar.",
+        "Segundo o radar, para às 16h12."
+      ],
+      "M": [
+        "O Maestro",
+        "Você transforma a chuva num programa pra todo mundo.",
+        "Choveu e você já mudou o rolê pra dentro de casa: pipoca, jogo, filme e quem quiser chegar. Enquanto os outros reclamam do tempo, você juntou a turma.",
+        "Salvar o dia de todo mundo ao mesmo tempo.",
+        "Chamar gente demais pra uma sala pequena.",
+        "Choveu? Vem todo mundo pra cá!"
+      ],
+      "F": [
+        "O Finalizador",
+        "Chuva não cancela nada, só molha.",
+        "Você não espera a chuva passar nem fica olhando previsão. Pega o casaco, sai e resolve o que tinha pra resolver. Quando os outros desistem, você já voltou.",
+        "Fazer o dia acontecer mesmo com chuva.",
+        "Chegar ensopado e fingir que tá tudo bem.",
+        "É só água. Bora."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda conforme a chuva: planeja quando dá pra prever, confere o radar quando o compromisso é sério, chama a turma quando o dia fica livre e sai na chuva quando precisa.",
+        "Fazer cada dia de chuva valer a pena.",
+        "Ninguém saber se você vai ficar ou sair.",
+        "Depende de quanto tá chovendo."
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de ter um plano B pronto.",
+      "D": "você não sai sem conferir o tempo.",
+      "M": "você transforma qualquer dia num programa coletivo.",
+      "F": "na hora certa, você pega o casaco e vai."
+    },
+    "Q": [
+      [
+        "Começou a chover bem na hora de sair. Você...",
+        {
+          "A": "Ativo o plano B que já tinha",
+          "D": "Fico vigiando o radar na janela",
+          "M": "Mudo o rolê pra casa de alguém",
+          "F": "Vou assim mesmo, é só água"
+        }
+      ],
+      [
+        "Na véspera, a previsão diz 80% de chuva. Você...",
+        {
+          "A": "Já reorganizo a agenda do dia",
+          "D": "Comparo com mais dois apps de previsão",
+          "M": "Aviso a turma e sugiro outro programa",
+          "F": "Nem olho a previsão"
+        }
+      ],
+      [
+        "Seu guarda-chuva é...",
+        {
+          "A": "Fica sempre no mesmo lugar, perto da porta",
+          "D": "Testado: sei que não vira com vento",
+          "M": "Empresto pra alguém e nunca mais vejo",
+          "F": "Guarda-chuva? Eu tenho um capuz"
+        }
+      ],
+      [
+        "Dia de chuva em casa. Você passa a tarde...",
+        {
+          "A": "Riscando a lista de coisas pendentes",
+          "D": "Procurando onde tá entrando aquela goteira",
+          "M": "Fazendo pipoca, chamando gente e escolhendo o filme",
+          "F": "Dormindo. Foi pra isso que choveu"
+        }
+      ],
+      [
+        "A roupa estava no varal quando caiu o temporal. Você...",
+        {
+          "A": "Não estava: vi a previsão e não lavei",
+          "D": "Confiro peça por peça o que molhou",
+          "M": "Recolho tudo enquanto fecho as janelas",
+          "F": "Deixo lá, depois seca de novo"
+        }
+      ],
+      [
+        "Você chega num lugar todo molhado. Você...",
+        {
+          "A": "Tiro a muda de roupa que trouxe na mochila",
+          "D": "Checo se o celular sobreviveu",
+          "M": "Já peço uma toalha e um café pra todo mundo",
+          "F": "Sento e sigo como se nada fosse"
+        }
+      ],
+      [
+        "Seu maior defeito em dia de chuva:",
+        {
+          "A": "Planejo demais o dia de folga",
+          "D": "Olho o radar de cinco em cinco minutos",
+          "M": "Encho a casa de gente",
+          "F": "Saio sem guarda-chuva e me molho todo"
+        }
+      ],
+      [
+        "A chuva finalmente passou. Você...",
+        {
+          "A": "Retomo o plano original de onde parei",
+          "D": "Confiro se não vem mais uma pancada",
+          "M": "Já chamo todo mundo pra sair",
+          "F": "Já saí faz tempo"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your rainy day bubble?",
+    "lead": "It rained and the plan got washed out. Everyone copes differently. How about you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You had a rainy day plan before it even rained.",
+        "You checked the forecast the night before, left the umbrella by the door and already had a list of things to do at home. No rain can ruin a day you've planned.",
+        "Turning a grey day into a productive one.",
+        "Planning the day in so much detail you never rest.",
+        "It was in the forecast. I've got things lined up."
+      ],
+      "D": [
+        "The Detective",
+        "You know the exact minute the rain will stop.",
+        "Radar, three weather apps and a look out of the window every ten minutes. You find the gap between showers, which is why you arrive dry when everyone else is soaked.",
+        "Finding the perfect window to head out.",
+        "Spending the whole day checking the radar.",
+        "According to the radar, it stops at 4:12."
+      ],
+      "M": [
+        "The Maestro",
+        "You turn the rain into a plan for everyone.",
+        "It's raining and you've already moved the plan indoors: popcorn, games, a film and whoever wants to come over. While others moan about the weather, you've got the gang together.",
+        "Saving everyone's day at the same time.",
+        "Inviting way too many people into a tiny room.",
+        "Raining? Everyone come over to mine!"
+      ],
+      "F": [
+        "The Finisher",
+        "Rain doesn't cancel anything, it just makes it wet.",
+        "You don't wait for it to pass or keep checking the forecast. You grab your coat, head out and get done what needed doing. By the time others give up, you're already back.",
+        "Making the day happen, rain or shine.",
+        "Turning up drenched and pretending it's fine.",
+        "It's just water. Let's go."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You change with the weather: you plan when it's predictable, check the radar when it really matters, round up the gang when the day's free and head out in the rain when you have to.",
+        "Making every rainy day count.",
+        "Nobody knowing if you'll stay in or head out.",
+        "Depends how hard it's raining."
+      ]
+    },
+    "S2": {
+      "A": "you still like having a plan B ready.",
+      "D": "you never head out without checking the weather.",
+      "M": "you turn any day into a group plan.",
+      "F": "when it counts, you grab your coat and go."
+    },
+    "Q": [
+      [
+        "It starts pouring right as you're leaving. You...",
+        {
+          "A": "Switch to the plan B I already had",
+          "D": "Watch the radar from the window",
+          "M": "Move the plan to someone's place",
+          "F": "Go anyway, it's just water"
+        }
+      ],
+      [
+        "The night before, the forecast says 80% rain. You...",
+        {
+          "A": "Rearrange the next day's schedule",
+          "D": "Compare it with two more weather apps",
+          "M": "Tell the group and suggest a different plan",
+          "F": "Don't even look at the forecast"
+        }
+      ],
+      [
+        "Your umbrella is...",
+        {
+          "A": "Always in the same spot, by the door",
+          "D": "Tested: I know it won't flip in the wind",
+          "M": "Lent to someone, never seen again",
+          "F": "Umbrella? I've got a hood"
+        }
+      ],
+      [
+        "A rainy day at home. You spend the afternoon...",
+        {
+          "A": "Ticking things off my to-do list",
+          "D": "Hunting for where that leak is coming from",
+          "M": "Making popcorn, inviting people and picking a film",
+          "F": "Napping. That's what rain is for"
+        }
+      ],
+      [
+        "The washing was on the line when the storm hit. You...",
+        {
+          "A": "It wasn't: I saw the forecast and didn't wash",
+          "D": "Check item by item what got wet",
+          "M": "Bring it all in while shutting the windows",
+          "F": "Leave it, it'll dry again later"
+        }
+      ],
+      [
+        "You arrive somewhere completely soaked. You...",
+        {
+          "A": "Get out the spare clothes from my bag",
+          "D": "Check whether my phone survived",
+          "M": "Ask for towels and coffee for everyone",
+          "F": "Sit down and carry on like nothing happened"
+        }
+      ],
+      [
+        "Your biggest flaw on a rainy day:",
+        {
+          "A": "I over-plan my day off",
+          "D": "I check the radar every five minutes",
+          "M": "I fill the house with people",
+          "F": "I go out with no umbrella and get drenched"
+        }
+      ],
+      [
+        "The rain finally stops. You...",
+        {
+          "A": "Pick up the original plan where I left off",
+          "D": "Check there isn't another shower coming",
+          "M": "Call everyone to head out",
+          "F": "I left ages ago"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "下雨天你是哪个泡泡？",
+    "lead": "一场雨，计划全泡汤。每个人应对的方式都不一样。你呢？",
+    "T": {
+      "A": [
+        "建筑师",
+        "还没下雨，你就有了雨天备用方案。",
+        "你前一晚就看了天气预报，把伞放在门口，还列好了在家要做的事。你计划好的一天，什么雨都毁不了。",
+        "把阴天变成高效的一天。",
+        "在家的一天也安排得太满，根本没休息。",
+        "预报里说了。我早就安排好了。"
+      ],
+      "D": [
+        "侦探",
+        "你知道雨几点几分会停。",
+        "雷达图、三个天气应用，再加上每十分钟往窗外看一眼。你总能找到两阵雨之间的空档，所以别人淋成落汤鸡，你却干干爽爽。",
+        "找到出门的最佳时机。",
+        "一整天都在看雷达图。",
+        "根据雷达，四点十二分停。"
+      ],
+      "M": [
+        "指挥家",
+        "你能把一场雨变成大家的活动。",
+        "下雨了？你已经把聚会搬进屋里：爆米花、桌游、电影，谁想来都行。别人还在抱怨天气，你已经把大家凑齐了。",
+        "同时拯救所有人的一天。",
+        "小房间里叫了太多人。",
+        "下雨了？都来我家！"
+      ],
+      "F": [
+        "终结者",
+        "下雨不会取消任何事，只是会淋湿。",
+        "你不等雨停，也不盯着预报。拿起外套出门，把该办的事办完。别人还在犹豫，你已经回来了。",
+        "风雨无阻，把事情办成。",
+        "浑身湿透还装作没事。",
+        "就是点水而已。走！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你随天气而变：能预测时就规划，事情重要时就看雷达，有空时就叫上朋友，必须出门时就冒雨出发。",
+        "让每个雨天都不白过。",
+        "没人知道你会宅家还是出门。",
+        "看雨下多大。"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢提前准备好B计划。",
+      "D": "你不看天气绝不出门。",
+      "M": "你能把任何一天变成集体活动。",
+      "F": "关键时刻，你抓起外套就走。"
+    },
+    "Q": [
+      [
+        "刚要出门就下大雨了。你……",
+        {
+          "A": "启动早就准备好的B计划",
+          "D": "站在窗边盯着雷达图",
+          "M": "把聚会改到谁家里",
+          "F": "照样出门，就是点水"
+        }
+      ],
+      [
+        "前一晚，预报说降雨概率80%。你……",
+        {
+          "A": "马上调整第二天的安排",
+          "D": "再对比另外两个天气应用",
+          "M": "通知大家，提议换个活动",
+          "F": "根本不看预报"
+        }
+      ],
+      [
+        "你的伞……",
+        {
+          "A": "永远放在门口同一个位置",
+          "D": "测试过：大风也吹不翻",
+          "M": "借给别人，再也没见过",
+          "F": "伞？我有帽子"
+        }
+      ],
+      [
+        "下雨天在家。你的下午是……",
+        {
+          "A": "把待办清单一项项划掉",
+          "D": "找到底是哪里在漏水",
+          "M": "做爆米花、叫朋友、挑电影",
+          "F": "睡觉。下雨就是为了这个"
+        }
+      ],
+      [
+        "暴雨来的时候衣服还晾在外面。你……",
+        {
+          "A": "没晾：看了预报就没洗",
+          "D": "一件件检查哪些湿了",
+          "M": "一边收衣服一边关窗",
+          "F": "不管了，过会儿会再干的"
+        }
+      ],
+      [
+        "你浑身湿透地到了目的地。你……",
+        {
+          "A": "从包里拿出备用衣服",
+          "D": "先看看手机还活着没",
+          "M": "给大家要毛巾和热咖啡",
+          "F": "坐下来，就当什么都没发生"
+        }
+      ],
+      [
+        "你下雨天最大的毛病：",
+        {
+          "A": "休息日也安排得太满",
+          "D": "每五分钟看一次雷达图",
+          "M": "把家里塞满了人",
+          "F": "不带伞出门，淋个透"
+        }
+      ],
+      [
+        "雨终于停了。你……",
+        {
+          "A": "从中断的地方继续原计划",
+          "D": "确认没有下一阵雨",
+          "M": "马上叫大家出门",
+          "F": "我早就出门了"
+        }
+      ]
+    ]
+  }
+}

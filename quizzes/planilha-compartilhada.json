@@ -1,0 +1,384 @@
+{
+  "slug": "planilha-compartilhada",
+  "criado_em": "2026-12-04",
+  "categoria": "trabalho",
+  "mascote": "A",
+  "pt": {
+    "titulo": "Que bolha você é na planilha compartilhada?",
+    "lead": "Uma planilha, dez pessoas editando ao mesmo tempo. Qual é o seu papel nessa bagunça?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você montou a planilha antes de ter o primeiro dado.",
+        "Abas separadas, cabeçalho congelado, cores com legenda e células travadas. Você desenha a estrutura antes de todo mundo começar, e por isso a planilha não vira bagunça.",
+        "Criar uma planilha que até o estagiário entende.",
+        "Ficar ajustando formato enquanto o prazo corre.",
+        "Antes de digitar, vamos combinar as colunas."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhuma fórmula quebrada escapa de você.",
+        "Você confere os totais, acha a célula com texto no lugar de número e sabe pelo histórico quem mudou o quê. Graças a você, o número que vai pra reunião está certo.",
+        "Achar o erro que ninguém mais viu.",
+        "Passar a tarde inteira auditando uma soma.",
+        "Esse total não bate. Quem mexeu na linha 47?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você coordena dez pessoas editando ao mesmo tempo.",
+        "Você divide as abas, cobra quem está atrasado, responde os comentários e ainda preenche a sua parte. Com você, a planilha de todo mundo anda junto.",
+        "Fazer o time inteiro preencher no mesmo ritmo.",
+        "Deixar 30 comentários abertos ao mesmo tempo.",
+        "Marquei vocês nos comentários, bora fechar hoje?"
+      ],
+      "F": [
+        "O Finalizador",
+        "Planilha boa é planilha entregue.",
+        "Você não perde tempo com cor nem com fórmula elegante. Preenche, confere o essencial e manda. Enquanto os outros discutem o formato, a sua parte já está pronta.",
+        "Entregar a planilha no prazo, sempre.",
+        "Digitar o número na mão em vez da fórmula.",
+        "Preenchi. Pode mandar."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda conforme a planilha pede: estrutura quando está tudo em branco, confere quando o número parece estranho, coordena quando o time está perdido e entrega quando o prazo aperta.",
+        "Ser o que a planilha precisa naquele momento.",
+        "Ninguém saber em qual aba te procurar.",
+        "Depende. Qual é o prazo?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo bem estruturado.",
+      "D": "você não deixa nenhum número passar sem conferir.",
+      "M": "você faz o time inteiro andar junto.",
+      "F": "na hora certa, você preenche e entrega."
+    },
+    "Q": [
+      [
+        "Alguém apagou a fórmula da planilha de todo mundo. Você...",
+        {
+          "A": "Refaço e travo as células",
+          "D": "Abro o histórico atrás do culpado",
+          "M": "Aviso no grupo e conserto junto",
+          "F": "Digito o número na mão e pronto"
+        }
+      ],
+      [
+        "Chega o link de uma planilha nova pra preencher. Você...",
+        {
+          "A": "Primeiro entendo como ela está organizada",
+          "D": "Leio as instruções e confiro os campos",
+          "M": "Já repasso pro time dizendo quem faz o quê",
+          "F": "Preencho a minha linha e fecho"
+        }
+      ],
+      [
+        "Você abre a planilha e tem 6 cursores coloridos se mexendo. Você...",
+        {
+          "A": "Espero todo mundo sair pra arrumar",
+          "D": "Acompanho cada um pra ver o que estão mudando",
+          "M": "Começo a mandar mensagem pra cada cursor",
+          "F": "Ignoro e preencho a minha parte"
+        }
+      ],
+      [
+        "Sua relação com cores na planilha:",
+        {
+          "A": "Cada cor tem significado, com legenda",
+          "D": "Pinto de vermelho o que está errado",
+          "M": "Uma cor por pessoa do time",
+          "F": "Cor? Planilha é pra ter número"
+        }
+      ],
+      [
+        "O total não bate com o da reunião passada. Você...",
+        {
+          "A": "Volto na estrutura pra ver se mudou algo",
+          "D": "Confiro linha por linha até achar",
+          "M": "Junto todo mundo numa chamada pra resolver",
+          "F": "Ajusto e explico depois"
+        }
+      ],
+      [
+        "Alguém criou a aba \"FINAL_v3_agora_vai\". Você...",
+        {
+          "A": "Proponho um padrão de nome pras abas",
+          "D": "Comparo com a v2 pra ver o que mudou",
+          "M": "Pergunto no grupo qual aba vale",
+          "F": "Uso essa e sigo a vida"
+        }
+      ],
+      [
+        "Seu maior defeito em planilha compartilhada:",
+        {
+          "A": "Perco tempo deixando tudo bonito",
+          "D": "Confiro tanto que atraso a entrega",
+          "M": "Deixo comentário demais",
+          "F": "Às vezes troco fórmula por número"
+        }
+      ],
+      [
+        "A planilha foi entregue. Você...",
+        {
+          "A": "Salvo como modelo pra próxima vez",
+          "D": "Dou uma última conferida nos totais",
+          "M": "Agradeço todo mundo no grupo",
+          "F": "Fecho a aba e esqueço que ela existe"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your shared spreadsheet bubble?",
+    "lead": "One spreadsheet, ten people editing at once. What's your role in the chaos?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You built the spreadsheet before the first number existed.",
+        "Separate tabs, frozen headers, colour codes with a key and locked cells. You design the structure before anyone starts, which is why the sheet never turns into a mess.",
+        "Building a spreadsheet even the intern understands.",
+        "Fiddling with formatting while the deadline ticks.",
+        "Before we type anything, let's agree on the columns."
+      ],
+      "D": [
+        "The Detective",
+        "No broken formula gets past you.",
+        "You check the totals, spot the cell with text instead of a number and know from the history who changed what. Thanks to you, the figure in the meeting is right.",
+        "Finding the mistake nobody else saw.",
+        "Spending a whole afternoon auditing one sum.",
+        "This total doesn't add up. Who touched row 47?"
+      ],
+      "M": [
+        "The Maestro",
+        "You coordinate ten people editing at the same time.",
+        "You split up the tabs, chase whoever's behind, answer the comments and still fill in your own bit. With you, everyone's part moves forward together.",
+        "Getting the whole team filling it in at the same pace.",
+        "Having 30 comment threads open at once.",
+        "I've tagged you all in the comments, can we finish today?"
+      ],
+      "F": [
+        "The Finisher",
+        "A good spreadsheet is a submitted spreadsheet.",
+        "You don't waste time on colours or elegant formulas. Fill it in, check the essentials, send it. While others debate the format, your part's already done.",
+        "Delivering the spreadsheet on time, every time.",
+        "Typing the number in by hand instead of the formula.",
+        "Filled in. Send it."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You change with what the spreadsheet needs: structure when it's blank, checking when a number looks off, coordinating when the team's lost and delivering when the deadline's close.",
+        "Being whatever the spreadsheet needs right now.",
+        "Nobody knowing which tab to find you in.",
+        "Depends. When's the deadline?"
+      ]
+    },
+    "S2": {
+      "A": "you still like everything well structured.",
+      "D": "you never let a number through unchecked.",
+      "M": "you get the whole team moving together.",
+      "F": "when it counts, you fill it in and deliver."
+    },
+    "Q": [
+      [
+        "Someone deleted the formula in the team spreadsheet. You...",
+        {
+          "A": "Rebuild it and lock the cells",
+          "D": "Dig through the history for the culprit",
+          "M": "Tell the group and fix it together",
+          "F": "Type the number in by hand, done"
+        }
+      ],
+      [
+        "You get a link to a new spreadsheet to fill in. You...",
+        {
+          "A": "First work out how it's organised",
+          "D": "Read the instructions and check the fields",
+          "M": "Pass it to the team saying who does what",
+          "F": "Fill in my row and close it"
+        }
+      ],
+      [
+        "You open the sheet and 6 coloured cursors are moving around. You...",
+        {
+          "A": "Wait for everyone to leave so I can tidy up",
+          "D": "Follow each one to see what they're changing",
+          "M": "Start messaging every cursor",
+          "F": "Ignore them and fill in my part"
+        }
+      ],
+      [
+        "Your relationship with colours in a spreadsheet:",
+        {
+          "A": "Every colour means something, with a key",
+          "D": "Anything wrong gets highlighted red",
+          "M": "One colour per team member",
+          "F": "Colours? Spreadsheets are for numbers"
+        }
+      ],
+      [
+        "The total doesn't match last meeting's. You...",
+        {
+          "A": "Go back to the structure to see what changed",
+          "D": "Check row by row until I find it",
+          "M": "Get everyone on a call to sort it",
+          "F": "Fix it and explain later"
+        }
+      ],
+      [
+        "Someone created a tab called \"FINAL_v3_this_time_for_real\". You...",
+        {
+          "A": "Suggest a naming system for tabs",
+          "D": "Compare it with v2 to see what changed",
+          "M": "Ask the group which tab counts",
+          "F": "Use that one and move on"
+        }
+      ],
+      [
+        "Your biggest flaw in a shared spreadsheet:",
+        {
+          "A": "I waste time making it look nice",
+          "D": "I check so much I delay the delivery",
+          "M": "I leave way too many comments",
+          "F": "Sometimes I swap a formula for a number"
+        }
+      ],
+      [
+        "The spreadsheet's been submitted. You...",
+        {
+          "A": "Save it as a template for next time",
+          "D": "Give the totals one last check",
+          "M": "Thank everyone in the group chat",
+          "F": "Close the tab and forget it exists"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "共享表格里你是哪个泡泡？",
+    "lead": "一个表格，十个人同时编辑。在这场混乱中你扮演什么角色？",
+    "T": {
+      "A": [
+        "建筑师",
+        "还没有第一个数字，你就把表格搭好了。",
+        "分好的工作表、冻结的表头、带图例的颜色和锁定的单元格。你在大家开始之前就设计好了结构，所以表格从来不会乱。",
+        "做出连实习生都看得懂的表格。",
+        "截止时间都快到了还在调格式。",
+        "先别填，我们先把列定好。"
+      ],
+      "D": [
+        "侦探",
+        "没有一个坏掉的公式能逃过你的眼睛。",
+        "你会核对总数，找出填了文字而不是数字的单元格，还能从编辑记录看出谁改了什么。多亏了你，会上报的数字才是对的。",
+        "找到别人都没发现的错误。",
+        "花一下午审核一个求和。",
+        "这个总数对不上。谁动了第47行？"
+      ],
+      "M": [
+        "指挥家",
+        "十个人同时编辑，由你来协调。",
+        "你分配工作表、催进度慢的人、回复评论，还顺手把自己那部分填完。有你在，大家的进度能一起往前走。",
+        "让整个团队用同一个节奏填表。",
+        "同时开着30条评论没处理完。",
+        "我在评论里@大家了，今天能搞定吗？"
+      ],
+      "F": [
+        "终结者",
+        "好表格就是交上去的表格。",
+        "你不在颜色和漂亮公式上浪费时间。填好，核对关键的，发出去。别人还在讨论格式，你那部分早就搞定了。",
+        "每次都按时交表。",
+        "手动输数字，不用公式。",
+        "填好了。发吧。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据表格的需要切换角色：空白时搭结构，数字可疑时去核对，团队迷茫时来协调，截止前冲刺交付。",
+        "成为此刻表格最需要的人。",
+        "没人知道该去哪个工作表找你。",
+        "看情况。什么时候截止？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢结构清清楚楚。",
+      "D": "你不会让任何数字不经核对就通过。",
+      "M": "你能让整个团队一起前进。",
+      "F": "关键时刻，你填完就交。"
+    },
+    "Q": [
+      [
+        "有人把团队表格里的公式删了。你……",
+        {
+          "A": "重做公式，再锁定单元格",
+          "D": "翻编辑记录找出是谁",
+          "M": "在群里说一声，大家一起修",
+          "F": "手动输个数字，完事"
+        }
+      ],
+      [
+        "收到一个新表格链接要你填。你……",
+        {
+          "A": "先搞懂它是怎么组织的",
+          "D": "读说明，检查每个字段",
+          "M": "转给团队，分好谁填什么",
+          "F": "填完我那一行就关掉"
+        }
+      ],
+      [
+        "打开表格，6个彩色光标在动来动去。你……",
+        {
+          "A": "等大家都退出了再来整理",
+          "D": "盯着每个光标看他们在改什么",
+          "M": "挨个给每个光标发消息",
+          "F": "不管他们，填我自己的"
+        }
+      ],
+      [
+        "你和表格颜色的关系：",
+        {
+          "A": "每种颜色都有含义，还配图例",
+          "D": "错的地方标红",
+          "M": "团队每人一种颜色",
+          "F": "颜色？表格是放数字的"
+        }
+      ],
+      [
+        "总数和上次开会的对不上。你……",
+        {
+          "A": "回头看结构有没有变",
+          "D": "一行行核对直到找到",
+          "M": "拉大家开个会一起解决",
+          "F": "先改好，回头再解释"
+        }
+      ],
+      [
+        "有人建了个叫“最终版_v3_这次真的是最终版”的工作表。你……",
+        {
+          "A": "提议统一的命名规则",
+          "D": "和v2对比看改了什么",
+          "M": "在群里问到底以哪个为准",
+          "F": "就用这个，继续干活"
+        }
+      ],
+      [
+        "你在共享表格里最大的毛病：",
+        {
+          "A": "花太多时间美化",
+          "D": "核对太多，拖慢了交付",
+          "M": "评论留太多",
+          "F": "有时候用数字代替公式"
+        }
+      ],
+      [
+        "表格交上去了。你……",
+        {
+          "A": "存成模板，下次用",
+          "D": "最后再核对一遍总数",
+          "M": "在群里谢谢大家",
+          "F": "关掉页面，忘了它的存在"
+        }
+      ]
+    ]
+  }
+}
