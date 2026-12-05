@@ -1,6 +1,42 @@
 {
  "quizzes": [
   {
+   "slug": "viagem-de-trem",
+   "url": "/q/?s=viagem-de-trem",
+   "criado_em": "2026-12-05",
+   "categoria": "viagem",
+   "mascote": "A",
+   "titulo": {
+    "pt": "Que bolha você é na viagem de trem?",
+    "en": "What's your bubble on a train trip?",
+    "zh": "坐火车旅行时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "pao-caseiro",
+   "url": "/q/?s=pao-caseiro",
+   "criado_em": "2026-12-05",
+   "categoria": "comida",
+   "mascote": "F",
+   "titulo": {
+    "pt": "Que bolha você é fazendo pão caseiro?",
+    "en": "What's your bubble when baking bread?",
+    "zh": "在家做面包时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "festa-infantil",
+   "url": "/q/?s=festa-infantil",
+   "criado_em": "2026-12-05",
+   "categoria": "familia",
+   "mascote": "M",
+   "titulo": {
+    "pt": "Que bolha você é na festa infantil?",
+    "en": "What's your bubble at a kids' party?",
+    "zh": "儿童派对上你是哪个泡泡？"
+   }
+  },
+  {
    "slug": "planilha-compartilhada",
    "url": "/q/?s=planilha-compartilhada",
    "criado_em": "2026-12-04",

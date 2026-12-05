@@ -1,0 +1,384 @@
+{
+  "slug": "pao-caseiro",
+  "criado_em": "2026-12-05",
+  "categoria": "comida",
+  "mascote": "F",
+  "pt": {
+    "titulo": "Que bolha você é fazendo pão caseiro?",
+    "lead": "Farinha, fermento e paciência. Como você encara a missão do pão em casa?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você planeja o pão desde a véspera.",
+        "Pra você, pão bom começa no cronograma. Você sabe a hora de sovar, de descansar e de ligar o forno. Por isso seu pão sai no horário do café.",
+        "Montar a receita e o horário perfeitos.",
+        "Planejar tanto que o pão só sai amanhã.",
+        "A massa descansa até as 15h10. Anotei."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhuma massa vai pro forno sem inspeção.",
+        "Você pesa a farinha, confere o fermento e faz o teste do dedo na massa. Nada passa sem você olhar de perto. É por isso que seu pão quase nunca dá errado.",
+        "Achar o problema antes do forno.",
+        "Cutucar tanto a massa que ela desanima.",
+        "Cresceu mesmo ou é impressão? Deixa eu medir."
+      ],
+      "M": [
+        "O Maestro",
+        "Você sova o pão, passa o café e arruma a mesa ao mesmo tempo.",
+        "Enquanto a massa descansa, você já lavou a louça, fez a manteiga temperada e chamou todo mundo. Na sua cozinha nada fica parado.",
+        "Transformar um pão num café da manhã inteiro.",
+        "Fazer tanta coisa junto que esquece o timer.",
+        "Alguém olha o forno? Já volto com o café."
+      ],
+      "F": [
+        "O Finalizador",
+        "Pão assado é melhor que pão perfeito.",
+        "Você não fica esperando a massa ideal nem a casca perfeita. Mistura, assa e serve quentinho. Enquanto os outros assistem vídeo de receita, você já tá passando manteiga.",
+        "Fazer o pão sair de verdade.",
+        "Tirar do forno um pouquinho antes.",
+        "Tá dourado? Tá pronto!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a massa pede: planeja quando a receita é longa, confere quando algo parece estranho, cuida de tudo quando a cozinha enche e assa quando é hora.",
+        "Ser o que o pão precisa naquele momento.",
+        "Ninguém saber se você vai seguir a receita.",
+        "Depende da massa. Deixa eu sentir."
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo planejado.",
+      "D": "você não deixa nada passar sem conferir.",
+      "M": "você cuida de mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você para de enrolar e assa."
+    },
+    "Q": [
+      [
+        "A massa não cresceu nada em 2 horas. Você...",
+        {
+          "A": "Releio a receita do zero",
+          "D": "Confiro a validade do fermento",
+          "M": "Faço um bolo enquanto espero",
+          "F": "Asso assim mesmo"
+        }
+      ],
+      [
+        "Antes de começar, você...",
+        {
+          "A": "Separo tudo e marco os horários",
+          "D": "Peso cada grama na balança",
+          "M": "Coloco música e já penso no recheio",
+          "F": "Jogo tudo na tigela e vou sentindo"
+        }
+      ],
+      [
+        "A massa grudou na mão inteira. Você...",
+        {
+          "A": "Paro e sigo o passo a passo certinho",
+          "D": "Investigo: foi farinha de menos?",
+          "M": "Peço pra alguém me ajudar a sovar",
+          "F": "Ponho farinha até parar de grudar"
+        }
+      ],
+      [
+        "Seu papel na cozinha é...",
+        {
+          "A": "Quem fez o cronograma",
+          "D": "Quem controla peso e temperatura",
+          "M": "Quem cuida da massa, do café e da mesa",
+          "F": "Quem tira o pão do forno"
+        }
+      ],
+      [
+        "O cheiro de pão toma conta da casa. Você pensa:",
+        {
+          "A": "\"Bem na hora que eu planejei\"",
+          "D": "\"Será que por dentro já assou?\"",
+          "M": "\"Vou chamar todo mundo pra mesa\"",
+          "F": "\"Já dá pra comer\""
+        }
+      ],
+      [
+        "O pão saiu com a casca meio queimada. Você...",
+        {
+          "A": "Anoto pra ajustar o tempo na próxima",
+          "D": "Descubro se o forno esquenta mais de um lado",
+          "M": "Faço uma torrada caprichada com ele",
+          "F": "Raspo a casca e sirvo"
+        }
+      ],
+      [
+        "Seu maior defeito fazendo pão:",
+        {
+          "A": "Planejo tanto que só asso no dia seguinte",
+          "D": "Confiro tanto que a massa cansa",
+          "M": "Faço mil coisas e esqueço o timer",
+          "F": "Tiro do forno antes da hora"
+        }
+      ],
+      [
+        "Todo mundo elogiou o pão. Você...",
+        {
+          "A": "Salvo a receita com as minhas anotações",
+          "D": "Pergunto se não ficou salgado demais",
+          "M": "Já marco o próximo café em casa",
+          "F": "Pego a última fatia antes que acabe"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble when baking bread?",
+    "lead": "Flour, yeast and patience. How do you handle homemade bread?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You plan your bread the night before.",
+        "For you, good bread starts with a timetable. You know when to knead, when to rest and when to heat the oven. That's why your loaf is ready right on time for breakfast.",
+        "Nailing the perfect recipe and timing.",
+        "Planning so much the bread only comes out tomorrow.",
+        "The dough rests until 3:10. Noted."
+      ],
+      "D": [
+        "The Detective",
+        "No dough goes in the oven without inspection.",
+        "You weigh the flour, check the yeast and poke the dough to test it. Nothing gets past you. That's why your bread almost never flops.",
+        "Spotting the problem before it hits the oven.",
+        "Poking the dough so much it gives up.",
+        "Has it really risen, or is that just me? Let me measure."
+      ],
+      "M": [
+        "The Maestro",
+        "You knead, make coffee and set the table at once.",
+        "While the dough rests, you've done the dishes, mixed a herb butter and called everyone over. Nothing sits still in your kitchen.",
+        "Turning one loaf into a whole breakfast.",
+        "Doing so much you forget the timer.",
+        "Can someone watch the oven? Back with coffee."
+      ],
+      "F": [
+        "The Finisher",
+        "Baked beats perfect.",
+        "You don't wait for the perfect dough or the perfect crust. Mix, bake, serve it warm. While others are still watching recipe videos, you're already buttering a slice.",
+        "Actually getting bread on the table.",
+        "Pulling it out a little early.",
+        "It's golden? It's done!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the dough needs: you plan when the recipe is long, check when something looks off, juggle everything when the kitchen fills up and bake when it's time.",
+        "Being whatever the bread needs right now.",
+        "Nobody knowing if you'll follow the recipe.",
+        "Depends on the dough. Let me feel it."
+      ]
+    },
+    "S2": {
+      "A": "you still like everything planned.",
+      "D": "you don't let anything slip past unchecked.",
+      "M": "you juggle a thousand things at once.",
+      "F": "when it counts, you stop fussing and bake."
+    },
+    "Q": [
+      [
+        "Two hours later, the dough hasn't risen at all. You...",
+        {
+          "A": "Reread the recipe from the top",
+          "D": "Check the yeast's use-by date",
+          "M": "Bake a cake while I wait",
+          "F": "Bake it anyway"
+        }
+      ],
+      [
+        "Before you start, you...",
+        {
+          "A": "Lay everything out and set the times",
+          "D": "Weigh every gram on the scale",
+          "M": "Put music on and plan the toppings",
+          "F": "Throw it all in a bowl and wing it"
+        }
+      ],
+      [
+        "The dough is stuck all over your hands. You...",
+        {
+          "A": "Stop and follow the steps properly",
+          "D": "Investigate: not enough flour?",
+          "M": "Ask someone to help me knead",
+          "F": "Add flour until it stops sticking"
+        }
+      ],
+      [
+        "Your role in the kitchen is...",
+        {
+          "A": "The one who made the timetable",
+          "D": "The one tracking weight and temperature",
+          "M": "The one handling dough, coffee and table",
+          "F": "The one taking the bread out of the oven"
+        }
+      ],
+      [
+        "The whole house smells of fresh bread. You think:",
+        {
+          "A": "\"Right on schedule\"",
+          "D": "\"But is it cooked inside?\"",
+          "M": "\"Time to call everyone to the table\"",
+          "F": "\"Good enough to eat\""
+        }
+      ],
+      [
+        "The crust came out a bit burnt. You...",
+        {
+          "A": "Note it down to adjust the time next go",
+          "D": "Find out if the oven runs hot on one side",
+          "M": "Turn it into really good toast",
+          "F": "Scrape the crust and serve it"
+        }
+      ],
+      [
+        "Your biggest flaw when baking bread:",
+        {
+          "A": "I plan so much I only bake the next day",
+          "D": "I check so much the dough gets tired",
+          "M": "I do a hundred things and forget the timer",
+          "F": "I take it out before it's ready"
+        }
+      ],
+      [
+        "Everyone loved the bread. You...",
+        {
+          "A": "Save the recipe with my notes",
+          "D": "Ask if it wasn't too salty",
+          "M": "Already plan the next breakfast at home",
+          "F": "Grab the last slice before it's gone"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "在家做面包时你是哪个泡泡？",
+    "lead": "面粉、酵母和耐心。你会怎么完成自制面包？",
+    "T": {
+      "A": [
+        "建筑师",
+        "你前一天晚上就把面包安排好了。",
+        "对你来说，好面包从时间表开始。什么时候揉面、什么时候发酵、什么时候预热烤箱，你都清清楚楚。所以你的面包总能赶上早餐。",
+        "把配方和时间安排得刚刚好。",
+        "计划太久，面包要到明天才出炉。",
+        "面团发到三点十分。记下了。"
+      ],
+      "D": [
+        "侦探",
+        "没有一块面团能不经检查就进烤箱。",
+        "你称面粉、查酵母，还要戳一戳面团测试。什么都逃不过你的眼睛。所以你的面包几乎从不失手。",
+        "在进烤箱前发现问题。",
+        "戳面团戳太多，它都没劲了。",
+        "真的发起来了吗？我量一下。"
+      ],
+      "M": [
+        "指挥家",
+        "你同时揉面、煮咖啡、摆餐桌。",
+        "面团发酵的时候，你已经洗完碗、调好香草黄油，还把大家都叫来了。你的厨房里什么都不会闲着。",
+        "把一个面包变成一整顿早餐。",
+        "同时做太多事，忘了定时器。",
+        "谁帮我看一下烤箱？我去端咖啡。"
+      ],
+      "F": [
+        "终结者",
+        "烤出来胜过烤得完美。",
+        "你不等完美的面团，也不等完美的外皮。和面、烘烤、趁热上桌。别人还在看教程视频，你已经在抹黄油了。",
+        "真正把面包端上桌。",
+        "总是提前一点出炉。",
+        "金黄了？那就好了！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据面团的需要切换角色：配方复杂时规划，看着不对劲时检查，厨房人多时什么都管，该烤的时候就烤。",
+        "成为此刻面包最需要的人。",
+        "别人不知道你会不会照着配方做。",
+        "看面团。让我摸一下。"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢一切都有计划。",
+      "D": "你不会让任何东西不经检查就过关。",
+      "M": "你能同时照顾一千件事。",
+      "F": "关键时刻，你不再纠结，直接开烤。"
+    },
+    "Q": [
+      [
+        "两个小时了，面团一点都没发。你……",
+        {
+          "A": "从头再读一遍配方",
+          "D": "查一下酵母过没过期",
+          "M": "等的时候顺便烤个蛋糕",
+          "F": "照样烤"
+        }
+      ],
+      [
+        "开始之前，你会……",
+        {
+          "A": "把材料摆好，定好时间",
+          "D": "每一克都用秤称",
+          "M": "放首歌，顺便想想配料",
+          "F": "全倒进碗里，凭感觉来"
+        }
+      ],
+      [
+        "面团粘了满手。你……",
+        {
+          "A": "停下来，按步骤一步步来",
+          "D": "调查一下：是不是面粉放少了？",
+          "M": "叫人来帮我一起揉",
+          "F": "加面粉，加到不粘为止"
+        }
+      ],
+      [
+        "你在厨房里的角色是……",
+        {
+          "A": "做时间表的那个人",
+          "D": "盯着重量和温度的那个人",
+          "M": "同时管面团、咖啡和餐桌的那个人",
+          "F": "把面包从烤箱里拿出来的那个人"
+        }
+      ],
+      [
+        "整个家都是面包香。你心想：",
+        {
+          "A": "“和计划的时间一模一样”",
+          "D": "“里面真的烤熟了吗？”",
+          "M": "“该叫大家上桌了”",
+          "F": "“可以吃了”"
+        }
+      ],
+      [
+        "面包外皮有点烤焦了。你……",
+        {
+          "A": "记下来，下次调整时间",
+          "D": "查查烤箱是不是一边更热",
+          "M": "把它做成超好吃的吐司",
+          "F": "刮掉焦皮，照样上桌"
+        }
+      ],
+      [
+        "你做面包时最大的毛病：",
+        {
+          "A": "计划太多，第二天才烤",
+          "D": "检查太多，面团都累了",
+          "M": "同时做太多事，忘了定时器",
+          "F": "还没好就拿出烤箱"
+        }
+      ],
+      [
+        "大家都夸面包好吃。你……",
+        {
+          "A": "把配方和我的笔记一起存好",
+          "D": "问问是不是有点太咸了",
+          "M": "马上约下一次在家吃早餐",
+          "F": "趁还没吃完，抢最后一片"
+        }
+      ]
+    ]
+  }
+}

@@ -1,0 +1,384 @@
+{
+  "slug": "festa-infantil",
+  "criado_em": "2026-12-05",
+  "categoria": "familia",
+  "mascote": "M",
+  "pt": {
+    "titulo": "Que bolha você é na festa infantil?",
+    "lead": "Balão, brigadeiro e muita criança correndo. Qual é o seu papel na festa?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você tem o cronograma da festa minuto a minuto.",
+        "Pra você, festa infantil boa começa no planejamento. Você sabe a hora das brincadeiras, do parabéns e dos docinhos. Por isso a festa não vira bagunça (pelo menos não muita).",
+        "Fazer a festa caber no horário.",
+        "Planejar tanto que a brincadeira vira aula.",
+        "15h: pula-pula. 16h: parabéns. Tá no papel."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhum docinho some sem você perceber.",
+        "Você conta as crianças, confere quem não pode comer o quê e sabe exatamente quem pegou o terceiro brigadeiro. Nada escapa do seu radar.",
+        "Notar a criança que se afastou antes de todo mundo.",
+        "Contar as crianças tantas vezes que perde o parabéns.",
+        "Contei 14 copinhos e só tem 13. Quem pegou?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você cuida do pula-pula, dos docinhos e da música ao mesmo tempo.",
+        "Você enche balão, serve suco, puxa a dança e ainda acha o sapato perdido. A festa inteira gira em volta de você, e ninguém nem percebe.",
+        "Fazer tudo acontecer ao mesmo tempo.",
+        "Abrir tantas frentes que esquece de comer.",
+        "Quem quer suco? Já já começa a dança!"
+      ],
+      "F": [
+        "O Finalizador",
+        "Festa boa é festa que acontece.",
+        "Você não perde tempo com tema perfeito nem decoração de revista. Balão, bolo e música, pronto. Enquanto os outros discutem a paleta de cores, você já cantou o parabéns.",
+        "Fazer a festa sair do papel.",
+        "Cantar o parabéns antes de todo mundo chegar.",
+        "Acende a vela, vamos cantar!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a festa pede: planeja quando precisa, fica de olho quando as crianças se espalham, cuida de tudo quando a festa lota e corta o bolo quando é hora.",
+        "Ser o que a festa precisa naquele momento.",
+        "Ninguém saber em que função te colocar.",
+        "Depende. Me diz o que tá faltando."
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo planejado.",
+      "D": "você não deixa nada passar sem conferir.",
+      "M": "você cuida de mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você acende a vela e canta."
+    },
+    "Q": [
+      [
+        "O palhaço não veio e 15 crianças te encaram. Você...",
+        {
+          "A": "Uso o plano B de brincadeiras",
+          "D": "Ligo pra saber onde ele tá",
+          "M": "Puxo uma dança com todo mundo",
+          "F": "Viro o palhaço"
+        }
+      ],
+      [
+        "Um mês antes da festa, você...",
+        {
+          "A": "Já tenho tema, lista e cronograma",
+          "D": "Confirmo cada presença, uma por uma",
+          "M": "Divido tarefas: bolo, balões, lembrancinhas",
+          "F": "Nada, um mês é muito tempo"
+        }
+      ],
+      [
+        "O pula-pula murchou no meio da festa. Você...",
+        {
+          "A": "Libero a estação de brincadeiras reserva",
+          "D": "Procuro o furo ou a tomada solta",
+          "M": "Distraio as crianças e chamo alguém pra consertar",
+          "F": "Transformo tudo num pega-pega no quintal"
+        }
+      ],
+      [
+        "Seu papel na festa é...",
+        {
+          "A": "Quem fez o cronograma",
+          "D": "Quem conta as crianças de 5 em 5 minutos",
+          "M": "Quem cuida do suco, da música e do pula-pula",
+          "F": "Quem acende a vela"
+        }
+      ],
+      [
+        "Alguém pergunta \"já pode cantar parabéns?\". Você:",
+        {
+          "A": "\"Pelo horário, daqui a 12 minutos\"",
+          "D": "\"Espera, a avó ainda não chegou\"",
+          "M": "\"Já, deixa eu chamar todo mundo\"",
+          "F": "\"Já! Cadê o fósforo?\""
+        }
+      ],
+      [
+        "Os docinhos acabaram. Você...",
+        {
+          "A": "Tinha uma bandeja reserva escondida",
+          "D": "Descubro quem pegou cinco de uma vez",
+          "M": "Corto o bolo antes pra ninguém reclamar",
+          "F": "Saio e volto com pipoca em 10 minutos"
+        }
+      ],
+      [
+        "Seu maior defeito na festa infantil:",
+        {
+          "A": "Planejo tanto que a festa fica certinha demais",
+          "D": "Confiro tanto que não aproveito a festa",
+          "M": "Cuido de tudo e esqueço de comer",
+          "F": "Canto parabéns antes da hora"
+        }
+      ],
+      [
+        "A festa acabou. Você...",
+        {
+          "A": "Anoto o que deu certo pra próxima",
+          "D": "Confiro se todo brinquedo voltou pro dono",
+          "M": "Já tô organizando a limpeza com todo mundo",
+          "F": "Junto os balões e chamo isso de faxina"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble at a kids' party?",
+    "lead": "Balloons, sweets and kids running everywhere. What's your role at the party?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You've got the party planned minute by minute.",
+        "For you, a good kids' party starts with a plan. You know when the games start, when the cake comes out and when the sweets go round. That's why the party never turns into total chaos (well, almost).",
+        "Making the party fit the schedule.",
+        "Planning so much the games feel like a lesson.",
+        "3pm: bouncy castle. 4pm: cake. It's all written down."
+      ],
+      "D": [
+        "The Detective",
+        "No sweet disappears without you noticing.",
+        "You count the kids, check who can't eat what and know exactly who took the third chocolate. Nothing escapes your radar.",
+        "Noticing a kid wandering off before anyone else.",
+        "Counting heads so often you miss the cake.",
+        "I counted 14 cups and there are 13. Who took one?"
+      ],
+      "M": [
+        "The Maestro",
+        "You run the bouncy castle, the sweets and the music at once.",
+        "You blow up balloons, pour juice, start the dancing and still find the missing shoe. The whole party revolves around you, and nobody even notices.",
+        "Making everything happen at the same time.",
+        "Juggling so much you forget to eat.",
+        "Who wants juice? Dancing starts in a sec!"
+      ],
+      "F": [
+        "The Finisher",
+        "A good party is one that actually happens.",
+        "You don't fuss over the perfect theme or magazine-worthy decorations. Balloons, cake, music, done. While others debate the colour scheme, you've already sung happy birthday.",
+        "Getting the party off the ground.",
+        "Singing happy birthday before everyone's arrived.",
+        "Light the candle, let's sing!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the party needs: you plan when it matters, keep watch when the kids scatter, juggle everything when it gets packed and cut the cake when it's time.",
+        "Being whatever the party needs right now.",
+        "Nobody knowing which job to give you.",
+        "Depends. Tell me what's missing."
+      ]
+    },
+    "S2": {
+      "A": "you still like everything planned.",
+      "D": "you don't let anything slip past unchecked.",
+      "M": "you juggle a thousand things at once.",
+      "F": "when it counts, you light the candle and sing."
+    },
+    "Q": [
+      [
+        "The clown didn't show and 15 kids are staring at you. You...",
+        {
+          "A": "Pull out my backup games plan",
+          "D": "Call to find out where he is",
+          "M": "Get everyone dancing",
+          "F": "Become the clown"
+        }
+      ],
+      [
+        "A month before the party, you...",
+        {
+          "A": "Already have the theme, list and schedule",
+          "D": "Confirm every guest, one by one",
+          "M": "Hand out jobs: cake, balloons, party bags",
+          "F": "Nothing, a month is ages"
+        }
+      ],
+      [
+        "The bouncy castle deflates mid-party. You...",
+        {
+          "A": "Open the backup games station",
+          "D": "Look for the hole or a loose plug",
+          "M": "Distract the kids and get someone to fix it",
+          "F": "Turn it into a game of tag in the garden"
+        }
+      ],
+      [
+        "Your role at the party is...",
+        {
+          "A": "The one who made the schedule",
+          "D": "The one counting kids every 5 minutes",
+          "M": "The one on juice, music and bouncy castle",
+          "F": "The one who lights the candle"
+        }
+      ],
+      [
+        "Someone asks \"can we sing happy birthday yet?\". You:",
+        {
+          "A": "\"Per the schedule, in 12 minutes\"",
+          "D": "\"Wait, Grandma isn't here yet\"",
+          "M": "\"Yes, let me gather everyone\"",
+          "F": "\"Yes! Where are the matches?\""
+        }
+      ],
+      [
+        "The sweets have run out. You...",
+        {
+          "A": "I had a backup tray hidden away",
+          "D": "Find out who took five at once",
+          "M": "Cut the cake early so nobody complains",
+          "F": "Pop out and come back with popcorn in 10 minutes"
+        }
+      ],
+      [
+        "Your biggest flaw at a kids' party:",
+        {
+          "A": "I plan so much it's a bit too neat",
+          "D": "I check so much I don't enjoy it",
+          "M": "I take care of everything and forget to eat",
+          "F": "I sing happy birthday too early"
+        }
+      ],
+      [
+        "The party's over. You...",
+        {
+          "A": "Note what worked for next time",
+          "D": "Check every toy went back to its owner",
+          "M": "Already have everyone helping clean up",
+          "F": "Gather the balloons and call it tidying"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "儿童派对上你是哪个泡泡？",
+    "lead": "气球、甜点，还有满场跑的小朋友。你在派对上是什么角色？",
+    "T": {
+      "A": [
+        "建筑师",
+        "派对的每一分钟你都安排好了。",
+        "对你来说，好的儿童派对从计划开始。什么时候玩游戏、什么时候切蛋糕、什么时候发糖果，你都清清楚楚。所以派对从来不会乱成一锅粥（基本不会）。",
+        "让派对按时进行。",
+        "计划太细，游戏都像上课了。",
+        "三点：蹦床。四点：蛋糕。都写好了。"
+      ],
+      "D": [
+        "侦探",
+        "少一块糖果你都知道。",
+        "你会数小朋友人数，确认谁有忌口，还清楚知道是谁拿了第三块巧克力。什么都逃不过你的雷达。",
+        "比别人先发现有小朋友跑远了。",
+        "人数数太多遍，错过了切蛋糕。",
+        "我数了14个杯子，现在只有13个。谁拿的？"
+      ],
+      "M": [
+        "指挥家",
+        "你同时管着蹦床、甜点和音乐。",
+        "你吹气球、倒果汁、带大家跳舞，还能找到丢的那只鞋。整个派对都围着你转，可没人注意到。",
+        "让所有事同时进行。",
+        "忙得太多，忘了自己吃饭。",
+        "谁要果汁？马上开始跳舞！"
+      ],
+      "F": [
+        "终结者",
+        "能办起来的派对就是好派对。",
+        "你不纠结完美主题，也不追求杂志级装饰。气球、蛋糕、音乐，搞定。别人还在讨论配色，你已经唱完生日歌了。",
+        "让派对真正办起来。",
+        "人还没到齐就开始唱生日歌。",
+        "点蜡烛，我们开唱！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据派对的需要切换角色：需要时规划，小朋友跑散时盯紧，人多时什么都管，该切蛋糕时就切。",
+        "成为此刻派对最需要的人。",
+        "别人不知道该给你分配什么活。",
+        "看情况。告诉我还缺什么。"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢一切都有计划。",
+      "D": "你不会让任何东西不经检查就过关。",
+      "M": "你能同时照顾一千件事。",
+      "F": "关键时刻，你点上蜡烛开始唱歌。"
+    },
+    "Q": [
+      [
+        "小丑没来，15个小朋友都盯着你。你……",
+        {
+          "A": "拿出备用游戏计划",
+          "D": "打电话问他在哪",
+          "M": "带大家一起跳舞",
+          "F": "自己变成小丑"
+        }
+      ],
+      [
+        "派对前一个月，你会……",
+        {
+          "A": "主题、清单和时间表都定好了",
+          "D": "一个一个确认谁会来",
+          "M": "分工：蛋糕、气球、伴手礼",
+          "F": "什么都不做，一个月还早呢"
+        }
+      ],
+      [
+        "蹦床在派对中途瘪了。你……",
+        {
+          "A": "启用备用游戏区",
+          "D": "找找是哪里漏气还是插头松了",
+          "M": "先哄住小朋友，再叫人来修",
+          "F": "直接改成在院子里玩捉人游戏"
+        }
+      ],
+      [
+        "你在派对上的角色是……",
+        {
+          "A": "做时间表的那个人",
+          "D": "每5分钟数一次人数的那个人",
+          "M": "同时管果汁、音乐和蹦床的那个人",
+          "F": "点蜡烛的那个人"
+        }
+      ],
+      [
+        "有人问“可以唱生日歌了吗？”。你：",
+        {
+          "A": "“按时间表，还有12分钟”",
+          "D": "“等等，奶奶还没到”",
+          "M": "“可以，我去叫大家”",
+          "F": "“可以！火柴在哪？”"
+        }
+      ],
+      [
+        "甜点不够了。你……",
+        {
+          "A": "我早就藏了一盘备用的",
+          "D": "查查是谁一次拿了五个",
+          "M": "提前切蛋糕，免得有人抱怨",
+          "F": "出去一趟，10分钟后带着爆米花回来"
+        }
+      ],
+      [
+        "你在儿童派对上最大的毛病：",
+        {
+          "A": "计划太多，派对有点太规矩",
+          "D": "检查太多，自己都没玩好",
+          "M": "什么都管，却忘了吃饭",
+          "F": "太早唱生日歌"
+        }
+      ],
+      [
+        "派对结束了。你……",
+        {
+          "A": "记下哪些做得好，下次再用",
+          "D": "确认每个玩具都还给了主人",
+          "M": "已经组织大家一起打扫",
+          "F": "把气球收起来，就算打扫完了"
+        }
+      ]
+    ]
+  }
+}

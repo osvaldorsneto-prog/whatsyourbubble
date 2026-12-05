@@ -1,0 +1,384 @@
+{
+  "slug": "viagem-de-trem",
+  "criado_em": "2026-12-05",
+  "categoria": "viagem",
+  "mascote": "A",
+  "pt": {
+    "titulo": "Que bolha você é na viagem de trem?",
+    "lead": "Plataforma, mala e janelinha. Como você encara uma viagem de trem?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você sabe o número do vagão antes de sair de casa.",
+        "Pra você, viagem de trem boa começa no planejamento. Você escolhe o assento, calcula a hora de chegar na estação e já sabe de que lado fica a paisagem bonita.",
+        "Chegar na plataforma certa, na hora certa.",
+        "Chegar tão cedo que dá tempo de ver três trens saírem.",
+        "Vagão 7, assento 42, janela. Tá tudo aqui."
+      ],
+      "D": [
+        "O Detetive",
+        "Você confere o painel de partidas cinco vezes.",
+        "Você checa a plataforma, o horário e se aquele trem é mesmo o seu. Ninguém do seu grupo desce na estação errada enquanto você estiver de olho.",
+        "Notar a troca de plataforma antes do aviso.",
+        "Conferir tanto o bilhete que esquece de olhar a paisagem.",
+        "Esse para mesmo na nossa estação? Deixa eu ver."
+      ],
+      "M": [
+        "O Maestro",
+        "Você cuida das malas, dos lanches e do grupo ao mesmo tempo.",
+        "No trem, você distribui os lanches, acha tomada pra todo mundo e ainda puxa conversa. Com você, a viagem já vale como passeio.",
+        "Fazer a viagem inteira ficar gostosa.",
+        "Cuidar de tanta coisa que esquece onde pôs o próprio bilhete.",
+        "Quem quer biscoito? E alguém viu meu casaco?"
+      ],
+      "F": [
+        "O Finalizador",
+        "Entrou no trem, a viagem já começou.",
+        "Você não perde tempo com detalhe. Pega o bilhete, sobe no primeiro vagão e acha um lugar. Enquanto os outros discutem o assento, você já tá cochilando.",
+        "Chegar lá sem complicação.",
+        "Subir no vagão errado e atravessar o trem inteiro.",
+        "Sobe, depois a gente acha o lugar!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a viagem pede: planeja quando tem conexão, confere quando o painel muda, cuida de todo mundo quando o grupo é grande e só embarca quando é hora.",
+        "Ser o que a viagem precisa naquele momento.",
+        "Ninguém saber se você vai planejar ou improvisar.",
+        "Depende do trem. Me diz pra onde vamos."
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo planejado.",
+      "D": "você não deixa nada passar sem conferir.",
+      "M": "você cuida de mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você para de pensar e embarca."
+    },
+    "Q": [
+      [
+        "Você embarca e tem alguém no seu assento. Você...",
+        {
+          "A": "Mostro o bilhete com calma",
+          "D": "Confiro se eu é que errei o vagão",
+          "M": "Troco de lugar e já faço amizade",
+          "F": "Sento no lugar livre mais perto"
+        }
+      ],
+      [
+        "Na véspera da viagem, você...",
+        {
+          "A": "Imprimo os bilhetes e monto o roteiro",
+          "D": "Confiro horário e plataforma de novo",
+          "M": "Separo lanche, carregador e jogo pro grupo",
+          "F": "Nada, amanhã eu vejo"
+        }
+      ],
+      [
+        "O painel anuncia: trem atrasado 40 minutos. Você...",
+        {
+          "A": "Recalculo o resto do dia",
+          "D": "Fico vigiando se o atraso muda",
+          "M": "Aviso todo mundo e arrumo um café pro grupo",
+          "F": "Sento no chão e abro um livro"
+        }
+      ],
+      [
+        "Seu papel na viagem de trem é...",
+        {
+          "A": "Quem escolheu os assentos",
+          "D": "Quem fica de olho nas estações",
+          "M": "Quem cuida dos lanches, das malas e do grupo",
+          "F": "Quem acha o primeiro lugar livre"
+        }
+      ],
+      [
+        "O trem para e alguém pergunta \"é aqui?\". Você:",
+        {
+          "A": "\"Não, a nossa é a terceira\"",
+          "D": "\"Deixa eu ler a placa primeiro\"",
+          "M": "\"Pega as malas, só por garantia\"",
+          "F": "\"Desce, qualquer coisa a gente volta\""
+        }
+      ],
+      [
+        "A tomada do seu assento não funciona. Você...",
+        {
+          "A": "Já tinha trazido bateria extra",
+          "D": "Testo todas as tomadas do vagão",
+          "M": "Divido a tomada do vizinho com o grupo",
+          "F": "Desligo o celular e olho a paisagem"
+        }
+      ],
+      [
+        "Seu maior defeito na viagem de trem:",
+        {
+          "A": "Chego cedo demais na estação",
+          "D": "Confiro tanto que não relaxo",
+          "M": "Cuido de todo mundo e perco minhas coisas",
+          "F": "Embarco antes de ler o bilhete"
+        }
+      ],
+      [
+        "Chegou no destino. Você...",
+        {
+          "A": "Já sei a saída mais perto do hotel",
+          "D": "Confiro se ninguém esqueceu nada no vagão",
+          "M": "Junto o grupo e já sugiro o almoço",
+          "F": "Sou o primeiro a sair do trem"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble on a train trip?",
+    "lead": "Platform, suitcase and a window seat. How do you do a train journey?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You know your carriage number before leaving home.",
+        "For you, a good train trip starts with a plan. You pick the seat, work out when to reach the station and already know which side has the best view.",
+        "Being on the right platform at the right time.",
+        "Arriving so early you watch three trains leave.",
+        "Carriage 7, seat 42, window. It's all here."
+      ],
+      "D": [
+        "The Detective",
+        "You check the departures board five times.",
+        "You check the platform, the time and whether that train is really yours. Nobody in your group gets off at the wrong stop while you're watching.",
+        "Spotting a platform change before the announcement.",
+        "Checking the ticket so much you miss the view.",
+        "Does this one actually stop at ours? Let me look."
+      ],
+      "M": [
+        "The Maestro",
+        "You handle the bags, the snacks and the group at once.",
+        "On the train, you hand out snacks, find sockets for everyone and get the chat going. With you, the journey is half the fun.",
+        "Making the whole trip feel good.",
+        "Looking after so much you lose your own ticket.",
+        "Who wants a biscuit? And has anyone seen my coat?"
+      ],
+      "F": [
+        "The Finisher",
+        "You're on board, so the trip has started.",
+        "You don't sweat the details. Grab the ticket, hop on the first carriage and find a seat. While others debate where to sit, you're already napping.",
+        "Getting there with zero fuss.",
+        "Boarding the wrong carriage and walking the whole train.",
+        "Just get on, we'll find our seats later!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the trip needs: you plan when there's a connection, check when the board changes, look after everyone in a big group and just board when it's time.",
+        "Being whatever the trip needs right now.",
+        "Nobody knowing if you'll plan or improvise.",
+        "Depends on the train. Tell me where we're going."
+      ]
+    },
+    "S2": {
+      "A": "you still like everything planned.",
+      "D": "you don't let anything slip past unchecked.",
+      "M": "you juggle a thousand things at once.",
+      "F": "when it counts, you stop thinking and get on."
+    },
+    "Q": [
+      [
+        "You board and someone's in your seat. You...",
+        {
+          "A": "Calmly show my ticket",
+          "D": "Check if I'm the one in the wrong carriage",
+          "M": "Swap seats and make a new friend",
+          "F": "Sit in the nearest empty seat"
+        }
+      ],
+      [
+        "The night before the trip, you...",
+        {
+          "A": "Print the tickets and plan the route",
+          "D": "Double-check the time and platform",
+          "M": "Pack snacks, chargers and a game for the group",
+          "F": "Nothing, I'll sort it tomorrow"
+        }
+      ],
+      [
+        "The board says: train delayed 40 minutes. You...",
+        {
+          "A": "Rework the rest of the day",
+          "D": "Keep watching in case the delay changes",
+          "M": "Tell everyone and get the group a coffee",
+          "F": "Sit on the floor and open a book"
+        }
+      ],
+      [
+        "Your role on a train trip is...",
+        {
+          "A": "The one who picked the seats",
+          "D": "The one watching every stop",
+          "M": "The one minding snacks, bags and the group",
+          "F": "The one who finds the first free seat"
+        }
+      ],
+      [
+        "The train stops and someone asks \"is this us?\". You:",
+        {
+          "A": "\"No, ours is the third one\"",
+          "D": "\"Let me read the sign first\"",
+          "M": "\"Grab the bags, just in case\"",
+          "F": "\"Get off, we can always come back\""
+        }
+      ],
+      [
+        "The socket at your seat doesn't work. You...",
+        {
+          "A": "I brought a power bank anyway",
+          "D": "Test every socket in the carriage",
+          "M": "Share the neighbour's socket with the group",
+          "F": "Turn off my phone and enjoy the view"
+        }
+      ],
+      [
+        "Your biggest flaw on a train trip:",
+        {
+          "A": "I get to the station way too early",
+          "D": "I check so much I never relax",
+          "M": "I look after everyone and lose my own stuff",
+          "F": "I board before reading my ticket"
+        }
+      ],
+      [
+        "You've arrived. You...",
+        {
+          "A": "Already know the exit closest to the hotel",
+          "D": "Check nobody left anything on the train",
+          "M": "Round up the group and suggest lunch",
+          "F": "Am the first one off the train"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "坐火车旅行时你是哪个泡泡？",
+    "lead": "站台、行李和靠窗的座位。你是怎么坐火车旅行的？",
+    "T": {
+      "A": [
+        "建筑师",
+        "出门前你就知道自己在几号车厢。",
+        "对你来说，好的火车之旅从计划开始。你会选好座位，算好几点到车站，还知道哪一边风景最好。",
+        "在对的时间站在对的站台。",
+        "到得太早，眼看着三趟车开走。",
+        "7号车厢，42号，靠窗。都在这儿。"
+      ],
+      "D": [
+        "侦探",
+        "出发信息屏你要看五遍。",
+        "你会核对站台、时间，确认那趟车真的是你的。只要你盯着，同行的人谁也不会下错站。",
+        "比广播更早发现站台变更。",
+        "车票查太多遍，忘了看风景。",
+        "这趟车真的停我们那站吗？我看看。"
+      ],
+      "M": [
+        "指挥家",
+        "你同时照顾行李、零食和整个小组。",
+        "在车上，你分零食、帮大家找插座，还负责聊天。有你在，路上就和目的地一样好玩。",
+        "让整趟旅程都很舒服。",
+        "照顾太多事，把自己的车票弄丢了。",
+        "谁要饼干？还有，谁看到我的外套了？"
+      ],
+      "F": [
+        "终结者",
+        "上了车，旅行就开始了。",
+        "你不纠结细节。拿上车票，跳上第一节车厢，找个座位。别人还在讨论坐哪，你已经在打盹了。",
+        "一点不折腾地到达目的地。",
+        "上错车厢，从头走到尾。",
+        "先上车，座位一会儿再找！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据旅程的需要切换角色：要换乘时就规划，信息屏变了就检查，人多时照顾大家，该上车时直接上车。",
+        "成为此刻旅程最需要的人。",
+        "别人不知道你会计划还是即兴发挥。",
+        "看是哪趟车。告诉我我们去哪儿。"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢一切都有计划。",
+      "D": "你不会让任何东西不经检查就过关。",
+      "M": "你能同时照顾一千件事。",
+      "F": "关键时刻，你不再多想，直接上车。"
+    },
+    "Q": [
+      [
+        "你上车后发现有人坐在你的座位上。你……",
+        {
+          "A": "冷静地出示车票",
+          "D": "先确认是不是我走错车厢了",
+          "M": "换个座位，顺便交个朋友",
+          "F": "坐到最近的空位上"
+        }
+      ],
+      [
+        "出发前一晚，你会……",
+        {
+          "A": "打印车票，规划好路线",
+          "D": "再核对一遍时间和站台",
+          "M": "给大家准备零食、充电器和游戏",
+          "F": "什么都不做，明天再说"
+        }
+      ],
+      [
+        "屏幕显示：火车晚点40分钟。你……",
+        {
+          "A": "重新安排今天剩下的行程",
+          "D": "一直盯着，看晚点时间会不会变",
+          "M": "通知大家，再给每人买杯咖啡",
+          "F": "坐在地上，打开一本书"
+        }
+      ],
+      [
+        "你在火车旅行中的角色是……",
+        {
+          "A": "选座位的那个人",
+          "D": "盯着每一站的那个人",
+          "M": "同时管零食、行李和大家的那个人",
+          "F": "找到第一个空座的那个人"
+        }
+      ],
+      [
+        "火车停下，有人问“是这站吗？”。你：",
+        {
+          "A": "“不是，我们是第三站”",
+          "D": "“我先看看站牌”",
+          "M": "“先把行李拿上，以防万一”",
+          "F": "“下吧，不对再回来”"
+        }
+      ],
+      [
+        "你座位上的插座坏了。你……",
+        {
+          "A": "我本来就带了充电宝",
+          "D": "把车厢里的插座挨个试一遍",
+          "M": "跟邻座借插座，大家轮流充",
+          "F": "关掉手机，看风景"
+        }
+      ],
+      [
+        "你坐火车时最大的毛病：",
+        {
+          "A": "到车站太早了",
+          "D": "检查太多，一直放松不下来",
+          "M": "照顾所有人，自己的东西却丢了",
+          "F": "还没看车票就上车"
+        }
+      ],
+      [
+        "到站了。你……",
+        {
+          "A": "早就知道离酒店最近的出口",
+          "D": "检查有没有人把东西落在车上",
+          "M": "把大家集合起来，提议去吃午饭",
+          "F": "第一个下车"
+        }
+      ]
+    ]
+  }
+}
