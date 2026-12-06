@@ -1,6 +1,42 @@
 {
  "quizzes": [
   {
+   "slug": "pebolim",
+   "url": "/q/?s=pebolim",
+   "criado_em": "2026-12-06",
+   "categoria": "jogos",
+   "mascote": "M",
+   "titulo": {
+    "pt": "Que bolha você é no pebolim?",
+    "en": "What's your bubble at table football?",
+    "zh": "玩桌上足球时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "feira-de-ciencias",
+   "url": "/q/?s=feira-de-ciencias",
+   "criado_em": "2026-12-06",
+   "categoria": "estudos",
+   "mascote": "A",
+   "titulo": {
+    "pt": "Que bolha você é na feira de ciências?",
+    "en": "What's your bubble at the science fair?",
+    "zh": "科学展上你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "adestrar-o-cachorro",
+   "url": "/q/?s=adestrar-o-cachorro",
+   "criado_em": "2026-12-06",
+   "categoria": "pets",
+   "mascote": "F",
+   "titulo": {
+    "pt": "Que bolha você é adestrando o cachorro?",
+    "en": "What's your bubble when training your dog?",
+    "zh": "训练狗狗时你是哪个泡泡？"
+   }
+  },
+  {
    "slug": "viagem-de-trem",
    "url": "/q/?s=viagem-de-trem",
    "criado_em": "2026-12-05",

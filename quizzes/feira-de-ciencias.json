@@ -1,0 +1,384 @@
+{
+  "slug": "feira-de-ciencias",
+  "criado_em": "2026-12-06",
+  "categoria": "estudos",
+  "mascote": "A",
+  "pt": {
+    "titulo": "Que bolha você é na feira de ciências?",
+    "lead": "Todo projeto de feira de ciências tem os mesmos 4 tipos de gente. Qual deles é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Seu projeto tinha cronograma antes de ter tema.",
+        "Pra você, feira de ciências começa no papel: hipótese, materiais, etapas e prazo de cada uma. Quando chega o dia, o cartaz tá pronto e a maquete tá de pé.",
+        "Transformar uma ideia solta num projeto que funciona.",
+        "Planejar tanto que o teste fica pra última hora.",
+        "Primeiro o roteiro. Depois o vulcão."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhum resultado entra no cartaz sem ser testado de novo.",
+        "Você mede, repete e confere cada número. Se o experimento deu certo, você quer saber por quê. É por sua causa que o projeto aguenta qualquer pergunta do jurado.",
+        "Ter resposta pra pergunta difícil do jurado.",
+        "Repetir o teste tantas vezes que acaba o bicarbonato.",
+        "Deu certo uma vez. Vamos ver se dá de novo."
+      ],
+      "M": [
+        "O Maestro",
+        "Você monta a maquete, o cartaz e a apresentação ao mesmo tempo.",
+        "Você cuida de tudo junto: divide tarefas, cola o cartaz, ensaia a fala e ainda ajuda o grupo do lado. Enquanto os outros fazem uma parte, você faz o estande inteiro andar.",
+        "Fazer o grupo inteiro funcionar junto.",
+        "Abrir tantas frentes que a cola acaba no meio.",
+        "Você pinta, eu ensaio a fala, e alguém acha a tesoura?"
+      ],
+      "F": [
+        "O Finalizador",
+        "Projeto pronto ganha de projeto perfeito.",
+        "Você não fica esperando a ideia genial. Escolhe um tema, monta e leva pra feira. Enquanto os outros ainda discutem o título, seu vulcão já entrou em erupção.",
+        "Chegar na feira com o projeto pronto.",
+        "Colar o cartaz com a tinta ainda molhada.",
+        "Funciona? Então leva!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme o projeto pede: planeja quando precisa, testa quando vale a pena, organiza o grupo quando aperta e finaliza quando é hora.",
+        "Ser o que o projeto precisa naquele momento.",
+        "Ninguém saber qual tarefa te dar.",
+        "Depende. O que falta pro estande ficar pronto?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de um bom roteiro.",
+      "D": "você não aceita resultado sem conferir.",
+      "M": "você toca várias partes do projeto ao mesmo tempo.",
+      "F": "na hora certa, você para de discutir e entrega."
+    },
+    "Q": [
+      [
+        "O vulcão da feira de ciências explodiu na cozinha. Você...",
+        {
+          "A": "Refaço seguindo o roteiro",
+          "D": "Descubro qual medida errei",
+          "M": "Limpo e ensaio a fala junto",
+          "F": "Levo a foto da explosão"
+        }
+      ],
+      [
+        "A professora anuncia a feira de ciências. Primeira reação?",
+        {
+          "A": "Já penso no tema e nas etapas",
+          "D": "Pergunto quais são os critérios de avaliação",
+          "M": "Monto o grupo e divido as tarefas na hora",
+          "F": "Escolho o primeiro tema que aparecer e começo"
+        }
+      ],
+      [
+        "Hora de escolher o tema. Você...",
+        {
+          "A": "Faço uma lista de prós e contras de cada ideia",
+          "D": "Procuro se o experimento funciona de verdade",
+          "M": "Junto as ideias de todo mundo num tema só",
+          "F": "Vulcão. Todo mundo gosta de vulcão"
+        }
+      ],
+      [
+        "Seu papel no grupo é...",
+        {
+          "A": "Quem fez o cronograma",
+          "D": "Quem anota e confere os resultados",
+          "M": "Quem cuida da maquete, do cartaz e do grupo",
+          "F": "Quem termina tudo na véspera"
+        }
+      ],
+      [
+        "O experimento deu um resultado diferente do esperado. Você...",
+        {
+          "A": "Volto ao plano e vejo qual etapa mudou",
+          "D": "Repito três vezes antes de acreditar",
+          "M": "Peço pra um testar de novo enquanto ajusto o cartaz",
+          "F": "Coloco no cartaz: \"Resultado surpreendente!\""
+        }
+      ],
+      [
+        "Na feira, o jurado faz uma pergunta difícil. Você...",
+        {
+          "A": "Explico o passo a passo do projeto",
+          "D": "Mostro a tabela com todos os testes",
+          "M": "Respondo e chamo o colega que sabe mais",
+          "F": "Faço o experimento ali na frente dele"
+        }
+      ],
+      [
+        "Seu maior defeito na feira de ciências:",
+        {
+          "A": "Planejo tanto que o teste fica pra depois",
+          "D": "Testo tanto que o material acaba",
+          "M": "Faço mil coisas e esqueço a fita adesiva",
+          "F": "Entrego com a tinta ainda molhada"
+        }
+      ],
+      [
+        "Acabou a feira. Você...",
+        {
+          "A": "Anoto o que melhorar no próximo projeto",
+          "D": "Confiro a nota e os comentários do jurado",
+          "M": "Ajudo a desmontar e já combino o próximo",
+          "F": "Levo a maquete pra casa e pronto"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble at the science fair?",
+    "lead": "Every science fair project has the same 4 kinds of people. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "Your project had a timeline before it had a topic.",
+        "For you, a science fair starts on paper: hypothesis, materials, steps and a deadline for each. When the big day comes, the poster's done and the model is standing.",
+        "Turning a loose idea into a project that works.",
+        "Planning so long the test gets left to the last minute.",
+        "Plan first. Volcano second."
+      ],
+      "D": [
+        "The Detective",
+        "No result goes on the poster until it's been tested again.",
+        "You measure, repeat and double-check every number. If the experiment worked, you want to know why. You're the reason the project survives any question from the judges.",
+        "Having an answer to the judge's toughest question.",
+        "Re-running the test until the baking soda runs out.",
+        "It worked once. Let's see if it works twice."
+      ],
+      "M": [
+        "The Maestro",
+        "You build the model, the poster and the pitch all at once.",
+        "You handle it all together: splitting tasks, gluing the poster, rehearsing the pitch and helping the group next door. While others do one part, you keep the whole stand moving.",
+        "Getting the whole group working as one.",
+        "Starting so many things the glue runs out halfway.",
+        "You paint, I'll rehearse, and has anyone seen the scissors?"
+      ],
+      "F": [
+        "The Finisher",
+        "A finished project beats a perfect one.",
+        "You don't wait for the genius idea. You pick a topic, build it and bring it in. While others are still arguing about the title, your volcano has already erupted.",
+        "Showing up on the day with the project done.",
+        "Putting up the poster while the paint's still wet.",
+        "Does it work? Then it's going in!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the project needs: you plan when it matters, test when it's worth it, rally the group when time's tight and finish when it's time.",
+        "Being whatever the project needs right now.",
+        "Nobody knowing which task to give you.",
+        "Depends. What's missing from the stand?"
+      ]
+    },
+    "S2": {
+      "A": "you still love a good plan.",
+      "D": "you won't accept a result without checking it.",
+      "M": "you run several parts of the project at once.",
+      "F": "when it counts, you stop debating and deliver."
+    },
+    "Q": [
+      [
+        "Your science fair volcano just erupted all over the kitchen. You...",
+        {
+          "A": "Redo it by the plan",
+          "D": "Work out which amount was off",
+          "M": "Clean up while rehearsing",
+          "F": "Bring a photo of the blast"
+        }
+      ],
+      [
+        "The teacher announces the science fair. First reaction?",
+        {
+          "A": "I'm already thinking about the topic and the steps",
+          "D": "I ask how it's going to be marked",
+          "M": "I form the group and split the tasks on the spot",
+          "F": "I pick the first topic that comes up and get going"
+        }
+      ],
+      [
+        "Time to pick a topic. You...",
+        {
+          "A": "List the pros and cons of every idea",
+          "D": "Look up whether the experiment actually works",
+          "M": "Combine everyone's ideas into one topic",
+          "F": "Volcano. Everyone loves a volcano"
+        }
+      ],
+      [
+        "Your role in the group is...",
+        {
+          "A": "The one who made the timeline",
+          "D": "The one who records and checks the results",
+          "M": "The one handling the model, the poster and the group",
+          "F": "The one who finishes everything the night before"
+        }
+      ],
+      [
+        "The experiment gives a different result than expected. You...",
+        {
+          "A": "Go back to the plan and see which step changed",
+          "D": "Repeat it three times before believing it",
+          "M": "Get someone to retest while I fix the poster",
+          "F": "Write on the poster: \"Surprising result!\""
+        }
+      ],
+      [
+        "At the fair, a judge asks a tough question. You...",
+        {
+          "A": "Walk them through the project step by step",
+          "D": "Show the table with every test",
+          "M": "Answer and bring in the teammate who knows more",
+          "F": "Run the experiment right there in front of them"
+        }
+      ],
+      [
+        "Your biggest flaw at the science fair:",
+        {
+          "A": "I plan so much the testing gets pushed back",
+          "D": "I test so much we run out of materials",
+          "M": "I do a hundred things and forget the tape",
+          "F": "I hand it in with the paint still wet"
+        }
+      ],
+      [
+        "The fair's over. You...",
+        {
+          "A": "Note what to improve for the next project",
+          "D": "Check the score and the judges' comments",
+          "M": "Help pack up and already plan the next one",
+          "F": "Take the model home and that's that"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "科学展上你是哪个泡泡？",
+    "lead": "每个科学展项目里都有同样的4种人。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "题目还没定，你的项目时间表已经做好了。",
+        "对你来说，科学展从纸上开始：假设、材料、步骤，每一步都有截止日期。到了展出那天，海报做好了，模型也稳稳立着。",
+        "把一个零散的想法变成能成功的项目。",
+        "规划太久，实验拖到最后一刻。",
+        "先写计划，再做火山。"
+      ],
+      "D": [
+        "侦探",
+        "每个结果都要再测一遍，才能写上海报。",
+        "你测量、重复、核对每一个数字。实验成功了，你还想知道为什么。正因为有你，项目才经得起评委的任何提问。",
+        "评委问最难的问题，你也答得上来。",
+        "反复做实验，把小苏打都用光了。",
+        "成功一次不算数，再来一次看看。"
+      ],
+      "M": [
+        "指挥家",
+        "你同时做模型、海报和讲解。",
+        "你什么都一起管：分任务、贴海报、练讲解，还顺手帮隔壁组。别人只做一部分，你让整个展位都动起来。",
+        "让整个小组像一个人一样配合。",
+        "同时开工太多，胶水用到一半没了。",
+        "你来涂色，我来练讲解，谁看到剪刀了？"
+      ],
+      "F": [
+        "终结者",
+        "做完的项目胜过完美的项目。",
+        "你不等天才点子。选个题目，做出来，带去展出。别人还在争论标题，你的火山已经喷发了。",
+        "展出当天，项目一定准备好。",
+        "颜料还没干就把海报贴上去。",
+        "能用吗？能用就带上！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据项目的需要切换角色：该规划时规划，值得测试时测试，时间紧时带动小组，该收尾时就收尾。",
+        "成为此刻项目最需要的人。",
+        "别人不知道该给你分配什么任务。",
+        "看情况。展位还缺什么？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢一份好计划。",
+      "D": "不核对过的结果你可不认。",
+      "M": "你能同时推进项目的好几部分。",
+      "F": "关键时刻，你不再争论，直接交付。"
+    },
+    "Q": [
+      [
+        "科学展的火山模型在厨房里喷发了。你……",
+        {
+          "A": "按计划重新做",
+          "D": "找出哪个用量错了",
+          "M": "边打扫边练讲解",
+          "F": "带张爆发的照片去"
+        }
+      ],
+      [
+        "老师宣布要办科学展。你的第一反应？",
+        {
+          "A": "已经在想题目和步骤了",
+          "D": "先问清楚评分标准",
+          "M": "马上组队、分配任务",
+          "F": "随便选个题目就开始做"
+        }
+      ],
+      [
+        "该选题目了。你……",
+        {
+          "A": "列出每个想法的优缺点",
+          "D": "先查查这个实验到底能不能成功",
+          "M": "把大家的想法合成一个题目",
+          "F": "火山。谁不喜欢火山"
+        }
+      ],
+      [
+        "你在小组里的角色是……",
+        {
+          "A": "做时间表的那个人",
+          "D": "记录和核对结果的那个人",
+          "M": "同时管模型、海报和组员的那个人",
+          "F": "前一天晚上把一切做完的那个人"
+        }
+      ],
+      [
+        "实验结果和预期不一样。你……",
+        {
+          "A": "回到计划，看哪一步变了",
+          "D": "重复三次才肯相信",
+          "M": "让人重测，我先改海报",
+          "F": "在海报上写：“意外的发现！”"
+        }
+      ],
+      [
+        "展出时，评委问了一个难题。你……",
+        {
+          "A": "一步一步讲解整个项目",
+          "D": "拿出记录所有测试的表格",
+          "M": "先回答，再叫懂得更多的组员来",
+          "F": "当场在评委面前做一遍实验"
+        }
+      ],
+      [
+        "你在科学展上最大的毛病：",
+        {
+          "A": "规划太多，实验一拖再拖",
+          "D": "测试太多，材料都用完了",
+          "M": "同时做太多事，忘了带胶带",
+          "F": "颜料还没干就交上去了"
+        }
+      ],
+      [
+        "科学展结束了。你……",
+        {
+          "A": "记下下个项目要改进的地方",
+          "D": "核对分数和评委的评语",
+          "M": "帮忙收拾，顺便约好下一个项目",
+          "F": "把模型带回家，完事"
+        }
+      ]
+    ]
+  }
+}

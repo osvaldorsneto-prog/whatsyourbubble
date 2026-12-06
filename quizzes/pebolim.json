@@ -1,0 +1,384 @@
+{
+  "slug": "pebolim",
+  "criado_em": "2026-12-06",
+  "categoria": "jogos",
+  "mascote": "M",
+  "pt": {
+    "titulo": "Que bolha você é no pebolim?",
+    "lead": "Toda partida de pebolim tem os mesmos 4 tipos de jogador. Qual deles é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você tem uma tática pronta antes da bola cair na mesa.",
+        "Pra você, pebolim é estratégia. Você sabe qual barra protege, quando tocar de lado e de onde sai o chute. Enquanto os outros giram tudo, você joga com plano.",
+        "Montar a jogada que ninguém esperava.",
+        "Pensar tanto na tática que a bola passa.",
+        "Segura no meio que eu preparo o chute."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhum gol vale sem você conferir se a bola entrou.",
+        "Você confere o placar, a regra do giro e se a mesa tá nivelada. Ninguém te passa a perna com um gol duvidoso. É graças a você que a partida termina sem discussão.",
+        "Saber a regra certa na hora da briga.",
+        "Parar o jogo pra checar se a mesa tá torta.",
+        "Peraí. Essa bola entrou mesmo?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você joga com duas barras e ainda narra a partida.",
+        "Você cuida de tudo junto: ataque, defesa, placar e a fila de quem joga depois. Enquanto os outros mexem uma barra, você mantém a mesa inteira animada.",
+        "Fazer todo mundo querer jogar mais uma.",
+        "Narrar tanto que esquece de defender.",
+        "Quem tá de fora? Na próxima vocês entram!"
+      ],
+      "F": [
+        "O Finalizador",
+        "Bola no pé do boneco, bola no gol.",
+        "Você não fica trocando passe nem estudando o adversário. A bola chegou, você chuta. Enquanto os outros pensam na jogada, você já marcou.",
+        "Transformar qualquer bola em gol.",
+        "Chutar tão rápido que às vezes é gol contra.",
+        "Tá na minha barra? Já era."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a partida pede: monta a jogada quando precisa, confere quando vale a pena, anima a mesa quando junta gente e chuta quando é hora.",
+        "Ser o parceiro que a dupla precisa naquele momento.",
+        "Ninguém saber se te põe no ataque ou na defesa.",
+        "Depende. Tô no ataque ou no gol?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de jogar com tática.",
+      "D": "você não deixa gol duvidoso passar.",
+      "M": "você cuida da mesa inteira ao mesmo tempo.",
+      "F": "na hora certa, você para de pensar e chuta."
+    },
+    "Q": [
+      [
+        "Você gira a barra com tudo e faz gol contra. E agora?",
+        {
+          "A": "Mudo a tática na hora",
+          "D": "Confiro se entrou mesmo",
+          "M": "Animo a dupla e sigo",
+          "F": "Bola no meio, próxima!"
+        }
+      ],
+      [
+        "Alguém chama pra uma partida de pebolim. Primeira reação?",
+        {
+          "A": "Já penso em quem fica no ataque e na defesa",
+          "D": "Pergunto se pode girar a barra",
+          "M": "Monto as duplas e organizo a fila",
+          "F": "Pego a barra e falo \"bora\""
+        }
+      ],
+      [
+        "Escolhendo a posição, você prefere...",
+        {
+          "A": "A defesa, de onde dá pra ler o jogo",
+          "D": "A posição que o adversário menos protege",
+          "M": "Tanto faz, eu revezo e ajudo o parceiro",
+          "F": "O ataque, lógico"
+        }
+      ],
+      [
+        "Seu papel na dupla é...",
+        {
+          "A": "Quem combina a jogada antes",
+          "D": "Quem confere o placar",
+          "M": "Quem defende, ataca e ainda narra",
+          "F": "Quem faz os gols"
+        }
+      ],
+      [
+        "O adversário faz um gol muito rápido. Você pensa:",
+        {
+          "A": "\"Preciso fechar aquele lado\"",
+          "D": "\"Será que ele girou a barra?\"",
+          "M": "\"Bora, parceiro, a gente vira!\"",
+          "F": "\"Me passa a bola que eu devolvo\""
+        }
+      ],
+      [
+        "A bola fica parada num canto onde ninguém alcança. Você...",
+        {
+          "A": "Sei o ângulo exato pra tirar ela dali",
+          "D": "Checo se a mesa tá desnivelada",
+          "M": "Chamo todo mundo pra decidir o que fazer",
+          "F": "Dou um tapinha na mesa e segue o jogo"
+        }
+      ],
+      [
+        "Seu maior defeito no pebolim:",
+        {
+          "A": "Penso tanto na jogada que a bola passa",
+          "D": "Paro o jogo pra conferir tudo",
+          "M": "Falo tanto que esqueço de defender",
+          "F": "Chuto tão rápido que faço gol contra"
+        }
+      ],
+      [
+        "Fim da partida. Você...",
+        {
+          "A": "Já penso na tática pra revanche",
+          "D": "Confiro se o placar tá certo",
+          "M": "Chamo a próxima dupla da fila",
+          "F": "Peço revanche na hora"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble at table football?",
+    "lead": "Every table football match has the same 4 kinds of player. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You've got a tactic ready before the ball hits the table.",
+        "For you, table football is strategy. You know which rod guards, when to pass sideways and where the shot comes from. While others spin everything, you play with a plan.",
+        "Setting up the move nobody saw coming.",
+        "Thinking about tactics so long the ball slips past.",
+        "Hold the middle, I'll set up the shot."
+      ],
+      "D": [
+        "The Detective",
+        "No goal counts until you've checked it went in.",
+        "You check the score, the no-spinning rule and whether the table is level. Nobody sneaks a dodgy goal past you. You're the reason the match ends without an argument.",
+        "Knowing the right rule when things get heated.",
+        "Stopping the game to see if the table's wonky.",
+        "Hang on. Did that actually go in?"
+      ],
+      "M": [
+        "The Maestro",
+        "You play two rods and commentate at the same time.",
+        "You handle it all together: attack, defence, the score and the queue of who's next. While others work one rod, you keep the whole table buzzing.",
+        "Making everyone want one more game.",
+        "Commentating so much you forget to defend.",
+        "Who's waiting? You two are on next!"
+      ],
+      "F": [
+        "The Finisher",
+        "Ball at your feet, ball in the net.",
+        "You don't bother passing or studying the other side. The ball arrives, you shoot. While others are thinking about the move, you've already scored.",
+        "Turning any ball into a goal.",
+        "Shooting so fast it's sometimes an own goal.",
+        "It's on my rod? Game over."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the match needs: you set things up when it matters, check when it's worth it, liven up the table when a crowd gathers and shoot when it's time.",
+        "Being the teammate the pair needs right now.",
+        "Nobody knowing whether to put you up front or in goal.",
+        "Depends. Am I attacking or in goal?"
+      ]
+    },
+    "S2": {
+      "A": "you still like playing with a tactic.",
+      "D": "you never let a dodgy goal slide.",
+      "M": "you look after the whole table at once.",
+      "F": "when it counts, you stop thinking and shoot."
+    },
+    "Q": [
+      [
+        "You spin the rod like crazy and score an own goal. Now what?",
+        {
+          "A": "Change tactics right away",
+          "D": "Check it really went in",
+          "M": "Cheer my partner and go on",
+          "F": "Kick off, next one!"
+        }
+      ],
+      [
+        "Someone asks if you want a game of table football. First reaction?",
+        {
+          "A": "I'm already working out who plays up front and who defends",
+          "D": "I ask if spinning is allowed",
+          "M": "I sort out the pairs and the queue",
+          "F": "I grab a rod and say \"let's go\""
+        }
+      ],
+      [
+        "Picking a position, you prefer...",
+        {
+          "A": "Defence, where I can read the game",
+          "D": "Wherever the other side guards the least",
+          "M": "Don't mind, I'll swap and help my partner",
+          "F": "Attack, obviously"
+        }
+      ],
+      [
+        "Your role in the pair is...",
+        {
+          "A": "The one who plans the moves",
+          "D": "The one keeping an eye on the score",
+          "M": "The one defending, attacking and commentating",
+          "F": "The one scoring the goals"
+        }
+      ],
+      [
+        "The other side scores a lightning-fast goal. You think:",
+        {
+          "A": "\"I need to close off that side\"",
+          "D": "\"Did they just spin the rod?\"",
+          "M": "\"Come on, partner, we can turn this round!\"",
+          "F": "\"Give me the ball, I'll pay them back\""
+        }
+      ],
+      [
+        "The ball gets stuck in a corner nobody can reach. You...",
+        {
+          "A": "Know the exact angle to get it out",
+          "D": "Check whether the table is level",
+          "M": "Get everyone to decide what to do",
+          "F": "Give the table a little tap and carry on"
+        }
+      ],
+      [
+        "Your biggest flaw at table football:",
+        {
+          "A": "I think so long about the move the ball gets past",
+          "D": "I stop the game to check everything",
+          "M": "I talk so much I forget to defend",
+          "F": "I shoot so fast I score own goals"
+        }
+      ],
+      [
+        "Match over. You...",
+        {
+          "A": "Start planning tactics for the rematch",
+          "D": "Check the score is right",
+          "M": "Call up the next pair in the queue",
+          "F": "Demand a rematch on the spot"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "玩桌上足球时你是哪个泡泡？",
+    "lead": "每场桌上足球都有同样的4种玩家。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "球还没落到桌上，你的战术已经想好了。",
+        "对你来说，桌上足球就是策略。你知道哪根杆负责防守，什么时候横传，从哪里射门。别人乱转一通，你按计划来。",
+        "打出谁都没想到的配合。",
+        "战术想太久，球已经溜过去了。",
+        "你守住中间，我来组织射门。"
+      ],
+      "D": [
+        "侦探",
+        "没经过你确认，进球不算数。",
+        "你会核对比分、能不能转杆，还有桌子平不平。谁也别想用可疑的进球蒙混过关。正因为有你，比赛结束时才没人吵架。",
+        "争执时最清楚规则。",
+        "停下比赛检查桌子歪没歪。",
+        "等等，这球真的进了吗？"
+      ],
+      "M": [
+        "指挥家",
+        "你一边操控两根杆，一边还在解说。",
+        "你什么都一起管：进攻、防守、比分，还有下一轮谁上。别人只动一根杆，你让整张球桌都热闹起来。",
+        "让每个人都想再来一局。",
+        "解说太投入，忘了防守。",
+        "谁在等？下一局你们上！"
+      ],
+      "F": [
+        "终结者",
+        "球到脚下，球就进网。",
+        "你不传球，也不研究对手。球一来，你就射。别人还在想配合，你已经进球了。",
+        "把任何球都变成进球。",
+        "射得太快，偶尔是乌龙球。",
+        "到我这根杆了？稳了。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据比赛的需要切换角色：该组织时组织，值得核对时核对，人多时活跃气氛，该射门时就射门。",
+        "成为此刻搭档最需要的队友。",
+        "别人不知道该让你进攻还是守门。",
+        "看情况。我打前锋还是守门？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢按战术来打。",
+      "D": "可疑的进球你绝不放过。",
+      "M": "你能同时照顾整张球桌。",
+      "F": "关键时刻，你不再多想，直接射门。"
+    },
+    "Q": [
+      [
+        "你猛转球杆，结果踢进了乌龙球。然后呢？",
+        {
+          "A": "马上换战术",
+          "D": "确认球真的进了没",
+          "M": "给搭档打气，继续",
+          "F": "发球，下一个！"
+        }
+      ],
+      [
+        "有人叫你玩桌上足球。你的第一反应？",
+        {
+          "A": "已经在想谁打前锋谁防守",
+          "D": "先问能不能转杆",
+          "M": "分好组，安排排队顺序",
+          "F": "抓起球杆说“来吧”"
+        }
+      ],
+      [
+        "选位置时，你更喜欢……",
+        {
+          "A": "防守，能看清整场比赛",
+          "D": "对手防得最弱的位置",
+          "M": "都行，我换着来帮搭档",
+          "F": "当然是进攻"
+        }
+      ],
+      [
+        "你在组合里的角色是……",
+        {
+          "A": "提前商量配合的那个人",
+          "D": "盯着比分的那个人",
+          "M": "又防守又进攻还在解说的那个人",
+          "F": "负责进球的那个人"
+        }
+      ],
+      [
+        "对手闪电般进了一球。你心想：",
+        {
+          "A": "“我得把那一侧堵上”",
+          "D": "“他刚才是不是转杆了？”",
+          "M": "“加油搭档，我们能翻盘！”",
+          "F": "“把球给我，我马上还回去”"
+        }
+      ],
+      [
+        "球卡在一个谁都够不到的角落。你……",
+        {
+          "A": "知道用什么角度把它弄出来",
+          "D": "检查桌子是不是不平",
+          "M": "叫大家一起商量怎么办",
+          "F": "轻拍一下桌子，继续比赛"
+        }
+      ],
+      [
+        "你玩桌上足球最大的毛病：",
+        {
+          "A": "想配合想太久，球溜过去了",
+          "D": "老是停下比赛检查一切",
+          "M": "话太多，忘了防守",
+          "F": "射得太快，踢进乌龙球"
+        }
+      ],
+      [
+        "比赛结束了。你……",
+        {
+          "A": "开始为复仇赛想战术",
+          "D": "核对比分对不对",
+          "M": "叫下一组上场",
+          "F": "马上要求再来一局"
+        }
+      ]
+    ]
+  }
+}

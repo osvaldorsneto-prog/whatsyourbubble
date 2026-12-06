@@ -1,0 +1,384 @@
+{
+  "slug": "adestrar-o-cachorro",
+  "criado_em": "2026-12-06",
+  "categoria": "pets",
+  "mascote": "F",
+  "pt": {
+    "titulo": "Que bolha você é adestrando o cachorro?",
+    "lead": "Todo mundo que tenta ensinar truque pro cachorro é de um destes 4 tipos. Qual é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Seu cachorro tem plano de treino com etapas e metas.",
+        "Pra você, adestrar começa com um plano: um comando por semana, sempre no mesmo horário, do mais fácil pro mais difícil. Devagar, o cachorro aprende tudo.",
+        "Ensinar com constância até virar hábito.",
+        "Seguir tanto o plano que o cachorro dorme no meio.",
+        "Hoje é dia de \"senta\". \"Fica\" é semana que vem."
+      ],
+      "D": [
+        "O Detetive",
+        "Você percebe na hora o que confundiu o cachorro.",
+        "Você presta atenção em tudo: no tom da voz, no gesto, no petisco que ele mais gosta. Se o treino não funcionou, você descobre por quê. Por isso seu cachorro te entende tão bem.",
+        "Entender o cachorro melhor que ninguém.",
+        "Analisar tanto que o treino nem começa.",
+        "Ele deitou porque eu baixei a mão. Anotado."
+      ],
+      "M": [
+        "O Maestro",
+        "Você treina o cachorro, atende o portão e cuida do resto junto.",
+        "Você cuida de tudo ao mesmo tempo: treina o \"senta\", segura a guia, conversa com o vizinho e ainda ensina as crianças a dar o comando. Com você, o treino vira programa da família.",
+        "Fazer a casa inteira participar do treino.",
+        "Ensinar três truques juntos e misturar os comandos.",
+        "Senta, dá a pata... alguém pega o petisco?"
+      ],
+      "F": [
+        "O Finalizador",
+        "Truque meio certo já ganha petisco.",
+        "Você não espera a execução perfeita. Ele quase sentou? Valeu! Bora pro próximo. Enquanto os outros ainda planejam o treino, seu cachorro já sabe cinco truques do jeito dele.",
+        "Fazer o treino acontecer todo dia.",
+        "Dar o petisco antes do truque terminar.",
+        "Quase sentou. Tá ótimo, toma!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme o cachorro pede: planeja quando precisa, observa quando ele se confunde, envolve a família quando dá e comemora quando é hora.",
+        "Ser o treinador que o cachorro precisa naquele dia.",
+        "Nem o cachorro saber que versão sua vai aparecer.",
+        "Depende. Ele tá com fome ou com sono?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de um treino bem planejado.",
+      "D": "você repara em cada detalhe do cachorro.",
+      "M": "você cuida de mil coisas enquanto treina.",
+      "F": "na hora certa, você comemora e segue em frente."
+    },
+    "Q": [
+      [
+        "Você diz \"senta\" e o cachorro deita, rola e te dá a pata. Você...",
+        {
+          "A": "Volto pro passo 1 do treino",
+          "D": "Vejo onde ele se confundiu",
+          "M": "Aproveito e ensino \"rola\"",
+          "F": "Dou o petisco assim mesmo"
+        }
+      ],
+      [
+        "Você decide que o cachorro vai aprender truques. Primeira reação?",
+        {
+          "A": "Monto um plano com um truque por semana",
+          "D": "Pesquiso qual método funciona melhor",
+          "M": "Chamo a família toda pra participar",
+          "F": "Pego um petisco e começo agora"
+        }
+      ],
+      [
+        "Na hora de escolher o petisco do treino, você...",
+        {
+          "A": "Separo porções pequenas pra cada sessão",
+          "D": "Testo qual ele gosta mais",
+          "M": "Encho os bolsos com três tipos diferentes",
+          "F": "Uso o que tiver no armário"
+        }
+      ],
+      [
+        "Seu papel no treino é...",
+        {
+          "A": "Quem fez o cronograma de truques",
+          "D": "Quem observa cada reação do cachorro",
+          "M": "Quem treina, filma e ainda atende a porta",
+          "F": "Quem garante que o treino acontece"
+        }
+      ],
+      [
+        "No meio do treino, passa um gato na rua. Você...",
+        {
+          "A": "Já tinha planejado treinar longe da janela",
+          "D": "Percebo que ele sempre se distrai nesse horário",
+          "M": "Seguro a guia, fecho a cortina e sigo",
+          "F": "Pronto, hoje o treino acabou"
+        }
+      ],
+      [
+        "Visita chega e você quer mostrar o truque novo. Você...",
+        {
+          "A": "Repito a sequência exata do treino",
+          "D": "Confiro se ele tá calmo antes de pedir",
+          "M": "Mostro o truque e sirvo o café junto",
+          "F": "Peço o truque e aceito o que vier"
+        }
+      ],
+      [
+        "Seu maior defeito adestrando o cachorro:",
+        {
+          "A": "Sigo tanto o plano que ele perde o interesse",
+          "D": "Analiso tanto que o treino nem começa",
+          "M": "Ensino três truques juntos e misturo tudo",
+          "F": "Dou o petisco antes da hora"
+        }
+      ],
+      [
+        "Fim do treino. Você...",
+        {
+          "A": "Anoto o progresso do dia",
+          "D": "Reviso o vídeo pra ver o que melhorar",
+          "M": "Já marco o treino de amanhã com a família",
+          "F": "Deito no sofá com ele e pronto"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble when training your dog?",
+    "lead": "Everyone who tries to teach their dog tricks is one of these 4 types. Which are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "Your dog has a training plan with stages and goals.",
+        "For you, training starts with a plan: one command a week, always at the same time, from easiest to hardest. Bit by bit, your dog learns everything.",
+        "Teaching consistently until it sticks.",
+        "Sticking to the plan so hard the dog falls asleep.",
+        "Today is \"sit\". \"Stay\" is next week."
+      ],
+      "D": [
+        "The Detective",
+        "You spot straight away what confused your dog.",
+        "You notice everything: your tone of voice, your hand signal, the treat they love most. If a session didn't work, you figure out why. That's why your dog understands you so well.",
+        "Understanding the dog better than anyone.",
+        "Analysing so much the session never starts.",
+        "He lay down because I lowered my hand. Noted."
+      ],
+      "M": [
+        "The Maestro",
+        "You train the dog, answer the door and handle the rest at once.",
+        "You do it all at the same time: practising \"sit\", holding the lead, chatting to the neighbour and teaching the kids to give commands. With you, training becomes a family event.",
+        "Getting the whole household involved.",
+        "Teaching three tricks at once and mixing up the commands.",
+        "Sit, paw... can someone grab the treats?"
+      ],
+      "F": [
+        "The Finisher",
+        "A half-done trick still earns a treat.",
+        "You don't wait for perfect. Did he almost sit? Good boy! On to the next one. While others are still planning, your dog already knows five tricks in his own way.",
+        "Making sure training happens every day.",
+        "Handing over the treat before the trick is done.",
+        "Nearly sat. Brilliant, here you go!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as your dog needs: you plan when it matters, watch closely when they're confused, get the family involved when you can and celebrate when it's time.",
+        "Being the trainer your dog needs that day.",
+        "Not even the dog knowing which version of you will show up.",
+        "Depends. Is he hungry or sleepy?"
+      ]
+    },
+    "S2": {
+      "A": "you still like a well-planned session.",
+      "D": "you notice every little thing about your dog.",
+      "M": "you juggle a thousand things while training.",
+      "F": "when it counts, you celebrate and move on."
+    },
+    "Q": [
+      [
+        "You say \"sit\" and your dog lies down, rolls over and offers a paw. You...",
+        {
+          "A": "Go back to step one",
+          "D": "Work out what confused him",
+          "M": "Teach \"roll over\" while I'm at it",
+          "F": "Give him the treat anyway"
+        }
+      ],
+      [
+        "You decide your dog is going to learn tricks. First reaction?",
+        {
+          "A": "I make a plan with one trick a week",
+          "D": "I look up which method works best",
+          "M": "I get the whole family to join in",
+          "F": "I grab a treat and start right now"
+        }
+      ],
+      [
+        "When picking training treats, you...",
+        {
+          "A": "Portion out small amounts for each session",
+          "D": "Test which one he likes best",
+          "M": "Fill my pockets with three different kinds",
+          "F": "Use whatever's in the cupboard"
+        }
+      ],
+      [
+        "Your role in training is...",
+        {
+          "A": "The one who made the trick schedule",
+          "D": "The one watching every reaction",
+          "M": "The one training, filming and answering the door",
+          "F": "The one making sure training actually happens"
+        }
+      ],
+      [
+        "Halfway through, a cat walks past outside. You...",
+        {
+          "A": "Already planned to train away from the window",
+          "D": "Notice he always gets distracted at this time",
+          "M": "Hold the lead, close the curtain and carry on",
+          "F": "Right, that's training done for today"
+        }
+      ],
+      [
+        "Guests arrive and you want to show off the new trick. You...",
+        {
+          "A": "Repeat the exact training routine",
+          "D": "Check he's calm before asking",
+          "M": "Show the trick while serving the coffee",
+          "F": "Ask for the trick and take whatever comes"
+        }
+      ],
+      [
+        "Your biggest flaw when training your dog:",
+        {
+          "A": "I stick to the plan so much he loses interest",
+          "D": "I analyse so much we never start",
+          "M": "I teach three tricks at once and mix them up",
+          "F": "I hand out the treat too early"
+        }
+      ],
+      [
+        "Training's over. You...",
+        {
+          "A": "Log today's progress",
+          "D": "Rewatch the video to see what to improve",
+          "M": "Book tomorrow's session with the family",
+          "F": "Flop on the sofa with him and that's that"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "训练狗狗时你是哪个泡泡？",
+    "lead": "每个想教狗狗学本领的人都属于这4种之一。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "你的狗狗有一份分阶段、有目标的训练计划。",
+        "对你来说，训练从计划开始：每周一个口令，固定时间，从易到难。一点一点地，狗狗什么都学会了。",
+        "坚持训练，直到变成习惯。",
+        "太按计划来，狗狗练着练着睡着了。",
+        "今天练“坐下”，“别动”下周再说。"
+      ],
+      "D": [
+        "侦探",
+        "狗狗哪里搞混了，你一眼就看出来。",
+        "你什么都留意：语气、手势、它最爱的零食。训练没效果，你一定能找出原因。所以你的狗狗特别懂你。",
+        "比谁都懂自家狗狗。",
+        "分析太多，训练还没开始。",
+        "它趴下是因为我把手放低了。记下了。"
+      ],
+      "M": [
+        "指挥家",
+        "你一边训狗，一边开门，一边把别的事也办了。",
+        "你什么都同时进行：练“坐下”、牵着绳子、跟邻居聊天，还教孩子们下口令。有你在，训练变成了全家活动。",
+        "让全家都参与训练。",
+        "同时教三个动作，把口令都搞混了。",
+        "坐下、握手……谁帮我拿下零食？"
+      ],
+      "F": [
+        "终结者",
+        "动作做对一半，也能拿零食。",
+        "你不等完美。它差点坐下了？真棒！下一个。别人还在做计划，你的狗狗已经用自己的方式学会了五个动作。",
+        "保证每天都在训练。",
+        "动作还没做完就给零食。",
+        "差不多坐下了，很好，给你！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据狗狗的需要切换角色：该计划时计划，它搞混时仔细观察，能叫上家人时一起来，该庆祝时就庆祝。",
+        "成为狗狗那天最需要的训练师。",
+        "连狗狗都不知道今天来的是哪个你。",
+        "看情况。它是饿了还是困了？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢计划周全的训练。",
+      "D": "狗狗的每个小细节你都看在眼里。",
+      "M": "你训练时还能同时顾着一千件事。",
+      "F": "关键时刻，你夸一句就继续前进。"
+    },
+    "Q": [
+      [
+        "你说“坐下”，狗狗却趴下、打滚、还跟你握手。你……",
+        {
+          "A": "回到训练第一步",
+          "D": "找出它哪里搞混了",
+          "M": "顺便教它“打滚”",
+          "F": "照样给零食"
+        }
+      ],
+      [
+        "你决定教狗狗学本领。你的第一反应？",
+        {
+          "A": "做个计划，每周一个动作",
+          "D": "先查哪种方法最有效",
+          "M": "叫全家一起参与",
+          "F": "拿块零食，马上开始"
+        }
+      ],
+      [
+        "挑训练用的零食时，你会……",
+        {
+          "A": "每次训练分好小份",
+          "D": "测试它最喜欢哪一种",
+          "M": "口袋里塞满三种不同的零食",
+          "F": "柜子里有什么用什么"
+        }
+      ],
+      [
+        "你在训练中的角色是……",
+        {
+          "A": "排好动作时间表的那个人",
+          "D": "观察狗狗每个反应的那个人",
+          "M": "又训练又录像还去开门的那个人",
+          "F": "确保训练真的进行的那个人"
+        }
+      ],
+      [
+        "训练到一半，窗外走过一只猫。你……",
+        {
+          "A": "早就计划好远离窗户训练",
+          "D": "发现它每到这个时间就分心",
+          "M": "拉住绳子、拉上窗帘，继续",
+          "F": "好了，今天就练到这儿"
+        }
+      ],
+      [
+        "客人来了，你想展示新学的动作。你……",
+        {
+          "A": "照着训练时的流程一步步来",
+          "D": "先确认它冷静下来再下口令",
+          "M": "一边展示动作一边上咖啡",
+          "F": "下个口令，它做成啥样都行"
+        }
+      ],
+      [
+        "你训练狗狗时最大的毛病：",
+        {
+          "A": "太按计划来，它都没兴趣了",
+          "D": "分析太多，训练迟迟不开始",
+          "M": "同时教三个动作，全搞混了",
+          "F": "零食给得太早"
+        }
+      ],
+      [
+        "训练结束了。你……",
+        {
+          "A": "记下今天的进度",
+          "D": "回看视频，找出可以改进的地方",
+          "M": "和家人约好明天的训练",
+          "F": "和它一起瘫在沙发上，完事"
+        }
+      ]
+    ]
+  }
+}
