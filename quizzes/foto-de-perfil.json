@@ -1,0 +1,384 @@
+{
+  "slug": "foto-de-perfil",
+  "criado_em": "2026-12-08",
+  "categoria": "celular",
+  "mascote": "F",
+  "pt": {
+    "titulo": "Que bolha você é trocando a foto de perfil?",
+    "lead": "Trocar a foto de perfil é uma decisão séria. Qual bolha é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você planeja a foto de perfil como um ensaio.",
+        "Pra você, foto de perfil tem roteiro: luz certa, fundo limpo e ângulo testado. Por isso a sua dura anos sem ninguém enjoar.",
+        "Escolher a foto que vai durar.",
+        "Planejar tanto que fica anos com a mesma foto.",
+        "Luz da tarde, fundo claro. Amanhã às cinco."
+      ],
+      "D": [
+        "O Detetive",
+        "Você dá zoom em cada foto antes de escolher.",
+        "Você confere o cabelo, o fundo e até o que aparece no reflexo dos óculos. Ninguém pega uma foto sua com alguém piscando lá atrás.",
+        "Achar o detalhe que ia passar batido.",
+        "Analisar tanto que nenhuma foto passa.",
+        "Espera, quem é aquele no fundo?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você troca a foto do perfil, do grupo e o fundo de tela de uma vez.",
+        "Você cuida de tudo junto: escolhe a foto, ajusta o filtro, atualiza todos os apps e ainda manda pra três amigos opinarem. Quando acaba, o celular inteiro está de cara nova.",
+        "Renovar tudo numa tacada só.",
+        "Pedir tanta opinião que vira votação.",
+        "Pera, deixa eu trocar em todo lugar."
+      ],
+      "F": [
+        "O Finalizador",
+        "Foto boa é a que já tá no perfil.",
+        "Você não fica escolhendo filtro nem ângulo. Abre a galeria, pega a primeira que ficou boa e troca. Enquanto os outros comparam vinte versões, a sua já ganhou curtida.",
+        "Trocar a foto em dez segundos.",
+        "Trocar por uma com o dedo na lente.",
+        "Essa serve. Trocado!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a foto pede: planeja quando precisa, confere quando vale a pena, cuida de tudo quando é dia de renovar e troca rápido quando é hora.",
+        "Ser o que cada perfil precisa.",
+        "Ninguém te reconhecer, porque cada foto é de um jeito.",
+        "Depende. É perfil de quê?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo planejado.",
+      "D": "você não deixa um detalhe passar.",
+      "M": "você cuida de mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você para de escolher e troca."
+    },
+    "Q": [
+      [
+        "Hora de trocar a foto de perfil. Quantas selfies você tira?",
+        {
+          "A": "Umas dez, com a luz planejada",
+          "D": "Cinquenta, e dou zoom em todas",
+          "M": "Vinte, e mando pro grupo votar",
+          "F": "Uma. Ficou boa? Trocado"
+        }
+      ],
+      [
+        "Antes de escolher a foto, você...",
+        {
+          "A": "Penso no fundo, na luz e na roupa",
+          "D": "Olho as fotos antigas pra não repetir",
+          "M": "Peço opinião pra três amigos ao mesmo tempo",
+          "F": "Abro a galeria e pego a primeira boa"
+        }
+      ],
+      [
+        "Na foto perfeita, tem alguém piscando no fundo. Você...",
+        {
+          "A": "Marco outra sessão de fotos",
+          "D": "Dou zoom pra ver se dá pra notar",
+          "M": "Recorto, ponho filtro e resolvo",
+          "F": "Ninguém vai reparar. Vai assim"
+        }
+      ],
+      [
+        "Filtro na foto de perfil:",
+        {
+          "A": "Um só, escolhido com critério",
+          "D": "Comparo o original e o filtrado lado a lado",
+          "M": "Testo todos enquanto respondo mensagens",
+          "F": "O primeiro da lista e pronto"
+        }
+      ],
+      [
+        "Quando um amigo vai trocar a foto, seu papel é...",
+        {
+          "A": "Sugerir o lugar e a hora",
+          "D": "Achar o defeito que ninguém viu",
+          "M": "Fotografar, editar e opinar ao mesmo tempo",
+          "F": "Falar \"essa tá ótima, troca logo\""
+        }
+      ],
+      [
+        "Alguém comenta \"foto nova, hein?\". Você pensa:",
+        {
+          "A": "\"Claro, planejei por uma semana\"",
+          "D": "\"Será que reparou no cabelo?\"",
+          "M": "\"Já troquei nos outros apps também\"",
+          "F": "\"Nem lembrava que tinha trocado\""
+        }
+      ],
+      [
+        "Seu maior defeito com foto de perfil:",
+        {
+          "A": "Planejo tanto que fico anos com a mesma",
+          "D": "Analiso tanto que nenhuma passa",
+          "M": "Peço tanta opinião que vira votação",
+          "F": "Troco por uma com o dedo na lente"
+        }
+      ],
+      [
+        "Foto trocada. Você...",
+        {
+          "A": "Já anoto ideias pra próxima",
+          "D": "Confiro como ficou no círculo do perfil",
+          "M": "Troco também o fundo de tela e o do grupo",
+          "F": "Fecho o app e sigo o dia"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble when changing your profile pic?",
+    "lead": "Changing your profile pic is a serious decision. Which bubble are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You plan your profile pic like a photo shoot.",
+        "For you, a profile pic has a script: the right light, a clean background and a tested angle. That's why yours lasts for years and nobody gets tired of it.",
+        "Choosing a photo that'll stand the test of time.",
+        "Planning so much you keep the same pic for years.",
+        "Afternoon light, plain background. Tomorrow at five."
+      ],
+      "D": [
+        "The Detective",
+        "You zoom into every photo before choosing.",
+        "You check your hair, the background and even what's reflected in your glasses. Nobody catches you with someone blinking in the back of your pic.",
+        "Spotting the detail everyone else would miss.",
+        "Analysing so much that no photo ever passes.",
+        "Wait, who's that in the background?"
+      ],
+      "M": [
+        "The Maestro",
+        "You change your profile pic, group pic and wallpaper in one go.",
+        "You handle it all together: pick the photo, tweak the filter, update every app and still send it to three friends for their opinion. When you're done, your whole phone has a fresh look.",
+        "Refreshing everything in one sweep.",
+        "Asking so many people it turns into a vote.",
+        "Hang on, let me change it everywhere."
+      ],
+      "F": [
+        "The Finisher",
+        "The best pic is the one already up.",
+        "You don't fuss over filters or angles. Open the gallery, grab the first decent one, swap it. While others compare twenty versions, yours already has likes.",
+        "Changing your pic in ten seconds.",
+        "Swapping to one with your finger over the lens.",
+        "That'll do. Done!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the photo needs: you plan when it matters, check when it's worth it, juggle everything on a refresh day and swap fast when it's time.",
+        "Being whatever each profile needs.",
+        "Nobody recognising you, because every pic is different.",
+        "Depends. Which profile is it for?"
+      ]
+    },
+    "S2": {
+      "A": "you still like everything planned.",
+      "D": "you don't let a single detail slip past.",
+      "M": "you juggle a thousand things at once.",
+      "F": "when it counts, you stop choosing and swap it."
+    },
+    "Q": [
+      [
+        "Time for a new profile pic. How many selfies do you take?",
+        {
+          "A": "About ten, with planned lighting",
+          "D": "Fifty, and I zoom into every one",
+          "M": "Twenty, and the group chat votes",
+          "F": "One. Looks fine? Done"
+        }
+      ],
+      [
+        "Before choosing the photo, you...",
+        {
+          "A": "Think about background, light and outfit",
+          "D": "Scroll old pics so I don't repeat one",
+          "M": "Ask three friends for opinions at once",
+          "F": "Open the gallery and take the first good one"
+        }
+      ],
+      [
+        "In the perfect photo, someone's blinking in the back. You...",
+        {
+          "A": "Book another photo session",
+          "D": "Zoom in to see if it's noticeable",
+          "M": "Crop it, add a filter, sorted",
+          "F": "Nobody will notice. Going with it"
+        }
+      ],
+      [
+        "Filters on your profile pic:",
+        {
+          "A": "Just one, carefully chosen",
+          "D": "I compare the original and filtered side by side",
+          "M": "I try them all while answering messages",
+          "F": "The first one on the list, done"
+        }
+      ],
+      [
+        "When a friend is changing their pic, your job is...",
+        {
+          "A": "Suggesting the place and time",
+          "D": "Finding the flaw nobody saw",
+          "M": "Shooting, editing and giving opinions at once",
+          "F": "Saying \"that one's great, just change it\""
+        }
+      ],
+      [
+        "Someone comments \"new pic, huh?\". You think:",
+        {
+          "A": "\"Of course, I planned it for a week\"",
+          "D": "\"Did they notice my hair?\"",
+          "M": "\"I changed it on the other apps too\"",
+          "F": "\"I'd forgotten I changed it\""
+        }
+      ],
+      [
+        "Your biggest profile pic flaw:",
+        {
+          "A": "I plan so much I keep the same one for years",
+          "D": "I analyse so much nothing passes",
+          "M": "I ask so many people it becomes a vote",
+          "F": "I swap to one with my finger over the lens"
+        }
+      ],
+      [
+        "Pic changed. You...",
+        {
+          "A": "Already jot down ideas for the next one",
+          "D": "Check how it looks in the little circle",
+          "M": "Change my wallpaper and group pic too",
+          "F": "Close the app and get on with my day"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "换头像时你是哪个泡泡？",
+    "lead": "换头像可是件大事。你是哪个泡泡？",
+    "T": {
+      "A": [
+        "建筑师",
+        "你把换头像当成一次拍摄来策划。",
+        "对你来说，头像要有剧本：光线对、背景干净、角度试过。所以你的头像能用好几年，谁也看不腻。",
+        "选出一张经得起时间考验的照片。",
+        "计划太多，结果好几年都用同一张。",
+        "下午的光，浅色背景。明天五点拍。"
+      ],
+      "D": [
+        "侦探",
+        "选照片之前，你会把每张都放大看。",
+        "你检查头发、背景，连眼镜里的倒影都不放过。谁也别想在你的头像背景里看到有人闭眼。",
+        "发现别人会漏掉的细节。",
+        "分析太多，一张都过不了关。",
+        "等等，背景里那个人是谁？"
+      ],
+      "M": [
+        "指挥家",
+        "你一口气换掉头像、群头像和手机壁纸。",
+        "你什么都一起管：选照片、调滤镜、更新所有App，还发给三个朋友征求意见。等你忙完，整部手机都焕然一新。",
+        "一次性全部焕新。",
+        "问的人太多，最后变成投票。",
+        "等一下，我每个地方都换一下。"
+      ],
+      "F": [
+        "终结者",
+        "最好的头像就是已经换上的那张。",
+        "你不挑滤镜也不挑角度。打开相册，拿第一张还不错的，换上。别人还在对比二十个版本，你的已经收到赞了。",
+        "十秒钟换好头像。",
+        "换上一张手指挡住镜头的照片。",
+        "就这张。换好了！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据照片的需要切换角色：该计划时计划，该检查时检查，焕新那天什么都管，该换的时候秒换。",
+        "成为每个头像最需要的样子。",
+        "没人认得出你，因为每张头像都不一样。",
+        "看情况。是哪个账号的头像？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢一切都有计划。",
+      "D": "你不会放过任何一个细节。",
+      "M": "你能同时照顾一千件事。",
+      "F": "关键时刻，你不再挑了，直接换上。"
+    },
+    "Q": [
+      [
+        "该换头像了。你会拍几张自拍？",
+        {
+          "A": "十张左右，光线提前安排好",
+          "D": "五十张，每张都放大看",
+          "M": "二十张，发到群里让大家投票",
+          "F": "一张。还行？换了"
+        }
+      ],
+      [
+        "选照片之前，你会……",
+        {
+          "A": "想好背景、光线和穿搭",
+          "D": "翻翻旧照片，免得重复",
+          "M": "同时问三个朋友的意见",
+          "F": "打开相册，拿第一张好看的"
+        }
+      ],
+      [
+        "完美的那张照片里，背景有人在眨眼。你……",
+        {
+          "A": "再约一次拍照",
+          "D": "放大看看明不明显",
+          "M": "裁掉、加滤镜，搞定",
+          "F": "没人会注意的，就它了"
+        }
+      ],
+      [
+        "头像加滤镜：",
+        {
+          "A": "只用一个，精挑细选",
+          "D": "原图和滤镜版并排对比",
+          "M": "一边回消息一边全试一遍",
+          "F": "列表里第一个，完事"
+        }
+      ],
+      [
+        "朋友要换头像时，你的角色是……",
+        {
+          "A": "建议在哪拍、几点拍",
+          "D": "找出谁都没发现的瑕疵",
+          "M": "同时负责拍、修图和给意见",
+          "F": "说“这张很好，快换”"
+        }
+      ],
+      [
+        "有人评论“换头像了？”。你心想：",
+        {
+          "A": "“当然，我计划了一个星期”",
+          "D": "“他注意到我的头发了吗？”",
+          "M": "“其他App我也都换了”",
+          "F": "“我都忘了我换过”"
+        }
+      ],
+      [
+        "你换头像最大的毛病：",
+        {
+          "A": "计划太多，好几年都用同一张",
+          "D": "分析太多，一张都过不了",
+          "M": "问太多人，变成了投票",
+          "F": "换上一张手指挡住镜头的"
+        }
+      ],
+      [
+        "头像换好了。你……",
+        {
+          "A": "已经开始记下次的点子",
+          "D": "看看在小圆圈里效果如何",
+          "M": "顺便把壁纸和群头像也换了",
+          "F": "关掉App，继续过日子"
+        }
+      ]
+    ]
+  }
+}

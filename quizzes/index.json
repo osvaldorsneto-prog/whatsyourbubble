@@ -1,6 +1,42 @@
 {
  "quizzes": [
   {
+   "slug": "pipoca",
+   "url": "/q/?s=pipoca",
+   "criado_em": "2026-12-08",
+   "categoria": "comida",
+   "mascote": "D",
+   "titulo": {
+    "pt": "Que bolha você é fazendo pipoca?",
+    "en": "What's your bubble when making popcorn?",
+    "zh": "做爆米花时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "lavar-o-carro",
+   "url": "/q/?s=lavar-o-carro",
+   "criado_em": "2026-12-08",
+   "categoria": "casa",
+   "mascote": "A",
+   "titulo": {
+    "pt": "Que bolha você é lavando o carro?",
+    "en": "What's your bubble when washing the car?",
+    "zh": "洗车时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "foto-de-perfil",
+   "url": "/q/?s=foto-de-perfil",
+   "criado_em": "2026-12-08",
+   "categoria": "celular",
+   "mascote": "F",
+   "titulo": {
+    "pt": "Que bolha você é trocando a foto de perfil?",
+    "en": "What's your bubble when changing your profile pic?",
+    "zh": "换头像时你是哪个泡泡？"
+   }
+  },
+  {
    "slug": "pebolim",
    "url": "/q/?s=pebolim",
    "criado_em": "2026-12-06",

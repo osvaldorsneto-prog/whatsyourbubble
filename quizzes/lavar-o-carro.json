@@ -1,0 +1,384 @@
+{
+  "slug": "lavar-o-carro",
+  "criado_em": "2026-12-08",
+  "categoria": "casa",
+  "mascote": "A",
+  "pt": {
+    "titulo": "Que bolha você é lavando o carro?",
+    "lead": "Lavar o carro diz muito sobre alguém. Qual bolha é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você planeja a lavagem olhando a previsão do tempo.",
+        "Pra você, lavar o carro tem ordem: teto primeiro, rodas por último e nunca antes de chuva. Por isso o seu fica limpo por mais tempo.",
+        "Escolher o dia perfeito pra lavar.",
+        "Esperar o dia perfeito e o carro ficar sujo um mês.",
+        "Sábado sem chuva? Então é às nove."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhuma mancha escapa do seu pano.",
+        "Você agacha pra ver a roda, olha o vidro contra a luz e acha a marquinha que ninguém viu. Carro que passa pela sua mão sai brilhando de verdade.",
+        "Achar a sujeira que ninguém achou.",
+        "Passar o pano tanto que a tarde acaba.",
+        "Espera, ficou uma marca no retrovisor."
+      ],
+      "M": [
+        "O Maestro",
+        "Você lava o carro, a calçada e a bicicleta de uma vez.",
+        "Você cuida de tudo junto: mangueira, balde, música e o vizinho que parou pra conversar. Enquanto lava a porta, já está aspirando o banco e arrumando o porta-luvas.",
+        "Transformar a lavagem num evento.",
+        "Começar tudo e deixar o sabão secar no capô.",
+        "Alguém segura a mangueira? Já volto com o aspirador."
+      ],
+      "F": [
+        "O Finalizador",
+        "Carro limpo é melhor que carro perfeito.",
+        "Você não fica escolhendo produto nem pano certo. Molha, ensaboa, enxágua e pronto. Enquanto os outros discutem a técnica, o seu já está secando no sol.",
+        "Deixar o carro limpo em vinte minutos.",
+        "Esquecer as rodas.",
+        "Tá limpo. Bora!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a lavagem pede: planeja quando precisa, confere quando vale a pena, cuida de tudo quando junta gente e termina quando é hora.",
+        "Ser o que a lavagem precisa naquele momento.",
+        "Ninguém saber se te entrega o balde ou a mangueira.",
+        "Depende. Onde tá mais sujo?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de lavar na ordem certa.",
+      "D": "você não deixa uma mancha passar.",
+      "M": "você cuida de mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você larga o pano e sai rodando."
+    },
+    "Q": [
+      [
+        "Você lavou o carro. Dez minutos depois, chove. Você...",
+        {
+          "A": "Culpo a previsão do tempo",
+          "D": "Saio pra ver se sujou mesmo",
+          "M": "Aproveito e lavo a calçada",
+          "F": "Pronto, enxágue grátis"
+        }
+      ],
+      [
+        "Antes de começar, você...",
+        {
+          "A": "Separo balde, pano e produto em ordem",
+          "D": "Dou uma volta no carro procurando cada mancha",
+          "M": "Ligo a música e chamo alguém pra ajudar",
+          "F": "Pego a mangueira e já começo"
+        }
+      ],
+      [
+        "Por onde você começa?",
+        {
+          "A": "Pelo teto, como manda o método",
+          "D": "Pela parte mais suja, que eu já mapeei",
+          "M": "Por tudo ao mesmo tempo",
+          "F": "Pela parte que tá mais perto"
+        }
+      ],
+      [
+        "Um passarinho deixou uma lembrança no capô. Você...",
+        {
+          "A": "Tenho um produto separado só pra isso",
+          "D": "Olho de perto pra ver se manchou a pintura",
+          "M": "Limpo enquanto conto o caso pro vizinho",
+          "F": "Tiro com o pano e sigo a vida"
+        }
+      ],
+      [
+        "Seu papel numa lavagem em grupo é...",
+        {
+          "A": "Quem definiu a ordem das partes",
+          "D": "Quem confere se ficou alguma marca",
+          "M": "Quem cuida da mangueira, da música e do lanche",
+          "F": "Quem termina antes de todo mundo"
+        }
+      ],
+      [
+        "Alguém diz \"ficou um brinco\". Você pensa:",
+        {
+          "A": "\"Claro, segui a ordem certa\"",
+          "D": "\"Tem uma marquinha no vidro de trás\"",
+          "M": "\"Ótimo, agora vamos aspirar por dentro\"",
+          "F": "\"Então bora dar uma volta\""
+        }
+      ],
+      [
+        "Seu maior defeito lavando o carro:",
+        {
+          "A": "Espero o dia perfeito e ele nunca chega",
+          "D": "Passo o pano tanto que a tarde acaba",
+          "M": "Começo tudo e o sabão seca no capô",
+          "F": "Esqueço das rodas"
+        }
+      ],
+      [
+        "Carro limpo. Você...",
+        {
+          "A": "Anoto a data da próxima lavagem",
+          "D": "Dou mais uma volta conferindo tudo",
+          "M": "Já ofereço lavar o carro de alguém",
+          "F": "Guardo a mangueira e saio pra rodar"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble when washing the car?",
+    "lead": "How you wash a car says a lot. Which bubble are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You plan the car wash around the weather forecast.",
+        "For you, washing the car has an order: roof first, wheels last and never before rain. That's why yours stays clean longer.",
+        "Picking the perfect day to wash it.",
+        "Waiting for the perfect day while the car stays dirty for a month.",
+        "Dry Saturday? Then it's nine o'clock."
+      ],
+      "D": [
+        "The Detective",
+        "No smudge escapes your cloth.",
+        "You crouch to check the wheels, hold the glass up to the light and find the mark nobody else saw. A car that goes through your hands really shines.",
+        "Finding the dirt nobody else found.",
+        "Polishing so long the afternoon's gone.",
+        "Hang on, there's a mark on the wing mirror."
+      ],
+      "M": [
+        "The Maestro",
+        "You wash the car, the driveway and the bike in one go.",
+        "You handle it all together: hose, bucket, music and the neighbour who stopped to chat. While you rinse a door, you're already hoovering the seats and tidying the glovebox.",
+        "Turning a car wash into an event.",
+        "Starting everything and letting the soap dry on the bonnet.",
+        "Can someone hold the hose? Back in a sec with the hoover."
+      ],
+      "F": [
+        "The Finisher",
+        "Clean beats perfect.",
+        "You don't fuss over products or the right cloth. Wet it, soap it, rinse it, done. While others debate technique, yours is already drying in the sun.",
+        "Getting the car clean in twenty minutes.",
+        "Forgetting the wheels.",
+        "It's clean. Let's go!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the car wash needs: you plan when it matters, check when it's worth it, juggle everything when people join in and finish when it's time.",
+        "Being whatever the car wash needs right now.",
+        "Nobody knowing whether to hand you the bucket or the hose.",
+        "Depends. Where's the dirtiest bit?"
+      ]
+    },
+    "S2": {
+      "A": "you still like washing in the right order.",
+      "D": "you don't let a single smudge slip past.",
+      "M": "you juggle a thousand things at once.",
+      "F": "when it counts, you drop the cloth and drive off."
+    },
+    "Q": [
+      [
+        "You washed the car. Ten minutes later, it rains. You...",
+        {
+          "A": "Blame the weather forecast",
+          "D": "Go out to see if it actually got dirty",
+          "M": "Use the rain to wash the driveway too",
+          "F": "Free rinse, nice"
+        }
+      ],
+      [
+        "Before you start, you...",
+        {
+          "A": "Line up bucket, cloth and products in order",
+          "D": "Walk round the car spotting every smudge",
+          "M": "Put music on and call someone to help",
+          "F": "Grab the hose and just start"
+        }
+      ],
+      [
+        "Where do you start?",
+        {
+          "A": "The roof, as the method says",
+          "D": "The dirtiest part, which I've already mapped",
+          "M": "Everywhere at once",
+          "F": "Whichever part is closest"
+        }
+      ],
+      [
+        "A bird left a little gift on the bonnet. You...",
+        {
+          "A": "Have a special product just for that",
+          "D": "Look up close to see if it marked the paint",
+          "M": "Clean it while telling the neighbour the story",
+          "F": "Wipe it off and move on"
+        }
+      ],
+      [
+        "Your role in a group car wash is...",
+        {
+          "A": "The one who set the order of the parts",
+          "D": "The one who checks for any marks left",
+          "M": "The one handling the hose, the music and the snacks",
+          "F": "The one who finishes before everyone else"
+        }
+      ],
+      [
+        "Someone says \"it's spotless\". You think:",
+        {
+          "A": "\"Of course, I followed the right order\"",
+          "D": "\"There's a tiny mark on the back window\"",
+          "M": "\"Great, now let's hoover the inside\"",
+          "F": "\"Then let's go for a drive\""
+        }
+      ],
+      [
+        "Your biggest car-washing flaw:",
+        {
+          "A": "I wait for the perfect day and it never comes",
+          "D": "I polish so long the afternoon's gone",
+          "M": "I start everything and the soap dries on",
+          "F": "I forget the wheels"
+        }
+      ],
+      [
+        "The car's clean. You...",
+        {
+          "A": "Note the date for the next wash",
+          "D": "Do one more lap checking everything",
+          "M": "Offer to wash someone else's car",
+          "F": "Put the hose away and go for a drive"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "洗车时你是哪个泡泡？",
+    "lead": "怎么洗车很能看出一个人。你是哪个泡泡？",
+    "T": {
+      "A": [
+        "建筑师",
+        "你会看着天气预报来安排洗车。",
+        "对你来说，洗车有顺序：先洗车顶，最后洗轮子，下雨前绝对不洗。所以你的车总是干净得更久。",
+        "挑出最适合洗车的那一天。",
+        "一直等完美的日子，车脏了一个月。",
+        "周六不下雨？那就九点开洗。"
+      ],
+      "D": [
+        "侦探",
+        "没有一块污渍能逃过你的抹布。",
+        "你蹲下看轮子，对着光看玻璃，找到别人都没看到的小痕迹。经过你手的车，是真的闪闪发亮。",
+        "找到别人找不到的脏东西。",
+        "擦来擦去，一下午就没了。",
+        "等等，后视镜上还有一道印子。"
+      ],
+      "M": [
+        "指挥家",
+        "你一口气把车、门口的地和自行车全洗了。",
+        "你什么都一起管：水管、水桶、音乐，还有停下来聊天的邻居。一边冲车门，一边已经在吸座椅、收拾手套箱了。",
+        "把洗车变成一场活动。",
+        "什么都开了头，泡沫在引擎盖上干了。",
+        "谁帮我拿一下水管？我去拿吸尘器。"
+      ],
+      "F": [
+        "终结者",
+        "洗干净就比洗完美强。",
+        "你不挑清洁剂也不挑抹布。打湿、打泡沫、冲水，完事。别人还在讨论技巧，你的车已经在太阳下晾干了。",
+        "二十分钟把车洗干净。",
+        "忘了洗轮子。",
+        "干净了，走！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据洗车的需要切换角色：该计划时计划，该检查时检查，人多时什么都管，该收工时就收工。",
+        "成为洗车时最需要的那个人。",
+        "别人不知道该递给你水桶还是水管。",
+        "看情况。哪儿最脏？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢按正确的顺序洗。",
+      "D": "你不会放过任何一块污渍。",
+      "M": "你能同时照顾一千件事。",
+      "F": "关键时刻，你放下抹布直接开走。"
+    },
+    "Q": [
+      [
+        "你刚洗完车，十分钟后下雨了。你……",
+        {
+          "A": "怪天气预报",
+          "D": "出去看看到底脏没脏",
+          "M": "顺便用雨水冲冲门口",
+          "F": "免费冲水，挺好"
+        }
+      ],
+      [
+        "开始之前，你会……",
+        {
+          "A": "把水桶、抹布、清洁剂按顺序摆好",
+          "D": "绕车一圈找出每一块污渍",
+          "M": "放音乐，叫个人来帮忙",
+          "F": "拿起水管直接开洗"
+        }
+      ],
+      [
+        "你从哪里开始洗？",
+        {
+          "A": "从车顶开始，按规矩来",
+          "D": "从最脏的地方，我早就看好了",
+          "M": "哪儿都同时洗",
+          "F": "离我最近的那块"
+        }
+      ],
+      [
+        "一只鸟在引擎盖上留了“礼物”。你……",
+        {
+          "A": "我有专门对付这个的清洁剂",
+          "D": "凑近看看有没有伤到车漆",
+          "M": "一边擦一边跟邻居讲这件事",
+          "F": "用抹布擦掉，继续生活"
+        }
+      ],
+      [
+        "大家一起洗车时，你的角色是……",
+        {
+          "A": "定好洗车顺序的人",
+          "D": "检查有没有留下痕迹的人",
+          "M": "同时管水管、音乐和零食的人",
+          "F": "比所有人都先洗完的人"
+        }
+      ],
+      [
+        "有人说“洗得真亮”。你心想：",
+        {
+          "A": "“当然，我是按顺序洗的”",
+          "D": "“后窗还有一个小印子”",
+          "M": "“好，现在来吸车里面”",
+          "F": "“那就出去兜一圈”"
+        }
+      ],
+      [
+        "你洗车时最大的毛病：",
+        {
+          "A": "等完美的日子，结果一直没等到",
+          "D": "擦太久，一下午就没了",
+          "M": "什么都开了头，泡沫都干了",
+          "F": "忘了洗轮子"
+        }
+      ],
+      [
+        "车洗干净了。你……",
+        {
+          "A": "记下下次洗车的日期",
+          "D": "再绕一圈检查一遍",
+          "M": "主动提出帮别人洗车",
+          "F": "收好水管，开出去兜风"
+        }
+      ]
+    ]
+  }
+}

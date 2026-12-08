@@ -1,0 +1,384 @@
+{
+  "slug": "pipoca",
+  "criado_em": "2026-12-08",
+  "categoria": "comida",
+  "mascote": "D",
+  "pt": {
+    "titulo": "Que bolha você é fazendo pipoca?",
+    "lead": "Todo mundo faz pipoca do seu jeito. Qual bolha é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você mede o milho antes de ligar o fogo.",
+        "Pra você, pipoca boa tem método: panela certa, óleo medido e milho contado. Por isso quase nunca sobra piruá no fundo da sua panela.",
+        "Acertar a quantidade pra sessão inteira.",
+        "Planejar tanto que o filme começa sem pipoca.",
+        "Meia xícara de milho dá pra três."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhum piruá escapa do seu olhar.",
+        "Você escuta o estouro, confere o sal e sabe a hora exata de tirar do fogo. Ninguém te engana com pipoca queimada no fundo da panela.",
+        "Saber a hora certa só pelo som.",
+        "Provar tanto pra conferir o sal que acaba antes do filme.",
+        "Parou de estourar? Espera, conta até três."
+      ],
+      "M": [
+        "O Maestro",
+        "Você faz a pipoca, escolhe o filme e arruma o sofá ao mesmo tempo.",
+        "Você cuida de tudo junto: a panela no fogo, as tigelas, o controle e quem quer doce ou salgada. Quando a pipoca fica pronta, a sessão inteira já está montada.",
+        "Montar a sessão perfeita em dez minutos.",
+        "Esquecer a panela no fogo enquanto procura o filme.",
+        "Alguém pega as tigelas? Tô de olho na panela!"
+      ],
+      "F": [
+        "O Finalizador",
+        "Pipoca pronta é melhor que pipoca perfeita.",
+        "Você não fica medindo nem escutando estouro. Põe o milho, chacoalha, despeja na tigela e aperta o play. Enquanto discutem a receita, você já está comendo.",
+        "Fazer a pipoca chegar no sofá rapidinho.",
+        "Tirar do fogo com metade do milho ainda fechado.",
+        "Tá ótima. Dá o play!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a sessão pede: mede quando precisa, confere quando vale a pena, cuida de tudo quando junta gente e serve quando é hora.",
+        "Ser o que a sessão de pipoca precisa.",
+        "Ninguém saber se você é time doce ou time salgada.",
+        "Depende. Qual é o filme?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de medir tudo antes.",
+      "D": "você não deixa um piruá passar.",
+      "M": "você cuida de mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você para de medir e dá o play."
+    },
+    "Q": [
+      [
+        "Alguém pegou a última mão de pipoca. Você...",
+        {
+          "A": "Já tinha uma segunda leva pronta",
+          "D": "Conto quantas cada um comeu",
+          "M": "Faço mais sem pausar o filme",
+          "F": "Como os piruás e tá ótimo"
+        }
+      ],
+      [
+        "Na hora de começar, você...",
+        {
+          "A": "Mede o milho e o óleo certinho",
+          "D": "Confere se o milho não tá vencido",
+          "M": "Liga o fogo e já vai escolhendo o filme",
+          "F": "Joga o milho na panela e tampa"
+        }
+      ],
+      [
+        "Doce ou salgada?",
+        {
+          "A": "Já tinha decidido ontem",
+          "D": "Pergunto quem prefere o quê, um por um",
+          "M": "Faço as duas, em duas panelas",
+          "F": "Salgada, porque é mais rápido"
+        }
+      ],
+      [
+        "A pipoca começa a cheirar a queimado. Você...",
+        {
+          "A": "Abaixo o fogo, como dizia o plano",
+          "D": "Abro a tampa pra ver o tamanho do estrago",
+          "M": "Chacoalho a panela e abro a janela junto",
+          "F": "Despejo na tigela e salvo o que der"
+        }
+      ],
+      [
+        "Seu papel na sessão de pipoca é...",
+        {
+          "A": "Quem calculou quanto fazer",
+          "D": "Quem prova o sal",
+          "M": "Quem faz a pipoca e escolhe o filme",
+          "F": "Quem garante que a tigela chegou no sofá"
+        }
+      ],
+      [
+        "Alguém diz \"essa pipoca tá perfeita\". Você pensa:",
+        {
+          "A": "\"Claro, segui a medida\"",
+          "D": "\"Tem uns piruás ali, mas tudo bem\"",
+          "M": "\"Ótimo, já ponho a próxima\"",
+          "F": "\"Então para de falar e come\""
+        }
+      ],
+      [
+        "Seu maior defeito fazendo pipoca:",
+        {
+          "A": "Meço tanto que o filme começa sem ela",
+          "D": "Provo tanto que acaba antes do filme",
+          "M": "Faço mil coisas e a panela queima",
+          "F": "Tiro do fogo com muito milho fechado"
+        }
+      ],
+      [
+        "Fim do filme. Você...",
+        {
+          "A": "Anoto a medida pra próxima vez",
+          "D": "Confiro se ficou pipoca no sofá",
+          "M": "Já escolho o filme da próxima sessão",
+          "F": "Lavo a panela rapidinho e pronto"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble when making popcorn?",
+    "lead": "Everyone makes popcorn their own way. Which bubble are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You measure the kernels before the hob is even on.",
+        "For you, good popcorn has a method: the right pan, measured oil, counted kernels. That's why your pan hardly ever has duds left at the bottom.",
+        "Making exactly enough for the whole film.",
+        "Planning so long the film starts without popcorn.",
+        "Half a cup of kernels feeds three."
+      ],
+      "D": [
+        "The Detective",
+        "Not a single unpopped kernel gets past you.",
+        "You listen to the pops, check the salt and know the exact moment to take it off the heat. Nobody sneaks burnt popcorn past you.",
+        "Knowing when it's done just by the sound.",
+        "Taste-testing the salt until it's gone before the film.",
+        "Stopped popping? Wait, count to three."
+      ],
+      "M": [
+        "The Maestro",
+        "You make popcorn, pick the film and fix the sofa all at once.",
+        "You handle it all together: the pan on the hob, the bowls, the remote and who wants sweet or salty. By the time it's popped, movie night is fully set up.",
+        "Setting up the perfect movie night in ten minutes.",
+        "Forgetting the pan while hunting for the film.",
+        "Can someone grab the bowls? I'm watching the pan!"
+      ],
+      "F": [
+        "The Finisher",
+        "Popped beats perfect.",
+        "You don't measure or listen for pops. Kernels in, shake, into the bowl, press play. While others debate the recipe, you're already eating.",
+        "Getting the popcorn to the sofa fast.",
+        "Taking it off the heat with half the kernels still closed.",
+        "Looks great. Press play!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as movie night needs: you measure when it matters, check when it's worth it, juggle everything when friends come over and serve when it's time.",
+        "Being whatever movie night needs.",
+        "Nobody knowing if you're team sweet or team salty.",
+        "Depends. What are we watching?"
+      ]
+    },
+    "S2": {
+      "A": "you still like to measure everything first.",
+      "D": "you don't let a single dud slip past.",
+      "M": "you juggle a thousand things at once.",
+      "F": "when it counts, you stop measuring and press play."
+    },
+    "Q": [
+      [
+        "Someone grabbed the last handful of popcorn. You...",
+        {
+          "A": "Already had a second batch ready",
+          "D": "Count how much everyone ate",
+          "M": "Make more without pausing the film",
+          "F": "Eat the unpopped bits, they're fine"
+        }
+      ],
+      [
+        "Before you start, you...",
+        {
+          "A": "Measure the kernels and oil exactly",
+          "D": "Check the kernels aren't past their date",
+          "M": "Turn on the hob and start picking a film",
+          "F": "Throw the kernels in and put the lid on"
+        }
+      ],
+      [
+        "Sweet or salty?",
+        {
+          "A": "I decided yesterday",
+          "D": "I ask everyone, one by one",
+          "M": "Both, in two pans",
+          "F": "Salty, it's quicker"
+        }
+      ],
+      [
+        "The popcorn starts to smell burnt. You...",
+        {
+          "A": "Turn the heat down, as planned",
+          "D": "Lift the lid to see how bad it is",
+          "M": "Shake the pan and open the window at once",
+          "F": "Tip it in the bowl and save what I can"
+        }
+      ],
+      [
+        "Your role on movie night is...",
+        {
+          "A": "The one who worked out how much to make",
+          "D": "The one who tastes the salt",
+          "M": "The one making popcorn and picking the film",
+          "F": "The one making sure the bowl reaches the sofa"
+        }
+      ],
+      [
+        "Someone says \"this popcorn is perfect\". You think:",
+        {
+          "A": "\"Of course, I measured it\"",
+          "D": "\"There are a few duds, but fine\"",
+          "M": "\"Great, next batch going on\"",
+          "F": "\"Then stop talking and eat\""
+        }
+      ],
+      [
+        "Your biggest popcorn flaw:",
+        {
+          "A": "I measure so long the film starts without it",
+          "D": "I taste so much it's gone before the film",
+          "M": "I do a hundred things and the pan burns",
+          "F": "I take it off with loads of kernels unpopped"
+        }
+      ],
+      [
+        "The film's over. You...",
+        {
+          "A": "Write down the amounts for next time",
+          "D": "Check for popcorn down the sofa",
+          "M": "Already pick the next film",
+          "F": "Rinse the pan quickly and that's it"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "做爆米花时你是哪个泡泡？",
+    "lead": "每个人做爆米花都有自己的套路。你是哪个泡泡？",
+    "T": {
+      "A": [
+        "建筑师",
+        "还没开火，你就已经把玉米粒量好了。",
+        "对你来说，好的爆米花讲究方法：合适的锅、量好的油、数好的玉米粒。所以你的锅底几乎从来不剩没爆开的粒。",
+        "做的量刚好够看完一整部电影。",
+        "计划太久，电影开场了爆米花还没好。",
+        "半杯玉米粒，刚好三个人吃。"
+      ],
+      "D": [
+        "侦探",
+        "没有一颗哑粒能逃过你的眼睛。",
+        "你听爆裂声、尝咸淡，知道什么时候该关火。想用锅底糊掉的爆米花糊弄你？没门。",
+        "光听声音就知道好没好。",
+        "尝咸淡尝太多次，电影还没开始就吃完了。",
+        "不响了？等等，再数三秒。"
+      ],
+      "M": [
+        "指挥家",
+        "你一边做爆米花，一边选电影，一边收拾沙发。",
+        "你什么都一起管：锅里的爆米花、碗、遥控器，还有谁要甜的谁要咸的。爆米花出锅时，整个观影夜已经安排好了。",
+        "十分钟搞定完美观影夜。",
+        "找电影找太久，忘了锅还在火上。",
+        "谁帮忙拿下碗？我盯着锅呢！"
+      ],
+      "F": [
+        "终结者",
+        "爆好了就比爆完美强。",
+        "你不量也不听。倒玉米、摇一摇、倒进碗里、按播放。别人还在讨论做法，你已经吃上了。",
+        "最快把爆米花送到沙发上。",
+        "一半玉米粒还没开就关火了。",
+        "挺好的，开播！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据观影夜的需要切换角色：该量的时候量，该检查时检查，朋友多时什么都管，该开吃时就开吃。",
+        "成为观影夜最需要的那个人。",
+        "没人知道你是甜党还是咸党。",
+        "看情况。看什么电影？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢先把一切量好。",
+      "D": "你不会放过一颗哑粒。",
+      "M": "你能同时照顾一千件事。",
+      "F": "关键时刻，你不再量了，直接开播。"
+    },
+    "Q": [
+      [
+        "有人抓走了最后一把爆米花。你……",
+        {
+          "A": "第二锅早就准备好了",
+          "D": "数数每个人吃了多少",
+          "M": "不暂停电影，再做一锅",
+          "F": "吃没爆开的也挺香"
+        }
+      ],
+      [
+        "开始之前，你会……",
+        {
+          "A": "把玉米粒和油量得刚刚好",
+          "D": "检查玉米粒有没有过期",
+          "M": "一开火就开始挑电影",
+          "F": "倒进锅里，盖上盖子"
+        }
+      ],
+      [
+        "甜的还是咸的？",
+        {
+          "A": "昨天就决定好了",
+          "D": "挨个问每个人想吃哪种",
+          "M": "两种都做，两口锅",
+          "F": "咸的，快"
+        }
+      ],
+      [
+        "爆米花开始有糊味了。你……",
+        {
+          "A": "按计划把火调小",
+          "D": "掀开盖子看看糊得多严重",
+          "M": "一边摇锅一边开窗",
+          "F": "全倒进碗里，能救多少救多少"
+        }
+      ],
+      [
+        "你在观影夜的角色是……",
+        {
+          "A": "算好要做多少的人",
+          "D": "负责尝咸淡的人",
+          "M": "做爆米花又选电影的人",
+          "F": "确保那碗爆米花送到沙发的人"
+        }
+      ],
+      [
+        "有人说“这爆米花太完美了”。你心想：",
+        {
+          "A": "“当然，我量过的”",
+          "D": "“还有几颗没爆开，不过还行”",
+          "M": "“好，下一锅马上来”",
+          "F": "“那就别说了，吃吧”"
+        }
+      ],
+      [
+        "你做爆米花最大的毛病：",
+        {
+          "A": "量太久，电影开场了还没做好",
+          "D": "尝太多，电影没开始就吃完了",
+          "M": "同时做太多事，锅糊了",
+          "F": "关火太早，好多粒没爆开"
+        }
+      ],
+      [
+        "电影结束了。你……",
+        {
+          "A": "记下用量，下次照着做",
+          "D": "检查沙发缝里有没有爆米花",
+          "M": "已经在挑下一部电影",
+          "F": "快速冲一下锅，完事"
+        }
+      ]
+    ]
+  }
+}
