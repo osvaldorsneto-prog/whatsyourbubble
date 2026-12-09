@@ -1,0 +1,384 @@
+{
+  "slug": "volei",
+  "criado_em": "2026-12-09",
+  "categoria": "esporte",
+  "mascote": "A",
+  "pt": {
+    "titulo": "Que bolha você é no vôlei?",
+    "lead": "Todo time de vôlei tem os mesmos 4 tipos de jogador. Qual é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você combina a jogada antes do saque.",
+        "Pra você, vôlei é posicionamento. Você sabe quem fica onde, quem levanta e pra quem vai a bola. Com você em quadra, o time para de correr atrás da bola sem rumo.",
+        "Montar o time na posição certa.",
+        "Explicar a tática enquanto o saque já veio.",
+        "Combinado: você levanta, eu ataco."
+      ],
+      "D": [
+        "O Detetive",
+        "Você sabe se a bola foi dentro antes dela cair.",
+        "Você repara no pé na linha, no toque na rede e em quem sempre saca no mesmo lugar. Nenhum lance duvidoso passa por você.",
+        "Ler o jogo do adversário.",
+        "Parar o jogo pra discutir se foi dentro.",
+        "Pegou na linha. Eu vi."
+      ],
+      "M": [
+        "O Maestro",
+        "Você joga, anima o time e ainda conta o placar.",
+        "Você grita \"minha!\", anima quem errou o saque e sabe de cabeça quanto tá o jogo. Com você, o time joga junto.",
+        "Fazer o time inteiro jogar junto.",
+        "Cuidar tanto do time que esquece da bola.",
+        "Vamos, gente! Quanto tá? 18 a 16!"
+      ],
+      "F": [
+        "O Finalizador",
+        "Bola levantada é bola no chão do outro lado.",
+        "Você não complica: a bola subiu, você vai e resolve. Pode não ser bonito, mas é ponto. Nos momentos decisivos, todo mundo olha pra você.",
+        "Fechar o ponto quando importa.",
+        "Atacar bola que nem era sua.",
+        "Levanta que eu resolvo!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme o jogo pede: organiza o time, lê o adversário, anima a quadra e fecha o ponto quando é hora.",
+        "Ser o jogador que o time precisa agora.",
+        "Ninguém saber em que posição te colocar.",
+        "Depende. O que tá faltando no time?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de jogada combinada.",
+      "D": "você não deixa nenhum lance passar.",
+      "M": "você mantém o time unido.",
+      "F": "na hora certa, você vai lá e fecha o ponto."
+    },
+    "Q": [
+      [
+        "A bola cai bem no meio de dois jogadores. Você...",
+        {
+          "A": "Avisei que essa área era minha",
+          "D": "Juro que ia sair",
+          "M": "Gritei \"minha!\" e \"sua!\" junto",
+          "F": "Já tava me jogando no chão"
+        }
+      ],
+      [
+        "Montando os times. Você...",
+        {
+          "A": "Equilibro quem saca bem e quem bloqueia",
+          "D": "Confiro se ninguém juntou os melhores",
+          "M": "Garanto que todo mundo vai jogar",
+          "F": "Tiro no par ou ímpar e bora"
+        }
+      ],
+      [
+        "Sua vez de sacar. Você...",
+        {
+          "A": "Miro no ponto fraco que eu já estudei",
+          "D": "Observo quem tá mal posicionado",
+          "M": "Saco e já grito a formação",
+          "F": "Saco forte e seja o que for"
+        }
+      ],
+      [
+        "Bola na linha. Ninguém tem certeza. Você...",
+        {
+          "A": "Sugiro uma regra: na dúvida, repete",
+          "D": "Mostro a marca que a bola deixou",
+          "M": "Acalmo os dois lados",
+          "F": "Repete e pronto, bora jogar"
+        }
+      ],
+      [
+        "Seu colega errou três saques seguidos. Você...",
+        {
+          "A": "Sugiro um jeito diferente de sacar",
+          "D": "Reparo o que ele tá fazendo errado",
+          "M": "Bato na mão dele e animo",
+          "F": "Peço a bola: deixa que eu saco"
+        }
+      ],
+      [
+        "No ponto decisivo, você...",
+        {
+          "A": "Combino a jogada no ouvido do time",
+          "D": "Estudo onde o adversário tá aberto",
+          "M": "Grito pra todo mundo se ligar",
+          "F": "Peço pra levantar pra mim"
+        }
+      ],
+      [
+        "Seu maior defeito no vôlei:",
+        {
+          "A": "Explico a tática no meio do rali",
+          "D": "Paro o jogo pra discutir lance",
+          "M": "Animo o time e esqueço da bola",
+          "F": "Ataco bola que nem era minha"
+        }
+      ],
+      [
+        "Fim de jogo. Você...",
+        {
+          "A": "Já penso na formação da revanche",
+          "D": "Repasso os lances que deram errado",
+          "M": "Marco o próximo jogo no grupo",
+          "F": "Pergunto: mais uma?"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble at volleyball?",
+    "lead": "Every volleyball team has the same 4 kinds of player. Which are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You plan the play before the serve.",
+        "For you, volleyball is all about positioning. You know who stands where, who sets and who gets the ball. With you on court, the team stops chasing the ball aimlessly.",
+        "Putting the team in the right positions.",
+        "Explaining tactics while the serve is already coming.",
+        "Right: you set, I spike."
+      ],
+      "D": [
+        "The Detective",
+        "You know if the ball was in before it lands.",
+        "You notice a foot on the line, a touch on the net and who always serves to the same spot. No dodgy call gets past you.",
+        "Reading the other team's game.",
+        "Stopping play to argue whether it was in.",
+        "It hit the line. I saw it."
+      ],
+      "M": [
+        "The Maestro",
+        "You play, cheer on the team and keep score.",
+        "You shout \"mine!\", lift whoever missed a serve and always know the score. With you, the team plays as one.",
+        "Getting the whole team to play together.",
+        "Looking after the team so much you lose the ball.",
+        "Come on, guys! What's the score? 18–16!"
+      ],
+      "F": [
+        "The Finisher",
+        "A ball that's set is a point on their side.",
+        "You keep it simple: the ball goes up, you go and finish it. Might not be pretty, but it's a point. In the big moments, everyone looks at you.",
+        "Closing out the point when it matters.",
+        "Spiking a ball that wasn't even yours.",
+        "Set it up, I've got it!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the game needs: you organise the team, read the opponents, fire up the court and close out the point when it's time.",
+        "Being the player the team needs right now.",
+        "Nobody knowing which position to put you in.",
+        "Depends. What's the team missing?"
+      ]
+    },
+    "S2": {
+      "A": "you still like a planned play.",
+      "D": "you don't let a single call slip.",
+      "M": "you keep the team together.",
+      "F": "when it counts, you go up and finish it."
+    },
+    "Q": [
+      [
+        "The ball drops right between two players. You...",
+        {
+          "A": "I'd said that zone was mine",
+          "D": "Swear it was going out",
+          "M": "Shouted \"mine!\" and \"yours!\" at once",
+          "F": "Was already diving for it"
+        }
+      ],
+      [
+        "Picking teams. You...",
+        {
+          "A": "Balance good servers and good blockers",
+          "D": "Check nobody stacked the best players",
+          "M": "Make sure everyone gets to play",
+          "F": "Flip a coin and let's go"
+        }
+      ],
+      [
+        "Your turn to serve. You...",
+        {
+          "A": "Aim at the weak spot I've been studying",
+          "D": "Watch who's out of position",
+          "M": "Serve and shout the formation",
+          "F": "Serve hard and hope for the best"
+        }
+      ],
+      [
+        "Ball on the line. Nobody's sure. You...",
+        {
+          "A": "Suggest a rule: if in doubt, replay",
+          "D": "Point to the mark the ball left",
+          "M": "Calm both sides down",
+          "F": "Replay it and let's get on with it"
+        }
+      ],
+      [
+        "A teammate has missed three serves in a row. You...",
+        {
+          "A": "Suggest a different way to serve",
+          "D": "Spot what they're doing wrong",
+          "M": "High-five them and cheer them up",
+          "F": "Ask for the ball: I'll serve"
+        }
+      ],
+      [
+        "Match point. You...",
+        {
+          "A": "Whisper the play to the team",
+          "D": "Study where the other side is open",
+          "M": "Shout for everyone to stay sharp",
+          "F": "Ask for the set"
+        }
+      ],
+      [
+        "Your biggest volleyball flaw:",
+        {
+          "A": "I explain tactics mid-rally",
+          "D": "I stop play to argue calls",
+          "M": "I cheer the team and forget the ball",
+          "F": "I spike balls that weren't mine"
+        }
+      ],
+      [
+        "Game over. You...",
+        {
+          "A": "Already planning the rematch line-up",
+          "D": "Go over the points we lost",
+          "M": "Set up the next game in the group chat",
+          "F": "Ask: one more?"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "打排球时你是哪个泡泡？",
+    "lead": "每支排球队都有同样的4种球员。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "发球前你就把战术安排好了。",
+        "对你来说，排球讲究站位。你知道谁站哪儿、谁二传、球该给谁。有你在场上，大家不再满场乱追球。",
+        "把队友安排在对的位置。",
+        "对方都发球了，你还在讲战术。",
+        "说好了：你传，我扣。"
+      ],
+      "D": [
+        "侦探",
+        "球还没落地，你就知道是界内还是界外。",
+        "你会注意踩线、触网，还有谁总往同一个地方发球。任何有争议的球都逃不过你的眼睛。",
+        "看穿对手的打法。",
+        "为了一个球是不是界内，叫停比赛。",
+        "压线了，我看见了。"
+      ],
+      "M": [
+        "指挥家",
+        "你一边打球，一边鼓舞全队，还记着比分。",
+        "你喊“我的！”，安慰发球失误的队友，比分随时记在心里。有你在，全队打得像一个人。",
+        "让全队一起打球。",
+        "太顾着全队，结果漏了球。",
+        "加油！现在几比几？18比16！"
+      ],
+      "F": [
+        "终结者",
+        "球一传起来，就是对面地上的一分。",
+        "你不搞复杂：球起来了，你就上去解决。可能不漂亮，但得分了。关键时刻，所有人都看向你。",
+        "关键时刻拿下这一分。",
+        "扣了一个本来不是你的球。",
+        "传给我，我来！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据比赛需要切换角色：组织队伍，读懂对手，带动气氛，该得分时就拿下。",
+        "成为球队此刻最需要的球员。",
+        "没人知道该让你打哪个位置。",
+        "看情况。队里还缺什么？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢事先说好的战术。",
+      "D": "你不会放过任何一个球。",
+      "M": "你让球队团结在一起。",
+      "F": "关键时刻，你跳起来直接得分。"
+    },
+    "Q": [
+      [
+        "球正好落在两个队员中间。你……",
+        {
+          "A": "我说过那块区域是我的",
+          "D": "我发誓那球要出界",
+          "M": "同时喊了“我的！”和“你的！”",
+          "F": "我已经扑过去了"
+        }
+      ],
+      [
+        "分队的时候，你……",
+        {
+          "A": "平衡发球好的和拦网好的",
+          "D": "检查有没有人把高手都分到一队",
+          "M": "确保每个人都能上场",
+          "F": "石头剪刀布，开打"
+        }
+      ],
+      [
+        "轮到你发球。你……",
+        {
+          "A": "瞄准我研究过的弱点",
+          "D": "观察谁站位不好",
+          "M": "发完球就喊站位",
+          "F": "用力发，管它呢"
+        }
+      ],
+      [
+        "球压线了，没人确定。你……",
+        {
+          "A": "提议规则：有争议就重发",
+          "D": "指出球留下的印子",
+          "M": "安抚双方",
+          "F": "重发就好，快打吧"
+        }
+      ],
+      [
+        "队友连续三个发球失误。你……",
+        {
+          "A": "建议换一种发球方式",
+          "D": "看出他哪里做错了",
+          "M": "跟他击掌，给他打气",
+          "F": "要过球：我来发"
+        }
+      ],
+      [
+        "赛点时刻，你……",
+        {
+          "A": "悄悄跟队友商量战术",
+          "D": "研究对面哪里有空当",
+          "M": "大喊让大家打起精神",
+          "F": "喊二传把球给我"
+        }
+      ],
+      [
+        "你打排球最大的毛病：",
+        {
+          "A": "回合打到一半还在讲战术",
+          "D": "为争议球叫停比赛",
+          "M": "顾着鼓舞大家，漏了球",
+          "F": "扣了本来不是我的球"
+        }
+      ],
+      [
+        "比赛结束了。你……",
+        {
+          "A": "已经在想复仇赛的阵容",
+          "D": "复盘丢掉的那几分",
+          "M": "在群里约下一场",
+          "F": "问：再来一局？"
+        }
+      ]
+    ]
+  }
+}

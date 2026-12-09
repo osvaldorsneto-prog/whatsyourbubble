@@ -1,0 +1,384 @@
+{
+  "slug": "ar-condicionado",
+  "criado_em": "2026-12-09",
+  "categoria": "trabalho",
+  "mascote": "D",
+  "pt": {
+    "titulo": "Que bolha você é com o ar-condicionado do escritório?",
+    "lead": "Todo escritório disputa o mesmo controle remoto. De que lado você está?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você tem um plano pra temperatura ideal da sala.",
+        "Pra você, o ar-condicionado precisa de regra: horário, temperatura e quem pode mexer. Com você por perto, a sala para de ser um iceberg às 9h e um forno às 15h.",
+        "Achar a temperatura que agrada a sala inteira.",
+        "Fazer reunião só pra decidir 1 grau.",
+        "Combinado: 23 graus até o almoço, depois a gente vê."
+      ],
+      "D": [
+        "O Detetive",
+        "Você sabe exatamente quem mexeu no controle.",
+        "Você repara no barulho do aparelho, no filtro sujo e em quem chegou cedo e baixou tudo pra 17. Nenhum mistério de temperatura sobrevive a você.",
+        "Descobrir a origem de qualquer problema.",
+        "Investigar tanto que esquece de pedir pra ajustar.",
+        "Ontem tava 24. Quem mexeu?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você cuida do frio de um, do calor do outro e da paz de todos.",
+        "Você empresta casaco, liga o ventilador da mesa ao lado e ainda negocia com a manutenção. No meio da disputa pelo controle, é você quem mantém todo mundo trabalhando.",
+        "Deixar todo mundo confortável ao mesmo tempo.",
+        "Resolver o clima de todos e esquecer o seu.",
+        "Toma meu casaco. Já pedi pra subirem 2 graus."
+      ],
+      "F": [
+        "O Finalizador",
+        "Discussão de temperatura? Você já apertou o botão.",
+        "Enquanto o escritório debate, você levanta, ajusta e volta pro trabalho. Pode não ser perfeito, mas a sala para de reclamar.",
+        "Acabar com a discussão em 5 segundos.",
+        "Ajustar antes de ouvir a opinião de alguém.",
+        "Pronto, 23. Próximo assunto."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme o clima da sala: planeja quando dá, investiga quando precisa, cuida de todos quando esquenta e aperta o botão quando é hora.",
+        "Ser o que o escritório precisa naquele momento.",
+        "Ninguém saber de que lado do controle você está.",
+        "Depende. Tá frio ou tá calor hoje?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo combinado antes.",
+      "D": "você não deixa nenhum mistério sem resposta.",
+      "M": "você cuida do conforto de todo mundo.",
+      "F": "na hora certa, você aperta o botão e resolve."
+    },
+    "Q": [
+      [
+        "Metade do escritório congelando, metade suando. Você...",
+        {
+          "A": "Proponho uma escala de temperatura",
+          "D": "Confiro o termômetro de verdade",
+          "M": "Distribuo casaco e ventilador",
+          "F": "Escondo o controle e pronto"
+        }
+      ],
+      [
+        "Você chega e a sala tá a 17 graus. Primeira reação?",
+        {
+          "A": "Penso numa regra pra isso não repetir",
+          "D": "Tento descobrir quem chegou primeiro",
+          "M": "Pego um casaco pra mim e outro pro colega",
+          "F": "Subo pra 23 sem dizer nada"
+        }
+      ],
+      [
+        "O controle remoto sumiu. Você...",
+        {
+          "A": "Sugiro um lugar fixo pro controle",
+          "D": "Refaço o caminho de quem usou por último",
+          "M": "Ponho todo mundo procurando e chamo a manutenção",
+          "F": "Acho o botão no próprio aparelho"
+        }
+      ],
+      [
+        "O ar começa a pingar em cima de uma mesa. Você...",
+        {
+          "A": "Já penso em mudar as mesas de lugar",
+          "D": "Olho de onde exatamente vem a gota",
+          "M": "Chamo a manutenção e arrumo um balde",
+          "F": "Ponho um copo embaixo e sigo"
+        }
+      ],
+      [
+        "Seu kit de sobrevivência no escritório é...",
+        {
+          "A": "Casaco e leque, porque eu me preparo",
+          "D": "Um termômetro de mesa",
+          "M": "Um casaco extra pra emprestar",
+          "F": "Nenhum, eu resolvo no controle"
+        }
+      ],
+      [
+        "Alguém diz \"tá frio\" e outro diz \"tá calor\". Você...",
+        {
+          "A": "Proponho trocar os dois de lugar",
+          "D": "Pergunto: frio quanto? calor quanto?",
+          "M": "Acho um meio-termo que agrade os dois",
+          "F": "Ponho em 23 e encerro o assunto"
+        }
+      ],
+      [
+        "Seu maior defeito com o ar-condicionado:",
+        {
+          "A": "Faço reunião pra decidir um grau",
+          "D": "Investigo e esqueço de ajustar",
+          "M": "Cuido de todo mundo e passo frio",
+          "F": "Mudo sem perguntar pra ninguém"
+        }
+      ],
+      [
+        "Fim do expediente. Você...",
+        {
+          "A": "Deixo programado pra amanhã",
+          "D": "Confiro se alguém deixou ligado",
+          "M": "Desligo e lembro todo mundo do casaco",
+          "F": "Desligo e vou embora"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble with the office air con?",
+    "lead": "Every office fights over the same remote. Which side are you on?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You have a plan for the room's ideal temperature.",
+        "For you, the air con needs rules: times, temperature and who's allowed to touch it. With you around, the office stops being an iceberg at 9am and an oven at 3pm.",
+        "Finding the temperature the whole room can live with.",
+        "Calling a meeting to settle one degree.",
+        "Agreed: 23 until lunch, then we'll see."
+      ],
+      "D": [
+        "The Detective",
+        "You know exactly who touched the remote.",
+        "You notice the noise the unit makes, the dusty filter and who came in early and cranked it down to 17. No temperature mystery survives you.",
+        "Tracking down the cause of any problem.",
+        "Investigating so long you forget to ask for a change.",
+        "It was 24 yesterday. Who touched it?"
+      ],
+      "M": [
+        "The Maestro",
+        "You handle one person's cold, another's heat and everyone's peace.",
+        "You lend jumpers, switch on the desk fan next door and still negotiate with maintenance. In the battle over the remote, you're the one keeping everyone working.",
+        "Keeping everyone comfortable at once.",
+        "Sorting everyone's climate and forgetting your own.",
+        "Take my jumper. I've asked them to go up two degrees."
+      ],
+      "F": [
+        "The Finisher",
+        "Temperature debate? You've already pressed the button.",
+        "While the office argues, you get up, adjust it and get back to work. It might not be perfect, but the complaining stops.",
+        "Ending the debate in five seconds.",
+        "Adjusting it before hearing anyone out.",
+        "Done, 23. Next topic."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles with the room's climate: you plan when you can, investigate when you must, look after everyone when it heats up and press the button when it's time.",
+        "Being whatever the office needs right now.",
+        "Nobody knowing which side of the remote you're on.",
+        "Depends. Is it hot or cold today?"
+      ]
+    },
+    "S2": {
+      "A": "you still like things agreed in advance.",
+      "D": "you never leave a mystery unsolved.",
+      "M": "you look after everyone's comfort.",
+      "F": "when it counts, you press the button and sort it."
+    },
+    "Q": [
+      [
+        "Half the office is freezing, half is melting. You...",
+        {
+          "A": "Propose a temperature rota",
+          "D": "Check what the thermometer really says",
+          "M": "Hand out jumpers and fans",
+          "F": "Hide the remote. Problem solved"
+        }
+      ],
+      [
+        "You walk in and the room is at 17 degrees. First reaction?",
+        {
+          "A": "Think of a rule so it never happens again",
+          "D": "Try to work out who got in first",
+          "M": "Grab a jumper for me and one for a colleague",
+          "F": "Turn it up to 23 without a word"
+        }
+      ],
+      [
+        "The remote has vanished. You...",
+        {
+          "A": "Suggest a fixed spot for the remote",
+          "D": "Retrace the steps of whoever used it last",
+          "M": "Get everyone searching and call maintenance",
+          "F": "Find the button on the unit itself"
+        }
+      ],
+      [
+        "The air con starts dripping onto a desk. You...",
+        {
+          "A": "Start rethinking the desk layout",
+          "D": "Look for exactly where the drip comes from",
+          "M": "Call maintenance and find a bucket",
+          "F": "Put a mug under it and carry on"
+        }
+      ],
+      [
+        "Your office survival kit is...",
+        {
+          "A": "Jumper and a fan, because I come prepared",
+          "D": "A little desk thermometer",
+          "M": "A spare jumper to lend",
+          "F": "Nothing, I just use the remote"
+        }
+      ],
+      [
+        "One person says \"it's cold\", another says \"it's hot\". You...",
+        {
+          "A": "Suggest they swap desks",
+          "D": "Ask: how cold? how hot?",
+          "M": "Find a middle ground for both",
+          "F": "Set it to 23 and close the topic"
+        }
+      ],
+      [
+        "Your biggest air con flaw:",
+        {
+          "A": "I call a meeting over one degree",
+          "D": "I investigate and forget to adjust it",
+          "M": "I look after everyone and freeze myself",
+          "F": "I change it without asking anyone"
+        }
+      ],
+      [
+        "End of the day. You...",
+        {
+          "A": "Set the timer for tomorrow",
+          "D": "Check nobody left it running",
+          "M": "Switch it off and remind everyone of their jumpers",
+          "F": "Switch it off and head home"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "办公室空调前你是哪个泡泡？",
+    "lead": "每个办公室都在抢同一个遥控器。你站哪一边？",
+    "T": {
+      "A": [
+        "建筑师",
+        "你对办公室的理想温度早有规划。",
+        "在你看来，空调需要规则：几点开、开几度、谁能碰。有你在，办公室不会早上九点像冰窖、下午三点像蒸笼。",
+        "找到全办公室都能接受的温度。",
+        "为了一度开个会。",
+        "说好了：午饭前23度，之后再说。"
+      ],
+      "D": [
+        "侦探",
+        "谁动过遥控器，你一清二楚。",
+        "你留意空调的声音、脏了的滤网，还有谁一早来把温度调到17度。任何温度谜案都逃不过你。",
+        "找出任何问题的根源。",
+        "调查太久，忘了请人调温度。",
+        "昨天还是24度。谁动的？"
+      ],
+      "M": [
+        "指挥家",
+        "你照顾这个人的冷、那个人的热，还有所有人的和平。",
+        "你借外套、帮隔壁开小风扇，还顺便跟物业沟通。在这场遥控器争夺战里，是你让大家都能安心工作。",
+        "让所有人同时舒服。",
+        "照顾了所有人的温度，忘了自己。",
+        "穿我的外套吧。我已经让他们调高两度了。"
+      ],
+      "F": [
+        "终结者",
+        "还在争温度？你已经按下按钮了。",
+        "别人还在争论，你已经起身调好、回到座位。不一定完美，但抱怨停了。",
+        "五秒钟结束争论。",
+        "没听别人意见就先调了。",
+        "好了，23度。下一个话题。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你随着办公室的“气候”切换角色：能规划时规划，该调查时调查，气氛升温时照顾大家，该出手时就按按钮。",
+        "成为办公室此刻最需要的人。",
+        "没人知道你站遥控器的哪一边。",
+        "看情况。今天是冷还是热？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢事先说好。",
+      "D": "你不会放过任何一个谜团。",
+      "M": "你在乎每个人舒不舒服。",
+      "F": "关键时刻，你直接按按钮解决。"
+    },
+    "Q": [
+      [
+        "办公室一半人在发抖，一半人在冒汗。你……",
+        {
+          "A": "提议排一张温度轮值表",
+          "D": "先看看温度计到底几度",
+          "M": "这边发外套，那边发风扇",
+          "F": "把遥控器藏起来，问题解决"
+        }
+      ],
+      [
+        "你一进门，空调开着17度。第一反应？",
+        {
+          "A": "想个规定，别再发生",
+          "D": "推理谁是第一个到的",
+          "M": "拿件外套给自己，再拿一件给同事",
+          "F": "一声不吭调到23度"
+        }
+      ],
+      [
+        "遥控器不见了。你……",
+        {
+          "A": "提议给遥控器一个固定位置",
+          "D": "回溯最后用的人去过哪儿",
+          "M": "让大家一起找，我去联系物业",
+          "F": "直接在空调机上找按钮"
+        }
+      ],
+      [
+        "空调开始往一张桌子上滴水。你……",
+        {
+          "A": "开始重新规划座位",
+          "D": "仔细找水到底从哪儿滴的",
+          "M": "叫物业，顺便找个桶",
+          "F": "放个杯子接着，继续干活"
+        }
+      ],
+      [
+        "你的办公室生存装备是……",
+        {
+          "A": "外套加扇子，因为我有准备",
+          "D": "一个桌面温度计",
+          "M": "一件多余的外套，随时借人",
+          "F": "什么都没有，遥控器就够了"
+        }
+      ],
+      [
+        "有人说“好冷”，有人说“好热”。你……",
+        {
+          "A": "建议两人换座位",
+          "D": "问清楚：多冷？多热？",
+          "M": "找个两边都能接受的温度",
+          "F": "调到23度，话题结束"
+        }
+      ],
+      [
+        "你在空调问题上最大的毛病：",
+        {
+          "A": "为一度开个会",
+          "D": "调查完忘了调温度",
+          "M": "照顾完所有人，自己冻着",
+          "F": "谁也不问就直接调"
+        }
+      ],
+      [
+        "下班了。你……",
+        {
+          "A": "把明天的定时设好",
+          "D": "检查有没有人忘了关",
+          "M": "关掉空调，提醒大家带外套",
+          "F": "关掉，走人"
+        }
+      ]
+    ]
+  }
+}

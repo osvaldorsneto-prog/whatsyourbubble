@@ -1,6 +1,42 @@
 {
  "quizzes": [
   {
+   "slug": "volei",
+   "url": "/q/?s=volei",
+   "criado_em": "2026-12-09",
+   "categoria": "esporte",
+   "mascote": "A",
+   "titulo": {
+    "pt": "Que bolha você é no vôlei?",
+    "en": "What's your bubble at volleyball?",
+    "zh": "打排球时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "esconde-esconde",
+   "url": "/q/?s=esconde-esconde",
+   "criado_em": "2026-12-09",
+   "categoria": "jogos",
+   "mascote": "M",
+   "titulo": {
+    "pt": "Que bolha você é no esconde-esconde?",
+    "en": "What's your bubble at hide and seek?",
+    "zh": "捉迷藏时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "ar-condicionado",
+   "url": "/q/?s=ar-condicionado",
+   "criado_em": "2026-12-09",
+   "categoria": "trabalho",
+   "mascote": "D",
+   "titulo": {
+    "pt": "Que bolha você é com o ar-condicionado do escritório?",
+    "en": "What's your bubble with the office air con?",
+    "zh": "办公室空调前你是哪个泡泡？"
+   }
+  },
+  {
    "slug": "pipoca",
    "url": "/q/?s=pipoca",
    "criado_em": "2026-12-08",

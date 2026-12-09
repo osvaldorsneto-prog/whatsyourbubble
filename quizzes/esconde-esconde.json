@@ -1,0 +1,384 @@
+{
+  "slug": "esconde-esconde",
+  "criado_em": "2026-12-09",
+  "categoria": "jogos",
+  "mascote": "M",
+  "pt": {
+    "titulo": "Que bolha você é no esconde-esconde?",
+    "lead": "Todo esconde-esconde tem os mesmos 4 tipos de jogador. Qual é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você já sabe o esconderijo antes de começarem a contar.",
+        "Pra você, esconde-esconde é estratégia. Você estudou a casa, achou o canto perfeito e tem até rota de fuga pro pique. Por isso é sempre um dos últimos a ser achado.",
+        "Achar o esconderijo que ninguém imagina.",
+        "Planejar tanto que o tempo acaba e você nem se escondeu.",
+        "Atrás da cortina não. Muito óbvio."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhum pé aparecendo embaixo da cortina escapa de você.",
+        "Quando é sua vez de procurar, você repara na porta entreaberta, na risadinha abafada e no sofá meio torto. Ninguém fica escondido muito tempo com você contando.",
+        "Achar todo mundo pelos menores sinais.",
+        "Desconfiar até de quem já foi achado.",
+        "Essa almofada não tava assim antes."
+      ],
+      "M": [
+        "O Maestro",
+        "Você esconde três crianças, conta até cem e ainda narra a partida.",
+        "Você ajuda os pequenos a achar lugar, controla quem já foi pego e garante que ninguém ficou esquecido no armário. Com você, a brincadeira não desanda.",
+        "Manter a brincadeira rodando pra todo mundo.",
+        "Ajudar tanto os outros que esquece de se esconder.",
+        "Quem ainda falta? Alguém viu o primo?"
+      ],
+      "F": [
+        "O Finalizador",
+        "Você se esconde rápido e corre pro pique sem medo.",
+        "Enquanto os outros procuram o lugar perfeito, você se enfia atrás da primeira porta. E quando dá brecha, você dispara e se salva. Simples e eficaz.",
+        "Se salvar na hora certa.",
+        "Escolher um esconderijo meio à vista.",
+        "Um, dois, três, me salvei!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a brincadeira pede: planeja o esconderijo, investiga quando procura, ajuda os pequenos quando precisa e corre pro pique quando dá.",
+        "Ser o jogador que a brincadeira precisa agora.",
+        "Ninguém saber se você vai se esconder ou procurar.",
+        "Depende. Quem tá contando?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de ter um plano.",
+      "D": "você repara em cada detalhe.",
+      "M": "você cuida de todo mundo na brincadeira.",
+      "F": "na hora certa, você corre e se salva."
+    },
+    "Q": [
+      [
+        "Você se escondeu tão bem que pararam de te procurar. E agora?",
+        {
+          "A": "Fico. Escolhi o lugar perfeito",
+          "D": "Espio pra ver se ainda tão contando",
+          "M": "Mando uma dica no grupo",
+          "F": "Saio e me declaro campeão"
+        }
+      ],
+      [
+        "Começaram a contar até 30. Você...",
+        {
+          "A": "Vou direto pro esconderijo que já escolhi",
+          "D": "Reparo onde cada um tá indo",
+          "M": "Ajudo o caçula a achar um lugar",
+          "F": "Entro no primeiro armário que vejo"
+        }
+      ],
+      [
+        "Seu esconderijo favorito é...",
+        {
+          "A": "Um lugar que ninguém lembra que existe",
+          "D": "Um com visão de quem tá procurando",
+          "M": "Um perto do pique, pra ajudar os outros",
+          "F": "Atrás da porta mesmo, funciona"
+        }
+      ],
+      [
+        "Sua vez de procurar. Você...",
+        {
+          "A": "Vou cômodo por cômodo, em ordem",
+          "D": "Escuto as risadinhas e sigo o barulho",
+          "M": "Procuro e ainda fico de olho no pique",
+          "F": "Corro pelos lugares óbvios primeiro"
+        }
+      ],
+      [
+        "Alguém espirra dentro do armário. Você pensa:",
+        {
+          "A": "\"Amador. Devia ter escolhido melhor\"",
+          "D": "\"Achei. Armário do corredor\"",
+          "M": "\"Coitado, vou fingir que não ouvi\"",
+          "F": "\"Ponto pra mim. Próximo\""
+        }
+      ],
+      [
+        "Uma criança jura que você espiou enquanto contava. Você...",
+        {
+          "A": "Explico as regras que eu mesmo combinei",
+          "D": "Peço provas",
+          "M": "Proponho recomeçar pra ficar justo",
+          "F": "Conto de novo e pronto"
+        }
+      ],
+      [
+        "Seu maior defeito no esconde-esconde:",
+        {
+          "A": "Escolho tanto que nem me escondo",
+          "D": "Desconfio até de quem já foi achado",
+          "M": "Ajudo todo mundo e esqueço de mim",
+          "F": "Me escondo meio à vista"
+        }
+      ],
+      [
+        "Acabou a rodada. Você...",
+        {
+          "A": "Já penso no esconderijo da próxima",
+          "D": "Conto quem foi achado primeiro",
+          "M": "Organizo quem conta na próxima",
+          "F": "Pergunto: mais uma?"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble at hide and seek?",
+    "lead": "Every game of hide and seek has the same 4 kinds of player. Which are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You've picked your spot before the counting starts.",
+        "For you, hide and seek is strategy. You've studied the house, found the perfect corner and even planned a route back to base. That's why you're always one of the last found.",
+        "Finding the hiding spot nobody would think of.",
+        "Planning so long that time runs out before you hide.",
+        "Not behind the curtain. Too obvious."
+      ],
+      "D": [
+        "The Detective",
+        "No foot poking out under a curtain gets past you.",
+        "When you're seeking, you notice the door left ajar, the muffled giggle and the sofa sitting slightly crooked. Nobody stays hidden for long when you're counting.",
+        "Finding everyone from the tiniest clues.",
+        "Still suspecting people who've already been found.",
+        "That cushion wasn't like that before."
+      ],
+      "M": [
+        "The Maestro",
+        "You hide three kids, count to a hundred and commentate the game.",
+        "You help the little ones find spots, keep track of who's been caught and make sure nobody's forgotten in a wardrobe. With you around, the game never falls apart.",
+        "Keeping the game going for everyone.",
+        "Helping others so much you forget to hide.",
+        "Who's still out? Has anyone seen our cousin?"
+      ],
+      "F": [
+        "The Finisher",
+        "You hide fast and sprint for base without fear.",
+        "While others hunt for the perfect spot, you duck behind the nearest door. And the moment there's a gap, you run for it and you're home free. Simple and effective.",
+        "Making it home at just the right moment.",
+        "Choosing a spot that's half in plain sight.",
+        "Home free!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the game needs: you plan the hiding spot, investigate when you're seeking, help the little ones when needed and run for base when you can.",
+        "Being the player the game needs right now.",
+        "Nobody knowing whether you'll hide or seek.",
+        "Depends. Who's counting?"
+      ]
+    },
+    "S2": {
+      "A": "you still like having a plan.",
+      "D": "you notice every detail.",
+      "M": "you look after everyone in the game.",
+      "F": "when it counts, you run and make it home."
+    },
+    "Q": [
+      [
+        "You hid so well they stopped looking for you. Now what?",
+        {
+          "A": "Stay put. I picked the perfect spot",
+          "D": "Peek out to see if they're still counting",
+          "M": "Text the group a hint",
+          "F": "Walk out and declare myself the winner"
+        }
+      ],
+      [
+        "They start counting to 30. You...",
+        {
+          "A": "Head straight to the spot I already chose",
+          "D": "Watch where everyone else is going",
+          "M": "Help the youngest find a spot",
+          "F": "Dive into the first cupboard I see"
+        }
+      ],
+      [
+        "Your favourite hiding spot is...",
+        {
+          "A": "Somewhere nobody remembers exists",
+          "D": "One with a view of the seeker",
+          "M": "One near base, so I can help others",
+          "F": "Behind the door. It works"
+        }
+      ],
+      [
+        "Your turn to seek. You...",
+        {
+          "A": "Go room by room, in order",
+          "D": "Listen for giggles and follow the sound",
+          "M": "Search while keeping an eye on base",
+          "F": "Rush through the obvious spots first"
+        }
+      ],
+      [
+        "Someone sneezes inside the wardrobe. You think:",
+        {
+          "A": "\"Amateur. Should've picked better\"",
+          "D": "\"Got you. Hallway wardrobe\"",
+          "M": "\"Aw, I'll pretend I didn't hear\"",
+          "F": "\"Point to me. Next\""
+        }
+      ],
+      [
+        "A kid swears you peeked while counting. You...",
+        {
+          "A": "Explain the rules I set up myself",
+          "D": "Ask for evidence",
+          "M": "Suggest a restart so it's fair",
+          "F": "Count again and get on with it"
+        }
+      ],
+      [
+        "Your biggest hide and seek flaw:",
+        {
+          "A": "I plan so long I never actually hide",
+          "D": "I suspect people who've already been found",
+          "M": "I help everyone and forget about me",
+          "F": "I hide half in plain sight"
+        }
+      ],
+      [
+        "The round's over. You...",
+        {
+          "A": "Already planning next round's spot",
+          "D": "Note who was found first",
+          "M": "Sort out who counts next",
+          "F": "Ask: one more?"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "捉迷藏时你是哪个泡泡？",
+    "lead": "每场捉迷藏都有同样的4种玩家。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "还没开始数数，你就选好藏身处了。",
+        "对你来说，捉迷藏是一场策略游戏。你研究过整个房子，找好了完美角落，连跑回“家”的路线都规划好了。所以你总是最后被找到的那几个。",
+        "找到谁都想不到的藏身处。",
+        "计划太久，时间到了还没藏好。",
+        "窗帘后面不行，太明显了。"
+      ],
+      "D": [
+        "侦探",
+        "窗帘底下露出的一只脚，逃不过你的眼睛。",
+        "轮到你找人时，你会注意到虚掩的门、憋住的笑声，还有歪了一点的沙发。有你在数数，谁也藏不久。",
+        "凭最小的线索找到所有人。",
+        "连已经被找到的人都还怀疑。",
+        "这个靠垫刚才不是这样放的。"
+      ],
+      "M": [
+        "指挥家",
+        "你帮三个小孩藏好，数到一百，还顺便解说全场。",
+        "你帮小朋友找地方，记着谁被抓到了，还确保没有人被忘在衣柜里。有你在，游戏不会乱。",
+        "让所有人都玩得下去。",
+        "帮别人太多，忘了自己藏。",
+        "还差谁？有人看到表弟了吗？"
+      ],
+      "F": [
+        "终结者",
+        "你藏得快，冲回“家”也毫不犹豫。",
+        "别人还在找完美的地方，你已经钻到最近的门后面。一有机会，你就冲出去安全回“家”。简单又有效。",
+        "在最佳时机冲回“家”。",
+        "藏的地方有点太显眼。",
+        "一二三，我安全了！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据游戏需要切换角色：规划藏身处，找人时细心调查，需要时帮小朋友，有机会就冲回“家”。",
+        "成为游戏此刻最需要的玩家。",
+        "没人知道你这轮要藏还是要找。",
+        "看情况。谁来数？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢有个计划。",
+      "D": "你会注意每一个细节。",
+      "M": "你照顾游戏里的每个人。",
+      "F": "关键时刻，你冲出去拿下胜利。"
+    },
+    "Q": [
+      [
+        "你藏得太好，大家都不找你了。现在怎么办？",
+        {
+          "A": "继续藏，我选的地方很完美",
+          "D": "偷看一下他们还在不在数",
+          "M": "在群里发个提示",
+          "F": "走出来宣布自己是冠军"
+        }
+      ],
+      [
+        "他们开始数到30。你……",
+        {
+          "A": "直奔早就选好的地方",
+          "D": "观察每个人往哪儿跑",
+          "M": "帮最小的孩子找地方",
+          "F": "钻进看到的第一个柜子"
+        }
+      ],
+      [
+        "你最喜欢的藏身处是……",
+        {
+          "A": "一个大家都忘了存在的地方",
+          "D": "能看到找人者的地方",
+          "M": "离“家”近的地方，方便帮别人",
+          "F": "门后面就行，管用"
+        }
+      ],
+      [
+        "轮到你找人。你……",
+        {
+          "A": "一个房间一个房间按顺序找",
+          "D": "听笑声，顺着声音找",
+          "M": "边找边盯着“家”",
+          "F": "先冲去最明显的地方"
+        }
+      ],
+      [
+        "有人在衣柜里打了个喷嚏。你心想：",
+        {
+          "A": "“业余。早该选个好地方”",
+          "D": "“找到了。走廊的衣柜”",
+          "M": "“哎，我假装没听见吧”",
+          "F": "“得分。下一个”"
+        }
+      ],
+      [
+        "有个小孩坚称你数数时偷看了。你……",
+        {
+          "A": "解释我自己定的规则",
+          "D": "要求拿出证据",
+          "M": "提议重新开始，才公平",
+          "F": "再数一遍，继续玩"
+        }
+      ],
+      [
+        "你玩捉迷藏最大的毛病：",
+        {
+          "A": "计划太久，根本没藏",
+          "D": "连被找到的人都怀疑",
+          "M": "帮了所有人，忘了自己",
+          "F": "藏得一半露在外面"
+        }
+      ],
+      [
+        "这一轮结束了。你……",
+        {
+          "A": "已经在想下一轮藏哪儿",
+          "D": "记下谁最先被找到",
+          "M": "安排下一轮谁来数",
+          "F": "问：再来一局？"
+        }
+      ]
+    ]
+  }
+}
