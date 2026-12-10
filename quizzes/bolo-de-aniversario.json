@@ -1,0 +1,384 @@
+{
+  "slug": "bolo-de-aniversario",
+  "criado_em": "2026-12-10",
+  "categoria": "comida",
+  "mascote": "D",
+  "pt": {
+    "titulo": "Que bolha você é fazendo bolo de aniversário?",
+    "lead": "Todo bolo de aniversário caseiro tem 4 tipos de confeiteiro. Qual deles é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você desenha o bolo antes de quebrar o primeiro ovo.",
+        "Pra você, bolo bom começa no papel: receita escolhida, ingredientes separados e horário marcado pra sair do forno. Quando você faz, o bolo chega na festa no tempo certo.",
+        "Ter tudo medido e separado antes de começar.",
+        "Planejar tanto a decoração que a massa fica pra última hora.",
+        "Forno pré-aquecido às 15h, parabéns às 19h."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhum bolo sai do forno sem o teste do palitinho.",
+        "Você confere a receita duas vezes, a temperatura do forno e o ponto da massa. Se tem algo errado, você descobre antes de chegar na mesa. É por você que o bolo não afunda.",
+        "Achar o erro antes que vire desastre.",
+        "Abrir o forno tanto pra conferir que o bolo baixa.",
+        "Espera, deixa eu enfiar o palitinho."
+      ],
+      "M": [
+        "O Maestro",
+        "Você faz a massa, o recheio e a playlist ao mesmo tempo.",
+        "Você bate a massa, prepara o brigadeiro, responde o grupo da festa e ainda lava a louça no meio. Enquanto o bolo assa, você já resolveu metade da festa.",
+        "Fazer cinco coisas andarem juntas na cozinha.",
+        "Esquecer o timer do forno no meio de tanta coisa.",
+        "Alguém mexe essa panela? Já volto pro glacê."
+      ],
+      "F": [
+        "O Finalizador",
+        "Bolo feito é melhor que bolo perfeito.",
+        "Você não espera a receita ideal nem a forma certa. Mistura, assa, cobre e leva. Se ficou torto, a cobertura resolve, e todo mundo come feliz.",
+        "Garantir que tem bolo na hora do parabéns.",
+        "Desenformar ainda quente e rachar um pouquinho.",
+        "Cobertura em cima e ninguém percebe."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme o bolo pede: planeja quando a festa é grande, confere quando a receita é nova, faz tudo junto quando o tempo aperta e entrega quando é hora.",
+        "Ser o confeiteiro que a festa precisa naquele dia.",
+        "Ninguém saber se te chama pra planejar ou pra bater a massa.",
+        "Depende do bolo. Qual é o sabor?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo planejado.",
+      "D": "você não deixa nada passar sem conferir.",
+      "M": "você cuida de mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você para de pensar e cobre o bolo."
+    },
+    "Q": [
+      [
+        "O bolo afundou no meio. E agora?",
+        {
+          "A": "Refaço seguindo a receita à risca",
+          "D": "Investigo: foi o forno ou o fermento?",
+          "M": "Peço socorro no grupo e faço a cobertura",
+          "F": "Encho de brigadeiro e ninguém percebe"
+        }
+      ],
+      [
+        "Você foi escalado pra fazer o bolo. Primeiro passo?",
+        {
+          "A": "Escolho a receita e faço a lista de compras",
+          "D": "Leio os comentários da receita antes de decidir",
+          "M": "Pergunto o sabor, quantas pessoas e o horário de uma vez",
+          "F": "Abro o armário e vejo o que dá pra fazer"
+        }
+      ],
+      [
+        "A receita pede \"uma xícara\". Você...",
+        {
+          "A": "Uso o medidor certinho, nivelado com a faca",
+          "D": "Pesquiso quantos gramas dá uma xícara",
+          "M": "Pego a primeira xícara que vejo e sigo",
+          "F": "Vou no olho, sempre deu certo"
+        }
+      ],
+      [
+        "Na cozinha, enquanto o bolo assa, você...",
+        {
+          "A": "Já preparo a decoração que desenhei",
+          "D": "Fico de olho no forno pela janelinha",
+          "M": "Faço o recheio, lavo a louça e respondo mensagens",
+          "F": "Deito no sofá, ele que se vire"
+        }
+      ],
+      [
+        "Na hora de decorar, você...",
+        {
+          "A": "Sigo o desenho que fiz antes",
+          "D": "Confiro se o nome do aniversariante tá escrito certo",
+          "M": "Decoro enquanto acendo as velas e chamo o pessoal",
+          "F": "Jogo granulado e tá lindo"
+        }
+      ],
+      [
+        "Faltou um ingrediente no meio da receita. Você...",
+        {
+          "A": "Já tinha comprado um a mais, por garantia",
+          "D": "Pesquiso qual substituto não estraga a massa",
+          "M": "Peço pro vizinho e continuo batendo a massa",
+          "F": "Faço sem e vejo o que acontece"
+        }
+      ],
+      [
+        "Seu maior defeito na cozinha:",
+        {
+          "A": "Planejo tanto que começo tarde",
+          "D": "Confiro tanto que o bolo esfria",
+          "M": "Faço tudo junto e esqueço o timer",
+          "F": "Desenformo antes da hora"
+        }
+      ],
+      [
+        "Depois do parabéns, você...",
+        {
+          "A": "Anoto o que mudar no próximo bolo",
+          "D": "Pergunto pra todo mundo se tava bom mesmo",
+          "M": "Corto, sirvo e já embalo pedaços pra levar",
+          "F": "Como o meu pedaço e pego outro"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble baking a birthday cake?",
+    "lead": "Every homemade birthday cake has 4 kinds of baker behind it. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You sketch the cake before cracking the first egg.",
+        "For you, a good cake starts on paper: recipe chosen, ingredients lined up, a set time for it to come out of the oven. When you bake, the cake shows up right on time.",
+        "Having everything measured out before you start.",
+        "Planning the decoration so long the batter gets rushed.",
+        "Oven on at 3, candles at 7."
+      ],
+      "D": [
+        "The Detective",
+        "No cake leaves the oven without the toothpick test.",
+        "You read the recipe twice, check the oven temperature and the batter. If something is off, you catch it long before it hits the table. You are why the cake does not sink.",
+        "Catching the mistake before it becomes a disaster.",
+        "Opening the oven so often the cake deflates.",
+        "Wait, let me poke it with a toothpick."
+      ],
+      "M": [
+        "The Maestro",
+        "You make the batter, the filling and the playlist at once.",
+        "You whisk, make the frosting, answer the party chat and wash up in between. By the time the cake is baked, you have sorted out half the party.",
+        "Keeping five things moving in one kitchen.",
+        "Losing track of the oven timer in all the chaos.",
+        "Can someone stir that pan? Back to the icing."
+      ],
+      "F": [
+        "The Finisher",
+        "A baked cake beats a perfect cake.",
+        "You do not wait for the ideal recipe or the right tin. Mix, bake, frost, done. If it came out wonky, the frosting fixes it and everyone is happy.",
+        "Making sure there is cake when the singing starts.",
+        "Turning it out while hot and cracking it a little.",
+        "Frosting on top and nobody will know."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You do not fit in just one bubble.",
+        "You switch roles as the cake needs: plan when the party is big, check when the recipe is new, juggle when time is short and deliver when it is time.",
+        "Being exactly the baker the party needs that day.",
+        "Nobody knowing whether to ask you to plan or to whisk.",
+        "Depends on the cake. What flavour?"
+      ]
+    },
+    "S2": {
+      "A": "you still like everything planned.",
+      "D": "you don't let anything slip past unchecked.",
+      "M": "you juggle a thousand things at once.",
+      "F": "when it counts, you stop thinking and frost the cake."
+    },
+    "Q": [
+      [
+        "The cake sank in the middle. Now what?",
+        {
+          "A": "Bake it again, exactly by the recipe",
+          "D": "Investigate: the oven or the baking powder?",
+          "M": "Ask the group for help and start the icing",
+          "F": "Fill it with frosting, nobody will notice"
+        }
+      ],
+      [
+        "You're in charge of the cake. First step?",
+        {
+          "A": "Pick a recipe and write a shopping list",
+          "D": "Read the recipe reviews before deciding",
+          "M": "Ask flavour, headcount and time all at once",
+          "F": "Open the cupboard and see what I can make"
+        }
+      ],
+      [
+        "The recipe says \"one cup\". You...",
+        {
+          "A": "Use a proper measuring cup, levelled off",
+          "D": "Look up how many grams a cup is",
+          "M": "Grab the first mug I see and carry on",
+          "F": "Eyeball it, it always works"
+        }
+      ],
+      [
+        "While the cake's in the oven, you...",
+        {
+          "A": "Prep the decoration I already sketched",
+          "D": "Watch it through the oven door",
+          "M": "Make the filling, wash up and answer messages",
+          "F": "Lie on the sofa, it's on its own now"
+        }
+      ],
+      [
+        "Time to decorate. You...",
+        {
+          "A": "Follow the design I drew earlier",
+          "D": "Double-check the birthday person's name is spelled right",
+          "M": "Decorate while lighting candles and calling everyone",
+          "F": "Throw sprinkles on it, gorgeous"
+        }
+      ],
+      [
+        "You're missing an ingredient halfway through. You...",
+        {
+          "A": "I bought a spare, just in case",
+          "D": "Look up a swap that won't ruin the batter",
+          "M": "Borrow from the neighbour and keep mixing",
+          "F": "Skip it and see what happens"
+        }
+      ],
+      [
+        "Your biggest flaw in the kitchen:",
+        {
+          "A": "I plan so much I start late",
+          "D": "I check so much the cake goes cold",
+          "M": "I do everything at once and forget the timer",
+          "F": "I take it out of the tin too soon"
+        }
+      ],
+      [
+        "After the singing, you...",
+        {
+          "A": "Note what to change next time",
+          "D": "Ask everyone if it was really good",
+          "M": "Cut, serve and wrap slices to take home",
+          "F": "Eat my slice and grab another"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "做生日蛋糕时你是哪个泡泡？",
+    "lead": "每个自制生日蛋糕背后都有4种烘焙师。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "还没打第一个蛋，你就把蛋糕画好了。",
+        "对你来说，好蛋糕从纸上开始：选好配方、备齐材料、定好出炉时间。你来做，蛋糕总能准时上桌。",
+        "开工前把所有材料称好摆好。",
+        "装饰想太久，面糊只能赶着做。",
+        "三点预热烤箱，七点唱生日歌。"
+      ],
+      "D": [
+        "侦探",
+        "没做过牙签测试的蛋糕不准出炉。",
+        "你把配方看两遍，确认烤箱温度和面糊状态。哪里不对，你总能在上桌前发现。蛋糕没塌，全靠你。",
+        "在出事之前发现问题。",
+        "开烤箱检查太多次，蛋糕塌了。",
+        "等等，让我插根牙签看看。"
+      ],
+      "M": [
+        "指挥家",
+        "面糊、夹心和歌单，你同时搞定。",
+        "你一边打面糊、一边做奶油，还顺手回派对群消息、洗碗。蛋糕烤好时，你已经把半个派对安排妥当。",
+        "让厨房里五件事同时推进。",
+        "事情太多，忘了烤箱计时。",
+        "谁帮我搅一下锅？我回去抹奶油。"
+      ],
+      "F": [
+        "终结者",
+        "做出来的蛋糕胜过完美的蛋糕。",
+        "你不等完美配方，也不挑模具。搅拌、烘烤、抹面、出发。歪了也没关系，奶油一盖，大家吃得开心。",
+        "保证唱生日歌时有蛋糕。",
+        "趁热脱模，裂了一点点。",
+        "奶油一抹，谁也看不出来。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据蛋糕的需要切换角色：派对大就规划，配方新就检查，时间紧就同时开工，该交付时就交付。",
+        "成为那天派对最需要的烘焙师。",
+        "别人不知道该让你规划还是打蛋。",
+        "看蛋糕。什么口味？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢一切都有计划。",
+      "D": "你不会让任何东西不经检查就过关。",
+      "M": "你能同时照顾一千件事。",
+      "F": "关键时刻，你不再纠结，直接抹奶油。"
+    },
+    "Q": [
+      [
+        "蛋糕中间塌了。怎么办？",
+        {
+          "A": "严格按配方重做一个",
+          "D": "调查原因：烤箱还是泡打粉？",
+          "M": "群里求救，同时开始抹奶油",
+          "F": "填满奶油，没人看得出来"
+        }
+      ],
+      [
+        "你负责做蛋糕。第一步？",
+        {
+          "A": "选好配方，列购物清单",
+          "D": "先看配方下面的评论再决定",
+          "M": "一次问清口味、人数和时间",
+          "F": "打开柜子看看能做什么"
+        }
+      ],
+      [
+        "配方写着“一杯”。你……",
+        {
+          "A": "用标准量杯，刮平",
+          "D": "查一杯是多少克",
+          "M": "拿起手边的杯子就用",
+          "F": "凭感觉，从来没失手"
+        }
+      ],
+      [
+        "蛋糕在烤箱里时，你……",
+        {
+          "A": "准备之前画好的装饰",
+          "D": "隔着烤箱门一直盯着",
+          "M": "做夹心、洗碗、回消息",
+          "F": "躺沙发上，让它自己烤"
+        }
+      ],
+      [
+        "开始装饰了。你……",
+        {
+          "A": "按之前画的图来",
+          "D": "确认寿星的名字没写错",
+          "M": "一边装饰一边点蜡烛叫大家",
+          "F": "撒一把彩针，完美"
+        }
+      ],
+      [
+        "做到一半发现少了材料。你……",
+        {
+          "A": "早就多买了一份",
+          "D": "查一个不会毁掉面糊的替代品",
+          "M": "找邻居借，手上继续搅拌",
+          "F": "不放了，看看会怎样"
+        }
+      ],
+      [
+        "你在厨房最大的毛病：",
+        {
+          "A": "规划太多，开始太晚",
+          "D": "检查太多，蛋糕都凉了",
+          "M": "同时做太多，忘了计时",
+          "F": "还没凉就脱模"
+        }
+      ],
+      [
+        "唱完生日歌后，你……",
+        {
+          "A": "记下下次要改进的地方",
+          "D": "问每个人是不是真的好吃",
+          "M": "切块、分发，还打包带走",
+          "F": "吃完我那块，再拿一块"
+        }
+      ]
+    ]
+  }
+}

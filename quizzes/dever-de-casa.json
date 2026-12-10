@@ -1,0 +1,384 @@
+{
+  "slug": "dever-de-casa",
+  "criado_em": "2026-12-10",
+  "categoria": "estudos",
+  "mascote": "F",
+  "pt": {
+    "titulo": "Que bolha você é no dever de casa?",
+    "lead": "Todo mundo encara o dever de casa de um jeito. Qual é o seu?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você monta o cronograma do dever antes de abrir o caderno.",
+        "Pra você, dever de casa tem ordem: primeiro o mais difícil, depois o resto, com pausa marcada. Por isso você quase nunca é pego de surpresa na véspera.",
+        "Dividir o dever em partes que cabem no dia.",
+        "Gastar tanto tempo no cronograma que sobra pouco pro dever.",
+        "Matemática até as 17h, depois redação."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhuma resposta passa sem conferência.",
+        "Você relê o enunciado, confere a conta de trás pra frente e ainda checa o gabarito no fim do livro. Ninguém entrega um dever tão certinho quanto o seu.",
+        "Achar o errinho que ninguém mais acharia.",
+        "Conferir tanto que a última questão fica pra manhã seguinte.",
+        "É pra entregar amanhã mesmo? Deixa eu ver."
+      ],
+      "M": [
+        "O Maestro",
+        "Você faz o dever, ajuda o colega e ainda organiza o grupo.",
+        "Você responde a dúvida do grupo, faz seu exercício, separa o material de amanhã e ainda lancha no meio. Com você, todo mundo da turma termina o dever.",
+        "Fazer o dever andar junto com o resto da vida.",
+        "Abrir tanta aba que esquece qual exercício estava fazendo.",
+        "Alguém mandou a página? Já tô na questão 4."
+      ],
+      "F": [
+        "O Finalizador",
+        "Dever entregue é melhor que dever perfeito.",
+        "Você senta, faz e fecha o caderno. Sem enrolação e sem drama. Enquanto os outros ainda estão decidindo por onde começar, você já está livre.",
+        "Terminar o dever antes de todo mundo.",
+        "Correr tanto que pula uma questão do verso.",
+        "Pronto. Próximo!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de jeito conforme o dever pede: planeja quando é trabalho grande, confere quando vale nota, ajuda a turma quando o grupo trava e entrega quando é hora.",
+        "Ser o aluno que aquele dever precisa.",
+        "Ninguém saber se te chama pra explicar ou pra copiar a pergunta.",
+        "Depende da matéria. Qual é?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo planejado.",
+      "D": "você não deixa nada passar sem conferir.",
+      "M": "você cuida de mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você senta e termina."
+    },
+    "Q": [
+      [
+        "O dever é pra amanhã e você lembrou às 23h. E aí?",
+        {
+          "A": "Faço um plano de 40 minutos e sigo",
+          "D": "Confiro no grupo se é pra amanhã mesmo",
+          "M": "Faço o dever, janto e respondo o grupo",
+          "F": "Faço tudo em 20 minutos e vou dormir"
+        }
+      ],
+      [
+        "O professor passa o dever. Você...",
+        {
+          "A": "Já anoto na agenda o dia de fazer",
+          "D": "Copio o enunciado palavra por palavra",
+          "M": "Aviso o grupo da turma e mando foto da lousa",
+          "F": "Começo ali mesmo, antes de tocar o sinal"
+        }
+      ],
+      [
+        "Seu lugar de fazer dever é...",
+        {
+          "A": "A mesa arrumada, com tudo no lugar",
+          "D": "Onde tem silêncio pra conferir as contas",
+          "M": "A mesa da cozinha, no meio do movimento",
+          "F": "Qualquer lugar, até no ônibus"
+        }
+      ],
+      [
+        "Travou numa questão. Você...",
+        {
+          "A": "Pulo e volto no horário que reservei",
+          "D": "Releio o capítulo até achar a pista",
+          "M": "Pergunto no grupo e sigo pra próxima",
+          "F": "Respondo o que acho e sigo em frente"
+        }
+      ],
+      [
+        "No grupo da turma, você é...",
+        {
+          "A": "Quem manda a lista do que tem pra entregar",
+          "D": "Quem pergunta \"é a página 42 ou 43?\"",
+          "M": "Quem responde todo mundo ao mesmo tempo",
+          "F": "Quem manda \"já fiz\" às 19h"
+        }
+      ],
+      [
+        "O dever tem 20 exercícios. Você...",
+        {
+          "A": "Divido em blocos de 5 com pausa",
+          "D": "Faço com calma e confiro cada um",
+          "M": "Faço enquanto ajudo meu irmão com o dele",
+          "F": "Faço de uma vez, sem levantar da cadeira"
+        }
+      ],
+      [
+        "Seu maior defeito no dever de casa:",
+        {
+          "A": "Planejo tanto que começo tarde",
+          "D": "Confiro tanto que demoro demais",
+          "M": "Faço mil coisas e esqueço uma questão",
+          "F": "Faço rápido e pulo uma do verso"
+        }
+      ],
+      [
+        "Dever pronto. Você...",
+        {
+          "A": "Já guardo na mochila, na pasta certa",
+          "D": "Releio tudo uma última vez",
+          "M": "Mando as respostas pra quem pediu ajuda",
+          "F": "Fecho o caderno e sumo"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble with homework?",
+    "lead": "Everyone tackles homework their own way. What is yours?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You build a homework schedule before opening the notebook.",
+        "For you, homework has an order: hardest first, then the rest, with breaks planned in. That is why the night before almost never catches you off guard.",
+        "Breaking homework into chunks that fit the day.",
+        "Spending so long on the schedule there is little time left.",
+        "Maths until five, then the essay."
+      ],
+      "D": [
+        "The Detective",
+        "No answer gets through unchecked.",
+        "You reread the question, check the sum backwards and even peek at the answers in the back of the book. Nobody hands in homework as tidy as yours.",
+        "Spotting the tiny mistake nobody else would.",
+        "Checking so much the last question waits until morning.",
+        "Is it really due tomorrow? Let me check."
+      ],
+      "M": [
+        "The Maestro",
+        "You do your homework, help a classmate and run the group chat.",
+        "You answer questions in the group, do your own sums, pack tomorrow’s bag and grab a snack in between. With you around, the whole class finishes.",
+        "Keeping homework moving alongside everything else.",
+        "Opening so many tabs you forget which question you were on.",
+        "Who sent the page? I am on question 4 already."
+      ],
+      "F": [
+        "The Finisher",
+        "Done beats perfect.",
+        "You sit down, do it and close the book. No stalling, no drama. While others are still deciding where to start, you are already free.",
+        "Finishing before everyone else.",
+        "Rushing so fast you skip a question on the back.",
+        "Done. Next!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You do not fit in just one bubble.",
+        "You switch styles as the homework needs: plan for big projects, check when it counts, help the class when the group gets stuck and deliver when it is time.",
+        "Being the student that homework needs.",
+        "Nobody knowing whether to ask you to explain or to share the question.",
+        "Depends on the subject. Which one?"
+      ]
+    },
+    "S2": {
+      "A": "you still like everything planned.",
+      "D": "you don't let anything slip past unchecked.",
+      "M": "you juggle a thousand things at once.",
+      "F": "when it counts, you sit down and finish."
+    },
+    "Q": [
+      [
+        "Homework is due tomorrow and you remember at 11pm. Now what?",
+        {
+          "A": "Make a 40-minute plan and stick to it",
+          "D": "Check the group chat: is it really tomorrow?",
+          "M": "Do it, eat dinner and reply to the group",
+          "F": "Blast through it in 20 minutes and sleep"
+        }
+      ],
+      [
+        "The teacher sets homework. You...",
+        {
+          "A": "Write the day I will do it in my planner",
+          "D": "Copy the instructions word for word",
+          "M": "Tell the class chat and send a photo of the board",
+          "F": "Start right there, before the bell"
+        }
+      ],
+      [
+        "Your homework spot is...",
+        {
+          "A": "The tidy desk, everything in its place",
+          "D": "Somewhere quiet enough to check my sums",
+          "M": "The kitchen table, in the middle of everything",
+          "F": "Anywhere, even on the bus"
+        }
+      ],
+      [
+        "Stuck on a question. You...",
+        {
+          "A": "Skip it and come back in the slot I set aside",
+          "D": "Reread the chapter until I find a clue",
+          "M": "Ask the group and move on to the next",
+          "F": "Answer what I think and keep going"
+        }
+      ],
+      [
+        "In the class group chat, you are...",
+        {
+          "A": "The one who posts the list of what is due",
+          "D": "The one asking \"is it page 42 or 43?\"",
+          "M": "The one replying to everyone at once",
+          "F": "The one who says \"done\" at 7pm"
+        }
+      ],
+      [
+        "The homework has 20 exercises. You...",
+        {
+          "A": "Split them into blocks of 5 with breaks",
+          "D": "Take my time and check each one",
+          "M": "Do it while helping my little brother with his",
+          "F": "Do them in one go without getting up"
+        }
+      ],
+      [
+        "Your biggest homework flaw:",
+        {
+          "A": "I plan so much I start late",
+          "D": "I check so much it takes forever",
+          "M": "I do a hundred things and forget a question",
+          "F": "I go fast and skip one on the back"
+        }
+      ],
+      [
+        "Homework done. You...",
+        {
+          "A": "Pack it straight into the right folder",
+          "D": "Read it all one last time",
+          "M": "Send answers to whoever asked for help",
+          "F": "Close the book and vanish"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "写作业时你是哪个泡泡？",
+    "lead": "每个人写作业都有自己的方式。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "还没翻开本子，你就排好了作业时间表。",
+        "对你来说，作业有顺序：先难后易，中间安排休息。所以前一晚你几乎从不手忙脚乱。",
+        "把作业拆成一天装得下的小块。",
+        "排计划太久，留给作业的时间不多了。",
+        "五点前数学，然后写作文。"
+      ],
+      "D": [
+        "侦探",
+        "没有一个答案能逃过检查。",
+        "你会重读题目，倒着验算，还会去书后对答案。没人交的作业比你更工整。",
+        "发现别人都看不到的小错误。",
+        "检查太久，最后一题拖到第二天早上。",
+        "真的是明天交吗？我看看。"
+      ],
+      "M": [
+        "指挥家",
+        "你一边写作业，一边帮同学，还顺便管着班级群。",
+        "你在群里答疑、做自己的题、收拾明天的书包，中间还吃了点心。有你在，全班都能写完。",
+        "让作业和生活其他事一起推进。",
+        "开了太多页面，忘了自己做到哪题。",
+        "谁发一下页码？我已经做到第4题了。"
+      ],
+      "F": [
+        "终结者",
+        "写完胜过写得完美。",
+        "你坐下、写完、合上本子。不拖拉，不纠结。别人还在想从哪开始，你已经自由了。",
+        "比所有人先写完。",
+        "写太快，漏了背面一道题。",
+        "搞定。下一个！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据作业切换风格：大作业就规划，算分就检查，群里卡住就帮大家，该交时就交。",
+        "成为那份作业最需要的学生。",
+        "别人不知道该找你讲题还是找你要题目。",
+        "看科目。哪一科？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢一切都有计划。",
+      "D": "你不会让任何东西不经检查就过关。",
+      "M": "你能同时照顾一千件事。",
+      "F": "关键时刻，你坐下来一口气写完。"
+    },
+    "Q": [
+      [
+        "作业明天交，你晚上11点才想起来。怎么办？",
+        {
+          "A": "做个40分钟计划，照着来",
+          "D": "先去群里确认是不是明天交",
+          "M": "边写边吃饭，顺便回群消息",
+          "F": "20分钟写完，睡觉"
+        }
+      ],
+      [
+        "老师布置作业。你……",
+        {
+          "A": "马上在本子上记好哪天写",
+          "D": "把题目一字不差抄下来",
+          "M": "发到班级群，附上黑板照片",
+          "F": "当场开写，打铃前搞定一点"
+        }
+      ],
+      [
+        "你写作业的地方是……",
+        {
+          "A": "整洁的书桌，东西各就各位",
+          "D": "安静到能好好验算的地方",
+          "M": "厨房餐桌，热闹中心",
+          "F": "哪里都行，公交上也可以"
+        }
+      ],
+      [
+        "卡在一道题上。你……",
+        {
+          "A": "先跳过，到预留时间再回来",
+          "D": "重读课本直到找到线索",
+          "M": "在群里问，然后做下一题",
+          "F": "写下我觉得对的，继续"
+        }
+      ],
+      [
+        "在班级群里，你是……",
+        {
+          "A": "发作业清单的那个人",
+          "D": "问“是42页还是43页？”的那个人",
+          "M": "同时回复所有人的那个人",
+          "F": "晚上7点发“写完了”的那个人"
+        }
+      ],
+      [
+        "作业有20道题。你……",
+        {
+          "A": "每5道一组，中间休息",
+          "D": "慢慢做，每道都检查",
+          "M": "一边做一边辅导弟弟",
+          "F": "一口气做完，不离开椅子"
+        }
+      ],
+      [
+        "你写作业最大的毛病：",
+        {
+          "A": "计划太多，开始太晚",
+          "D": "检查太多，写得太慢",
+          "M": "同时做太多，漏了一道题",
+          "F": "写太快，漏了背面"
+        }
+      ],
+      [
+        "作业写完了。你……",
+        {
+          "A": "马上放进书包的对应文件夹",
+          "D": "最后再看一遍",
+          "M": "把答案发给求助的人",
+          "F": "合上本子，消失"
+        }
+      ]
+    ]
+  }
+}

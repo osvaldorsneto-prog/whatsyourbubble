@@ -1,0 +1,384 @@
+{
+  "slug": "minigolfe",
+  "criado_em": "2026-12-10",
+  "categoria": "jogos",
+  "mascote": "M",
+  "pt": {
+    "titulo": "Que bolha você é no minigolfe?",
+    "lead": "Toda partida de minigolfe tem os mesmos 4 tipos de jogador. Qual deles é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você estuda o buraco inteiro antes da primeira tacada.",
+        "Pra você, minigolfe é geometria: você olha a rampa, calcula a tabela na parede e só depois bate. Quando dá certo, parece mágica, mas foi plano.",
+        "Achar o caminho que ninguém tinha visto.",
+        "Calcular tanto que a fila atrás fica esperando.",
+        "Se bater ali na borda, ela entra sozinha."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhum ponto vai pro placar sem conferência.",
+        "Você confere a regra de cada buraco, conta as tacadas de todo mundo e sabe se a bola saiu ou não. Com você, o placar é sempre justo.",
+        "Manter o jogo limpo e o placar certinho.",
+        "Parar a partida pra discutir se aquela tacada valeu.",
+        "Peraí, essa foi a terceira ou a quarta?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você joga, anota o placar e tira as fotos do grupo.",
+        "Você cuida do placar, chama quem é a vez, pega a bola que fugiu e ainda registra o momento. Sem você, a partida virava bagunça.",
+        "Manter o grupo inteiro jogando e se divertindo.",
+        "Cuidar de tanta coisa que esquece de jogar a sua vez.",
+        "Sua vez! E alguém viu minha bola?"
+      ],
+      "F": [
+        "O Finalizador",
+        "Tacada dada é melhor que tacada perfeita.",
+        "Você não fica analisando a rampa nem o vento. Posiciona, bate e vai pro próximo buraco. Enquanto os outros mediam o ângulo, você já tinha terminado.",
+        "Fazer a partida andar.",
+        "Bater rápido demais e voar pra fora da pista.",
+        "Bate e vê no que dá!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de estilo conforme o buraco pede: calcula quando é difícil, confere quando o placar aperta, anima o grupo quando a fila cresce e bate quando é hora.",
+        "Ser o jogador que cada buraco precisa.",
+        "Ninguém saber se você vai calcular ou só bater.",
+        "Depende do buraco. Tem moinho?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo planejado.",
+      "D": "você não deixa nada passar sem conferir.",
+      "M": "você cuida de mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você para de pensar e bate."
+    },
+    "Q": [
+      [
+        "A bolinha caiu no laguinho. Primeira reação?",
+        {
+          "A": "Recalculo o ângulo da próxima",
+          "D": "Confiro a regra: perde ponto?",
+          "M": "Pesco a bola e ainda tiro foto",
+          "F": "Pego outra bola e jogo de novo"
+        }
+      ],
+      [
+        "Chegando no minigolfe, você...",
+        {
+          "A": "Olho o mapa dos 18 buracos",
+          "D": "Leio as regras na plaquinha da entrada",
+          "M": "Divido o grupo, pego as bolas e o placar",
+          "F": "Pego um taco e vou direto pro primeiro"
+        }
+      ],
+      [
+        "Na hora de escolher o taco, você...",
+        {
+          "A": "Escolho pelo meu tamanho, com calma",
+          "D": "Testo uns três pra ver qual não tá torto",
+          "M": "Distribuo os tacos pra todo mundo",
+          "F": "Pego o primeiro da pilha"
+        }
+      ],
+      [
+        "Buraco com moinho girando. Você...",
+        {
+          "A": "Conto o tempo das pás antes de bater",
+          "D": "Observo umas voltas pra ter certeza",
+          "M": "Jogo enquanto explico a manha pros outros",
+          "F": "Bato na hora e torço"
+        }
+      ],
+      [
+        "O placar está apertado. Você...",
+        {
+          "A": "Já calculei quantas tacadas preciso",
+          "D": "Reconto as tacadas de todo mundo",
+          "M": "Animo o grupo e mantenho a fila andando",
+          "F": "Só jogo, o placar que se resolva"
+        }
+      ],
+      [
+        "Alguém faz um buraco de primeira. Você...",
+        {
+          "A": "Anoto como ele fez pra repetir",
+          "D": "Confirmo se valeu mesmo",
+          "M": "Comemoro, filmo e chamo o próximo",
+          "F": "Já tô posicionando a minha bola"
+        }
+      ],
+      [
+        "Seu maior defeito no minigolfe:",
+        {
+          "A": "Calculo tanto que a fila espera",
+          "D": "Confiro tanto que a partida para",
+          "M": "Cuido de tudo e esqueço minha vez",
+          "F": "Bato rápido e a bola voa longe"
+        }
+      ],
+      [
+        "Fim da partida. Você...",
+        {
+          "A": "Já sei o que fazer melhor da próxima",
+          "D": "Confiro o placar final mais uma vez",
+          "M": "Junto as bolas e marco a revanche",
+          "F": "Devolvo o taco e vou atrás de um sorvete"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble at mini golf?",
+    "lead": "Every round of mini golf has the same 4 kinds of player. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You study the whole hole before the first putt.",
+        "For you, mini golf is geometry: you read the ramp, work out the bounce off the wall and only then putt. When it works, it looks like magic, but it was a plan.",
+        "Finding the line nobody else had seen.",
+        "Calculating so long the group behind starts waiting.",
+        "If I hit that edge, it rolls right in."
+      ],
+      "D": [
+        "The Detective",
+        "No score goes on the card unchecked.",
+        "You check the rules for every hole, count everyone’s strokes and know whether the ball went out. With you there, the scorecard is always fair.",
+        "Keeping the game honest and the score right.",
+        "Stopping play to debate whether that stroke counted.",
+        "Hang on, was that your third or fourth?"
+      ],
+      "M": [
+        "The Maestro",
+        "You play, keep score and take the group photos.",
+        "You run the scorecard, call whose turn it is, fetch the runaway ball and capture the moment. Without you, the round would be chaos.",
+        "Keeping the whole group playing and having fun.",
+        "Handling so much you forget to take your turn.",
+        "Your go! And has anyone seen my ball?"
+      ],
+      "F": [
+        "The Finisher",
+        "A putt taken beats a perfect putt.",
+        "You do not study the ramp or the breeze. Line up, putt, next hole. While others measured angles, you had already finished.",
+        "Keeping the round moving.",
+        "Hitting so fast the ball leaves the course.",
+        "Just hit it and see!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You do not fit in just one bubble.",
+        "You switch styles as each hole needs: calculate when it is tricky, check when the score is tight, keep the group going when there is a queue and putt when it is time.",
+        "Being the player each hole needs.",
+        "Nobody knowing whether you will calculate or just swing.",
+        "Depends on the hole. Is there a windmill?"
+      ]
+    },
+    "S2": {
+      "A": "you still like everything planned.",
+      "D": "you don't let anything slip past unchecked.",
+      "M": "you juggle a thousand things at once.",
+      "F": "when it counts, you stop thinking and putt."
+    },
+    "Q": [
+      [
+        "Your ball just rolled into the pond. First reaction?",
+        {
+          "A": "Rework the angle for the next one",
+          "D": "Check the rules: is that a penalty?",
+          "M": "Fish it out and snap a photo too",
+          "F": "Grab another ball and go again"
+        }
+      ],
+      [
+        "Arriving at mini golf, you...",
+        {
+          "A": "Look at the map of all 18 holes",
+          "D": "Read the rules on the sign at the entrance",
+          "M": "Split the group, grab balls and the scorecard",
+          "F": "Grab a club and head straight to hole 1"
+        }
+      ],
+      [
+        "Picking a club, you...",
+        {
+          "A": "Choose one my size, taking my time",
+          "D": "Try three to find one that is not bent",
+          "M": "Hand out clubs to everyone",
+          "F": "Take the first one off the pile"
+        }
+      ],
+      [
+        "A hole with a spinning windmill. You...",
+        {
+          "A": "Time the blades before I putt",
+          "D": "Watch a few turns to be sure",
+          "M": "Play while explaining the trick to everyone",
+          "F": "Hit it right away and hope"
+        }
+      ],
+      [
+        "The score is tight. You...",
+        {
+          "A": "Already worked out how many strokes I need",
+          "D": "Recount everyone’s strokes",
+          "M": "Cheer the group on and keep the queue moving",
+          "F": "Just play, the score will sort itself out"
+        }
+      ],
+      [
+        "Someone gets a hole in one. You...",
+        {
+          "A": "Note how they did it so I can copy it",
+          "D": "Make sure it actually counted",
+          "M": "Cheer, film it and call the next player",
+          "F": "I am already lining up my ball"
+        }
+      ],
+      [
+        "Your biggest mini golf flaw:",
+        {
+          "A": "I calculate so long the queue waits",
+          "D": "I check so much the game stops",
+          "M": "I handle everything and forget my turn",
+          "F": "I hit too fast and the ball flies off"
+        }
+      ],
+      [
+        "End of the round. You...",
+        {
+          "A": "Already know what to do better next time",
+          "D": "Check the final score one more time",
+          "M": "Collect the balls and book a rematch",
+          "F": "Return the club and go find ice cream"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "玩迷你高尔夫时你是哪个泡泡？",
+    "lead": "每场迷你高尔夫都有同样的4种玩家。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "第一杆之前，你就把整个洞研究透了。",
+        "对你来说，迷你高尔夫就是几何：看坡道、算好墙边反弹，然后才出杆。成功时像魔术，其实全靠计划。",
+        "找到别人没看到的路线。",
+        "算太久，后面的人都在排队等。",
+        "打到那个边上，它就会自己滚进去。"
+      ],
+      "D": [
+        "侦探",
+        "没检查过的分数不准写上记分卡。",
+        "你会确认每个洞的规则，数清每个人的杆数，知道球到底有没有出界。有你在，比分永远公平。",
+        "让比赛公平、比分准确。",
+        "停下比赛争论那一杆算不算。",
+        "等等，那是你的第三杆还是第四杆？"
+      ],
+      "M": [
+        "指挥家",
+        "你一边打球，一边记分，还给大家拍照。",
+        "你管记分卡、喊下一个是谁、捡回乱跑的球，还顺便记录精彩瞬间。没有你，这一局就乱套了。",
+        "让整组人都在玩、都开心。",
+        "管的事太多，忘了轮到自己。",
+        "轮到你了！谁看到我的球了？"
+      ],
+      "F": [
+        "终结者",
+        "打出去的一杆胜过完美的一杆。",
+        "你不研究坡道，也不管风向。站好、出杆、下一洞。别人还在量角度，你已经打完了。",
+        "让比赛一直往前走。",
+        "打太快，球飞出了球道。",
+        "打了再说！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据每个洞切换风格：难的时候计算，比分紧的时候检查，排队时活跃气氛，该出杆时就出杆。",
+        "成为每个洞需要的那种玩家。",
+        "别人不知道你这次是要计算还是直接打。",
+        "看是哪个洞。有风车吗？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢一切都有计划。",
+      "D": "你不会让任何东西不经检查就过关。",
+      "M": "你能同时照顾一千件事。",
+      "F": "关键时刻，你不再多想，直接出杆。"
+    },
+    "Q": [
+      [
+        "球滚进小池塘了。第一反应？",
+        {
+          "A": "重新计算下一杆的角度",
+          "D": "查规则：要罚杆吗？",
+          "M": "把球捞出来，顺便拍张照",
+          "F": "拿个新球再打一次"
+        }
+      ],
+      [
+        "到了迷你高尔夫场，你……",
+        {
+          "A": "先看18个洞的地图",
+          "D": "读入口牌子上的规则",
+          "M": "分组、拿球、拿记分卡",
+          "F": "拿根球杆直奔第一洞"
+        }
+      ],
+      [
+        "选球杆时，你……",
+        {
+          "A": "慢慢挑适合我身高的",
+          "D": "试三根，找一根不弯的",
+          "M": "给每个人分球杆",
+          "F": "拿最上面那根"
+        }
+      ],
+      [
+        "一个有旋转风车的洞。你……",
+        {
+          "A": "先算好叶片的时间再出杆",
+          "D": "看几圈确认一下",
+          "M": "一边打一边给大家讲诀窍",
+          "F": "直接打，看运气"
+        }
+      ],
+      [
+        "比分很接近。你……",
+        {
+          "A": "早算好还需要几杆",
+          "D": "重新数一遍大家的杆数",
+          "M": "给大家打气，让队伍别停",
+          "F": "只管打，比分自己会出来"
+        }
+      ],
+      [
+        "有人一杆进洞。你……",
+        {
+          "A": "记下他怎么打的，下次学",
+          "D": "确认这杆真的算数",
+          "M": "欢呼、录像、喊下一个",
+          "F": "我已经在摆我的球了"
+        }
+      ],
+      [
+        "你玩迷你高尔夫最大的毛病：",
+        {
+          "A": "算太久，后面排队等",
+          "D": "检查太多，比赛停了",
+          "M": "什么都管，忘了轮到自己",
+          "F": "打太快，球飞走了"
+        }
+      ],
+      [
+        "比赛结束了。你……",
+        {
+          "A": "已经知道下次怎么打更好",
+          "D": "再核对一遍最终比分",
+          "M": "收好球，约好再战",
+          "F": "还了球杆，去找冰淇淋"
+        }
+      ]
+    ]
+  }
+}

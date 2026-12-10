@@ -1,6 +1,42 @@
 {
  "quizzes": [
   {
+   "slug": "minigolfe",
+   "url": "/q/?s=minigolfe",
+   "criado_em": "2026-12-10",
+   "categoria": "jogos",
+   "mascote": "M",
+   "titulo": {
+    "pt": "Que bolha você é no minigolfe?",
+    "en": "What's your bubble at mini golf?",
+    "zh": "玩迷你高尔夫时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "dever-de-casa",
+   "url": "/q/?s=dever-de-casa",
+   "criado_em": "2026-12-10",
+   "categoria": "estudos",
+   "mascote": "F",
+   "titulo": {
+    "pt": "Que bolha você é no dever de casa?",
+    "en": "What's your bubble with homework?",
+    "zh": "写作业时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "bolo-de-aniversario",
+   "url": "/q/?s=bolo-de-aniversario",
+   "criado_em": "2026-12-10",
+   "categoria": "comida",
+   "mascote": "D",
+   "titulo": {
+    "pt": "Que bolha você é fazendo bolo de aniversário?",
+    "en": "What's your bubble baking a birthday cake?",
+    "zh": "做生日蛋糕时你是哪个泡泡？"
+   }
+  },
+  {
    "slug": "volei",
    "url": "/q/?s=volei",
    "criado_em": "2026-12-09",
