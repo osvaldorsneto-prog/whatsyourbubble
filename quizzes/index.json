@@ -1,6 +1,42 @@
 {
  "quizzes": [
   {
+   "slug": "senha-do-wifi",
+   "url": "/q/?s=senha-do-wifi",
+   "criado_em": "2026-12-11",
+   "categoria": "celular",
+   "mascote": "A",
+   "titulo": {
+    "pt": "Que bolha você é com a senha do Wi-Fi?",
+    "en": "What's your bubble with the Wi-Fi password?",
+    "zh": "面对Wi-Fi密码，你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "rastrear-encomenda",
+   "url": "/q/?s=rastrear-encomenda",
+   "criado_em": "2026-12-11",
+   "categoria": "casa",
+   "mascote": "D",
+   "titulo": {
+    "pt": "Que bolha você é esperando uma encomenda?",
+    "en": "What's your bubble when waiting for a parcel?",
+    "zh": "等快递时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "procurar-vaga",
+   "url": "/q/?s=procurar-vaga",
+   "criado_em": "2026-12-11",
+   "categoria": "viagem",
+   "mascote": "F",
+   "titulo": {
+    "pt": "Que bolha você é procurando vaga?",
+    "en": "What's your bubble when looking for parking?",
+    "zh": "找车位时你是哪个泡泡？"
+   }
+  },
+  {
    "slug": "minigolfe",
    "url": "/q/?s=minigolfe",
    "criado_em": "2026-12-10",

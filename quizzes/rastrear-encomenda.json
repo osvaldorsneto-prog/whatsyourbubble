@@ -1,0 +1,384 @@
+{
+  "slug": "rastrear-encomenda",
+  "criado_em": "2026-12-11",
+  "categoria": "casa",
+  "mascote": "D",
+  "pt": {
+    "titulo": "Que bolha você é esperando uma encomenda?",
+    "lead": "Toda encomenda tem 4 tipos de gente esperando. Qual deles é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você organizou o dia inteiro em volta da entrega.",
+        "Você comprou já sabendo o dia que chega, avisou a portaria e deixou alguém em casa no horário certo. Com você, encomenda nunca volta pro remetente.",
+        "Estar em casa exatamente na hora da entrega.",
+        "Desmarcar compromisso por causa de uma meia.",
+        "Chega quinta entre 9h e 12h. Tô em casa."
+      ],
+      "D": [
+        "O Detetive",
+        "Você atualiza o rastreio de cinco em cinco minutos.",
+        "Você sabe em qual cidade o pacote dormiu, a que horas saiu e quantas paradas faltam. Se o status muda, você é o primeiro a saber.",
+        "Saber onde o pacote tá antes do entregador.",
+        "Abrir o rastreio mais vezes que o pacote anda.",
+        "Ele saiu de onde? Deixa eu ver de novo."
+      ],
+      "M": [
+        "O Maestro",
+        "Você espera a encomenda enquanto cuida de mil coisas.",
+        "Você trabalha, cozinha, responde mensagem e ainda fica de ouvido no interfone. Quando o entregador chega, você atende sem deixar nada queimar.",
+        "Não perder a entrega nem o resto do dia.",
+        "Correr pro interfone e esquecer a panela no fogo.",
+        "Atende aí que eu tô com a mão ocupada!"
+      ],
+      "F": [
+        "O Finalizador",
+        "Encomenda chegou, caixa aberta, assunto encerrado.",
+        "Você não fica olhando rastreio nem esperando na janela. Deixou combinado com o porteiro e foi viver. Quando chega, você abre na hora e já tá usando.",
+        "Resolver a entrega sem gastar o dia.",
+        "Abrir a caixa antes de ver se veio tudo.",
+        "Chegou? Abre logo!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de jeito conforme a encomenda: planeja quando é importante, rastreia quando atrasa, se vira quando tá com o dia cheio e só abre quando é presente pra você mesmo.",
+        "Ser o que cada entrega precisa.",
+        "Ninguém saber se você vai rastrear ou esquecer.",
+        "Depende. O que é que eu comprei mesmo?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de deixar tudo combinado.",
+      "D": "você ainda confere o rastreio de vez em quando.",
+      "M": "você ainda cuida de várias coisas ao mesmo tempo.",
+      "F": "na hora certa, você abre a caixa e pronto."
+    },
+    "Q": [
+      [
+        "\"Saiu pra entrega\" às 7h da manhã. Você...",
+        {
+          "A": "Reorganizo o dia em volta disso",
+          "D": "Atualizo o rastreio a cada 5 minutos",
+          "M": "Trabalho, cozinho e escuto o interfone",
+          "F": "Aviso o porteiro e saio"
+        }
+      ],
+      [
+        "Na hora de comprar, você...",
+        {
+          "A": "Escolho a data de entrega que dá pra estar em casa",
+          "D": "Leio as avaliações do vendedor e da entrega",
+          "M": "Junto o pedido da casa toda pra pagar um frete só",
+          "F": "Clico em comprar e esqueço"
+        }
+      ],
+      [
+        "O rastreio não muda há três dias. Você...",
+        {
+          "A": "Já tinha previsto atraso na data",
+          "D": "Investigo cada cidade por onde o pacote passou",
+          "M": "Mando mensagem pro vendedor enquanto resolvo outras coisas",
+          "F": "Espero, uma hora chega"
+        }
+      ],
+      [
+        "O interfone toca. Você...",
+        {
+          "A": "Já estava pronto na porta",
+          "D": "Pergunto quem é e de onde vem",
+          "M": "Corro, atendo e volto pro que tava fazendo",
+          "F": "Desço e pego, sem nem perguntar"
+        }
+      ],
+      [
+        "Seu papel quando a casa toda espera encomendas:",
+        {
+          "A": "Quem anota qual pacote é de quem",
+          "D": "Quem acompanha o rastreio de todos",
+          "M": "Quem recebe tudo e distribui",
+          "F": "Quem abre as caixas na hora"
+        }
+      ],
+      [
+        "A caixa chega amassada. Você...",
+        {
+          "A": "Já tinha guardado o comprovante da compra",
+          "D": "Tiro foto de todos os lados antes de abrir",
+          "M": "Abro, confiro e já reclamo no chat",
+          "F": "Abro e, se funcionou, tá ótimo"
+        }
+      ],
+      [
+        "Seu maior defeito esperando encomenda:",
+        {
+          "A": "Cancelo programa pra esperar entrega",
+          "D": "Vejo o rastreio mais do que o celular avisa",
+          "M": "Perco o entregador porque tava ocupado",
+          "F": "Jogo fora a caixa antes de conferir tudo"
+        }
+      ],
+      [
+        "Encomenda aberta, tudo certo. Você...",
+        {
+          "A": "Já anoto quanto tempo levou pra próxima vez",
+          "D": "Confiro se veio tudo da lista",
+          "M": "Mando foto pro grupo enquanto arrumo a casa",
+          "F": "Já tô usando e nem lembro da caixa"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble when waiting for a parcel?",
+    "lead": "Every parcel has 4 kinds of people waiting for it. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You've planned your whole day around the delivery.",
+        "You bought it knowing the delivery day, told the front desk and made sure someone was home at the right time. With you, a parcel never goes back to sender.",
+        "Being home exactly when the courier arrives.",
+        "Cancelling plans to wait for a pair of socks.",
+        "Thursday between 9 and 12. I'll be in."
+      ],
+      "D": [
+        "The Detective",
+        "You refresh the tracking every five minutes.",
+        "You know which city the parcel slept in, when it left and how many stops are left. If the status changes, you're the first to know.",
+        "Knowing where the parcel is before the courier does.",
+        "Checking the tracking more than the parcel actually moves.",
+        "It left where? Let me check again."
+      ],
+      "M": [
+        "The Maestro",
+        "You wait for the parcel while handling a hundred things.",
+        "You work, cook, answer messages and keep an ear out for the doorbell. When the courier rings, you answer without burning dinner.",
+        "Not missing the delivery or the rest of your day.",
+        "Running to the door and forgetting the pan on the hob.",
+        "Can someone get that? My hands are full!"
+      ],
+      "F": [
+        "The Finisher",
+        "Parcel's here, box open, case closed.",
+        "You don't stare at the tracking or wait by the window. You sorted it with the front desk and got on with life. When it arrives, you open it straight away and start using it.",
+        "Getting the delivery sorted without losing the day.",
+        "Opening the box before checking everything's there.",
+        "It's here? Open it!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You change approach with the parcel: plan when it matters, track it when it's late, multitask when your day's full and just rip it open when it's a treat for yourself.",
+        "Being what each delivery needs.",
+        "Nobody knowing if you'll track it or forget it.",
+        "Depends. What did I order again?"
+      ]
+    },
+    "S2": {
+      "A": "you still like having everything arranged.",
+      "D": "you still check the tracking now and then.",
+      "M": "you still juggle several things at once.",
+      "F": "when it counts, you just open the box."
+    },
+    "Q": [
+      [
+        "\"Out for delivery\" at 7am. You...",
+        {
+          "A": "Rearrange my day around it",
+          "D": "Refresh the tracking every 5 minutes",
+          "M": "Work, cook and listen for the doorbell",
+          "F": "Tell the front desk and head out"
+        }
+      ],
+      [
+        "When ordering, you...",
+        {
+          "A": "Pick a delivery day I know I'll be home",
+          "D": "Read the reviews for the seller and the delivery",
+          "M": "Group the whole house's orders to pay one delivery fee",
+          "F": "Hit buy and forget about it"
+        }
+      ],
+      [
+        "The tracking hasn't moved in three days. You...",
+        {
+          "A": "Already allowed for a delay",
+          "D": "Investigate every city the parcel went through",
+          "M": "Message the seller while sorting other stuff",
+          "F": "Wait, it'll turn up eventually"
+        }
+      ],
+      [
+        "The doorbell rings. You...",
+        {
+          "A": "Was already waiting by the door",
+          "D": "Ask who it is and where it's from",
+          "M": "Rush, answer, and get back to what I was doing",
+          "F": "Go down and grab it, no questions"
+        }
+      ],
+      [
+        "Your role when the whole house is waiting on parcels:",
+        {
+          "A": "The one who notes which parcel is whose",
+          "D": "The one tracking everyone's parcels",
+          "M": "The one who receives them all and hands them out",
+          "F": "The one who opens the boxes right away"
+        }
+      ],
+      [
+        "The box arrives a bit squashed. You...",
+        {
+          "A": "Already kept the receipt",
+          "D": "Photograph every side before opening",
+          "M": "Open it, check it and message support",
+          "F": "Open it, and if it works, all good"
+        }
+      ],
+      [
+        "Your biggest flaw when waiting for a parcel:",
+        {
+          "A": "I cancel plans to wait for deliveries",
+          "D": "I check tracking more than the app notifies me",
+          "M": "I miss the courier because I was busy",
+          "F": "I throw out the box before checking everything"
+        }
+      ],
+      [
+        "Parcel opened, all good. You...",
+        {
+          "A": "Note how long it took for next time",
+          "D": "Check everything on the list came",
+          "M": "Send a photo to the group while tidying up",
+          "F": "Already using it, box forgotten"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "等快递时你是哪个泡泡？",
+    "lead": "每个快递背后都有4种等它的人。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "你整天的安排都围着快递转。",
+        "下单时你就算好了到货日，跟门卫打好招呼，还确保那个时间家里有人。有你在，快递从来不会被退回。",
+        "快递员到的那一刻，你正好在家。",
+        "为了等一双袜子推掉约会。",
+        "周四上午九点到十二点，我在家。"
+      ],
+      "D": [
+        "侦探",
+        "你每五分钟刷新一次物流。",
+        "你知道包裹在哪个城市过了夜、几点出发、还剩几站。物流一更新，你第一个知道。",
+        "比快递员还清楚包裹在哪儿。",
+        "刷物流的次数比包裹走的站还多。",
+        "它从哪儿出发的？我再看一眼。"
+      ],
+      "M": [
+        "指挥家",
+        "你一边等快递，一边忙一百件事。",
+        "你上班、做饭、回消息，还竖着耳朵听门铃。快递员一到，你去开门，锅里的菜也没糊。",
+        "既不错过快递，也不耽误别的事。",
+        "跑去开门，忘了锅还在火上。",
+        "谁去开一下门？我腾不出手！"
+      ],
+      "F": [
+        "终结者",
+        "快递到了，拆箱，结束。",
+        "你不盯物流，也不在窗口傻等。跟门卫说好就去忙自己的事。一到货，马上拆开就用上了。",
+        "不浪费一天就把快递搞定。",
+        "还没核对东西齐不齐就把箱子拆了。",
+        "到了？快拆！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据快递换做法：重要的就提前安排，晚了就盯物流，忙的时候一心多用，买给自己的小惊喜就直接拆。",
+        "成为每个快递最需要的那种人。",
+        "没人知道你会盯着物流还是忘了它。",
+        "看情况。我买的是啥来着？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢把一切安排好。",
+      "D": "你还是会时不时看看物流。",
+      "M": "你还是能同时照顾好几件事。",
+      "F": "关键时刻，你直接拆箱。"
+    },
+    "Q": [
+      [
+        "早上7点显示“派送中”。你……",
+        {
+          "A": "围着这个重新安排一天",
+          "D": "每5分钟刷新一次物流",
+          "M": "边上班边做饭边听门铃",
+          "F": "跟门卫说一声就出门"
+        }
+      ],
+      [
+        "下单的时候，你……",
+        {
+          "A": "选一个确定在家的送货日",
+          "D": "先看卖家和物流的评价",
+          "M": "把全家的单凑一起，只付一次运费",
+          "F": "点了购买就忘了"
+        }
+      ],
+      [
+        "物流三天没更新了。你……",
+        {
+          "A": "早就预留了延迟的时间",
+          "D": "把包裹经过的每个城市都查一遍",
+          "M": "边忙别的边给卖家发消息",
+          "F": "等着呗，总会到的"
+        }
+      ],
+      [
+        "门铃响了。你……",
+        {
+          "A": "早就在门口等着了",
+          "D": "先问是谁、从哪儿来的",
+          "M": "冲过去开门，再回来继续忙",
+          "F": "下楼拿了就走，啥也不问"
+        }
+      ],
+      [
+        "全家都在等快递时，你的角色是：",
+        {
+          "A": "记下哪个包裹是谁的人",
+          "D": "帮所有人盯物流的人",
+          "M": "统一签收再分给大家的人",
+          "F": "一到就拆箱的人"
+        }
+      ],
+      [
+        "箱子送到时有点压扁了。你……",
+        {
+          "A": "早就把购物凭证存好了",
+          "D": "拆之前先每个面都拍照",
+          "M": "拆开检查，马上找客服",
+          "F": "拆开能用就行"
+        }
+      ],
+      [
+        "你等快递时最大的毛病：",
+        {
+          "A": "为了等快递推掉安排",
+          "D": "刷物流比App提醒还勤",
+          "M": "太忙了，错过了快递员",
+          "F": "没核对完就把箱子扔了"
+        }
+      ],
+      [
+        "快递拆好了，一切正常。你……",
+        {
+          "A": "记下这次多久到货，下次参考",
+          "D": "核对清单上的东西都到齐了",
+          "M": "边收拾屋子边把照片发到群里",
+          "F": "已经用上了，箱子早忘了"
+        }
+      ]
+    ]
+  }
+}

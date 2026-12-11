@@ -1,0 +1,384 @@
+{
+  "slug": "senha-do-wifi",
+  "criado_em": "2026-12-11",
+  "categoria": "celular",
+  "mascote": "A",
+  "pt": {
+    "titulo": "Que bolha você é com a senha do Wi-Fi?",
+    "lead": "Toda casa tem 4 jeitos de lidar com a senha do Wi-Fi. Qual é o seu?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "A senha do Wi-Fi já tá impressa e colada na geladeira.",
+        "Você pensou na visita antes da visita chegar. A senha tá anotada, a rede tem nome bonito e ninguém precisa perguntar duas vezes.",
+        "Deixar tudo pronto antes de alguém pedir.",
+        "Criar uma senha tão organizada que só você lembra.",
+        "Tá no papel ao lado da cafeteira."
+      ],
+      "D": [
+        "O Detetive",
+        "Você sabe exatamente quem tá conectado na sua rede.",
+        "Você confere quantos aparelhos estão ligados, de quem é cada um e por que a internet ficou lenta às 21h. Nada passa despercebido no seu roteador.",
+        "Descobrir quem tá usando toda a internet.",
+        "Investigar o roteador em vez de assistir o filme.",
+        "Quem é esse \"Celular-do-Lucas\"?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você passa a senha pra todo mundo e ainda reinicia o roteador.",
+        "Enquanto um pede a senha, outro reclama do sinal e um terceiro quer ver vídeo, você resolve tudo junto sem largar o que tava fazendo.",
+        "Conectar a casa inteira ao mesmo tempo.",
+        "Mandar a senha em três grupos e esquecer de trocar.",
+        "Calma, um de cada vez, já mando pra todo mundo."
+      ],
+      "F": [
+        "O Finalizador",
+        "Você pega o celular da pessoa e conecta você mesmo.",
+        "Nada de soletrar letra maiúscula e número. Você pega o aparelho, digita e devolve funcionando. Problema resolvido em dez segundos.",
+        "Fazer a internet funcionar na hora.",
+        "Pegar o celular dos outros sem perguntar.",
+        "Me dá aqui que eu ponho."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de jeito conforme a situação: anota quando precisa, investiga quando a rede trava, cuida de todo mundo quando a casa enche e resolve quando é urgente.",
+        "Ser exatamente o que a internet da casa precisa.",
+        "Ninguém saber se você vai explicar ou só conectar.",
+        "Depende. Qual é o problema agora?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de deixar tudo preparado.",
+      "D": "você ainda confere quem tá na rede.",
+      "M": "você ainda cuida de várias coisas ao mesmo tempo.",
+      "F": "na hora certa, você só pega e resolve."
+    },
+    "Q": [
+      [
+        "Visita chega e já pergunta a senha do Wi-Fi. Você...",
+        {
+          "A": "Aponto o papel colado na geladeira",
+          "D": "Pergunto qual celular é, antes de tudo",
+          "M": "Mando no grupo pra todo mundo de uma vez",
+          "F": "Pego o celular e conecto eu mesmo"
+        }
+      ],
+      [
+        "Na hora de criar a senha nova, você...",
+        {
+          "A": "Crio uma senha forte e anoto num lugar seguro",
+          "D": "Testo se ela é difícil de adivinhar",
+          "M": "Escolho uma que dá pra ditar fácil pra família toda",
+          "F": "Uso a primeira que vem na cabeça"
+        }
+      ],
+      [
+        "A internet fica lenta do nada. Você...",
+        {
+          "A": "Já sei o horário que isso acontece e me programo",
+          "D": "Vejo quantos aparelhos estão conectados",
+          "M": "Reinicio o roteador e aviso a casa toda",
+          "F": "Desligo o Wi-Fi e uso o 4G"
+        }
+      ],
+      [
+        "Alguém pede pra você soletrar a senha. Você...",
+        {
+          "A": "Mostro onde ela está escrita",
+          "D": "Repito devagar e confiro cada letra",
+          "M": "Soletro enquanto faço outras duas coisas",
+          "F": "Digito direto no celular da pessoa"
+        }
+      ],
+      [
+        "O vizinho pergunta se pode usar seu Wi-Fi. Você...",
+        {
+          "A": "Crio uma rede só pra visitas",
+          "D": "Quero saber pra que ele vai usar",
+          "M": "Passo a senha e já combino de dividir a conta",
+          "F": "Passo a senha e pronto"
+        }
+      ],
+      [
+        "Seu papel quando o Wi-Fi cai em casa:",
+        {
+          "A": "Quem já tinha o número do suporte salvo",
+          "D": "Quem descobre se é o roteador ou o bairro",
+          "M": "Quem acalma a casa e liga pro suporte",
+          "F": "Quem divide o 4G com todo mundo"
+        }
+      ],
+      [
+        "Seu maior defeito com a senha do Wi-Fi:",
+        {
+          "A": "Ela é tão segura que nem eu decoro",
+          "D": "Eu troco toda vez que desconfio de alguém",
+          "M": "Passo pra tanta gente que perco a conta",
+          "F": "Ela é \"12345678\""
+        }
+      ],
+      [
+        "Fim do dia, internet funcionando. Você...",
+        {
+          "A": "Já penso em trocar o roteador de lugar",
+          "D": "Confiro se não tem ninguém estranho na rede",
+          "M": "Vejo se todo mundo da casa conseguiu conectar",
+          "F": "Deito e vejo vídeo, missão cumprida"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble with the Wi-Fi password?",
+    "lead": "Every home has 4 ways of dealing with the Wi-Fi password. Which one is yours?",
+    "T": {
+      "A": [
+        "The Architect",
+        "The Wi-Fi password is already printed and stuck on the fridge.",
+        "You thought about the guests before they even arrived. The password's written down, the network has a nice name and nobody has to ask twice.",
+        "Having everything ready before anyone asks.",
+        "Making a password so neat only you can remember it.",
+        "It's on the card next to the coffee machine."
+      ],
+      "D": [
+        "The Detective",
+        "You know exactly who's connected to your network.",
+        "You check how many devices are on, whose each one is and why the internet slowed down at 9pm. Nothing gets past your router.",
+        "Finding out who's eating all the bandwidth.",
+        "Investigating the router instead of watching the movie.",
+        "Who is \"Lucas-Phone\"?"
+      ],
+      "M": [
+        "The Maestro",
+        "You share the password and reboot the router at the same time.",
+        "While one person asks for the password, another complains about the signal and a third wants to stream, you sort it all out without dropping what you were doing.",
+        "Getting the whole house online at once.",
+        "Sending the password to three chats and forgetting to change it.",
+        "One at a time, I'm sending it to everyone."
+      ],
+      "F": [
+        "The Finisher",
+        "You take their phone and connect it yourself.",
+        "No spelling out capital letters and numbers. You grab the phone, type it in and hand it back working. Sorted in ten seconds.",
+        "Getting the internet working right now.",
+        "Grabbing people's phones without asking.",
+        "Give it here, I'll do it."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You change style with the situation: you write it down when needed, investigate when the network freezes, look after everyone when the house is full and just fix it when it's urgent.",
+        "Being exactly what the house Wi-Fi needs.",
+        "Nobody knowing if you'll explain or just connect it.",
+        "Depends. What's the problem now?"
+      ]
+    },
+    "S2": {
+      "A": "you still like having everything ready.",
+      "D": "you still check who's on the network.",
+      "M": "you still juggle several things at once.",
+      "F": "when it counts, you just grab it and fix it."
+    },
+    "Q": [
+      [
+        "A guest walks in and asks for the Wi-Fi password. You...",
+        {
+          "A": "Point at the card on the fridge",
+          "D": "Ask which phone it's for, first",
+          "M": "Drop it in the group chat for everyone",
+          "F": "Take their phone and connect it myself"
+        }
+      ],
+      [
+        "When setting a new password, you...",
+        {
+          "A": "Make a strong one and keep it somewhere safe",
+          "D": "Test how hard it is to guess",
+          "M": "Pick one that's easy to read out to the family",
+          "F": "Use the first thing that comes to mind"
+        }
+      ],
+      [
+        "The internet suddenly gets slow. You...",
+        {
+          "A": "Already know when it happens and plan around it",
+          "D": "Check how many devices are connected",
+          "M": "Restart the router and tell the whole house",
+          "F": "Turn off Wi-Fi and use mobile data"
+        }
+      ],
+      [
+        "Someone asks you to spell out the password. You...",
+        {
+          "A": "Show them where it's written",
+          "D": "Read it slowly and check every letter",
+          "M": "Spell it while doing two other things",
+          "F": "Type it straight into their phone"
+        }
+      ],
+      [
+        "The neighbour asks to use your Wi-Fi. You...",
+        {
+          "A": "Set up a separate guest network",
+          "D": "Want to know what it's for",
+          "M": "Share it and suggest splitting the bill",
+          "F": "Share it, done"
+        }
+      ],
+      [
+        "Your role when the Wi-Fi goes down at home:",
+        {
+          "A": "The one who saved the support number ages ago",
+          "D": "The one who works out if it's the router or the area",
+          "M": "The one who calms everyone down and calls support",
+          "F": "The one who shares their hotspot with everyone"
+        }
+      ],
+      [
+        "Your biggest flaw with the Wi-Fi password:",
+        {
+          "A": "It's so secure even I can't remember it",
+          "D": "I change it every time I suspect someone",
+          "M": "I've given it to so many people I've lost count",
+          "F": "It's \"12345678\""
+        }
+      ],
+      [
+        "End of the day, internet working. You...",
+        {
+          "A": "Already think about moving the router",
+          "D": "Check there's no one strange on the network",
+          "M": "Make sure everyone at home got connected",
+          "F": "Lie down and watch videos, job done"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "面对Wi-Fi密码，你是哪个泡泡？",
+    "lead": "每个家里对付Wi-Fi密码都有4种人。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "Wi-Fi密码早就打印好贴在冰箱上了。",
+        "客人还没到，你就替他们想好了。密码写好了，网络名字也起得漂亮，谁都不用问第二遍。",
+        "在别人开口之前就准备好一切。",
+        "密码设得太讲究，只有你自己记得住。",
+        "就在咖啡机旁边那张纸上。"
+      ],
+      "D": [
+        "侦探",
+        "谁连着你家的网，你一清二楚。",
+        "你会查有几台设备在线、每台是谁的、为什么晚上九点网速变慢。什么都逃不过你的路由器。",
+        "找出是谁在狂占网速。",
+        "不看电影，光顾着研究路由器。",
+        "这个“小李的手机”是谁？"
+      ],
+      "M": [
+        "指挥家",
+        "你一边发密码，一边重启路由器。",
+        "有人要密码，有人嫌信号差，还有人想看视频，你不放下手里的事，一口气全搞定。",
+        "让全家同时连上网。",
+        "把密码发到三个群里，然后忘了改。",
+        "别急，一个一个来，我统一发。"
+      ],
+      "F": [
+        "终结者",
+        "你直接拿过对方手机帮他连上。",
+        "不用一个个念大写字母和数字。你接过手机，输好，还回去就能用。十秒钟搞定。",
+        "马上让网络能用。",
+        "不打招呼就拿别人的手机。",
+        "给我，我来弄。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你随情况切换：需要时就写下来，网卡了就调查，家里人多就照顾大家，着急时直接搞定。",
+        "成为家里Wi-Fi此刻最需要的人。",
+        "别人不知道你是要解释还是直接帮连。",
+        "看情况。现在是什么问题？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢把一切提前准备好。",
+      "D": "你还是会查谁在蹭网。",
+      "M": "你还是能同时照顾好几件事。",
+      "F": "关键时刻，你拿过来就搞定。"
+    },
+    "Q": [
+      [
+        "客人一进门就问Wi-Fi密码。你……",
+        {
+          "A": "指指冰箱上贴的那张纸",
+          "D": "先问是哪台手机要连",
+          "M": "直接发到群里，大家一起连",
+          "F": "拿过手机，我帮你连"
+        }
+      ],
+      [
+        "设置新密码的时候，你……",
+        {
+          "A": "设个强密码，记在安全的地方",
+          "D": "测试一下好不好猜",
+          "M": "选一个方便念给全家听的",
+          "F": "脑子里第一个想到的就用"
+        }
+      ],
+      [
+        "网速突然变慢了。你……",
+        {
+          "A": "早知道几点会慢，提前安排好",
+          "D": "查查有几台设备在线",
+          "M": "重启路由器，顺便通知全家",
+          "F": "关掉Wi-Fi，直接用流量"
+        }
+      ],
+      [
+        "有人让你把密码一个字一个字念出来。你……",
+        {
+          "A": "告诉他写在哪儿",
+          "D": "慢慢念，每个字母都核对",
+          "M": "边念边做另外两件事",
+          "F": "直接在他手机上输进去"
+        }
+      ],
+      [
+        "邻居问能不能蹭你家Wi-Fi。你……",
+        {
+          "A": "专门建一个访客网络",
+          "D": "想先知道他用来干嘛",
+          "M": "给他密码，顺便商量分摊网费",
+          "F": "给他密码，完事"
+        }
+      ],
+      [
+        "家里断网时，你的角色是：",
+        {
+          "A": "早就存好客服电话的人",
+          "D": "查清是路由器还是整片区域的问题",
+          "M": "安抚全家，顺便打客服的人",
+          "F": "给大家开热点的人"
+        }
+      ],
+      [
+        "你在Wi-Fi密码上最大的毛病：",
+        {
+          "A": "太安全了，连我自己都记不住",
+          "D": "一怀疑有人蹭网就改密码",
+          "M": "告诉的人太多，早就数不清了",
+          "F": "密码是“12345678”"
+        }
+      ],
+      [
+        "一天结束，网络正常。你……",
+        {
+          "A": "已经在想把路由器换个位置",
+          "D": "检查网上有没有陌生设备",
+          "M": "确认家里每个人都连上了",
+          "F": "躺下刷视频，任务完成"
+        }
+      ]
+    ]
+  }
+}

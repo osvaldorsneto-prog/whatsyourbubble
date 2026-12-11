@@ -1,0 +1,384 @@
+{
+  "slug": "procurar-vaga",
+  "criado_em": "2026-12-11",
+  "categoria": "viagem",
+  "mascote": "F",
+  "pt": {
+    "titulo": "Que bolha você é procurando vaga?",
+    "lead": "Todo estacionamento lotado tem os mesmos 4 tipos de motorista. Qual é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você sai de casa já sabendo onde vai estacionar.",
+        "Pra você, a vaga começa no planejamento. Você sabe o horário que o estacionamento esvazia, qual andar sobra lugar e qual entrada evitar. Rodar à toa não é com você.",
+        "Chegar e parar sem dar nenhuma volta.",
+        "Planejar tanto que sai de casa cedo demais.",
+        "Pelo segundo andar, lado da escada, sempre tem."
+      ],
+      "D": [
+        "O Detetive",
+        "Você vê um pisca-alerta a três corredores de distância.",
+        "Você percebe quem tá com a chave na mão, quem guardou as sacolas e qual carro vai sair. Enquanto os outros rodam, você já leu todas as pistas.",
+        "Descobrir quem vai sair antes de todo mundo.",
+        "Esperar por alguém que só tava pegando um casaco.",
+        "Aquele ali tá com a chave na mão. Espera."
+      ],
+      "M": [
+        "O Maestro",
+        "Você dirige, procura vaga e avisa o grupo ao mesmo tempo.",
+        "Você manobra, olha os dois lados, responde quem tá no banco de trás e ainda manda áudio dizendo que vai atrasar dois minutos. Tudo junto, sem perder a calma.",
+        "Cuidar do carro, da vaga e das pessoas ao mesmo tempo.",
+        "Prestar atenção em tanta coisa que passa direto pela vaga.",
+        "Pega o meu celular e avisa que tô chegando."
+      ],
+      "F": [
+        "O Finalizador",
+        "Vaga longe é melhor que vaga nenhuma.",
+        "Você não fica dando voltas atrás da vaga perfeita perto da porta. Viu espaço, parou, desceu. Enquanto os outros rodam, você já tá na fila do café.",
+        "Resolver o estacionamento em segundos.",
+        "Parar tão longe que precisa de outra condução.",
+        "Parei. A gente anda um pouquinho."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de estratégia conforme o estacionamento: planeja quando é dia de movimento, observa quando tá apertado, coordena quando tá com gente no carro e para na primeira quando tá com pressa.",
+        "Ser o motorista que a situação pede.",
+        "Ninguém saber qual tática você vai usar hoje.",
+        "Depende. Tá cheio quanto?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de chegar sabendo onde parar.",
+      "D": "você ainda repara em quem vai sair.",
+      "M": "você ainda cuida de várias coisas ao mesmo tempo.",
+      "F": "na hora certa, você para na primeira e pronto."
+    },
+    "Q": [
+      [
+        "Estacionamento lotado, nenhuma vaga à vista. Você...",
+        {
+          "A": "Já vim no horário que sei que tem vaga",
+          "D": "Caço quem tá com a chave na mão",
+          "M": "Dirijo, procuro e aviso o grupo",
+          "F": "Paro na primeira, mesmo lá no fundo"
+        }
+      ],
+      [
+        "Antes de sair de casa, você...",
+        {
+          "A": "Já sei em qual andar vou parar",
+          "D": "Vejo no mapa se o lugar tá cheio",
+          "M": "Combino carona pra levar mais gente num carro só",
+          "F": "Só pego a chave e vou"
+        }
+      ],
+      [
+        "Alguém tá saindo, mas demora pra manobrar. Você...",
+        {
+          "A": "Já tinha calculado uma vaga reserva",
+          "D": "Fico observando pra ter certeza que vai sair mesmo",
+          "M": "Espero, mas já aviso o grupo que vou atrasar",
+          "F": "Desisto e paro em outra mais longe"
+        }
+      ],
+      [
+        "Seu papel quando vai com amigos de carro:",
+        {
+          "A": "Quem decidiu o caminho e o estacionamento",
+          "D": "Quem avisa \"ali, ali, tem uma ali!\"",
+          "M": "Quem dirige, põe música e responde todo mundo",
+          "F": "Quem para e manda todo mundo descer"
+        }
+      ],
+      [
+        "Encontrou uma vaga apertada. Você...",
+        {
+          "A": "Penso no melhor ângulo antes de entrar",
+          "D": "Desço pra conferir se cabe mesmo",
+          "M": "Peço pra alguém olhar enquanto manobro",
+          "F": "Entro de primeira e seja o que for"
+        }
+      ],
+      [
+        "Na volta, cadê o carro? Você...",
+        {
+          "A": "Tirei foto da placa do andar na chegada",
+          "D": "Lembro de cada detalhe do caminho",
+          "M": "Divido o grupo pra procurar em vários andares",
+          "F": "Aperto o alarme até ouvir de onde vem"
+        }
+      ],
+      [
+        "Seu maior defeito procurando vaga:",
+        {
+          "A": "Saio tão cedo que chego antes de abrir",
+          "D": "Espero quem não vai sair",
+          "M": "Me distraio e passo direto pela vaga",
+          "F": "Paro tão longe que cansa voltar"
+        }
+      ],
+      [
+        "Fim do passeio, saindo do estacionamento. Você...",
+        {
+          "A": "Anoto qual andar é melhor pra próxima vez",
+          "D": "Confiro o ticket e o valor certinho",
+          "M": "Já combino quem leva quem pra casa",
+          "F": "Pago e vou embora, sem pensar duas vezes"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble when looking for parking?",
+    "lead": "Every packed car park has the same 4 kinds of driver. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You leave home already knowing where you'll park.",
+        "For you, the parking space starts with a plan. You know when the car park empties, which level has room and which entrance to avoid. Circling around isn't your thing.",
+        "Arriving and parking without a single lap.",
+        "Planning so much you leave home way too early.",
+        "Level two, by the stairs. There's always one."
+      ],
+      "D": [
+        "The Detective",
+        "You can spot hazard lights three rows away.",
+        "You notice who's holding their keys, who just loaded their bags and which car is about to leave. While others circle, you've already read all the clues.",
+        "Knowing who's leaving before anyone else.",
+        "Waiting for someone who was just grabbing a jacket.",
+        "That one's got their keys out. Wait."
+      ],
+      "M": [
+        "The Maestro",
+        "You drive, hunt for a space and text the group all at once.",
+        "You steer, check both sides, answer the back seat and still send a voice note saying you'll be two minutes late. All at once, without losing your cool.",
+        "Handling the car, the space and the people at the same time.",
+        "Watching so many things you drive right past the space.",
+        "Grab my phone and tell them I'm nearly there."
+      ],
+      "F": [
+        "The Finisher",
+        "A far space beats no space.",
+        "You don't circle looking for the perfect spot by the door. You see a gap, you park, you get out. While others are still looping, you're already in the coffee queue.",
+        "Sorting out parking in seconds.",
+        "Parking so far away you need a lift to the entrance.",
+        "Parked. We'll walk a bit."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You change strategy with the car park: plan on busy days, watch closely when it's tight, coordinate when the car is full and take the first space when you're in a hurry.",
+        "Being the driver the situation needs.",
+        "Nobody knowing which tactic you'll use today.",
+        "Depends. How full is it?"
+      ]
+    },
+    "S2": {
+      "A": "you still like arriving with a plan.",
+      "D": "you still notice who's about to leave.",
+      "M": "you still juggle several things at once.",
+      "F": "when it counts, you take the first space and go."
+    },
+    "Q": [
+      [
+        "Car park's packed, not a space in sight. You...",
+        {
+          "A": "Came at the time I know there's space",
+          "D": "Hunt for someone holding their keys",
+          "M": "Drive, search and text the group",
+          "F": "Take the first one, even way at the back"
+        }
+      ],
+      [
+        "Before leaving home, you...",
+        {
+          "A": "Already know which level I'll park on",
+          "D": "Check the map to see how busy it is",
+          "M": "Arrange to share a car with friends",
+          "F": "Just grab the keys and go"
+        }
+      ],
+      [
+        "Someone's leaving but taking ages to pull out. You...",
+        {
+          "A": "Already had a backup space in mind",
+          "D": "Watch to make sure they're really going",
+          "M": "Wait, but warn the group I'll be late",
+          "F": "Give up and park somewhere further"
+        }
+      ],
+      [
+        "Your role on a car trip with friends:",
+        {
+          "A": "The one who chose the route and the car park",
+          "D": "The one shouting \"there, there, there's one!\"",
+          "M": "The one driving, doing music and answering everyone",
+          "F": "The one who parks and says \"everybody out\""
+        }
+      ],
+      [
+        "You find a really tight space. You...",
+        {
+          "A": "Work out the best angle before going in",
+          "D": "Get out to check it actually fits",
+          "M": "Ask someone to guide me while I reverse",
+          "F": "Go in first try and hope for the best"
+        }
+      ],
+      [
+        "On the way back, where's the car? You...",
+        {
+          "A": "Took a photo of the level sign when I arrived",
+          "D": "Remember every detail of the way",
+          "M": "Split the group to search different levels",
+          "F": "Press the key until I hear where it beeps"
+        }
+      ],
+      [
+        "Your biggest flaw when looking for parking:",
+        {
+          "A": "I leave so early I arrive before it opens",
+          "D": "I wait for people who aren't leaving",
+          "M": "I get distracted and drive past the space",
+          "F": "I park so far the walk back is a workout"
+        }
+      ],
+      [
+        "End of the outing, leaving the car park. You...",
+        {
+          "A": "Note which level is best for next time",
+          "D": "Check the ticket and the price are right",
+          "M": "Sort out who's dropping who home",
+          "F": "Pay and drive off, no second thoughts"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "找车位时你是哪个泡泡？",
+    "lead": "每个爆满的停车场都有同样的4种司机。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "出门前你就知道要停在哪儿了。",
+        "对你来说，车位从计划开始。你知道停车场几点会空、哪层有位、哪个入口要避开。瞎转圈不是你的风格。",
+        "到了就停，一圈都不用绕。",
+        "计划太周全，出门出得太早。",
+        "二层，楼梯旁边，那儿总有位。"
+      ],
+      "D": [
+        "侦探",
+        "隔着三排你都能看到谁开了双闪。",
+        "你会注意谁手里拿着钥匙、谁刚把购物袋放进后备箱、哪辆车要走。别人还在绕圈，你已经看懂了所有线索。",
+        "比谁都早知道谁要走。",
+        "等了半天，人家只是回来拿件外套。",
+        "那个人拿着钥匙呢，等一下。"
+      ],
+      "M": [
+        "指挥家",
+        "你一边开车、一边找位、一边回群消息。",
+        "你打方向盘、看两边、回答后座的人，还顺手发语音说晚到两分钟。全部同时进行，一点都不慌。",
+        "同时照顾车、车位和车上的人。",
+        "注意的事太多，开过了车位。",
+        "拿我手机，跟他们说我快到了。"
+      ],
+      "F": [
+        "终结者",
+        "远一点的车位，总比没有强。",
+        "你不会为了门口的完美车位一圈圈地绕。看到空位就停，下车走人。别人还在转，你已经在排队买咖啡了。",
+        "几秒钟搞定停车。",
+        "停得太远，走到门口像跑了趟马拉松。",
+        "停好了，咱们走两步。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据停车场情况换策略：人多的日子提前规划，位子紧就仔细观察，车上人多就统筹安排，赶时间就停第一个空位。",
+        "成为此刻最合适的那个司机。",
+        "没人知道你今天用哪招。",
+        "看情况。有多满？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢带着计划出发。",
+      "D": "你还是会注意谁要开走。",
+      "M": "你还是能同时照顾好几件事。",
+      "F": "关键时刻，你停第一个空位就走。"
+    },
+    "Q": [
+      [
+        "停车场爆满，一个空位都没有。你……",
+        {
+          "A": "我专挑有空位的时间来",
+          "D": "找手里拿着钥匙的人",
+          "M": "边开边找，边回群消息",
+          "F": "停第一个空位，再远也行"
+        }
+      ],
+      [
+        "出门之前，你……",
+        {
+          "A": "已经想好停在哪一层",
+          "D": "看地图查查那边堵不堵",
+          "M": "约朋友拼一辆车去",
+          "F": "拿上钥匙直接走"
+        }
+      ],
+      [
+        "有人要走，但倒车倒了半天。你……",
+        {
+          "A": "早就想好了备用车位",
+          "D": "盯着看，确认他真的要走",
+          "M": "继续等，先跟群里说会晚到",
+          "F": "算了，去停远一点的"
+        }
+      ],
+      [
+        "和朋友开车出去时，你的角色是：",
+        {
+          "A": "定路线和停车场的人",
+          "D": "喊“那儿那儿，那儿有个位！”的人",
+          "M": "开车、放歌、回大家消息的人",
+          "F": "停好车喊“都下车”的人"
+        }
+      ],
+      [
+        "找到一个很窄的车位。你……",
+        {
+          "A": "先想好最佳角度再进",
+          "D": "下车看看到底停不停得进",
+          "M": "让人帮我看着倒车",
+          "F": "一把进，听天由命"
+        }
+      ],
+      [
+        "回来的时候，车呢？你……",
+        {
+          "A": "到的时候就拍了楼层牌",
+          "D": "记得路上每个细节",
+          "M": "大家分头去不同楼层找",
+          "F": "一直按钥匙，听哪边在响"
+        }
+      ],
+      [
+        "你找车位时最大的毛病：",
+        {
+          "A": "出门太早，到了还没开门",
+          "D": "一直等根本不走的人",
+          "M": "一分心就开过了车位",
+          "F": "停得太远，走回来像健身"
+        }
+      ],
+      [
+        "玩完了，开出停车场。你……",
+        {
+          "A": "记下哪层最好停，下次用",
+          "D": "核对停车票和金额对不对",
+          "M": "安排好谁送谁回家",
+          "F": "交钱走人，想都不想"
+        }
+      ]
+    ]
+  }
+}
