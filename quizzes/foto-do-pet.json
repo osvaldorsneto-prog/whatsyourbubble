@@ -1,0 +1,384 @@
+{
+  "slug": "foto-do-pet",
+  "criado_em": "2026-12-12",
+  "categoria": "pets",
+  "mascote": "D",
+  "pt": {
+    "titulo": "Que bolha você é na foto do pet?",
+    "lead": "Todo mundo que tenta fotografar um pet vira um destes 4 tipos. Qual é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você monta o cenário antes de chamar o pet.",
+        "Pra você, foto boa de pet começa antes do clique: luz da janela, fundo limpo e petisco no bolso. Quando o bicho chega, está tudo pronto pra ele brilhar.",
+        "Deixar o cenário perfeito pro pet só aparecer.",
+        "Planejar tanto que o pet dorme antes da foto.",
+        "Espera, a luz da tarde é melhor."
+      ],
+      "D": [
+        "O Detetive",
+        "Você analisa cada foto até achar a perfeita.",
+        "Você tira 200 fotos e confere uma por uma: olho aberto, orelha no lugar, nada borrado. A foto que vai pro grupo é sempre a melhor de todas.",
+        "Achar a foto perfeita no meio do caos.",
+        "Demorar tanto escolhendo que o momento passa.",
+        "Pera, nessa aqui ele piscou."
+      ],
+      "M": [
+        "O Maestro",
+        "Petisco numa mão, celular na outra, assobio na boca.",
+        "Você faz tudo ao mesmo tempo: chama, segura o petisco, faz barulhinho e ainda acha o ângulo. Quando a foto sai, todo mundo pergunta como você conseguiu.",
+        "Fazer cinco coisas e ainda pegar o clique.",
+        "Derrubar o petisco e perder o pet de vista.",
+        "Olha aqui! Não, aqui! Isso!"
+      ],
+      "F": [
+        "O Finalizador",
+        "Foto borrada é foto com personalidade.",
+        "Você não espera o pet colaborar. Clicou, postou, ganhou curtida. Enquanto os outros procuram o ângulo ideal, sua foto já está no grupo da família.",
+        "Registrar o momento antes que ele acabe.",
+        "Postar a foto em que só aparece o rabo.",
+        "Tá ótima. Já mandei."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme o pet deixa: prepara o cenário quando dá, escolhe com calma quando sobra tempo, faz malabarismo quando ele foge e posta quando é hora.",
+        "Ser o fotógrafo que o pet precisa naquele dia.",
+        "Ninguém saber qual foto você vai escolher.",
+        "Depende do humor dele hoje."
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo preparado.",
+      "D": "você não posta nada sem conferir.",
+      "M": "você segura mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você clica e posta."
+    },
+    "Q": [
+      [
+        "O pet só olha pra câmera quando você abaixa o celular. Você...",
+        {
+          "A": "Preparo luz e petisco antes",
+          "D": "Tiro 200 e confiro uma por uma",
+          "M": "Seguro petisco, celular e pet",
+          "F": "Posto a borrada mesmo"
+        }
+      ],
+      [
+        "Seu pet está fazendo uma pose linda no sofá. Você...",
+        {
+          "A": "Penso no melhor ângulo antes de levantar",
+          "D": "Vejo se a luz tá boa antes de clicar",
+          "M": "Pego o celular e chamo alguém pra ver",
+          "F": "Clico na hora, do jeito que der"
+        }
+      ],
+      [
+        "A foto ideal de pet, pra você, é...",
+        {
+          "A": "A que eu planejei e saiu igualzinha",
+          "D": "A nítida, com os dois olhos abertos",
+          "M": "A que tem o pet, a família e a bagunça",
+          "F": "A que eu consegui tirar"
+        }
+      ],
+      [
+        "O pet sai correndo bem na hora do clique. Você...",
+        {
+          "A": "Mudo o plano e espero ele cansar",
+          "D": "Vejo se alguma das fotos borradas salva",
+          "M": "Corro atrás com celular e petisco na mão",
+          "F": "Fotografo correndo mesmo, vai ser arte"
+        }
+      ],
+      [
+        "Alguém do grupo pede \"manda foto do bichinho!\". Você...",
+        {
+          "A": "Mando a que separei pra essas ocasiões",
+          "D": "Escolho com calma a melhor da galeria",
+          "M": "Mando foto, vídeo e um áudio contando tudo",
+          "F": "Mando a última que tirei, seja qual for"
+        }
+      ],
+      [
+        "Sua galeria do celular é...",
+        {
+          "A": "Organizada em álbuns por estação do ano",
+          "D": "Cheia de fotos quase iguais pra comparar",
+          "M": "Pet, trabalho, receita e print, tudo junto",
+          "F": "Só tenho as que eu postei"
+        }
+      ],
+      [
+        "Seu maior defeito como fotógrafo de pet:",
+        {
+          "A": "Planejo tanto que o pet dorme",
+          "D": "Escolho tanto que nunca posto",
+          "M": "Faço tanta coisa que derrubo o petisco",
+          "F": "Posto antes de ver se ficou boa"
+        }
+      ],
+      [
+        "Depois da sessão de fotos, você...",
+        {
+          "A": "Anoto o que funcionou pra próxima",
+          "D": "Apago as repetidas e fico só com as boas",
+          "M": "Já mando pra família, amigos e veterinário",
+          "F": "Dou o petisco e vou fazer outra coisa"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble when photographing your pet?",
+    "lead": "Anyone who tries to photograph a pet becomes one of these 4 types. Which are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You set the scene before calling the pet over.",
+        "For you, a great pet photo starts before the click: window light, a clean background and a treat in your pocket. By the time your pet arrives, everything is ready for them to shine.",
+        "Building the perfect scene so the pet just has to show up.",
+        "Planning so long the pet falls asleep first.",
+        "Wait, the afternoon light is better."
+      ],
+      "D": [
+        "The Detective",
+        "You study every shot until you find the one.",
+        "You take 200 photos and check each one: eyes open, ears in place, nothing blurry. The photo that reaches the group chat is always the best of the lot.",
+        "Finding the perfect shot in the middle of chaos.",
+        "Choosing so long the moment passes.",
+        "Hang on, he blinked in this one."
+      ],
+      "M": [
+        "The Maestro",
+        "Treat in one hand, phone in the other, whistling.",
+        "You do it all at once: call them, hold the treat, make silly noises and still find the angle. When the photo comes out, everyone asks how you pulled it off.",
+        "Doing five things and still getting the shot.",
+        "Dropping the treat and losing the pet.",
+        "Over here! No, here! Yes!"
+      ],
+      "F": [
+        "The Finisher",
+        "A blurry photo is a photo with personality.",
+        "You don't wait for your pet to cooperate. Click, post, likes. While others hunt for the perfect angle, your photo is already in the family chat.",
+        "Capturing the moment before it ends.",
+        "Posting the one where only the tail shows.",
+        "It's great. Already sent it."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles depending on what the pet allows: you set the scene when you can, choose carefully when there is time, juggle when they run off and post when it is time.",
+        "Being the photographer your pet needs that day.",
+        "Nobody knowing which photo you will pick.",
+        "Depends on their mood today."
+      ]
+    },
+    "S2": {
+      "A": "you still like everything set up.",
+      "D": "you don't post anything without checking.",
+      "M": "you can hold a thousand things at once.",
+      "F": "when it counts, you click and post."
+    },
+    "Q": [
+      [
+        "Your pet only looks at the camera when you lower the phone. You...",
+        {
+          "A": "Set up light and treats first",
+          "D": "Take 200 and check every one",
+          "M": "Juggle treat, phone and pet",
+          "F": "Post the blurry one anyway"
+        }
+      ],
+      [
+        "Your pet is striking a gorgeous pose on the sofa. You...",
+        {
+          "A": "Work out the best angle before getting up",
+          "D": "Check the light before clicking",
+          "M": "Grab the phone and call someone to see",
+          "F": "Click right away, however it comes out"
+        }
+      ],
+      [
+        "For you, the ideal pet photo is...",
+        {
+          "A": "The one I planned and it came out exactly right",
+          "D": "The sharp one, with both eyes open",
+          "M": "The one with the pet, the family and the mess",
+          "F": "The one I actually managed to take"
+        }
+      ],
+      [
+        "Your pet bolts right as you click. You...",
+        {
+          "A": "Change the plan and wait for them to tire out",
+          "D": "See if any of the blurry ones can be saved",
+          "M": "Chase them with the phone and the treat",
+          "F": "Shoot them running, it will be art"
+        }
+      ],
+      [
+        "Someone in the group chat asks for a pet pic. You...",
+        {
+          "A": "Send the one I keep for exactly this",
+          "D": "Calmly pick the best one in my gallery",
+          "M": "Send a photo, a video and a voice note",
+          "F": "Send the last one I took, whatever it is"
+        }
+      ],
+      [
+        "Your phone gallery is...",
+        {
+          "A": "Sorted into albums by season",
+          "D": "Full of near-identical shots to compare",
+          "M": "Pet, work, recipes and screenshots, all mixed",
+          "F": "Only the ones I posted"
+        }
+      ],
+      [
+        "Your biggest flaw as a pet photographer:",
+        {
+          "A": "I plan so much the pet falls asleep",
+          "D": "I choose so long I never post",
+          "M": "I juggle so much I drop the treat",
+          "F": "I post before checking if it's any good"
+        }
+      ],
+      [
+        "After the photo session, you...",
+        {
+          "A": "Note what worked for next time",
+          "D": "Delete the repeats and keep the good ones",
+          "M": "Send them to family, friends and the vet",
+          "F": "Hand over the treat and move on"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "给宠物拍照时，你是哪个泡泡？",
+    "lead": "每个给宠物拍照的人，最后都会变成这4种之一。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "还没叫宠物过来，你已经布好景了。",
+        "对你来说，好的宠物照在按快门前就开始了：窗边的光、干净的背景、口袋里的零食。等它一到，一切就绪，只等它闪亮登场。",
+        "把场景布置好，宠物只要出现就行。",
+        "准备太久，宠物先睡着了。",
+        "等等，下午的光线更好。"
+      ],
+      "D": [
+        "侦探",
+        "你会一张张研究，直到找到最完美的那张。",
+        "你一口气拍200张，然后逐张检查：眼睛睁着、耳朵到位、没有糊。发到群里的，永远是最好的那一张。",
+        "在一片混乱中找到完美的一张。",
+        "挑太久，那一刻已经过去了。",
+        "等下，这张它眨眼了。"
+      ],
+      "M": [
+        "指挥家",
+        "一手零食，一手手机，嘴里还在吹口哨。",
+        "你什么都同时进行：叫它、举零食、发出怪声，还能找到角度。照片一出来，大家都问你是怎么做到的。",
+        "同时做五件事，还能拍到好照片。",
+        "零食掉了，宠物也跑没影了。",
+        "看这里！不对，这里！对了！"
+      ],
+      "F": [
+        "终结者",
+        "糊掉的照片也是有个性的照片。",
+        "你不等宠物配合。拍了、发了、点赞来了。别人还在找完美角度，你的照片已经在家庭群里了。",
+        "在那一刻消失前把它记录下来。",
+        "发出去的那张只拍到了尾巴。",
+        "挺好的，已经发了。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据宠物的心情切换角色：能布景就布景，有时间就慢慢挑，它跑了就手忙脚乱，该发的时候就发。",
+        "成为宠物今天最需要的摄影师。",
+        "谁也猜不到你会选哪张。",
+        "看它今天心情吧。"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢一切都准备好。",
+      "D": "你不检查就不会发任何东西。",
+      "M": "你能同时拿着一千样东西。",
+      "F": "关键时刻，你按下快门直接发。"
+    },
+    "Q": [
+      [
+        "你一放下手机，宠物才肯看镜头。你……",
+        {
+          "A": "先把光和零食准备好",
+          "D": "拍200张，一张张检查",
+          "M": "零食、手机、宠物一起顾",
+          "F": "糊的也照发不误"
+        }
+      ],
+      [
+        "宠物在沙发上摆出完美姿势。你……",
+        {
+          "A": "先想好最佳角度再起身",
+          "D": "先看光线够不够再拍",
+          "M": "拿起手机，顺便叫人来看",
+          "F": "马上拍，拍成啥样算啥样"
+        }
+      ],
+      [
+        "对你来说，最理想的宠物照是……",
+        {
+          "A": "计划好的，拍出来一模一样",
+          "D": "清清楚楚、两只眼睛都睁着的",
+          "M": "有宠物、有家人、还有一团乱的",
+          "F": "我真的拍到了的那张"
+        }
+      ],
+      [
+        "刚按快门，宠物就跑了。你……",
+        {
+          "A": "换个计划，等它累了再说",
+          "D": "看看糊掉的照片里有没有能用的",
+          "M": "拿着手机和零食追上去",
+          "F": "就拍它跑的样子，这叫艺术"
+        }
+      ],
+      [
+        "群里有人说“快发宠物照！”。你……",
+        {
+          "A": "发专门为这种时候准备的那张",
+          "D": "在相册里慢慢挑最好的",
+          "M": "照片、视频、语音一起发",
+          "F": "发最后拍的那张，不管是什么"
+        }
+      ],
+      [
+        "你的手机相册是……",
+        {
+          "A": "按季节分好相册",
+          "D": "满满都是几乎一样的照片，方便对比",
+          "M": "宠物、工作、菜谱、截图混在一起",
+          "F": "只有我发出去的那些"
+        }
+      ],
+      [
+        "你当宠物摄影师最大的毛病：",
+        {
+          "A": "准备太久，宠物睡着了",
+          "D": "挑太久，一直没发",
+          "M": "手上事太多，零食掉了",
+          "F": "没看拍得怎样就发了"
+        }
+      ],
+      [
+        "拍照结束后，你……",
+        {
+          "A": "记下哪些方法有用，下次再用",
+          "D": "删掉重复的，只留好的",
+          "M": "马上发给家人、朋友和兽医",
+          "F": "把零食给它，然后去忙别的"
+        }
+      ]
+    ]
+  }
+}

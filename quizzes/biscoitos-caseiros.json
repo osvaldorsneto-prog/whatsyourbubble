@@ -1,0 +1,384 @@
+{
+  "slug": "biscoitos-caseiros",
+  "criado_em": "2026-12-12",
+  "categoria": "comida",
+  "mascote": "M",
+  "pt": {
+    "titulo": "Que bolha você é fazendo biscoito em casa?",
+    "lead": "Toda fornada de biscoito tem os mesmos 4 tipos de confeiteiro. Qual é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você separa todos os ingredientes antes de ligar o forno.",
+        "Pra você, biscoito bom começa na bancada organizada: tudo pesado, tudo em potinhos, forma untada e timer pronto. Por isso a sua fornada sai igualzinha à foto da receita.",
+        "Seguir a receita do começo ao fim sem surpresa.",
+        "Organizar tanto que a manteiga amolece demais.",
+        "Primeiro a gente pesa tudo, depois mistura."
+      ],
+      "D": [
+        "O Detetive",
+        "Você confere o forno de dois em dois minutos.",
+        "Você acende a luz do forno, cola o rosto no vidro e confere a cor de cada biscoito. Nenhum sai queimado no seu turno. Se algo deu errado, você descobre o porquê.",
+        "Tirar a fornada no segundo exato.",
+        "Abrir o forno tanto que ele esfria.",
+        "Esse aqui tá mais dourado que os outros."
+      ],
+      "M": [
+        "O Maestro",
+        "Massa, forno, louça e música, tudo junto.",
+        "Você bate a massa, assa a primeira fornada, lava a tigela e ainda escolhe a playlist. A cozinha vira um caos organizado e no fim sai biscoito pra todo mundo.",
+        "Fazer três fornadas no tempo de uma.",
+        "Esquecer uma forma no forno enquanto faz a outra.",
+        "Já tô na terceira fornada, pega um!"
+      ],
+      "F": [
+        "O Finalizador",
+        "Biscoito pronto é melhor que biscoito perfeito.",
+        "Você não fica medindo nem esperando a massa gelar. Mistura, assa e serve. Se saiu torto, é rústico. Enquanto os outros leem a receita, você já está comendo.",
+        "Transformar vontade em biscoito em meia hora.",
+        "Pular a parte de esperar a massa descansar.",
+        "Torto também é gostoso."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a receita pede: organiza quando é difícil, vigia o forno quando é delicado, faz várias fornadas quando tem visita e improvisa quando bate a vontade.",
+        "Ser o confeiteiro que a cozinha precisa naquele dia.",
+        "Ninguém saber se vai sair biscoito ou bolo.",
+        "Depende do que tem no armário."
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo planejado.",
+      "D": "você não tira nada do forno sem conferir.",
+      "M": "você cuida de mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você para de medir e assa."
+    },
+    "Q": [
+      [
+        "A receita dizia \"rende 40\". Saíram 9 biscoitos gigantes. Você...",
+        {
+          "A": "Releio a receita do início",
+          "D": "Descubro onde a conta errou",
+          "M": "Divido e já asso outra fornada",
+          "F": "Chamo de gourmet e sirvo"
+        }
+      ],
+      [
+        "Bateu vontade de fazer biscoito. Primeiro passo?",
+        {
+          "A": "Separar e pesar todos os ingredientes",
+          "D": "Ver se a manteiga e os ovos estão na validade",
+          "M": "Ligar o forno, a música e já ir misturando",
+          "F": "Misturar o que tiver no armário"
+        }
+      ],
+      [
+        "A receita pede \"manteiga em temperatura ambiente\". Você...",
+        {
+          "A": "Tirei da geladeira uma hora antes, claro",
+          "D": "Aperto com o dedo pra ver se está no ponto",
+          "M": "Ponho perto do forno enquanto faço outra coisa",
+          "F": "Derreto no micro-ondas e pronto"
+        }
+      ],
+      [
+        "Na hora de modelar os biscoitos, você...",
+        {
+          "A": "Uso colher medidora pra ficarem iguais",
+          "D": "Confiro se estão todos do mesmo tamanho",
+          "M": "Modelo uma forma e preparo a próxima ao mesmo tempo",
+          "F": "Faço bolinhas a olho, do jeito que der"
+        }
+      ],
+      [
+        "Alguém pergunta \"já tá pronto?\". Você responde:",
+        {
+          "A": "\"Faltam 4 minutos, tá no timer\"",
+          "D": "\"Deixa eu ver a cor por baixo\"",
+          "M": "\"Essa sim, a outra ainda não, e a massa da terceira tá gelando\"",
+          "F": "\"Tá. Pode pegar\""
+        }
+      ],
+      [
+        "Um biscoito saiu queimado. Você...",
+        {
+          "A": "Ajusto o tempo da próxima fornada",
+          "D": "Investigo: foi o forno ou a forma?",
+          "M": "Separo ele e sigo com as outras formas",
+          "F": "Como ele escondido e ninguém fica sabendo"
+        }
+      ],
+      [
+        "Seu maior defeito na cozinha:",
+        {
+          "A": "Organizo tanto que demoro pra começar",
+          "D": "Abro o forno toda hora pra conferir",
+          "M": "Faço tanta coisa que esqueço uma forma",
+          "F": "Pulo etapas da receita"
+        }
+      ],
+      [
+        "Os biscoitos acabaram em 10 minutos. Você...",
+        {
+          "A": "Anoto pra fazer o dobro da próxima vez",
+          "D": "Confiro quem comeu mais de três",
+          "M": "Já tô batendo a próxima massa",
+          "F": "Fico feliz: era pra isso mesmo"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble when baking cookies?",
+    "lead": "Every batch of cookies has the same 4 kinds of baker. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You lay out every ingredient before turning the oven on.",
+        "For you, good cookies start with a tidy counter: everything weighed, everything in little bowls, the tray lined and the timer ready. That is why your batch looks just like the recipe photo.",
+        "Following the recipe start to finish with no surprises.",
+        "Organising so long the butter turns to soup.",
+        "First we weigh everything, then we mix."
+      ],
+      "D": [
+        "The Detective",
+        "You check the oven every two minutes.",
+        "You switch on the oven light, press your face to the glass and check the colour of every cookie. Nothing burns on your watch. If something goes wrong, you find out why.",
+        "Pulling the batch out at the exact second.",
+        "Opening the oven so often it cools down.",
+        "This one is more golden than the rest."
+      ],
+      "M": [
+        "The Maestro",
+        "Dough, oven, dishes and music, all at once.",
+        "You mix the dough, bake the first tray, wash the bowl and still pick the playlist. The kitchen becomes organised chaos and in the end there are cookies for everyone.",
+        "Baking three batches in the time of one.",
+        "Forgetting a tray in the oven while prepping the next.",
+        "I'm on batch three already, grab one!"
+      ],
+      "F": [
+        "The Finisher",
+        "A finished cookie beats a perfect cookie.",
+        "You don't measure or wait for the dough to chill. Mix, bake, serve. If they come out wonky, they're rustic. While others read the recipe, you're already eating.",
+        "Turning a craving into cookies in half an hour.",
+        "Skipping the part where the dough rests.",
+        "Wonky ones taste just as good."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the recipe needs: organised when it is tricky, watching the oven when it is delicate, baking batch after batch when guests come, improvising when the craving hits.",
+        "Being the baker the kitchen needs that day.",
+        "Nobody knowing if it will be cookies or cake.",
+        "Depends what's in the cupboard."
+      ]
+    },
+    "S2": {
+      "A": "you still like everything planned.",
+      "D": "you don't take anything out of the oven unchecked.",
+      "M": "you juggle a thousand things at once.",
+      "F": "when it counts, you stop measuring and bake."
+    },
+    "Q": [
+      [
+        "The recipe said \"makes 40\". You got 9 giant cookies. You...",
+        {
+          "A": "Reread the recipe from the top",
+          "D": "Find where the maths went wrong",
+          "M": "Share them and bake another tray",
+          "F": "Call them gourmet and serve"
+        }
+      ],
+      [
+        "You suddenly fancy baking cookies. First step?",
+        {
+          "A": "Lay out and weigh every ingredient",
+          "D": "Check the butter and eggs are in date",
+          "M": "Oven on, music on, start mixing",
+          "F": "Mix whatever's in the cupboard"
+        }
+      ],
+      [
+        "The recipe says \"room temperature butter\". You...",
+        {
+          "A": "Took it out an hour ago, obviously",
+          "D": "Poke it with a finger to check",
+          "M": "Leave it by the oven while doing something else",
+          "F": "Melt it in the microwave and done"
+        }
+      ],
+      [
+        "When shaping the cookies, you...",
+        {
+          "A": "Use a measuring spoon so they match",
+          "D": "Check they are all the same size",
+          "M": "Shape one tray while prepping the next",
+          "F": "Roll balls by eye, however they come"
+        }
+      ],
+      [
+        "Someone asks \"are they ready yet?\". You say:",
+        {
+          "A": "\"Four minutes left, it's on the timer\"",
+          "D": "\"Let me check the colour underneath\"",
+          "M": "\"This tray yes, that one no, and batch three is chilling\"",
+          "F": "\"Yep. Help yourself\""
+        }
+      ],
+      [
+        "One cookie came out burnt. You...",
+        {
+          "A": "Adjust the time for the next batch",
+          "D": "Investigate: was it the oven or the tray?",
+          "M": "Set it aside and carry on with the other trays",
+          "F": "Eat it in secret so nobody knows"
+        }
+      ],
+      [
+        "Your biggest flaw in the kitchen:",
+        {
+          "A": "I organise so much I start late",
+          "D": "I open the oven all the time to check",
+          "M": "I do so much I forget a tray",
+          "F": "I skip steps in the recipe"
+        }
+      ],
+      [
+        "The cookies were gone in 10 minutes. You...",
+        {
+          "A": "Make a note to double it next time",
+          "D": "Check who had more than three",
+          "M": "Already mixing the next batch",
+          "F": "Smile: that's what they were for"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "在家烤饼干时，你是哪个泡泡？",
+    "lead": "每一炉饼干背后，都是同样的4种烘焙人。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "还没开烤箱，你已经把材料全部摆好了。",
+        "对你来说，好饼干从整洁的台面开始：全部称好、分装小碗、烤盘铺好、定时器就位。所以你烤出来的和食谱图片一模一样。",
+        "从头到尾照着食谱做，毫无意外。",
+        "准备太久，黄油都化成水了。",
+        "先全部称好，再开始搅拌。"
+      ],
+      "D": [
+        "侦探",
+        "你每两分钟就要看一次烤箱。",
+        "你打开烤箱灯，脸贴着玻璃，检查每块饼干的颜色。有你盯着，一块都不会烤焦。要是出了问题，你一定会查出原因。",
+        "在最准确的那一秒把饼干拿出来。",
+        "开烤箱门太多次，温度都降了。",
+        "这块比别的更金黄一点。"
+      ],
+      "M": [
+        "指挥家",
+        "面团、烤箱、洗碗、音乐，同时进行。",
+        "你一边和面，一边烤第一盘，顺手洗碗，还能挑歌单。厨房变成有秩序的混乱，最后每个人都有饼干吃。",
+        "用一炉的时间烤出三炉。",
+        "忙着准备下一盘，忘了烤箱里那盘。",
+        "我已经在烤第三炉了，快拿一块！"
+      ],
+      "F": [
+        "终结者",
+        "烤好的饼干胜过完美的饼干。",
+        "你不称量，也不等面团冷藏。拌好、烤好、端上桌。歪了就叫手工风。别人还在看食谱，你已经在吃了。",
+        "半小时内把嘴馋变成饼干。",
+        "跳过让面团松弛的步骤。",
+        "歪的也一样好吃。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据食谱切换角色：难的时候认真准备，精细的时候盯着烤箱，有客人时一炉接一炉，嘴馋时随手发挥。",
+        "成为厨房今天最需要的烘焙人。",
+        "谁也不知道最后出来的是饼干还是蛋糕。",
+        "看柜子里还剩什么吧。"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢一切都有计划。",
+      "D": "你不检查就不会把任何东西拿出烤箱。",
+      "M": "你能同时照顾一千件事。",
+      "F": "关键时刻，你不再称量，直接开烤。"
+    },
+    "Q": [
+      [
+        "食谱说“可做40块”，结果出来9块巨型饼干。你……",
+        {
+          "A": "从头再读一遍食谱",
+          "D": "找出哪里算错了",
+          "M": "分着吃，马上再烤一盘",
+          "F": "叫它“豪华版”，端上桌"
+        }
+      ],
+      [
+        "突然想烤饼干。第一步？",
+        {
+          "A": "把所有材料拿出来称好",
+          "D": "先看黄油和鸡蛋有没有过期",
+          "M": "开烤箱、放音乐、开始搅拌",
+          "F": "柜子里有什么就拌什么"
+        }
+      ],
+      [
+        "食谱写着“黄油需室温软化”。你……",
+        {
+          "A": "当然是一小时前就拿出来了",
+          "D": "用手指按一下看软没软",
+          "M": "放在烤箱旁边，顺便去做别的",
+          "F": "直接微波炉化开"
+        }
+      ],
+      [
+        "给饼干塑形时，你……",
+        {
+          "A": "用量勺，保证每块一样大",
+          "D": "检查是不是每块大小都一样",
+          "M": "一边做这盘，一边准备下一盘",
+          "F": "随手搓球，差不多就行"
+        }
+      ],
+      [
+        "有人问“好了没？”。你回答：",
+        {
+          "A": "“还有4分钟，定时器设好了”",
+          "D": "“让我看看底部的颜色”",
+          "M": "“这盘好了，那盘没好，第三盘面团在冷藏”",
+          "F": "“好了，自己拿”"
+        }
+      ],
+      [
+        "有一块饼干烤焦了。你……",
+        {
+          "A": "调整下一炉的时间",
+          "D": "调查一下：是烤箱的问题还是烤盘？",
+          "M": "把它挑出来，继续烤别的",
+          "F": "偷偷吃掉，谁也不知道"
+        }
+      ],
+      [
+        "你在厨房最大的毛病：",
+        {
+          "A": "准备太久，开始得太晚",
+          "D": "总开烤箱门检查",
+          "M": "同时做太多，忘了一盘",
+          "F": "跳过食谱里的步骤"
+        }
+      ],
+      [
+        "饼干10分钟就被吃光了。你……",
+        {
+          "A": "记下来，下次做双倍",
+          "D": "查查谁吃了三块以上",
+          "M": "已经在和下一批面团了",
+          "F": "开心：本来就是做来吃的"
+        }
+      ]
+    ]
+  }
+}

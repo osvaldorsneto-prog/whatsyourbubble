@@ -1,6 +1,42 @@
 {
  "quizzes": [
   {
+   "slug": "foto-do-pet",
+   "url": "/q/?s=foto-do-pet",
+   "criado_em": "2026-12-12",
+   "categoria": "pets",
+   "mascote": "D",
+   "titulo": {
+    "pt": "Que bolha você é na foto do pet?",
+    "en": "What's your bubble when photographing your pet?",
+    "zh": "给宠物拍照时，你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "embrulhar-presentes",
+   "url": "/q/?s=embrulhar-presentes",
+   "criado_em": "2026-12-12",
+   "categoria": "familia",
+   "mascote": "F",
+   "titulo": {
+    "pt": "Que bolha você é embrulhando presente?",
+    "en": "What's your bubble when wrapping presents?",
+    "zh": "包礼物时，你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "biscoitos-caseiros",
+   "url": "/q/?s=biscoitos-caseiros",
+   "criado_em": "2026-12-12",
+   "categoria": "comida",
+   "mascote": "M",
+   "titulo": {
+    "pt": "Que bolha você é fazendo biscoito em casa?",
+    "en": "What's your bubble when baking cookies?",
+    "zh": "在家烤饼干时，你是哪个泡泡？"
+   }
+  },
+  {
    "slug": "senha-do-wifi",
    "url": "/q/?s=senha-do-wifi",
    "criado_em": "2026-12-11",

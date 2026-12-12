@@ -1,0 +1,384 @@
+{
+  "slug": "embrulhar-presentes",
+  "criado_em": "2026-12-12",
+  "categoria": "familia",
+  "mascote": "F",
+  "pt": {
+    "titulo": "Que bolha você é embrulhando presente?",
+    "lead": "Na hora de embrulhar presente, todo mundo vira um destes 4 tipos. Qual é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você mede o papel antes de cortar.",
+        "Pra você, presente bonito começa no planejamento: papel medido, fita cortada, etiqueta escrita e tudo separado por pessoa. Seus embrulhos parecem de loja.",
+        "Fazer embrulho com dobra perfeita.",
+        "Planejar tanto que embrulha na véspera à meia-noite.",
+        "Calma, primeiro eu meço."
+      ],
+      "D": [
+        "O Detetive",
+        "Você confere três vezes de quem é cada presente.",
+        "Você confere a etiqueta, tira o preço e verifica se não tem fita aparecendo. Com você, ninguém abre o presente errado nem descobre quanto custou.",
+        "Garantir que cada presente chegue à pessoa certa.",
+        "Abrir o embrulho de novo pra conferir o que tem dentro.",
+        "Esse aqui é da tia ou da prima?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você embrulha, cola etiqueta e organiza a fila ao mesmo tempo.",
+        "Você monta uma linha de produção no chão da sala: um corta, outro dobra, outro cola, e você comanda tudo. Em uma tarde sai embrulho pra família inteira.",
+        "Embrulhar vinte presentes numa tarde.",
+        "Embrulhar a tesoura junto com o presente.",
+        "Passa a fita! E alguém segura aqui!"
+      ],
+      "F": [
+        "O Finalizador",
+        "Presente embrulhado é melhor que presente perfeito.",
+        "Você não perde tempo com dobra perfeita. Papel, fita, laço e pronto. Se ficou meio torto, é charme. O importante é que todo mundo ganhou o seu.",
+        "Embrulhar qualquer formato em dois minutos.",
+        "Usar meio rolo de fita adesiva num presente só.",
+        "Tá embrulhado. Próximo!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme o presente pede: capricha quando é especial, confere quando é surpresa, monta linha de produção quando é muita coisa e resolve rápido quando está em cima da hora.",
+        "Ser o embrulhador que cada presente precisa.",
+        "Ninguém saber se o seu embrulho vai ser obra de arte ou improviso.",
+        "Depende de quanto papel sobrou."
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo medido.",
+      "D": "você não entrega nada sem conferir.",
+      "M": "você cuida de mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você embrulha e entrega."
+    },
+    "Q": [
+      [
+        "O papel acabou e faltou um palmo pra fechar. Você...",
+        {
+          "A": "Eu meço antes, nunca falta",
+          "D": "Testo girar a caixa de lado",
+          "M": "Remendo com outro papel e laço",
+          "F": "Fecho com fita: é estilo"
+        }
+      ],
+      [
+        "Chegou a hora de embrulhar os presentes. Primeiro passo?",
+        {
+          "A": "Separar papel, fita e etiquetas por pessoa",
+          "D": "Conferir se tem presente pra todo mundo da lista",
+          "M": "Espalhar tudo na sala e chamar ajuda",
+          "F": "Pegar o primeiro presente e começar"
+        }
+      ],
+      [
+        "O presente tem um formato impossível. Você...",
+        {
+          "A": "Desenho o molde antes de cortar o papel",
+          "D": "Procuro uma caixa do tamanho certo",
+          "M": "Peço pra alguém segurar enquanto eu dobro",
+          "F": "Enrolo como um bombom gigante e pronto"
+        }
+      ],
+      [
+        "E a etiqueta com o nome?",
+        {
+          "A": "Já escrevi todas antes de começar",
+          "D": "Confiro duas vezes se o nome está certo",
+          "M": "Colo enquanto embrulho o próximo",
+          "F": "Escrevo direto no papel de presente"
+        }
+      ],
+      [
+        "Alguém entra na sala bem na hora. Você...",
+        {
+          "A": "Já tinha separado um pano pra cobrir tudo",
+          "D": "Confiro se a pessoa viu alguma coisa",
+          "M": "Cubro tudo e distraio com outro assunto",
+          "F": "Falo \"não olha!\" e continuo embrulhando"
+        }
+      ],
+      [
+        "A fita adesiva sumiu no meio do embrulho. Você...",
+        {
+          "A": "Tenho um rolo reserva na gaveta",
+          "D": "Procuro: ela tá colada em algum lugar",
+          "M": "Uso a fita e o laço que estiverem à mão",
+          "F": "Seguro com o dedo e grito por ajuda"
+        }
+      ],
+      [
+        "Seu maior defeito embrulhando presente:",
+        {
+          "A": "Planejo tanto que deixo pra última hora",
+          "D": "Confiro tanto que reabro o embrulho",
+          "M": "Faço tanta coisa junta que troco as etiquetas",
+          "F": "Gasto fita demais"
+        }
+      ],
+      [
+        "Todos os presentes embrulhados. Você...",
+        {
+          "A": "Guardo o papel que sobrou dobrado pra próxima",
+          "D": "Conto de novo se não faltou nenhum",
+          "M": "Já organizo quem entrega o quê",
+          "F": "Empilho tudo e vou descansar"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble when wrapping presents?",
+    "lead": "When it comes to wrapping presents, everyone turns into one of these 4 types. Which are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You measure the paper before cutting.",
+        "For you, a beautiful present starts with a plan: paper measured, ribbon cut, tag written and everything sorted by person. Your parcels look shop-wrapped.",
+        "Wrapping with perfectly crisp folds.",
+        "Planning so long you wrap at midnight the night before.",
+        "Hold on, let me measure first."
+      ],
+      "D": [
+        "The Detective",
+        "You check three times who each present is for.",
+        "You check the tag, peel off the price and make sure no tape is showing. With you around, nobody opens the wrong present or finds out what it cost.",
+        "Making sure every present reaches the right person.",
+        "Unwrapping it again to check what's inside.",
+        "Is this one for my aunt or my cousin?"
+      ],
+      "M": [
+        "The Maestro",
+        "You wrap, tag and run the queue at the same time.",
+        "You set up a production line on the living room floor: one cuts, one folds, one tapes, and you run the whole thing. In one afternoon the whole family is sorted.",
+        "Wrapping twenty presents in one afternoon.",
+        "Wrapping the scissors in with the present.",
+        "Pass the tape! And someone hold this!"
+      ],
+      "F": [
+        "The Finisher",
+        "Wrapped beats perfect.",
+        "You don't waste time on perfect folds. Paper, tape, bow, done. If it's a bit wonky, that's charm. What matters is everyone got theirs.",
+        "Wrapping any shape in two minutes.",
+        "Using half a roll of tape on one present.",
+        "It's wrapped. Next!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as each present needs: extra care when it is special, checking when it is a surprise, a production line when there are loads, and speed when time is short.",
+        "Being the wrapper each present needs.",
+        "Nobody knowing if yours will be a masterpiece or a quick fix.",
+        "Depends how much paper is left."
+      ]
+    },
+    "S2": {
+      "A": "you still like everything measured.",
+      "D": "you don't hand anything over unchecked.",
+      "M": "you juggle a thousand things at once.",
+      "F": "when it counts, you wrap it and hand it over."
+    },
+    "Q": [
+      [
+        "The paper runs out a hand-width short. You...",
+        {
+          "A": "I measure first, never short",
+          "D": "Try turning the box sideways",
+          "M": "Patch it with paper and a bow",
+          "F": "Tape it shut: it's a look"
+        }
+      ],
+      [
+        "It's time to wrap the presents. First step?",
+        {
+          "A": "Sort paper, ribbon and tags by person",
+          "D": "Check there's a present for everyone on the list",
+          "M": "Spread it all out and call for help",
+          "F": "Grab the first present and get going"
+        }
+      ],
+      [
+        "The present is an impossible shape. You...",
+        {
+          "A": "Sketch a template before cutting",
+          "D": "Hunt for a box the right size",
+          "M": "Get someone to hold it while I fold",
+          "F": "Twist it like a giant sweet and done"
+        }
+      ],
+      [
+        "What about the name tag?",
+        {
+          "A": "Wrote them all before I started",
+          "D": "Double-check the name is right",
+          "M": "Stick it on while wrapping the next one",
+          "F": "Write straight on the wrapping paper"
+        }
+      ],
+      [
+        "Someone walks in at exactly the wrong moment. You...",
+        {
+          "A": "Already had a blanket ready to cover it all",
+          "D": "Check whether they saw anything",
+          "M": "Cover it all and change the subject",
+          "F": "Shout \"don't look!\" and keep wrapping"
+        }
+      ],
+      [
+        "The tape vanishes mid-wrap. You...",
+        {
+          "A": "Have a spare roll in the drawer",
+          "D": "Search: it's stuck somewhere",
+          "M": "Use whatever tape and ribbon are nearby",
+          "F": "Hold it with one finger and yell for help"
+        }
+      ],
+      [
+        "Your biggest flaw when wrapping presents:",
+        {
+          "A": "I plan so much I leave it to the last minute",
+          "D": "I check so much I unwrap it again",
+          "M": "I do so much at once I swap the tags",
+          "F": "I use way too much tape"
+        }
+      ],
+      [
+        "Every present is wrapped. You...",
+        {
+          "A": "Fold the leftover paper for next time",
+          "D": "Count again to be sure none is missing",
+          "M": "Already sort out who hands over what",
+          "F": "Pile them up and go have a rest"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "包礼物时，你是哪个泡泡？",
+    "lead": "一到包礼物的时候，每个人都会变成这4种之一。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "剪纸之前，你一定先量好。",
+        "对你来说，漂亮的礼物从计划开始：纸量好、丝带剪好、卡片写好，按人分好。你包的礼物像店里包的一样。",
+        "包出棱角分明的完美礼物。",
+        "计划太久，结果前一晚半夜才开始包。",
+        "别急，我先量一下。"
+      ],
+      "D": [
+        "侦探",
+        "每份礼物是给谁的，你要确认三遍。",
+        "你会核对卡片、撕掉价签，还要检查胶带有没有露出来。有你在，谁也不会拆错礼物，也不会知道价钱。",
+        "确保每份礼物送到对的人手里。",
+        "为了确认里面是什么，又把包装拆开了。",
+        "这个是给姑姑的还是表妹的？"
+      ],
+      "M": [
+        "指挥家",
+        "你一边包、一边贴卡片、一边安排顺序。",
+        "你在客厅地板上搭起流水线：一个剪、一个折、一个贴，你来总指挥。一个下午，全家的礼物都包好了。",
+        "一个下午包好二十份礼物。",
+        "把剪刀也一起包进去了。",
+        "胶带递我！谁来帮我按住这里！"
+      ],
+      "F": [
+        "终结者",
+        "包好了就胜过包得完美。",
+        "你不在完美折角上浪费时间。纸、胶带、蝴蝶结，搞定。有点歪？那叫有魅力。重要的是每个人都收到了。",
+        "两分钟包好任何形状的东西。",
+        "一份礼物用掉半卷胶带。",
+        "包好了，下一个！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据每份礼物切换角色：特别的就精心包，惊喜的就仔细查，多的时候搭流水线，来不及的时候就快速搞定。",
+        "成为每份礼物最需要的那个包装师。",
+        "谁也猜不到你包出来的是艺术品还是应急版。",
+        "看还剩多少包装纸吧。"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢一切都量好。",
+      "D": "你不检查就不会交出任何东西。",
+      "M": "你能同时照顾一千件事。",
+      "F": "关键时刻，你包好就送出去。"
+    },
+    "Q": [
+      [
+        "包装纸用完了，还差一掌宽。你……",
+        {
+          "A": "我都先量好，不会不够",
+          "D": "把盒子侧过来试试",
+          "M": "拿别的纸补上，再加蝴蝶结",
+          "F": "胶带封上：这叫风格"
+        }
+      ],
+      [
+        "到了包礼物的时候。第一步？",
+        {
+          "A": "按人分好纸、丝带和卡片",
+          "D": "确认名单上每个人都有礼物",
+          "M": "全部摊在客厅，喊人来帮忙",
+          "F": "拿起第一份就开包"
+        }
+      ],
+      [
+        "礼物的形状奇怪得没法包。你……",
+        {
+          "A": "先画好样板再剪纸",
+          "D": "找一个大小合适的盒子",
+          "M": "请人按住，我来折",
+          "F": "像糖果一样两头一拧，搞定"
+        }
+      ],
+      [
+        "写名字的卡片呢？",
+        {
+          "A": "开始前就全写好了",
+          "D": "再确认一遍名字有没有写对",
+          "M": "一边贴，一边包下一个",
+          "F": "直接写在包装纸上"
+        }
+      ],
+      [
+        "偏偏这时候有人走进来。你……",
+        {
+          "A": "早就准备好毯子能全部盖住",
+          "D": "确认对方有没有看到什么",
+          "M": "全部盖住，赶紧换个话题",
+          "F": "喊一声“别看！”，继续包"
+        }
+      ],
+      [
+        "包到一半，胶带不见了。你……",
+        {
+          "A": "抽屉里有备用的",
+          "D": "找：肯定粘在哪里了",
+          "M": "手边有什么胶带和丝带就用什么",
+          "F": "用手指按住，大喊求救"
+        }
+      ],
+      [
+        "你包礼物最大的毛病：",
+        {
+          "A": "计划太多，拖到最后一刻",
+          "D": "检查太多，又拆开了",
+          "M": "同时做太多，卡片贴错了",
+          "F": "胶带用太多"
+        }
+      ],
+      [
+        "所有礼物都包好了。你……",
+        {
+          "A": "把剩下的纸叠好留着下次用",
+          "D": "再数一遍，确认一个都不少",
+          "M": "开始安排谁送哪份",
+          "F": "堆在一起，去休息了"
+        }
+      ]
+    ]
+  }
+}
