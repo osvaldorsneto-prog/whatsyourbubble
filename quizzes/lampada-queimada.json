@@ -1,0 +1,384 @@
+{
+  "slug": "lampada-queimada",
+  "criado_em": "2026-12-13",
+  "categoria": "casa",
+  "mascote": "F",
+  "pt": {
+    "titulo": "Que bolha você é quando a lâmpada queima?",
+    "lead": "Toda lâmpada queimada revela os mesmos 4 tipos de gente. Qual deles é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você já tinha lâmpada reserva antes de queimar.",
+        "Pra você, lâmpada queimada não é surpresa: você sabe o modelo de cada cômodo e guarda reserva na gaveta. Quando apaga, a troca já estava planejada.",
+        "Ter a peça certa antes de precisar.",
+        "Planejar tanto que vira projeto de iluminação da casa inteira.",
+        "Calma, a reserva tá na segunda gaveta."
+      ],
+      "D": [
+        "O Detetive",
+        "Antes de trocar, você descobre por que queimou.",
+        "Você confere a rosca, a potência, o interruptor e até o disjuntor. Ninguém compra lâmpada errada quando você investiga primeiro. É graças a você que ela não queima de novo semana que vem.",
+        "Achar a causa de verdade.",
+        "Investigar tanto que a casa fica no escuro a noite toda.",
+        "Peraí. Foi a lâmpada mesmo ou o disjuntor?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você segura a escada, a lanterna e a conversa ao mesmo tempo.",
+        "Você organiza a operação toda: um segura a escada, outro ilumina, outro busca a lâmpada. Enquanto todos ficam parados no escuro, você coloca a casa inteira pra funcionar.",
+        "Transformar um apagão num trabalho em equipe.",
+        "Chamar a família toda pra trocar uma lâmpada.",
+        "Alguém segura a escada? E você, a lanterna!"
+      ],
+      "F": [
+        "O Finalizador",
+        "Luz acesa é melhor que lâmpada perfeita.",
+        "Você não pesquisa modelo nem cor da luz. Pega a lâmpada do outro cômodo, sobe na cadeira e resolve. Enquanto os outros discutem, a sala já tá iluminada.",
+        "Fazer a luz voltar na hora.",
+        "Deixar a sala com luz de cor diferente.",
+        "Pronto, acendeu. Próximo problema?"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme o apagão pede: planeja quando dá, investiga quando é estranho, organiza a família quando precisa de ajuda e troca na hora quando é simples.",
+        "Ser o que a casa precisa naquele momento.",
+        "Ninguém saber se você vai trocar ou chamar uma reunião.",
+        "Depende. Qual lâmpada queimou?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda guarda reserva de tudo.",
+      "D": "você não troca nada sem saber o motivo.",
+      "M": "você transforma qualquer tarefa em equipe.",
+      "F": "na hora certa, você sobe na cadeira e resolve."
+    },
+    "Q": [
+      [
+        "A lâmpada queima em pleno jantar. Você:",
+        {
+          "A": "Já tenho reserva na gaveta",
+          "D": "Foi a lâmpada ou o disjuntor?",
+          "M": "Todo mundo, lanterna no celular!",
+          "F": "Pego a do banheiro"
+        }
+      ],
+      [
+        "Na loja, na hora de comprar a lâmpada nova, você...",
+        {
+          "A": "Já levo a lista com o modelo de cada cômodo",
+          "D": "Comparo potência, rosca e cor da luz na embalagem",
+          "M": "Mando foto no grupo de casa pra todo mundo opinar",
+          "F": "Pego a primeira que parece igual"
+        }
+      ],
+      [
+        "A lâmpada nova não acende. Você...",
+        {
+          "A": "Troco pela reserva da reserva",
+          "D": "Testo em outro lugar pra ver se o problema é o bocal",
+          "M": "Chamo alguém pra testar o interruptor enquanto confiro a rosca",
+          "F": "Dou mais uma girada firme e pronto"
+        }
+      ],
+      [
+        "Seu papel na troca de lâmpada é...",
+        {
+          "A": "Quem sabia onde estava a reserva",
+          "D": "Quem confere se desligou o interruptor",
+          "M": "Quem coordena escada, lanterna e ajudante",
+          "F": "Quem sobe e troca"
+        }
+      ],
+      [
+        "Alguém diz \"é só trocar, rapidinho\". Você pensa:",
+        {
+          "A": "\"Rapidinho porque eu deixei tudo pronto\"",
+          "D": "\"Rapidinho, mas desliga o interruptor antes\"",
+          "M": "\"Ótimo, então já troco a da varanda também\"",
+          "F": "\"Então para de falar e me passa a lâmpada\""
+        }
+      ],
+      [
+        "A luz nova ficou amarela e a outra é branca. Você...",
+        {
+          "A": "Anoto pra comprar todas iguais no próximo mês",
+          "D": "Confiro a embalagem pra entender onde errei",
+          "M": "Pergunto pra casa toda qual cor preferem",
+          "F": "Luz é luz, tá ótimo"
+        }
+      ],
+      [
+        "Seu maior defeito com lâmpada queimada:",
+        {
+          "A": "Planejo tanto que viro especialista em iluminação",
+          "D": "Investigo tanto que a gente janta no escuro",
+          "M": "Chamo meio mundo pra trocar uma lâmpada",
+          "F": "Deixo cada cômodo com uma cor de luz"
+        }
+      ],
+      [
+        "Luz de volta. Você...",
+        {
+          "A": "Compro reserva nova pra gaveta",
+          "D": "Fico de olho pra ver se ela pisca",
+          "M": "Agradeço a equipe e já marco a próxima tarefa",
+          "F": "Volto pro jantar como se nada tivesse acontecido"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble when a light bulb goes?",
+    "lead": "Every blown bulb reveals the same 4 kinds of people. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You had a spare bulb before it ever went out.",
+        "A blown bulb is never a surprise to you: you know the type for every room and keep spares in the drawer. When it goes dark, the swap was already planned.",
+        "Having the right part before you need it.",
+        "Planning so much it turns into a whole-house lighting project.",
+        "Relax, the spare's in the second drawer."
+      ],
+      "D": [
+        "The Detective",
+        "Before you swap it, you find out why it blew.",
+        "You check the fitting, the wattage, the switch and even the fuse box. Nobody buys the wrong bulb when you investigate first. You're the reason it doesn't blow again next week.",
+        "Finding the real cause.",
+        "Investigating so long the house stays dark all night.",
+        "Hold on. Was it the bulb or the fuse?"
+      ],
+      "M": [
+        "The Maestro",
+        "You hold the ladder, the torch and the conversation at once.",
+        "You run the whole operation: one person holds the ladder, another shines a light, another fetches the bulb. While everyone stands around in the dark, you get the whole house moving.",
+        "Turning a blackout into teamwork.",
+        "Calling the whole family to change one bulb.",
+        "Someone hold the ladder? And you, the torch!"
+      ],
+      "F": [
+        "The Finisher",
+        "Lights on beats the perfect bulb.",
+        "You don't research types or light colours. You grab the bulb from the next room, climb on a chair and sort it. While others debate, the living room is already lit.",
+        "Getting the lights back on right away.",
+        "Leaving the room with mismatched light colours.",
+        "Done, it's on. Next problem?"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the blackout needs: you plan when you can, investigate when it's weird, rally the family when help is needed and just swap it when it's simple.",
+        "Being whatever the house needs right now.",
+        "Nobody knowing if you'll swap it or call a meeting.",
+        "Depends. Which bulb went?"
+      ]
+    },
+    "S2": {
+      "A": "you still keep a spare of everything.",
+      "D": "you won't swap anything without knowing why.",
+      "M": "you turn any job into a team effort.",
+      "F": "when it counts, you get on the chair and sort it."
+    },
+    "Q": [
+      [
+        "The bulb blows in the middle of dinner. You:",
+        {
+          "A": "Got a spare in the drawer",
+          "D": "Bulb or fuse box?",
+          "M": "Everyone, phone torches on!",
+          "F": "Steal the bathroom one"
+        }
+      ],
+      [
+        "At the shop, buying the new bulb, you...",
+        {
+          "A": "Bring my list of the bulb type for every room",
+          "D": "Compare wattage, fitting and light colour on the box",
+          "M": "Send a photo to the house group so everyone can weigh in",
+          "F": "Grab the first one that looks the same"
+        }
+      ],
+      [
+        "The new bulb won't turn on. You...",
+        {
+          "A": "Swap in the spare's spare",
+          "D": "Test it somewhere else to see if it's the socket",
+          "M": "Get someone to try the switch while I check the fitting",
+          "F": "Give it one more firm twist and done"
+        }
+      ],
+      [
+        "Your role in changing the bulb is...",
+        {
+          "A": "The one who knew where the spare was",
+          "D": "The one who checks the switch is off",
+          "M": "The one coordinating ladder, torch and helper",
+          "F": "The one who climbs up and swaps it"
+        }
+      ],
+      [
+        "Someone says \"it's just a quick swap\". You think:",
+        {
+          "A": "\"Quick because I had everything ready\"",
+          "D": "\"Quick, but switch it off first\"",
+          "M": "\"Great, I'll do the porch one too then\"",
+          "F": "\"Then stop talking and pass me the bulb\""
+        }
+      ],
+      [
+        "The new light is warm yellow and the other is white. You...",
+        {
+          "A": "Make a note to buy matching ones next month",
+          "D": "Check the box to see where I went wrong",
+          "M": "Ask the whole house which colour they prefer",
+          "F": "Light is light, it's fine"
+        }
+      ],
+      [
+        "Your biggest flaw with a blown bulb:",
+        {
+          "A": "I plan so much I become a lighting expert",
+          "D": "I investigate so long we eat dinner in the dark",
+          "M": "I call half the world to change one bulb",
+          "F": "Every room ends up a different light colour"
+        }
+      ],
+      [
+        "Lights are back. You...",
+        {
+          "A": "Buy a new spare for the drawer",
+          "D": "Keep an eye on it in case it flickers",
+          "M": "Thank the team and line up the next job",
+          "F": "Go back to dinner like nothing happened"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "灯泡坏了时你是哪个泡泡？",
+    "lead": "每次灯泡烧坏，都会出现同样的4种人。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "灯泡还没坏，你就备好了替换的。",
+        "灯泡坏了对你来说从不意外：你知道每个房间用什么型号，抽屉里还有备用。灯一灭，换灯的计划早就有了。",
+        "在需要之前就备好对的零件。",
+        "规划太多，变成全屋照明改造工程。",
+        "别慌，备用的在第二个抽屉里。"
+      ],
+      "D": [
+        "侦探",
+        "换灯泡之前，你先查清它为什么坏。",
+        "你会检查灯口、功率、开关，甚至电闸。只要你先调查，就没人会买错灯泡。正因为有你，下周它才不会又坏。",
+        "找到真正的原因。",
+        "调查太久，家里黑了一整晚。",
+        "等等，是灯泡坏了还是跳闸了？"
+      ],
+      "M": [
+        "指挥家",
+        "你同时扶着梯子、拿着手电、还在聊天。",
+        "你统筹整个行动：一个人扶梯子，一个人照亮，一个人去拿灯泡。别人都站在黑暗里发呆，你让全家都动了起来。",
+        "把一次停电变成团队合作。",
+        "换一个灯泡叫来了全家人。",
+        "谁来扶梯子？你，拿手电！"
+      ],
+      "F": [
+        "终结者",
+        "灯亮了，胜过完美的灯泡。",
+        "你不研究型号，也不管灯光颜色。从隔壁房间拧个灯泡，站上椅子就搞定。别人还在讨论，客厅已经亮了。",
+        "马上让灯重新亮起来。",
+        "房间里的灯光颜色不一样。",
+        "好了，亮了。下一个问题？"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据情况切换角色：能规划就规划，情况奇怪就调查，需要帮手就组织全家，简单的话直接换。",
+        "成为家里此刻最需要的人。",
+        "没人知道你是要换灯泡还是要开会。",
+        "看情况。哪个灯泡坏了？"
+      ]
+    },
+    "S2": {
+      "A": "你还是什么都备一份。",
+      "D": "不知道原因你什么都不换。",
+      "M": "你能把任何活变成团队合作。",
+      "F": "关键时刻，你站上椅子就搞定。"
+    },
+    "Q": [
+      [
+        "吃晚饭时灯泡突然坏了。你：",
+        {
+          "A": "抽屉里有备用的",
+          "D": "是灯泡还是跳闸？",
+          "M": "大家快开手机手电！",
+          "F": "先拧浴室那个"
+        }
+      ],
+      [
+        "在店里买新灯泡时，你……",
+        {
+          "A": "带着每个房间的灯泡型号清单",
+          "D": "对比包装上的功率、灯口和光色",
+          "M": "拍照发到家庭群让大家出主意",
+          "F": "拿第一个看起来一样的"
+        }
+      ],
+      [
+        "新灯泡不亮。你……",
+        {
+          "A": "换上备用的备用",
+          "D": "拿到别处试试，看是不是灯座的问题",
+          "M": "叫人试开关，我同时检查灯口",
+          "F": "再用力拧一下，搞定"
+        }
+      ],
+      [
+        "换灯泡时你的角色是……",
+        {
+          "A": "知道备用灯泡在哪儿的那个人",
+          "D": "确认开关关了的那个人",
+          "M": "统筹梯子、手电和帮手的那个人",
+          "F": "爬上去换的那个人"
+        }
+      ],
+      [
+        "有人说“换一下很快的”。你心想：",
+        {
+          "A": "“很快，是因为我早都准备好了”",
+          "D": "“很快，但先把开关关掉”",
+          "M": "“太好了，那阳台的也一起换”",
+          "F": "“那别说了，把灯泡递给我”"
+        }
+      ],
+      [
+        "新灯是暖黄光，另一个是白光。你……",
+        {
+          "A": "记下来，下个月买一样的",
+          "D": "看包装，找出哪里买错了",
+          "M": "问全家更喜欢哪种颜色",
+          "F": "灯就是灯，挺好"
+        }
+      ],
+      [
+        "灯泡坏了时你最大的毛病：",
+        {
+          "A": "规划太多，变成了照明专家",
+          "D": "调查太久，大家摸黑吃饭",
+          "M": "换个灯泡叫来半个世界",
+          "F": "每个房间的灯光颜色都不一样"
+        }
+      ],
+      [
+        "灯又亮了。你……",
+        {
+          "A": "再买一个新的备用放抽屉",
+          "D": "盯着看它会不会闪",
+          "M": "谢谢大家，顺便安排下一个活",
+          "F": "回去吃饭，就当什么都没发生"
+        }
+      ]
+    ]
+  }
+}

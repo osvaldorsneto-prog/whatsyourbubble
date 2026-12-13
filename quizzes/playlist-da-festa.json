@@ -1,0 +1,384 @@
+{
+  "slug": "playlist-da-festa",
+  "criado_em": "2026-12-13",
+  "categoria": "role",
+  "mascote": "M",
+  "pt": {
+    "titulo": "Que bolha você é na playlist da festa?",
+    "lead": "Toda playlist de festa tem os mesmos 4 tipos de DJ. Qual deles é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Sua playlist tem começo, meio e fim planejados.",
+        "Pra você, playlist boa tem roteiro: aquecimento, auge e hora de ir embora. Você monta a sequência dias antes, e a festa sobe exatamente quando tem que subir.",
+        "Fazer a festa esquentar na hora certa.",
+        "Montar tanto que a playlist tem nove horas.",
+        "Essa não, ainda tá cedo pra ela."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhuma música entra sem você ouvir antes.",
+        "Você confere se a versão é a certa, se não tem música repetida e se o volume tá igual em todas. Ninguém passa vergonha com uma faixa errada quando você cuida do som.",
+        "Pegar a música errada antes de ela tocar.",
+        "Conferir tanto que a festa começa em silêncio.",
+        "Peraí, essa é a versão ao vivo?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você lê a pista, atende pedidos e troca a música ao mesmo tempo.",
+        "Você cuida do som inteiro: aceita pedido, sente o clima e mistura tudo pra ninguém ficar de fora. Enquanto os outros só ouvem, você mantém a festa toda dançando.",
+        "Agradar a festa inteira ao mesmo tempo.",
+        "Aceitar tanto pedido que a playlist vira bagunça.",
+        "Anotado! Depois dessa eu coloco a sua."
+      ],
+      "F": [
+        "O Finalizador",
+        "Playlist tocando é melhor que playlist perfeita.",
+        "Você não perde tempo montando a sequência ideal. Dá o play no que tiver e a festa começa. Enquanto os outros discutem a próxima faixa, o povo já tá dançando.",
+        "Fazer a música começar de verdade.",
+        "Deixar tocar a mesma música duas vezes.",
+        "Dá o play e confia."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a festa pede: planeja quando dá tempo, confere quando o som falha, atende pedidos quando a pista enche e dá o play quando é hora.",
+        "Ser o DJ que a festa precisa naquele momento.",
+        "Ninguém saber se você tá no comando ou só dançando.",
+        "Depende. Como tá a pista?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta da sequência planejada.",
+      "D": "nenhuma faixa toca sem você conferir.",
+      "M": "você atende a festa inteira ao mesmo tempo.",
+      "F": "na hora certa, você para de escolher e dá o play."
+    },
+    "Q": [
+      [
+        "Alguém pega seu celular e põe música. Você:",
+        {
+          "A": "Vejo se cabe no roteiro",
+          "D": "Confiro o que foi tocar",
+          "M": "Deixo e já pego o próximo pedido",
+          "F": "Danço e pronto"
+        }
+      ],
+      [
+        "Você ficou responsável pela playlist. Você...",
+        {
+          "A": "Monta por blocos: chegada, auge e saideira",
+          "D": "Ouve cada faixa pra ver se não tem versão errada",
+          "M": "Cria uma lista colaborativa e chama todo mundo",
+          "F": "Pega uma pronta e salva"
+        }
+      ],
+      [
+        "A caixa de som desconecta no meio do refrão. Você...",
+        {
+          "A": "Já tinha deixado um cabo de reserva",
+          "D": "Descobre o motivo: é a bateria ou o bluetooth?",
+          "M": "Puxa um coro enquanto alguém reconecta",
+          "F": "Põe no viva-voz do celular e segue"
+        }
+      ],
+      [
+        "Seu papel na festa é...",
+        {
+          "A": "Quem montou a sequência perfeita",
+          "D": "Quem garante que não tem música repetida",
+          "M": "Quem atende os pedidos e lê a pista",
+          "F": "Quem deu o play quando ninguém se decidia"
+        }
+      ],
+      [
+        "Alguém grita \"solta aquela!\". Você pensa:",
+        {
+          "A": "\"Tá na lista, toca daqui a vinte minutos\"",
+          "D": "\"Aquela qual, exatamente?\"",
+          "M": "\"Anotei, depois dessa é a sua\"",
+          "F": "\"Qualquer uma serve, solto agora\""
+        }
+      ],
+      [
+        "A pista esvaziou. Você...",
+        {
+          "A": "Pula pro bloco que eu guardei pra emergência",
+          "D": "Analisa qual música espantou o povo",
+          "M": "Pergunta o que a galera quer ouvir",
+          "F": "Põe a música mais famosa que existe"
+        }
+      ],
+      [
+        "Seu maior defeito como DJ da festa:",
+        {
+          "A": "Não deixo ninguém mexer no meu roteiro",
+          "D": "Confiro tanto que demoro pra dar o play",
+          "M": "Aceito tanto pedido que vira uma salada",
+          "F": "Deixo tocar a mesma música duas vezes"
+        }
+      ],
+      [
+        "Fim da festa. Você...",
+        {
+          "A": "Anota as faixas que funcionaram pra próxima",
+          "D": "Confere se a caixa de som voltou pro dono certo",
+          "M": "Manda a playlist no grupo pra todo mundo",
+          "F": "Toca a saideira e apaga a luz"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble on the party playlist?",
+    "lead": "Every party playlist has the same 4 kinds of DJ. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "Your playlist has a planned beginning, middle and end.",
+        "For you, a good playlist has a script: warm-up, peak and time to go home. You build the order days ahead, and the party lifts exactly when it should.",
+        "Getting the party going at just the right moment.",
+        "Building a playlist that's nine hours long.",
+        "Not that one, it's still too early for it."
+      ],
+      "D": [
+        "The Detective",
+        "No song gets on the list until you've heard it.",
+        "You check it's the right version, that nothing's repeated and the volume matches across tracks. Nobody gets embarrassed by a wrong track when you're on sound.",
+        "Catching the wrong song before it plays.",
+        "Checking so long the party starts in silence.",
+        "Wait, is this the live version?"
+      ],
+      "M": [
+        "The Maestro",
+        "You read the room, take requests and switch songs at once.",
+        "You run the whole sound: taking requests, feeling the mood and mixing it up so nobody's left out. While others just listen, you keep the whole party dancing.",
+        "Pleasing the whole party at the same time.",
+        "Taking so many requests the playlist turns into chaos.",
+        "Got it! Yours is up after this one."
+      ],
+      "F": [
+        "The Finisher",
+        "A playing playlist beats a perfect one.",
+        "You don't waste time building the ideal order. Hit play on whatever's there and the party starts. While others argue about the next track, people are already dancing.",
+        "Actually getting the music started.",
+        "Letting the same song play twice.",
+        "Just hit play and trust it."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the party needs: you plan when there's time, check when the sound cuts out, take requests when the floor fills up and hit play when it's time.",
+        "Being the DJ the party needs right now.",
+        "Nobody knowing if you're in charge or just dancing.",
+        "Depends. How's the dance floor?"
+      ]
+    },
+    "S2": {
+      "A": "you still like a planned running order.",
+      "D": "no track plays without your check.",
+      "M": "you keep the whole party happy at once.",
+      "F": "when it counts, you stop choosing and hit play."
+    },
+    "Q": [
+      [
+        "Someone grabs your phone and plays a song. You:",
+        {
+          "A": "See if it fits the plan",
+          "D": "Check what they put on",
+          "M": "Let it play, take the next request",
+          "F": "Just dance"
+        }
+      ],
+      [
+        "You're in charge of the playlist. You...",
+        {
+          "A": "Build it in blocks: arrivals, peak and last song",
+          "D": "Listen to every track to make sure it's the right version",
+          "M": "Make a shared playlist and invite everyone",
+          "F": "Grab a ready-made one and save it"
+        }
+      ],
+      [
+        "The speaker cuts out mid-chorus. You...",
+        {
+          "A": "Already left a spare cable ready",
+          "D": "Work out why: is it the battery or the bluetooth?",
+          "M": "Lead a singalong while someone reconnects",
+          "F": "Put it on the phone speaker and carry on"
+        }
+      ],
+      [
+        "Your role at the party is...",
+        {
+          "A": "The one who built the perfect running order",
+          "D": "The one making sure no song repeats",
+          "M": "The one taking requests and reading the room",
+          "F": "The one who hit play when nobody could decide"
+        }
+      ],
+      [
+        "Someone shouts \"play that one!\". You think:",
+        {
+          "A": "\"It's on the list, coming up in twenty minutes\"",
+          "D": "\"Which one, exactly?\"",
+          "M": "\"Noted, yours is next\"",
+          "F": "\"Any one works, playing it now\""
+        }
+      ],
+      [
+        "The dance floor empties. You...",
+        {
+          "A": "Skip to the emergency block I saved",
+          "D": "Figure out which song scared everyone off",
+          "M": "Ask the crowd what they want to hear",
+          "F": "Put on the most famous song in existence"
+        }
+      ],
+      [
+        "Your biggest flaw as the party DJ:",
+        {
+          "A": "I won't let anyone touch my running order",
+          "D": "I check so much it takes ages to hit play",
+          "M": "I take so many requests it becomes a mess",
+          "F": "I let the same song play twice"
+        }
+      ],
+      [
+        "The party's over. You...",
+        {
+          "A": "Note which tracks worked for next time",
+          "D": "Check the speaker went back to the right owner",
+          "M": "Share the playlist in the group chat",
+          "F": "Play the last song and turn off the lights"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "派对歌单里你是哪个泡泡？",
+    "lead": "每个派对歌单背后都有同样的4种DJ。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "你的歌单开头、高潮和结尾都安排好了。",
+        "对你来说，好歌单要有剧本：暖场、高潮、散场。你提前几天排好顺序，派对总在该嗨的时候嗨起来。",
+        "让派对在刚好的时刻热起来。",
+        "排得太认真，歌单长达九小时。",
+        "这首先别放，现在还太早。"
+      ],
+      "D": [
+        "侦探",
+        "每首歌都得你先听过才能进歌单。",
+        "你会确认版本对不对、有没有重复、每首音量是否一致。只要你管音响，就没人会因为放错歌而尴尬。",
+        "在放错歌之前就把它揪出来。",
+        "检查太久，派对在安静中开场。",
+        "等一下，这是现场版吗？"
+      ],
+      "M": [
+        "指挥家",
+        "你同时看场子、接点歌、切歌。",
+        "你掌控整个音乐：接受点歌、感受气氛，混着放让每个人都有份。别人只是听歌，你让整个派对都在跳舞。",
+        "同时让整个派对都满意。",
+        "点歌接太多，歌单变成大杂烩。",
+        "记下了！这首完了就放你的。"
+      ],
+      "F": [
+        "终结者",
+        "能放起来的歌单胜过完美的歌单。",
+        "你不花时间排完美的顺序。有什么放什么，派对就开始了。别人还在争下一首放什么，大家已经跳起来了。",
+        "真正让音乐响起来。",
+        "同一首歌放了两遍。",
+        "直接播放，相信它。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据派对的需要切换角色：有时间就规划，音响出问题就检查，人多就接点歌，该开始时就按播放。",
+        "成为派对此刻最需要的DJ。",
+        "没人知道你是在掌控音乐还是只在跳舞。",
+        "看情况。舞池现在怎么样？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢排好的歌曲顺序。",
+      "D": "没经过你检查的歌一首都不放。",
+      "M": "你能同时照顾整个派对的口味。",
+      "F": "关键时刻，你不再挑了，直接播放。"
+    },
+    "Q": [
+      [
+        "有人拿你手机放了首歌。你：",
+        {
+          "A": "看看合不合计划",
+          "D": "查查放的是什么",
+          "M": "让它放，接下一个点歌",
+          "F": "跟着跳就完了"
+        }
+      ],
+      [
+        "派对歌单交给你负责。你……",
+        {
+          "A": "分段排好：入场、高潮、最后一首",
+          "D": "每首都听一遍，确认版本没错",
+          "M": "建个共享歌单，拉大家一起加",
+          "F": "找个现成的，收藏完事"
+        }
+      ],
+      [
+        "副歌唱到一半音箱断了。你……",
+        {
+          "A": "早就准备好了备用线",
+          "D": "查原因：是没电还是蓝牙断了？",
+          "M": "带大家清唱，等别人重新连上",
+          "F": "直接用手机外放，继续"
+        }
+      ],
+      [
+        "你在派对上的角色是……",
+        {
+          "A": "排出完美曲序的那个人",
+          "D": "确保没有歌重复的那个人",
+          "M": "接点歌、看场子的那个人",
+          "F": "大家都选不出来时按下播放的那个人"
+        }
+      ],
+      [
+        "有人喊“放那首！”。你心想：",
+        {
+          "A": "“在歌单里，二十分钟后就到”",
+          "D": "“到底是哪首？”",
+          "M": "“记下了，下一首就是你的”",
+          "F": "“哪首都行，现在就放”"
+        }
+      ],
+      [
+        "舞池空了。你……",
+        {
+          "A": "跳到我留着救场的那一段",
+          "D": "分析是哪首歌把人吓跑了",
+          "M": "问大家想听什么",
+          "F": "放一首全世界最火的歌"
+        }
+      ],
+      [
+        "你当派对DJ最大的毛病：",
+        {
+          "A": "谁都不许动我的曲序",
+          "D": "检查太多，半天才按播放",
+          "M": "点歌接太多，变成大杂烩",
+          "F": "同一首歌放了两遍"
+        }
+      ],
+      [
+        "派对结束了。你……",
+        {
+          "A": "记下哪些歌效果好，下次用",
+          "D": "确认音箱还给了对的人",
+          "M": "把歌单发到群里给大家",
+          "F": "放完最后一首，关灯"
+        }
+      ]
+    ]
+  }
+}

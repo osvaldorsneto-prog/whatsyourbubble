@@ -1,0 +1,384 @@
+{
+  "slug": "patinacao-no-gelo",
+  "criado_em": "2026-12-13",
+  "categoria": "esporte",
+  "mascote": "A",
+  "pt": {
+    "titulo": "Que bolha você é na patinação no gelo?",
+    "lead": "Toda pista de gelo tem os mesmos 4 tipos de gente. Qual deles é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você estuda a pista antes de pisar no gelo.",
+        "Pra você, patinar começa no plano: horário mais vazio, meia grossa, patins do tamanho certo. Você entra na pista já sabendo por onde vai e onde segurar.",
+        "Chegar preparado pra qualquer escorregão.",
+        "Planejar tanto que a sessão acaba antes de você entrar.",
+        "Calma, primeiro a gente vê onde fica a saída."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhum patins passa sem você conferir o cadarço.",
+        "Você confere a lâmina, o aperto do patins e cada trecho da pista. Repara no gelo rachado antes de todo mundo. É graças a você que ninguém sai com o tornozelo torto.",
+        "Enxergar o problema antes do tombo.",
+        "Conferir tanto o cadarço que a música muda três vezes.",
+        "Peraí, esse patins tá apertado direito?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você patina, segura o amigo e grava o vídeo ao mesmo tempo.",
+        "Você cuida da turma inteira: ensina quem nunca patinou, guarda as bolsas e ainda filma tudo. Enquanto os outros se viram sozinhos, você mantém o grupo de pé.",
+        "Fazer a turma toda se divertir junto.",
+        "Cuidar de todo mundo e esquecer de patinar.",
+        "Segura em mim! Alguém pega meu celular?"
+      ],
+      "F": [
+        "O Finalizador",
+        "Patinar torto é melhor que ficar na borda.",
+        "Você não espera aprender a técnica perfeita. Calça o patins, solta a borda e vai. Enquanto os outros ensaiam, você já deu três voltas, mesmo meio desajeitado.",
+        "Sair da borda e patinar de verdade.",
+        "Ir rápido demais antes de saber frear.",
+        "Bora! Frear eu aprendo no caminho."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a pista pede: planeja quando tá cheio, confere quando o gelo tá estranho, cuida da turma quando alguém trava e solta a borda quando é hora.",
+        "Ser o que a pista precisa naquele momento.",
+        "Ninguém saber se você é o que ensina ou o que cai.",
+        "Depende. Quem tá precisando de mão?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda estuda a pista antes de entrar.",
+      "D": "você não pisa no gelo sem conferir o patins.",
+      "M": "você cuida da turma inteira enquanto patina.",
+      "F": "na hora certa, você solta a borda e vai."
+    },
+    "Q": [
+      [
+        "Primeira vez no gelo. Como você entra na pista?",
+        {
+          "A": "Já assisti três tutoriais",
+          "D": "Testo o gelo com a ponta do pé",
+          "M": "De mãos dadas com a turma toda",
+          "F": "Soltando a borda e torcendo"
+        }
+      ],
+      [
+        "Na hora de pegar o patins, você...",
+        {
+          "A": "Já sabia o tamanho e levou meia grossa",
+          "D": "Confere a lâmina e aperta o cadarço duas vezes",
+          "M": "Ajuda todo mundo a amarrar enquanto calça o seu",
+          "F": "Pega o primeiro que serve e vai"
+        }
+      ],
+      [
+        "Um amigo travou agarrado na borda. Você...",
+        {
+          "A": "Explica o passo a passo: joelho dobrado, peso pra frente",
+          "D": "Repara que o patins dele tá frouxo",
+          "M": "Segura uma mão, chama outro pra segurar a outra",
+          "F": "Puxa ele pro meio da pista, é assim que aprende"
+        }
+      ],
+      [
+        "Seu papel no rolê da patinação é...",
+        {
+          "A": "Quem escolheu o horário mais vazio",
+          "D": "Quem avisa onde o gelo tá esburacado",
+          "M": "Quem ensina, guarda as bolsas e filma",
+          "F": "Quem deu mais voltas"
+        }
+      ],
+      [
+        "Alguém passa girando de costas. Você pensa:",
+        {
+          "A": "\"Dá pra treinar isso em umas cinco aulas\"",
+          "D": "\"Reparou que ele usa patins de bico?\"",
+          "M": "\"Alguém grava pra gente tentar depois!\"",
+          "F": "\"Vou tentar agora\""
+        }
+      ],
+      [
+        "Você levou um tombo no meio da pista. Você...",
+        {
+          "A": "Analisa o que deu errado pra não repetir",
+          "D": "Confere se tá tudo bem, inclusive o celular",
+          "M": "Ri, levanta e já ajuda quem caiu junto",
+          "F": "Levanta e segue como se nada tivesse acontecido"
+        }
+      ],
+      [
+        "Seu maior defeito na patinação:",
+        {
+          "A": "Planejo tanto que entro na pista no fim da sessão",
+          "D": "Confiro tanto o patins que perco a música boa",
+          "M": "Cuido de todo mundo e mal patino",
+          "F": "Acelero antes de saber frear"
+        }
+      ],
+      [
+        "Acabou a sessão. Você...",
+        {
+          "A": "Já anota o melhor horário pra próxima",
+          "D": "Confere se devolveu o patins certo e pegou tudo",
+          "M": "Organiza o chocolate quente da turma",
+          "F": "Pergunta se dá pra comprar mais meia hora"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble at the ice rink?",
+    "lead": "Every ice rink has the same 4 kinds of people. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You study the rink before stepping on the ice.",
+        "For you, skating starts with a plan: the quietest session, thick socks, skates in the right size. You step onto the ice already knowing your route and where to grab.",
+        "Turning up ready for any wobble.",
+        "Planning so long the session ends before you're on.",
+        "Hang on, first let's find where the exit is."
+      ],
+      "D": [
+        "The Detective",
+        "No skate gets past you without a lace check.",
+        "You check the blade, how tight the boot is and every patch of the rink. You spot the rough ice before anyone else. You're the reason nobody limps home.",
+        "Seeing the problem before the fall.",
+        "Checking your laces so long the song changes three times.",
+        "Wait, is this skate tied properly?"
+      ],
+      "M": [
+        "The Maestro",
+        "You skate, hold up a friend and film it all at once.",
+        "You look after the whole crew: you teach the first-timers, mind the bags and still get the video. While others fend for themselves, you keep the group on its feet.",
+        "Getting the whole crew to have fun together.",
+        "Looking after everyone and forgetting to skate.",
+        "Grab my hand! Can someone hold my phone?"
+      ],
+      "F": [
+        "The Finisher",
+        "Wobbly skating beats hugging the wall.",
+        "You don't wait to learn perfect technique. Skates on, let go of the wall, off you go. While others rehearse, you've done three laps, a bit clumsy but moving.",
+        "Leaving the wall and actually skating.",
+        "Going fast before you know how to stop.",
+        "Let's go! I'll learn to stop on the way."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the rink needs: you plan when it's packed, check when the ice looks odd, look after the crew when someone freezes and let go of the wall when it's time.",
+        "Being whatever the rink needs right now.",
+        "Nobody knowing if you're the teacher or the one falling.",
+        "Depends. Who needs a hand?"
+      ]
+    },
+    "S2": {
+      "A": "you still study the rink before stepping on.",
+      "D": "you never hit the ice without checking your skates.",
+      "M": "you look after the whole crew while you skate.",
+      "F": "when it counts, you let go of the wall and go."
+    },
+    "Q": [
+      [
+        "First time on the ice. How do you step on?",
+        {
+          "A": "I've watched three tutorials",
+          "D": "Testing the ice with one toe",
+          "M": "Holding hands with the whole crew",
+          "F": "Letting go and hoping for the best"
+        }
+      ],
+      [
+        "When you pick up your skates, you...",
+        {
+          "A": "Already knew your size and brought thick socks",
+          "D": "Check the blade and tighten the laces twice",
+          "M": "Help everyone tie theirs while putting yours on",
+          "F": "Grab the first pair that fits and go"
+        }
+      ],
+      [
+        "A friend is frozen, clinging to the wall. You...",
+        {
+          "A": "Explain it step by step: knees bent, weight forward",
+          "D": "Notice their skate is loose",
+          "M": "Take one hand and get someone else to take the other",
+          "F": "Pull them to the middle, that's how you learn"
+        }
+      ],
+      [
+        "Your role on the ice rink outing is...",
+        {
+          "A": "The one who picked the quietest session",
+          "D": "The one who warns where the ice is bumpy",
+          "M": "The one teaching, minding bags and filming",
+          "F": "The one who did the most laps"
+        }
+      ],
+      [
+        "Someone glides past spinning backwards. You think:",
+        {
+          "A": "\"I could learn that in about five lessons\"",
+          "D": "\"Did you notice they've got toe picks?\"",
+          "M": "\"Someone film it so we can try later!\"",
+          "F": "\"I'm trying that now\""
+        }
+      ],
+      [
+        "You take a tumble in the middle of the rink. You...",
+        {
+          "A": "Work out what went wrong so it won't happen again",
+          "D": "Check you're okay, phone included",
+          "M": "Laugh, get up and help whoever went down with you",
+          "F": "Get up and carry on like nothing happened"
+        }
+      ],
+      [
+        "Your biggest flaw at the rink:",
+        {
+          "A": "I plan so much I get on near the end",
+          "D": "I check my skates so long I miss the good song",
+          "M": "I look after everyone and barely skate",
+          "F": "I speed up before I know how to stop"
+        }
+      ],
+      [
+        "The session's over. You...",
+        {
+          "A": "Note the best time slot for next time",
+          "D": "Check you returned the right skates and have everything",
+          "M": "Sort out hot chocolate for the whole crew",
+          "F": "Ask if you can buy another half hour"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "滑冰时你是哪个泡泡？",
+    "lead": "每个溜冰场都有同样的4种人。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "还没上冰，你就先把冰场研究透了。",
+        "对你来说，滑冰从计划开始：人最少的场次、厚袜子、合脚的冰鞋。你上冰前就知道该怎么滑、该扶哪里。",
+        "做好应对任何踉跄的准备。",
+        "计划太久，还没上冰场次就结束了。",
+        "别急，先看看出口在哪儿。"
+      ],
+      "D": [
+        "侦探",
+        "每双冰鞋都得过你检查鞋带这一关。",
+        "你会检查冰刀、鞋子松紧，还有冰面的每一块。哪里的冰坑坑洼洼，你最先发现。正因为有你，大家才没扭到脚。",
+        "在摔倒之前发现问题。",
+        "鞋带检查太久，歌都换了三首。",
+        "等一下，这双鞋系紧了吗？"
+      ],
+      "M": [
+        "指挥家",
+        "你一边滑、一边扶朋友、一边拍视频。",
+        "你照顾整个小队：教第一次来的人，看着大家的包，还顺手拍了视频。别人各顾各的，你让整群人都站得稳稳的。",
+        "让整个小队一起玩得开心。",
+        "光顾着照顾别人，忘了自己滑。",
+        "抓住我！谁帮我拿下手机？"
+      ],
+      "F": [
+        "终结者",
+        "滑得歪歪扭扭，也比一直扶着栏杆强。",
+        "你不等学会完美的技巧。穿上冰鞋，松开栏杆，直接出发。别人还在练习，你已经滑了三圈，虽然有点笨拙。",
+        "离开栏杆，真正滑起来。",
+        "还不会刹车就先加速。",
+        "冲！刹车边滑边学。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据冰场的需要切换角色：人多时做计划，冰面奇怪时仔细检查，有人僵住时照顾大家，该出发时就松开栏杆。",
+        "成为冰场此刻最需要的人。",
+        "没人知道你是教滑冰的还是摔跤的那个。",
+        "看情况。谁需要扶一把？"
+      ]
+    },
+    "S2": {
+      "A": "你还是会先研究冰场再上冰。",
+      "D": "不检查冰鞋你绝不上冰。",
+      "M": "你一边滑一边照顾整个小队。",
+      "F": "关键时刻，你松开栏杆就出发。"
+    },
+    "Q": [
+      [
+        "第一次上冰。你怎么进场？",
+        {
+          "A": "我已经看了三个教程",
+          "D": "先用脚尖试试冰面",
+          "M": "和大家手拉手一起进",
+          "F": "松开栏杆，听天由命"
+        }
+      ],
+      [
+        "去拿冰鞋的时候，你……",
+        {
+          "A": "早就知道尺码，还带了厚袜子",
+          "D": "检查冰刀，鞋带系两遍",
+          "M": "边穿自己的边帮大家系鞋带",
+          "F": "拿第一双合脚的就走"
+        }
+      ],
+      [
+        "朋友扒着栏杆动不了了。你……",
+        {
+          "A": "一步步讲解：膝盖弯，重心往前",
+          "D": "发现他的冰鞋没系紧",
+          "M": "牵住一只手，再叫人牵另一只",
+          "F": "把他拉到冰场中间，这样才学得会"
+        }
+      ],
+      [
+        "你在滑冰小队里的角色是……",
+        {
+          "A": "挑了人最少场次的那个",
+          "D": "提醒大家哪里冰面不平的那个",
+          "M": "又教人、又看包、又拍视频的那个",
+          "F": "滑圈数最多的那个"
+        }
+      ],
+      [
+        "有人倒滑着转圈从你身边滑过。你心想：",
+        {
+          "A": "“大概上五节课就能学会”",
+          "D": "“你注意到他穿的是花样冰鞋吗？”",
+          "M": "“谁拍一下，我们待会儿试试！”",
+          "F": "“我现在就试”"
+        }
+      ],
+      [
+        "你在冰场中间摔了一跤。你……",
+        {
+          "A": "分析哪里出错，下次不再犯",
+          "D": "检查自己有没有事，连手机一起",
+          "M": "笑着爬起来，顺手扶起一起摔的人",
+          "F": "爬起来继续滑，就当没发生"
+        }
+      ],
+      [
+        "你滑冰时最大的毛病：",
+        {
+          "A": "计划太多，快结束才上冰",
+          "D": "冰鞋检查太久，错过了好听的歌",
+          "M": "照顾所有人，自己几乎没滑",
+          "F": "还不会刹车就加速"
+        }
+      ],
+      [
+        "这一场结束了。你……",
+        {
+          "A": "记下最适合下次来的时间",
+          "D": "确认还对了冰鞋，东西都拿齐了",
+          "M": "给大家安排热巧克力",
+          "F": "问能不能再加半小时"
+        }
+      ]
+    ]
+  }
+}

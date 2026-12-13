@@ -1,6 +1,42 @@
 {
  "quizzes": [
   {
+   "slug": "playlist-da-festa",
+   "url": "/q/?s=playlist-da-festa",
+   "criado_em": "2026-12-13",
+   "categoria": "role",
+   "mascote": "M",
+   "titulo": {
+    "pt": "Que bolha você é na playlist da festa?",
+    "en": "What's your bubble on the party playlist?",
+    "zh": "派对歌单里你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "patinacao-no-gelo",
+   "url": "/q/?s=patinacao-no-gelo",
+   "criado_em": "2026-12-13",
+   "categoria": "esporte",
+   "mascote": "A",
+   "titulo": {
+    "pt": "Que bolha você é na patinação no gelo?",
+    "en": "What's your bubble at the ice rink?",
+    "zh": "滑冰时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "lampada-queimada",
+   "url": "/q/?s=lampada-queimada",
+   "criado_em": "2026-12-13",
+   "categoria": "casa",
+   "mascote": "F",
+   "titulo": {
+    "pt": "Que bolha você é quando a lâmpada queima?",
+    "en": "What's your bubble when a light bulb goes?",
+    "zh": "灯泡坏了时你是哪个泡泡？"
+   }
+  },
+  {
    "slug": "foto-do-pet",
    "url": "/q/?s=foto-do-pet",
    "criado_em": "2026-12-12",
