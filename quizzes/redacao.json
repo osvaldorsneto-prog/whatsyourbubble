@@ -1,0 +1,384 @@
+{
+  "slug": "redacao",
+  "criado_em": "2026-12-14",
+  "categoria": "estudos",
+  "mascote": "A",
+  "pt": {
+    "titulo": "Que bolha você é na redação?",
+    "lead": "Página em branco e o relógio andando. Que tipo de escritor você vira?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você faz o rascunho do rascunho antes de escrever.",
+        "Pra você, redação boa começa no esquema: introdução, dois argumentos, conclusão. Você só escreve quando sabe aonde vai chegar, e por isso seu texto nunca se perde no meio.",
+        "Montar uma estrutura que para em pé sozinha.",
+        "Planejar tanto que sobra pouco tempo pra escrever.",
+        "Primeiro o esquema, depois o texto."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhuma vírgula passa sem você conferir.",
+        "Você relê cada frase, confere a concordância e caça palavra repetida. Erro de digitação não sobrevive perto de você. É por isso que seu texto chega limpinho.",
+        "Achar o erro que todo mundo deixou passar.",
+        "Revisar tanto que o texto não termina.",
+        "Peraí, isso aqui leva crase?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você escreve, pesquisa e muda o parágrafo ao mesmo tempo.",
+        "Você abre dez abas, escreve três parágrafos em paralelo e encaixa uma ideia nova no meio. Parece bagunça, mas no fim tudo se conecta e o texto sai cheio de ideias.",
+        "Juntar várias ideias num texto só.",
+        "Ter tanta ideia que o texto não cabe nas linhas.",
+        "Espera, tive outra ideia pro segundo parágrafo."
+      ],
+      "F": [
+        "O Finalizador",
+        "Texto entregue é melhor que texto perfeito.",
+        "Você não espera a inspiração. Senta, escreve do começo ao fim e entrega. Enquanto os outros ainda estão no título, você já está na conclusão.",
+        "Terminar o texto dentro do tempo, sempre.",
+        "Entregar sem reler aquela última frase.",
+        "Ponto final. Próximo!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a redação pede: faz esquema quando o tema é difícil, revisa quando vale a pena, mistura ideias quando falta assunto e entrega quando o tempo aperta.",
+        "Ser o escritor que o tema pede.",
+        "Nem você saber que tipo de texto vai sair.",
+        "Depende. Qual é o tema?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de ter o esquema pronto.",
+      "D": "você não deixa nenhum erro passar.",
+      "M": "você junta mil ideias ao mesmo tempo.",
+      "F": "na hora certa, você para de enrolar e entrega."
+    },
+    "Q": [
+      [
+        "Faltam 10 minutos e a redação só tem o título. Você:",
+        {
+          "A": "Sigo o esquema, mas no turbo",
+          "D": "Pelo menos o título tá certo",
+          "M": "Três parágrafos de uma vez",
+          "F": "Escrevo direto até o fim"
+        }
+      ],
+      [
+        "O tema sai e você não sabe nada sobre ele. Você...",
+        {
+          "A": "Faço um esquema com o pouco que sei",
+          "D": "Leio o enunciado de novo, palavra por palavra",
+          "M": "Puxo ideias de tudo que já li na vida",
+          "F": "Começo a escrever e descubro no caminho"
+        }
+      ],
+      [
+        "Na hora de começar, você...",
+        {
+          "A": "Escreve os tópicos de cada parágrafo antes",
+          "D": "Confere quantas linhas o texto precisa ter",
+          "M": "Escreve o meio primeiro e o começo depois",
+          "F": "Escreve a primeira frase que vier"
+        }
+      ],
+      [
+        "No meio do texto, você vê que repetiu a mesma palavra cinco vezes. Você...",
+        {
+          "A": "Volto pro esquema e reorganizo o parágrafo",
+          "D": "Circulo todas e troco uma por uma",
+          "M": "Troco algumas enquanto escrevo o resto",
+          "F": "Deixo. O sentido tá certo"
+        }
+      ],
+      [
+        "Alguém pergunta \"quantas linhas você já escreveu?\". Você responde:",
+        {
+          "A": "\"As que eu tinha planejado\"",
+          "D": "\"Peraí, vou contar de novo\"",
+          "M": "\"Umas três versões diferentes\"",
+          "F": "\"Já acabei\""
+        }
+      ],
+      [
+        "Sua folha de rascunho parece...",
+        {
+          "A": "Um mapa com setas e tópicos",
+          "D": "Uma prova corrigida, cheia de marcação",
+          "M": "Um mural de ideias soltas",
+          "F": "Quase em branco: fui direto pra versão final"
+        }
+      ],
+      [
+        "Seu maior defeito na redação:",
+        {
+          "A": "Planejo tanto que sobra pouco tempo",
+          "D": "Reviso tanto que não termino",
+          "M": "Tenho tanta ideia que o texto não cabe",
+          "F": "Entrego sem reler a última linha"
+        }
+      ],
+      [
+        "Redação entregue. Você...",
+        {
+          "A": "Penso no que mudaria no esquema da próxima vez",
+          "D": "Lembro de um erro e fico pensando nele o dia todo",
+          "M": "Já comento o tema com todo mundo",
+          "F": "Esqueço o tema na mesma hora"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble when writing an essay?",
+    "lead": "Blank page, ticking clock. What kind of writer do you become?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You draft the draft before you start writing.",
+        "For you, a good essay starts with an outline: intro, two arguments, conclusion. You only write once you know where you're heading, which is why your essays never lose the thread.",
+        "Building a structure that holds itself up.",
+        "Planning so long there's little time left to write.",
+        "Outline first, essay second."
+      ],
+      "D": [
+        "The Detective",
+        "No comma gets past you unchecked.",
+        "You reread every sentence, check the grammar and hunt down repeated words. Typos don't stand a chance near you. That's why your essays come out spotless.",
+        "Finding the mistake everyone else missed.",
+        "Proofreading so much the essay never ends.",
+        "Wait, is that its or it's?"
+      ],
+      "M": [
+        "The Maestro",
+        "You write, research and rework paragraphs all at once.",
+        "You open ten tabs, write three paragraphs side by side and slot a new idea into the middle. It looks like chaos, but in the end it all connects and the essay is packed with ideas.",
+        "Weaving lots of ideas into one essay.",
+        "Having so many ideas they won't fit the word count.",
+        "Hang on, I've got another idea for paragraph two."
+      ],
+      "F": [
+        "The Finisher",
+        "A finished essay beats a perfect one.",
+        "You don't wait for inspiration. You sit down, write it start to finish and hand it in. While others are still on the title, you're on the conclusion.",
+        "Always finishing on time.",
+        "Handing it in without rereading that last sentence.",
+        "Full stop. Next!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the essay demands: you outline when the topic is tough, proofread when it's worth it, mix ideas when you're stuck and just write when time is running out.",
+        "Being the writer the topic needs.",
+        "Not even you knowing what kind of essay will come out.",
+        "Depends. What's the topic?"
+      ]
+    },
+    "S2": {
+      "A": "you still like having the outline ready.",
+      "D": "you don't let a single mistake slip through.",
+      "M": "you juggle a thousand ideas at once.",
+      "F": "when it counts, you stop stalling and hand it in."
+    },
+    "Q": [
+      [
+        "10 minutes left and your essay is just a title. You:",
+        {
+          "A": "Follow the outline, on turbo",
+          "D": "Well, the title's correct",
+          "M": "Write three paragraphs at once",
+          "F": "Write nonstop to the last line"
+        }
+      ],
+      [
+        "The topic comes up and you know nothing about it. You...",
+        {
+          "A": "Outline what little I do know",
+          "D": "Read the question again, word by word",
+          "M": "Pull in ideas from everything I've ever read",
+          "F": "Start writing and figure it out on the way"
+        }
+      ],
+      [
+        "When it's time to start, you...",
+        {
+          "A": "Jot down the points for each paragraph first",
+          "D": "Check exactly how long it needs to be",
+          "M": "Write the middle first and the intro later",
+          "F": "Write the first sentence that comes to mind"
+        }
+      ],
+      [
+        "Halfway through, you notice you've used the same word five times. You...",
+        {
+          "A": "Go back to the outline and restructure the paragraph",
+          "D": "Circle every one and swap them out one by one",
+          "M": "Change a few while I keep writing the rest",
+          "F": "Leave it. The meaning's clear"
+        }
+      ],
+      [
+        "Someone asks \"how much have you written?\". You say:",
+        {
+          "A": "\"Exactly what I planned\"",
+          "D": "\"Hang on, let me count again\"",
+          "M": "\"About three different versions\"",
+          "F": "\"I'm done\""
+        }
+      ],
+      [
+        "Your scrap paper looks like...",
+        {
+          "A": "A map full of arrows and bullet points",
+          "D": "A marked test, covered in corrections",
+          "M": "A wall of loose ideas",
+          "F": "Almost blank: I went straight to the final version"
+        }
+      ],
+      [
+        "Your biggest flaw when writing an essay:",
+        {
+          "A": "I plan so much there's little time left",
+          "D": "I proofread so much I never finish",
+          "M": "I have so many ideas they don't fit",
+          "F": "I hand it in without rereading the last line"
+        }
+      ],
+      [
+        "Essay handed in. You...",
+        {
+          "A": "Think about what I'd change in the outline next time",
+          "D": "Remember one mistake and think about it all day",
+          "M": "Start talking about the topic with everyone",
+          "F": "Forget the topic instantly"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "写作文时你是哪个泡泡？",
+    "lead": "白纸一张，时间在走。你会变成哪种写手？",
+    "T": {
+      "A": [
+        "建筑师",
+        "动笔之前，你连草稿的草稿都写好了。",
+        "对你来说，好作文从提纲开始：开头、两个论点、结尾。你只有知道要写到哪里才会动笔，所以你的文章从不跑题。",
+        "搭出一个自己就站得住的结构。",
+        "提纲列太久，留给写的时间不多了。",
+        "先列提纲，再写正文。"
+      ],
+      "D": [
+        "侦探",
+        "每一个标点都逃不过你的检查。",
+        "你会逐句重读，检查语法，揪出重复的词。错别字在你面前活不过一秒。所以你交上去的文章总是干干净净。",
+        "找出别人都漏掉的错误。",
+        "检查太多遍，文章一直写不完。",
+        "等等，这个“的”是不是该用“得”？"
+      ],
+      "M": [
+        "指挥家",
+        "你一边写，一边查资料，一边改段落。",
+        "你开着十个网页，同时写三个段落，还在中间塞进一个新想法。看起来很乱，但最后一切都连上了，文章里满是想法。",
+        "把很多想法织进一篇文章。",
+        "想法太多，格子都不够写。",
+        "等等，第二段我又有新想法了。"
+      ],
+      "F": [
+        "终结者",
+        "写完的作文胜过完美的作文。",
+        "你不等灵感。坐下来，从头写到尾，然后交卷。别人还在想题目，你已经在写结尾了。",
+        "每次都能按时写完。",
+        "交卷前没检查最后那一句。",
+        "句号。下一题！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你会根据作文需要切换角色：题目难就列提纲，值得时就仔细检查，没思路时就拼凑想法，时间紧就直接写完。",
+        "成为题目需要的那种写手。",
+        "连你自己都不知道会写出什么。",
+        "看情况。题目是什么？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢先把提纲准备好。",
+      "D": "你不会放过任何一个错误。",
+      "M": "你能同时想一千个点子。",
+      "F": "关键时刻，你不再磨蹭，直接交卷。"
+    },
+    "Q": [
+      [
+        "还剩10分钟，作文只写了个题目。你：",
+        {
+          "A": "按提纲来，开加速",
+          "D": "至少题目写对了",
+          "M": "三段一起写",
+          "F": "一口气写到句号"
+        }
+      ],
+      [
+        "题目一出来，你完全不了解这个话题。你……",
+        {
+          "A": "用我知道的那一点点列个提纲",
+          "D": "把题目一字一字再读一遍",
+          "M": "从读过的所有东西里找灵感",
+          "F": "先写起来，边写边想"
+        }
+      ],
+      [
+        "开始写的时候，你……",
+        {
+          "A": "先写下每一段的要点",
+          "D": "先确认要写多少字",
+          "M": "先写中间，开头最后补",
+          "F": "想到哪句写哪句"
+        }
+      ],
+      [
+        "写到一半，你发现同一个词用了五次。你……",
+        {
+          "A": "回到提纲，重新组织这一段",
+          "D": "全部圈出来，一个一个换掉",
+          "M": "边写后面边顺手换几个",
+          "F": "不管了，意思对就行"
+        }
+      ],
+      [
+        "有人问“你写了多少字了？”。你回答：",
+        {
+          "A": "“按计划写的那么多”",
+          "D": "“等等，我再数一遍”",
+          "M": "“大概写了三个版本”",
+          "F": "“我写完了”"
+        }
+      ],
+      [
+        "你的草稿纸看起来像……",
+        {
+          "A": "一张画满箭头和要点的地图",
+          "D": "一张批改过、满是记号的试卷",
+          "M": "一面贴满零散想法的墙",
+          "F": "几乎是空白：我直接写正文了"
+        }
+      ],
+      [
+        "写作文时你最大的毛病：",
+        {
+          "A": "计划太久，时间不够",
+          "D": "检查太多，写不完",
+          "M": "想法太多，格子不够",
+          "F": "没检查最后一行就交了"
+        }
+      ],
+      [
+        "作文交上去了。你……",
+        {
+          "A": "想想下次提纲哪里可以改",
+          "D": "想起一个错误，惦记一整天",
+          "M": "马上和大家讨论这个题目",
+          "F": "转头就忘了题目是什么"
+        }
+      ]
+    ]
+  }
+}

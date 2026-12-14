@@ -1,0 +1,384 @@
+{
+  "slug": "pet-despertador",
+  "criado_em": "2026-12-14",
+  "categoria": "pets",
+  "mascote": "D",
+  "pt": {
+    "titulo": "Que bolha você é com o pet despertador?",
+    "lead": "Todo pet acha que 5h da manhã é hora do café. Como você reage?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você planejou a ração antes do pet pedir.",
+        "Você descobriu o horário do seu pet e se organizou em volta dele: pote cheio na noite anterior, alarme cinco minutos antes, tudo calculado. Na sua casa, até a madrugada tem rotina.",
+        "Transformar o caos das 5h numa rotina.",
+        "Acordar antes do pet só pra seguir o plano.",
+        "A ração das 5h já tá servida desde ontem."
+      ],
+      "D": [
+        "O Detetive",
+        "Você investiga cada miado antes de levantar.",
+        "Você não levanta por qualquer barulho. Primeiro descobre: é fome, é carinho ou é só drama? Você conhece cada miado e latido do seu pet como ninguém.",
+        "Traduzir qualquer som do seu pet.",
+        "Investigar tanto que perde o resto do sono.",
+        "Esse miado é de fome ou de drama?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você serve a ração, passa o café e já responde mensagem.",
+        "Já que acordou, você aproveita: serve o pet, abre a janela, põe roupa pra lavar e adianta o dia. Às 6h a casa inteira já está funcionando, graças a você.",
+        "Transformar o susto das 5h num dia produtivo.",
+        "Fazer tanta coisa que esquece de voltar a dormir.",
+        "Já que acordei, bora adiantar tudo."
+      ],
+      "F": [
+        "O Finalizador",
+        "Você serve o pet de olho fechado e volta pra cama.",
+        "Sem drama: levanta, enche o pote e volta pra cama em 40 segundos. Você resolve o problema com o mínimo de esforço e o máximo de sono.",
+        "Voltar a dormir em tempo recorde.",
+        "Errar o pote de tão dormindo.",
+        "Pronto, comeu. Boa noite de novo."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a madrugada pede: planeja quando dá, investiga quando o barulho é estranho, adianta o dia quando o sono foi embora e volta pra cama quando é possível.",
+        "Ser o dono que o pet precisa naquela hora.",
+        "Nem o pet saber o que esperar de você.",
+        "Depende. Que horas são?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta da rotina do pet toda planejada.",
+      "D": "você não deixa nenhum barulho sem explicação.",
+      "M": "você aproveita cada minuto acordado.",
+      "F": "na hora certa, você resolve e volta pra cama."
+    },
+    "Q": [
+      [
+        "Seu pet te acorda às 5h pra comer. Você:",
+        {
+          "A": "Já deixei o pote cheio ontem",
+          "D": "É fome ou é drama?",
+          "M": "Já que acordei, passo um café",
+          "F": "Sirvo de olho fechado"
+        }
+      ],
+      [
+        "O pet senta no seu peito e fica te encarando. Você...",
+        {
+          "A": "Lembro que o combinado era acordar só às 7h",
+          "D": "Tento entender o que ele quer exatamente",
+          "M": "Faço carinho com uma mão e pego o celular com a outra",
+          "F": "Levanto e resolvo de uma vez"
+        }
+      ],
+      [
+        "Você tenta a soneca, mas ele derruba algo da cômoda. Você...",
+        {
+          "A": "Decido tirar tudo da cômoda toda noite daqui pra frente",
+          "D": "Vou ver o que caiu e se quebrou",
+          "M": "Junto as coisas, sirvo a ração e abro a janela",
+          "F": "Levanto. Ele venceu."
+        }
+      ],
+      [
+        "Pra ele dormir até mais tarde, você...",
+        {
+          "A": "Monto um novo horário de ração e sigo à risca",
+          "D": "Pesquiso por que pets acordam tão cedo",
+          "M": "Testo três truques ao mesmo tempo pra ver qual funciona",
+          "F": "Compro um pote automático e pronto"
+        }
+      ],
+      [
+        "Domingo, sem despertador. O pet, às 5h:",
+        {
+          "A": "Já sabia, por isso dormi cedo",
+          "D": "Confiro o relógio duas vezes, não acredito",
+          "M": "Aproveito e adianto a faxina",
+          "F": "Sirvo e volto pra cama sem abrir o olho"
+        }
+      ],
+      [
+        "Quem mora com você reclama do barulho de madrugada. Você...",
+        {
+          "A": "Faço uma escala de quem levanta em cada dia",
+          "D": "Descubro antes se o barulho foi mesmo o pet",
+          "M": "Acalmo o pet e a pessoa ao mesmo tempo",
+          "F": "Passo a levantar antes de todo mundo"
+        }
+      ],
+      [
+        "Seu maior defeito com o pet despertador:",
+        {
+          "A": "Planejo tanto que acordo antes dele",
+          "D": "Investigo tanto que perco o sono",
+          "M": "Faço mil coisas e esqueço de voltar a dormir",
+          "F": "Sirvo tão dormindo que erro o pote"
+        }
+      ],
+      [
+        "À tarde, o pet dorme no sofá roncando. Você pensa:",
+        {
+          "A": "\"Amanhã é 5h em ponto. Já vou me preparar\"",
+          "D": "\"Será que ele dorme tanto porque acorda cedo?\"",
+          "M": "\"Ótimo, dá pra fazer tudo que ficou pra trás\"",
+          "F": "\"Vou dormir também, ué\""
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble with a pet alarm clock?",
+    "lead": "Every pet thinks 5 a.m. is breakfast time. How do you handle it?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You planned breakfast before your pet even asked.",
+        "You figured out your pet's schedule and built your life around it: bowl filled the night before, alarm set five minutes early, all worked out. In your home, even 5 a.m. has a routine.",
+        "Turning 5 a.m. chaos into a routine.",
+        "Waking up before the pet just to stick to the plan.",
+        "Breakfast was served last night."
+      ],
+      "D": [
+        "The Detective",
+        "You investigate every meow before getting up.",
+        "You don't jump at every noise. First you work it out: is it hunger, a cuddle request or pure drama? You know every meow and bark your pet makes better than anyone.",
+        "Translating every sound your pet makes.",
+        "Investigating so long you lose the rest of your sleep.",
+        "Is that a hungry meow or a drama meow?"
+      ],
+      "M": [
+        "The Maestro",
+        "You feed the pet, make coffee and answer texts at once.",
+        "Since you're up anyway, you make the most of it: feed the pet, open the windows, start the laundry and get ahead on the day. By 6 a.m. the whole house is running, thanks to you.",
+        "Turning a 5 a.m. wake-up into a productive day.",
+        "Doing so much you forget to go back to bed.",
+        "Well, I'm up. Might as well get it all done."
+      ],
+      "F": [
+        "The Finisher",
+        "You feed the pet with your eyes shut and go back to bed.",
+        "No fuss: up, fill the bowl, back under the covers in 40 seconds. You solve the problem with minimum effort and maximum sleep.",
+        "Falling back asleep in record time.",
+        "Filling the wrong bowl because you're half asleep.",
+        "Done, fed. Good night again."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the early morning demands: you plan when you can, investigate when the noise sounds odd, get ahead on the day when sleep is gone and crawl back to bed when you can.",
+        "Being the owner your pet needs right then.",
+        "Not even your pet knowing what to expect.",
+        "Depends. What time is it?"
+      ]
+    },
+    "S2": {
+      "A": "you still like your pet's routine fully planned.",
+      "D": "you never let a noise go unexplained.",
+      "M": "you make the most of every waking minute.",
+      "F": "when it counts, you sort it and go back to bed."
+    },
+    "Q": [
+      [
+        "Your pet wakes you at 5 a.m. for food. You:",
+        {
+          "A": "Filled the bowl last night",
+          "D": "Hungry or just drama?",
+          "M": "Well, I'm up. Coffee time",
+          "F": "Feed it, eyes still shut"
+        }
+      ],
+      [
+        "Your pet sits on your chest and stares at you. You...",
+        {
+          "A": "Remind it the deal was 7 a.m.",
+          "D": "Try to work out exactly what it wants",
+          "M": "Pet it with one hand and grab my phone with the other",
+          "F": "Get up and deal with it"
+        }
+      ],
+      [
+        "You hit snooze, but it knocks something off the dresser. You...",
+        {
+          "A": "Decide to clear the dresser every night from now on",
+          "D": "Go and see what fell and if it broke",
+          "M": "Pick it up, serve breakfast and open the windows",
+          "F": "Get up. It won."
+        }
+      ],
+      [
+        "To get it to sleep in, you...",
+        {
+          "A": "Set a new feeding schedule and stick to it",
+          "D": "Look up why pets wake up so early",
+          "M": "Try three tricks at once to see which works",
+          "F": "Buy an automatic feeder and call it done"
+        }
+      ],
+      [
+        "Sunday, no alarm. Your pet, at 5 a.m.:",
+        {
+          "A": "Saw it coming, so I went to bed early",
+          "D": "Check the clock twice, I can't believe it",
+          "M": "Use the time to get the cleaning done",
+          "F": "Feed it and go back to bed without opening my eyes"
+        }
+      ],
+      [
+        "Your housemate complains about the early noise. You...",
+        {
+          "A": "Make a rota for who gets up each day",
+          "D": "First check it really was the pet",
+          "M": "Calm the pet and the housemate at the same time",
+          "F": "Start getting up before everyone else"
+        }
+      ],
+      [
+        "Your biggest flaw with a pet alarm clock:",
+        {
+          "A": "I plan so much I wake up before it does",
+          "D": "I investigate so much I lose my sleep",
+          "M": "I do a hundred things and forget to go back to bed",
+          "F": "I'm so asleep I fill the wrong bowl"
+        }
+      ],
+      [
+        "In the afternoon, your pet snores on the sofa. You think:",
+        {
+          "A": "\"Tomorrow, 5 a.m. sharp. Better get ready\"",
+          "D": "\"Does it nap so much because it wakes up so early?\"",
+          "M": "\"Great, time to catch up on everything\"",
+          "F": "\"Nap time for me too, then\""
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "被宠物叫醒时你是哪个泡泡？",
+    "lead": "每只宠物都觉得早上5点是早饭时间。你会怎么应对？",
+    "T": {
+      "A": [
+        "建筑师",
+        "宠物还没开口，你已经把早饭安排好了。",
+        "你摸清了宠物的作息，并围着它安排好一切：前一晚就把碗装满，闹钟提前五分钟，全都算好了。在你家，连凌晨都有规律。",
+        "把凌晨5点的混乱变成固定流程。",
+        "为了按计划来，比宠物醒得还早。",
+        "5点的早饭，昨晚就备好了。"
+      ],
+      "D": [
+        "侦探",
+        "每一声叫唤，你都先调查清楚再起床。",
+        "你不会听到动静就起来。先搞清楚：是饿了、想撒娇，还是在演戏？你比谁都了解自家宠物的每一种叫声。",
+        "听懂宠物的每一种声音。",
+        "调查太久，剩下的觉也没了。",
+        "这一声是饿了，还是在演？"
+      ],
+      "M": [
+        "指挥家",
+        "你一边喂宠物一边煮咖啡，还顺手回了消息。",
+        "反正醒了，你干脆把时间用起来：喂宠物、开窗、洗衣服，把一天的事提前做。早上6点，整个家已经在运转了，全靠你。",
+        "把5点被叫醒变成高效的一天。",
+        "事情做太多，忘了回去补觉。",
+        "反正醒了，干脆全都做了吧。"
+      ],
+      "F": [
+        "终结者",
+        "你闭着眼喂完宠物，倒头接着睡。",
+        "不折腾：起床、倒粮、40秒内回到被窝。你用最少的力气解决问题，换回最多的睡眠。",
+        "以最快速度重新睡着。",
+        "睡得迷糊，把粮倒进了别的碗。",
+        "好了，吃上了。再说一次晚安。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你会根据清晨的情况切换角色：能规划就规划，动静奇怪就去调查，睡不着就提前开工，能睡就回去睡。",
+        "成为宠物那一刻最需要的主人。",
+        "连宠物都猜不到你会怎么做。",
+        "看情况。现在几点了？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢把宠物的作息安排得明明白白。",
+      "D": "任何动静你都要弄清楚原因。",
+      "M": "醒着的每一分钟你都不浪费。",
+      "F": "关键时刻，你搞定一切然后回去睡觉。"
+    },
+    "Q": [
+      [
+        "宠物早上5点叫你起来要吃的。你：",
+        {
+          "A": "昨晚就把碗装满了",
+          "D": "是饿了还是在演？",
+          "M": "反正醒了，煮杯咖啡",
+          "F": "闭着眼倒粮"
+        }
+      ],
+      [
+        "宠物坐在你胸口上一直盯着你。你……",
+        {
+          "A": "提醒它说好的是7点",
+          "D": "努力搞清楚它到底想要什么",
+          "M": "一只手摸它，另一只手拿手机",
+          "F": "直接起床，一次解决"
+        }
+      ],
+      [
+        "你想再睡五分钟，它却把柜子上的东西扫到地上。你……",
+        {
+          "A": "决定以后每晚都把柜子清空",
+          "D": "去看看掉了什么、有没有摔坏",
+          "M": "捡东西、倒粮、开窗一气呵成",
+          "F": "起床。它赢了。"
+        }
+      ],
+      [
+        "为了让它多睡一会儿，你……",
+        {
+          "A": "制定新的喂食时间表并严格执行",
+          "D": "上网查宠物为什么起这么早",
+          "M": "同时试三个办法，看哪个有用",
+          "F": "买个自动喂食器，搞定"
+        }
+      ],
+      [
+        "周日，没有闹钟。宠物在5点：",
+        {
+          "A": "早有预料，所以昨晚早睡了",
+          "D": "看了两遍时间，不敢相信",
+          "M": "干脆把大扫除做了",
+          "F": "眼睛都不睁，喂完接着睡"
+        }
+      ],
+      [
+        "室友抱怨凌晨太吵。你……",
+        {
+          "A": "排一张谁哪天起床的值班表",
+          "D": "先确认到底是不是宠物弄的",
+          "M": "同时安抚宠物和室友",
+          "F": "以后比所有人都早起"
+        }
+      ],
+      [
+        "面对宠物闹钟，你最大的毛病：",
+        {
+          "A": "计划太多，比它醒得还早",
+          "D": "调查太多，觉都没了",
+          "M": "做了一堆事，忘了回去睡",
+          "F": "睡得太迷糊，倒错了碗"
+        }
+      ],
+      [
+        "下午，宠物在沙发上打着呼噜睡觉。你心想：",
+        {
+          "A": "“明天5点整，我得提前准备”",
+          "D": "“它睡这么多，是不是因为起太早？”",
+          "M": "“太好了，正好把落下的事做完”",
+          "F": "“那我也睡会儿吧”"
+        }
+      ]
+    ]
+  }
+}

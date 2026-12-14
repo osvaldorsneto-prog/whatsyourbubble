@@ -1,6 +1,42 @@
 {
  "quizzes": [
   {
+   "slug": "redacao",
+   "url": "/q/?s=redacao",
+   "criado_em": "2026-12-14",
+   "categoria": "estudos",
+   "mascote": "A",
+   "titulo": {
+    "pt": "Que bolha você é na redação?",
+    "en": "What's your bubble when writing an essay?",
+    "zh": "写作文时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "pet-despertador",
+   "url": "/q/?s=pet-despertador",
+   "criado_em": "2026-12-14",
+   "categoria": "pets",
+   "mascote": "D",
+   "titulo": {
+    "pt": "Que bolha você é com o pet despertador?",
+    "en": "What's your bubble with a pet alarm clock?",
+    "zh": "被宠物叫醒时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "obra-do-vizinho",
+   "url": "/q/?s=obra-do-vizinho",
+   "criado_em": "2026-12-14",
+   "categoria": "casa",
+   "mascote": "M",
+   "titulo": {
+    "pt": "Que bolha você é com a obra do vizinho?",
+    "en": "What's your bubble when the neighbours renovate?",
+    "zh": "邻居装修时你是哪个泡泡？"
+   }
+  },
+  {
    "slug": "playlist-da-festa",
    "url": "/q/?s=playlist-da-festa",
    "criado_em": "2026-12-13",

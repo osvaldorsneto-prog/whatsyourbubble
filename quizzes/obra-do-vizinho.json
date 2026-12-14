@@ -1,0 +1,384 @@
+{
+  "slug": "obra-do-vizinho",
+  "criado_em": "2026-12-14",
+  "categoria": "casa",
+  "mascote": "M",
+  "pt": {
+    "titulo": "Que bolha você é com a obra do vizinho?",
+    "lead": "Furadeira às 8h de sábado. Que tipo de vizinho você vira?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você sabe o horário da furadeira melhor que o vizinho.",
+        "Você descobriu quando o barulho começa e quando para, e reorganizou o seu dia em volta disso. Reunião, leitura e soneca: tudo encaixado nos intervalos da obra.",
+        "Encaixar a vida nos intervalos da furadeira.",
+        "Planejar tanto que a obra acaba antes do plano.",
+        "Martelo até 11h, silêncio no almoço. Anotado."
+      ],
+      "D": [
+        "O Detetive",
+        "Você sabe se é furadeira, martelo ou serra só pelo som.",
+        "Você identifica cada ferramenta pelo barulho e já descobriu em qual cômodo é a obra. Se o prédio tem regra de horário, você sabe de cor.",
+        "Descobrir de onde vem qualquer barulho.",
+        "Investigar tanto que vira especialista em reforma.",
+        "Isso aí é serra. No banheiro."
+      ],
+      "M": [
+        "O Maestro",
+        "Você trabalha, cozinha e ainda leva bolo pro vizinho.",
+        "Você não para por causa de barulho: muda de cômodo, põe o fone, cozinha e ainda faz amizade com o vizinho. Quando a obra termina, você sabe até a cor do azulejo.",
+        "Manter tudo funcionando no meio do barulho.",
+        "Se envolver tanto que vira consultor da reforma.",
+        "Já que tá barulho, vou aproveitar e bater o bolo."
+      ],
+      "F": [
+        "O Finalizador",
+        "Você põe o fone e segue a vida.",
+        "Barulho não te tira do rumo. Fone no ouvido, porta fechada e tarefa feita. Enquanto os outros reclamam no grupo do prédio, você já terminou o que tinha pra fazer.",
+        "Produzir com qualquer barulho.",
+        "Não ouvir nem a campainha de tanto fone.",
+        "Fone no máximo e bora."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a obra pede: planeja quando dá pra prever, investiga quando o barulho é estranho, se vira em mil frentes quando aperta e põe o fone quando é o jeito.",
+        "Ser o vizinho que a situação pede.",
+        "Ninguém saber se você vai reclamar ou ajudar.",
+        "Depende. É furadeira ou martelo?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de saber o horário de tudo.",
+      "D": "você descobre a origem de qualquer barulho.",
+      "M": "você toca mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você põe o fone e resolve."
+    },
+    "Q": [
+      [
+        "Furadeira às 8h de sábado. Você:",
+        {
+          "A": "Já tinha marcado de acordar cedo",
+          "D": "Descubro de qual apartamento é",
+          "M": "Levanto e adianto tudo",
+          "F": "Travesseiro na cabeça e durmo"
+        }
+      ],
+      [
+        "Você entra numa reunião online e a marreta começa. Você...",
+        {
+          "A": "Já tinha mudado a reunião pro intervalo do almoço",
+          "D": "Confiro se o microfone tá pegando o barulho",
+          "M": "Mudo de cômodo, ponho o fone e sigo falando",
+          "F": "Desligo o microfone e só falo quando precisa"
+        }
+      ],
+      [
+        "No grupo do prédio, alguém reclama da obra. Você...",
+        {
+          "A": "Sugiro uma tabela com os horários da obra",
+          "D": "Mando o trecho da regra de horários do prédio",
+          "M": "Acalmo todo mundo e combino com o vizinho",
+          "F": "Silencio o grupo e sigo o dia"
+        }
+      ],
+      [
+        "O vizinho bate na sua porta pedindo uma escada emprestada. Você...",
+        {
+          "A": "Empresto e anoto quando ele vai devolver",
+          "D": "Pergunto o que ele vai fazer, por curiosidade",
+          "M": "Empresto, ofereço café e ajudo a escolher o azulejo",
+          "F": "Entrego e fecho a porta em 10 segundos"
+        }
+      ],
+      [
+        "Cai pó de obra na sua janela. Você...",
+        {
+          "A": "Cubro tudo com plástico até a obra acabar",
+          "D": "Confiro se veio mesmo da obra ou da rua",
+          "M": "Limpo enquanto converso com o vizinho e o síndico",
+          "F": "Passo um pano e pronto"
+        }
+      ],
+      [
+        "Seu jeito de lidar com o barulho é...",
+        {
+          "A": "Seguir a agenda da obra",
+          "D": "Identificar cada ferramenta pelo som",
+          "M": "Fazer várias coisas pra nem pensar nele",
+          "F": "Fone no máximo"
+        }
+      ],
+      [
+        "Seu maior defeito com a obra do vizinho:",
+        {
+          "A": "Planejo meu dia inteiro em volta da obra dele",
+          "D": "Viro especialista em reforma sem querer",
+          "M": "Me envolvo tanto que já opino no azulejo",
+          "F": "Não ouço nem a campainha"
+        }
+      ],
+      [
+        "A obra finalmente acaba. Você...",
+        {
+          "A": "Anoto o que funcionou pra próxima obra do prédio",
+          "D": "Confiro se não vai ter uma segunda etapa",
+          "M": "Vou ver como ficou e levo um bolo",
+          "F": "Comemoro com uma soneca em silêncio"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble when the neighbours renovate?",
+    "lead": "A drill at 8 a.m. on a Saturday. What kind of neighbour do you become?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You know the drill schedule better than your neighbour.",
+        "You worked out when the noise starts and stops and rearranged your day around it. Meetings, reading and naps: all slotted into the renovation's breaks.",
+        "Fitting your life into the gaps between drilling.",
+        "Planning so long the renovation finishes first.",
+        "Hammering till 11, quiet at lunch. Noted."
+      ],
+      "D": [
+        "The Detective",
+        "You can tell a drill from a saw just by the sound.",
+        "You recognise every tool by its noise and you've already worked out which room they're redoing. If the building has quiet hours, you know them by heart.",
+        "Tracking down the source of any noise.",
+        "Investigating so much you become a renovation expert.",
+        "That's a saw. In the bathroom."
+      ],
+      "M": [
+        "The Maestro",
+        "You work, cook and still bring the neighbours a cake.",
+        "Noise won't stop you: you switch rooms, pop in your headphones, cook and even make friends with the neighbours. By the time it's done, you know the colour of their new tiles.",
+        "Keeping everything running through the racket.",
+        "Getting so involved you end up advising on the renovation.",
+        "It's noisy anyway, might as well bake."
+      ],
+      "F": [
+        "The Finisher",
+        "You put your headphones on and get on with life.",
+        "Noise doesn't throw you off. Headphones in, door shut, job done. While others complain in the building group chat, you've already finished everything on your list.",
+        "Getting things done through any noise.",
+        "Not even hearing the doorbell under your headphones.",
+        "Volume up, let's go."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the renovation demands: you plan when it's predictable, investigate when the noise sounds odd, juggle everything when it gets intense and grab the headphones when that's the only way.",
+        "Being the neighbour the moment needs.",
+        "Nobody knowing whether you'll complain or help.",
+        "Depends. Drill or hammer?"
+      ]
+    },
+    "S2": {
+      "A": "you still like knowing the schedule for everything.",
+      "D": "you can trace any noise to its source.",
+      "M": "you keep a thousand things going at once.",
+      "F": "when it counts, you put on headphones and get it done."
+    },
+    "Q": [
+      [
+        "A drill at 8 a.m. on a Saturday. You:",
+        {
+          "A": "Planned to be up early anyway",
+          "D": "Work out which flat it is",
+          "M": "Get up and get stuff done",
+          "F": "Pillow over head, back to sleep"
+        }
+      ],
+      [
+        "You join an online meeting and the hammering starts. You...",
+        {
+          "A": "Already moved the meeting to their lunch break",
+          "D": "Check whether the mic is picking it up",
+          "M": "Switch rooms, put on headphones and keep talking",
+          "F": "Mute and only unmute when I have to"
+        }
+      ],
+      [
+        "Someone complains about the work in the building group chat. You...",
+        {
+          "A": "Suggest a timetable for the noisy work",
+          "D": "Share the exact quiet-hours rule",
+          "M": "Calm everyone down and talk to the neighbour",
+          "F": "Mute the chat and carry on with my day"
+        }
+      ],
+      [
+        "The neighbour knocks to borrow a ladder. You...",
+        {
+          "A": "Lend it and note when it's coming back",
+          "D": "Ask what they're doing, out of curiosity",
+          "M": "Lend it, offer coffee and help pick the tiles",
+          "F": "Hand it over and shut the door in 10 seconds"
+        }
+      ],
+      [
+        "Building dust lands on your window. You...",
+        {
+          "A": "Cover everything in plastic until it's over",
+          "D": "Check it really came from the work and not the street",
+          "M": "Clean up while chatting with the neighbour and the caretaker",
+          "F": "Wipe it off and that's that"
+        }
+      ],
+      [
+        "Your way of coping with the noise is...",
+        {
+          "A": "Following the renovation schedule",
+          "D": "Naming every tool by its sound",
+          "M": "Doing so much I don't even notice it",
+          "F": "Headphones on full"
+        }
+      ],
+      [
+        "Your biggest flaw with the neighbours' renovation:",
+        {
+          "A": "I plan my whole day around their work",
+          "D": "I accidentally become a renovation expert",
+          "M": "I get so involved I have opinions on their tiles",
+          "F": "I can't even hear the doorbell"
+        }
+      ],
+      [
+        "The renovation is finally over. You...",
+        {
+          "A": "Note what worked for the next one in the building",
+          "D": "Check there isn't a phase two",
+          "M": "Go and see how it turned out, with a cake",
+          "F": "Celebrate with a nap in total silence"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "邻居装修时你是哪个泡泡？",
+    "lead": "周六早上8点，电钻响了。你会变成哪种邻居？",
+    "T": {
+      "A": [
+        "建筑师",
+        "你比邻居本人还清楚电钻几点开工。",
+        "你摸清了噪音什么时候开始、什么时候停，并围着它重新安排了一天。开会、看书、午睡，全都塞进装修的空档里。",
+        "把生活安排进电钻的间隙。",
+        "计划还没做完，装修先结束了。",
+        "锤子响到11点，午饭时安静。记下了。"
+      ],
+      "D": [
+        "侦探",
+        "光听声音，你就知道是电钻、锤子还是电锯。",
+        "你能听声辨出每一种工具，还早就推断出他们在装哪个房间。如果小区有施工时间规定，你倒背如流。",
+        "找出任何噪音的来源。",
+        "调查太深入，成了装修专家。",
+        "这是电锯。在卫生间。"
+      ],
+      "M": [
+        "指挥家",
+        "你一边上班一边做饭，还给邻居送了蛋糕。",
+        "噪音拦不住你：换个房间、戴上耳机、做饭，顺便和邻居交上朋友。等装修完，你连他们家瓷砖的颜色都知道了。",
+        "在噪音里让一切照常运转。",
+        "参与太多，成了装修顾问。",
+        "反正都这么吵了，不如来烤个蛋糕。"
+      ],
+      "F": [
+        "终结者",
+        "你戴上耳机，日子照过。",
+        "噪音影响不了你。耳机一戴，门一关，事情搞定。别人还在业主群里抱怨，你已经把该做的事都做完了。",
+        "在任何噪音中都能干活。",
+        "耳机戴太久，连门铃都听不见。",
+        "音量开满，开工。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你会根据装修情况切换角色：能预测时就规划，声音奇怪时就调查，忙不过来时就多线操作，实在不行就戴上耳机。",
+        "成为此刻最合适的那种邻居。",
+        "没人知道你会去投诉还是去帮忙。",
+        "看情况。是电钻还是锤子？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢知道每件事的时间表。",
+      "D": "任何噪音你都能找到源头。",
+      "M": "你能同时推进一千件事。",
+      "F": "关键时刻，你戴上耳机把事办完。"
+    },
+    "Q": [
+      [
+        "周六早上8点，电钻响了。你：",
+        {
+          "A": "本来就打算早起",
+          "D": "查出是哪一户",
+          "M": "起床，把事都做了",
+          "F": "枕头蒙头接着睡"
+        }
+      ],
+      [
+        "你刚进线上会议，锤子就开始响了。你……",
+        {
+          "A": "早就把会改到他们午休的时间",
+          "D": "先确认麦克风有没有收进噪音",
+          "M": "换个房间、戴上耳机，继续说",
+          "F": "静音，需要发言时再开麦"
+        }
+      ],
+      [
+        "业主群里有人抱怨装修。你……",
+        {
+          "A": "建议列一张施工时间表",
+          "D": "把小区施工时间的规定发出来",
+          "M": "安抚大家，再去和邻居沟通",
+          "F": "群消息免打扰，继续过我的一天"
+        }
+      ],
+      [
+        "邻居敲门想借梯子。你……",
+        {
+          "A": "借给他，记下什么时候还",
+          "D": "好奇地问他要做什么",
+          "M": "借梯子、请喝咖啡，还帮忙挑瓷砖",
+          "F": "递过去，10秒内关门"
+        }
+      ],
+      [
+        "装修的灰落到了你家窗户上。你……",
+        {
+          "A": "用塑料布把东西都盖好，直到完工",
+          "D": "确认到底是装修的灰还是街上的",
+          "M": "一边擦一边和邻居、物业聊天",
+          "F": "擦一擦，完事"
+        }
+      ],
+      [
+        "你应对噪音的方式是……",
+        {
+          "A": "按施工时间表安排",
+          "D": "听声辨认每一种工具",
+          "M": "同时做很多事，根本顾不上它",
+          "F": "耳机音量开满"
+        }
+      ],
+      [
+        "面对邻居装修，你最大的毛病：",
+        {
+          "A": "整天都围着他们的施工安排",
+          "D": "不知不觉成了装修专家",
+          "M": "参与太多，连瓷砖都要发表意见",
+          "F": "连门铃都听不见"
+        }
+      ],
+      [
+        "装修终于结束了。你……",
+        {
+          "A": "记下有用的办法，留给楼里下一次装修",
+          "D": "确认不会还有第二期",
+          "M": "带着蛋糕去看看装成什么样",
+          "F": "在一片安静中睡个午觉庆祝"
+        }
+      ]
+    ]
+  }
+}
