@@ -1,6 +1,42 @@
 {
  "quizzes": [
   {
+   "slug": "fone-embolado",
+   "url": "/q/?s=fone-embolado",
+   "criado_em": "2026-12-15",
+   "categoria": "celular",
+   "mascote": "D",
+   "titulo": {
+    "pt": "Que bolha você é com o fone embolado?",
+    "en": "What's your bubble with tangled earphones?",
+    "zh": "耳机线缠成一团时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "fazer-brigadeiro",
+   "url": "/q/?s=fazer-brigadeiro",
+   "criado_em": "2026-12-15",
+   "categoria": "comida",
+   "mascote": "F",
+   "titulo": {
+    "pt": "Que bolha você é fazendo brigadeiro?",
+    "en": "What's your bubble making chocolate truffles?",
+    "zh": "做巧克力球时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "basquete-com-amigos",
+   "url": "/q/?s=basquete-com-amigos",
+   "criado_em": "2026-12-15",
+   "categoria": "esporte",
+   "mascote": "A",
+   "titulo": {
+    "pt": "Que bolha você é no basquete com os amigos?",
+    "en": "What's your bubble at pickup basketball?",
+    "zh": "和朋友打篮球时你是哪个泡泡？"
+   }
+  },
+  {
    "slug": "redacao",
    "url": "/q/?s=redacao",
    "criado_em": "2026-12-14",

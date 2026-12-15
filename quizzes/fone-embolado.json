@@ -1,0 +1,384 @@
+{
+  "slug": "fone-embolado",
+  "criado_em": "2026-12-15",
+  "categoria": "celular",
+  "mascote": "D",
+  "pt": {
+    "titulo": "Que bolha você é com o fone embolado?",
+    "lead": "Todo mundo já tirou do bolso um fone que virou novelo. Como você reage?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Seu fone tem estojo, lugar fixo e jeito certo de enrolar.",
+        "Você aprendeu a lição na primeira vez: fone se guarda enrolado do jeito certo, no estojo, sempre no mesmo bolso. Por isso o seu quase nunca embola. Quase.",
+        "Evitar o nó antes que ele exista.",
+        "Passar mais tempo enrolando o fone do que ouvindo música.",
+        "Enrola no dedo, dobra no meio, guarda no estojo."
+      ],
+      "D": [
+        "O Detetive",
+        "Você encontra a ponta certa de qualquer nó.",
+        "Você olha o emaranhado com calma, acha onde o nó começou e desfaz uma volta de cada vez. Ainda confere se os dois lados tocam antes de sair de casa.",
+        "Achar a ponta que ninguém acha.",
+        "Analisar o nó tanto que o ônibus passa.",
+        "Calma. Essa volta passa por baixo daquela."
+      ],
+      "M": [
+        "O Maestro",
+        "Você desembola o fone, responde mensagem e atravessa a rua junto.",
+        "Pra você, fone embolado não é motivo pra parar nada. Você desfaz o nó andando, conversando e escolhendo a playlist, tudo de uma vez.",
+        "Resolver o nó sem atrasar o resto do dia.",
+        "Embolar o fone de novo no meio da multitarefa.",
+        "Segura aqui rapidinho que eu já desembolo."
+      ],
+      "F": [
+        "O Finalizador",
+        "Fone embolado também toca música.",
+        "Você não perde tempo: se dá pra colocar no ouvido, tá resolvido. Desembola o suficiente e dá play. O resto do nó vira problema do seu eu do futuro.",
+        "Começar a ouvir em dez segundos.",
+        "Andar com meio metro de nó pendurado.",
+        "Chegou no ouvido? Então tá ótimo."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Depende do dia: às vezes você guarda o fone com todo cuidado, às vezes investiga o nó, às vezes desembola andando e às vezes só dá play e segue.",
+        "Ter o jeito certo pra cada nó.",
+        "Ninguém saber se seu fone vai sair arrumado ou não.",
+        "Depende. Quão feio tá esse nó?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo guardado no lugar certo.",
+      "D": "você não deixa nenhum nó sem investigar.",
+      "M": "você resolve várias coisas ao mesmo tempo.",
+      "F": "na hora certa, você só aperta o play."
+    },
+    "Q": [
+      [
+        "Seu fone saiu do bolso virando um nó de marinheiro. Você...",
+        {
+          "A": "Desembolo volta por volta",
+          "D": "Procuro onde o nó começou",
+          "M": "Desembolo andando e no celular",
+          "F": "Ponho no ouvido assim mesmo"
+        }
+      ],
+      [
+        "Onde seu fone fica guardado?",
+        {
+          "A": "No estojo, sempre no mesmo bolso",
+          "D": "Num lugar que eu confiro antes de sair",
+          "M": "Depende da bolsa do dia, mas eu acho",
+          "F": "Solto no bolso, junto com as chaves"
+        }
+      ],
+      [
+        "Um lado do fone parou de tocar. Você...",
+        {
+          "A": "Já tenho um fone reserva pra isso",
+          "D": "Testo em outro celular pra achar o culpado",
+          "M": "Pego um emprestado e resolvo outras coisas",
+          "F": "Uso um lado só e vida que segue"
+        }
+      ],
+      [
+        "Um amigo pede seu fone emprestado. Você...",
+        {
+          "A": "Explico como enrolar na hora de devolver",
+          "D": "Confiro se voltou inteiro e sem nó",
+          "M": "Empresto e já ofereço o carregador também",
+          "F": "Entrego e esqueço que emprestei"
+        }
+      ],
+      [
+        "O fio engancha na maçaneta e o fone sai voando da orelha. Você...",
+        {
+          "A": "Prometo comprar um sem fio amanhã",
+          "D": "Confiro se ainda funciona dos dois lados",
+          "M": "Pego no ar e continuo a conversa",
+          "F": "Coloco de volta e sigo andando"
+        }
+      ],
+      [
+        "Na hora de guardar o fone, você...",
+        {
+          "A": "Enrolo no dedo do jeito que aprendi",
+          "D": "Verifico se não ficou nenhuma volta solta",
+          "M": "Enrolo no pulso enquanto pago a conta",
+          "F": "Amasso e jogo na mochila"
+        }
+      ],
+      [
+        "Seu maior defeito com fone:",
+        {
+          "A": "Perco tempo demais enrolando certinho",
+          "D": "Analiso o nó enquanto todo mundo me espera",
+          "M": "Faço tanta coisa junto que embolo de novo",
+          "F": "Ando com um nó pendurado por semanas"
+        }
+      ],
+      [
+        "Finalmente o fone tá desembolado. Você...",
+        {
+          "A": "Guardo direitinho pra não repetir",
+          "D": "Testo o som dos dois lados",
+          "M": "Dou play, mando áudio e saio correndo",
+          "F": "Dou play e acabou o assunto"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble with tangled earphones?",
+    "lead": "Everyone's pulled a knot of earphones out of their pocket. How do you deal?",
+    "T": {
+      "A": [
+        "The Architect",
+        "Your earphones have a case, a spot and a proper way to wrap.",
+        "You learned the lesson the first time: earphones get wrapped the right way, in the case, always in the same pocket. That's why yours almost never tangle. Almost.",
+        "Stopping the knot before it exists.",
+        "Spending more time wrapping than listening.",
+        "Round the fingers, fold in half, into the case."
+      ],
+      "D": [
+        "The Detective",
+        "You can find the right end of any knot.",
+        "You look at the tangle calmly, find where it started and undo one loop at a time. You even check both sides work before leaving the house.",
+        "Finding the end nobody else can.",
+        "Studying the knot so long the bus leaves.",
+        "Easy. This loop goes under that one."
+      ],
+      "M": [
+        "The Maestro",
+        "You untangle, reply to texts and cross the street at once.",
+        "A tangled cord never stops anything for you. You undo the knot while walking, chatting and picking a playlist, all at the same time.",
+        "Fixing the knot without slowing the day down.",
+        "Tangling it again mid-multitask.",
+        "Hold this a sec, I'll sort it out."
+      ],
+      "F": [
+        "The Finisher",
+        "Tangled earphones still play music.",
+        "You don't waste time: if it reaches your ears, it's sorted. Untangle just enough and hit play. The rest of the knot is future you's problem.",
+        "Listening within ten seconds.",
+        "Walking around with a knot dangling.",
+        "It reaches my ears? Perfect."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "Depends on the day: sometimes you store your earphones with care, sometimes you investigate the knot, sometimes you untangle on the move and sometimes you just hit play.",
+        "Having the right move for every knot.",
+        "Nobody knowing if your earphones will come out neat.",
+        "Depends. How bad is the knot?"
+      ]
+    },
+    "S2": {
+      "A": "you still like everything in its place.",
+      "D": "you never leave a knot uninvestigated.",
+      "M": "you handle several things at once.",
+      "F": "when it counts, you just hit play."
+    },
+    "Q": [
+      [
+        "Your earphones came out of your pocket as a sailor's knot. You...",
+        {
+          "A": "Untangle it loop by loop",
+          "D": "Find where the knot started",
+          "M": "Untangle it while texting",
+          "F": "Put them in as they are"
+        }
+      ],
+      [
+        "Where do you keep your earphones?",
+        {
+          "A": "In the case, always the same pocket",
+          "D": "Somewhere I check before leaving",
+          "M": "Depends on the bag, but I find them",
+          "F": "Loose in my pocket with my keys"
+        }
+      ],
+      [
+        "One side stops working. You...",
+        {
+          "A": "I've got a spare pair for exactly this",
+          "D": "Test them on another phone to find the culprit",
+          "M": "Borrow a pair while sorting something else",
+          "F": "Use one side and get on with life"
+        }
+      ],
+      [
+        "A friend asks to borrow your earphones. You...",
+        {
+          "A": "Explain how to wrap them when giving them back",
+          "D": "Check they come back in one piece, knot-free",
+          "M": "Lend them and offer the charger too",
+          "F": "Hand them over and forget I lent them"
+        }
+      ],
+      [
+        "Your cord catches on a door handle and yanks out of your ear. You...",
+        {
+          "A": "Swear I'm going wireless tomorrow",
+          "D": "Check both sides still work",
+          "M": "Catch them mid-air and keep talking",
+          "F": "Pop them back in and keep walking"
+        }
+      ],
+      [
+        "When putting your earphones away, you...",
+        {
+          "A": "Wrap them round my fingers the way I learned",
+          "D": "Make sure there are no loose loops",
+          "M": "Wind them round my wrist while paying",
+          "F": "Scrunch them up and toss them in my bag"
+        }
+      ],
+      [
+        "Your biggest earphone flaw:",
+        {
+          "A": "I spend too long wrapping them neatly",
+          "D": "I study the knot while everyone waits",
+          "M": "I do so much at once I tangle them again",
+          "F": "I walk around with a knot for weeks"
+        }
+      ],
+      [
+        "Your earphones are finally untangled. You...",
+        {
+          "A": "Put them away properly so it won't happen again",
+          "D": "Test the sound on both sides",
+          "M": "Hit play, send a voice note and run",
+          "F": "Hit play, end of story"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "耳机线缠成一团时你是哪个泡泡？",
+    "lead": "谁都从口袋里掏出过一团乱麻似的耳机。你会怎么办？",
+    "T": {
+      "A": [
+        "建筑师",
+        "你的耳机有收纳盒、固定位置和正确的绕法。",
+        "第一次缠住你就学乖了：耳机要按正确方法绕好，放进收纳盒，永远放同一个口袋。所以你的耳机几乎从不打结。几乎。",
+        "在打结之前就防住它。",
+        "绕耳机的时间比听歌还长。",
+        "绕在手指上，对折，放进盒子。"
+      ],
+      "D": [
+        "侦探",
+        "再乱的结你都能找到线头。",
+        "你冷静地看着这团线，找到最初打结的地方，一圈一圈解开。出门前还要确认左右两边都有声音。",
+        "找到别人找不到的线头。",
+        "研究这个结太久，公交车都开走了。",
+        "别急，这一圈是从那一圈下面穿过去的。"
+      ],
+      "M": [
+        "指挥家",
+        "你能一边解耳机、一边回消息、一边过马路。",
+        "耳机打结从来不会让你停下任何事。你边走边聊边选歌单，顺手就把结解开了。",
+        "解开结，还不耽误一天的安排。",
+        "一心多用，结果又缠上了。",
+        "帮我拿一下，马上解好。"
+      ],
+      "F": [
+        "终结者",
+        "缠着的耳机也能放歌。",
+        "你不浪费时间：能塞进耳朵就算解决。解开够用的部分，按下播放。剩下的结交给未来的自己。",
+        "十秒内开始听歌。",
+        "挂着一大坨线结到处走。",
+        "能戴上？那就完美。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "看心情：有时你小心收好耳机，有时认真研究那个结，有时边走边解，有时直接按播放。",
+        "每种结都有对应的办法。",
+        "没人知道你的耳机掏出来是整齐的还是一团乱。",
+        "看情况。这个结有多乱？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢东西都放在该放的地方。",
+      "D": "你不会放过任何一个没查清的结。",
+      "M": "你能同时处理好几件事。",
+      "F": "关键时刻，你直接按下播放。"
+    },
+    "Q": [
+      [
+        "耳机从口袋里掏出来，缠成了水手结。你……",
+        {
+          "A": "一圈一圈按顺序解开",
+          "D": "先找到结从哪开始",
+          "M": "边走边回消息边解",
+          "F": "就这样直接戴上"
+        }
+      ],
+      [
+        "你的耳机平时放在哪？",
+        {
+          "A": "收纳盒里，永远同一个口袋",
+          "D": "出门前会确认的固定位置",
+          "M": "看今天背哪个包，反正找得到",
+          "F": "跟钥匙一起随手塞口袋"
+        }
+      ],
+      [
+        "耳机一边没声音了。你……",
+        {
+          "A": "早就备好了一副备用的",
+          "D": "换个手机测试，找出问题在哪",
+          "M": "先借一副，同时忙别的事",
+          "F": "用一边听，日子照过"
+        }
+      ],
+      [
+        "朋友想借你的耳机。你……",
+        {
+          "A": "顺便教他还的时候怎么绕好",
+          "D": "还回来时检查有没有坏、有没有打结",
+          "M": "借给他，顺便问要不要充电器",
+          "F": "递过去，然后忘了借过这回事"
+        }
+      ],
+      [
+        "耳机线勾到门把手，从耳朵里飞了出去。你……",
+        {
+          "A": "发誓明天就换无线耳机",
+          "D": "检查两边是不是还有声音",
+          "M": "半空接住，继续聊天",
+          "F": "戴回去，接着走"
+        }
+      ],
+      [
+        "收耳机的时候，你……",
+        {
+          "A": "按学过的方法绕在手指上",
+          "D": "确认没有松散的线圈",
+          "M": "一边付钱一边绕在手腕上",
+          "F": "揉成一团扔进包里"
+        }
+      ],
+      [
+        "你在耳机这件事上最大的毛病：",
+        {
+          "A": "花太多时间把它绕整齐",
+          "D": "研究线结，让大家等我",
+          "M": "同时做太多事，结果又缠上了",
+          "F": "挂着一个结好几个星期"
+        }
+      ],
+      [
+        "耳机终于解开了。你……",
+        {
+          "A": "好好收起来，避免再缠",
+          "D": "测试两边的声音",
+          "M": "按播放、发语音、出门一气呵成",
+          "F": "按下播放，完事"
+        }
+      ]
+    ]
+  }
+}

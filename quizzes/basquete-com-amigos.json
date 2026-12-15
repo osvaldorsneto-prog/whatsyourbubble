@@ -1,0 +1,384 @@
+{
+  "slug": "basquete-com-amigos",
+  "criado_em": "2026-12-15",
+  "categoria": "esporte",
+  "mascote": "A",
+  "pt": {
+    "titulo": "Que bolha você é no basquete com os amigos?",
+    "lead": "Todo basquete entre amigos tem os mesmos 4 tipos de jogador. Qual é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você desenha a jogada antes de alguém quicar a bola.",
+        "Pra você, basquete começa na estratégia: quem marca quem, quem fica no garrafão e qual jogada usar no último minuto. Seu time sempre sabe o que fazer.",
+        "Montar o time que funciona.",
+        "Explicar tanto a jogada que o intervalo acaba.",
+        "Você corta, eu faço o bloqueio, ele arremessa."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhuma falta passa sem você ver.",
+        "Você conta os pontos, confere se o pé tava na linha dos três e lembra quem pisou fora. Com você na quadra, o placar é sempre justo.",
+        "Saber o placar certo a qualquer momento.",
+        "Parar o jogo pra discutir um lance de dois minutos atrás.",
+        "Peraí, o pé tava na linha."
+      ],
+      "M": [
+        "O Maestro",
+        "Você joga, apita e organiza o próximo time ao mesmo tempo.",
+        "Você passa a bola, anima o time, controla quem entra na próxima e ainda cuida da água. Com você, o jogo nunca para.",
+        "Fazer o jogo inteiro rodar.",
+        "Passar tanto a bola que esquece de arremessar.",
+        "Próximo time já tá montado, bora!"
+      ],
+      "F": [
+        "O Finalizador",
+        "Arremesso tentado vale mais que jogada perfeita.",
+        "Recebeu, arremessou. Você não fica esperando a jogada ideal: chama a responsabilidade e decide. Enquanto os outros pensam, a bola já tá no ar.",
+        "Decidir o jogo no último segundo.",
+        "Arremessar de qualquer lugar da quadra.",
+        "Me passa que eu resolvo."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme o jogo pede: monta a estratégia, confere o placar, organiza a quadra ou arremessa quando ninguém quer.",
+        "Ser o jogador que o time precisa naquele lance.",
+        "Ninguém saber em que posição te escalar.",
+        "Depende. Tá faltando o quê no time?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de ter uma jogada planejada.",
+      "D": "você não deixa nenhum lance passar sem conferir.",
+      "M": "você cuida de mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você pede a bola e arremessa."
+    },
+    "Q": [
+      [
+        "Seu arremesso foi parar no quintal do vizinho. Você...",
+        {
+          "A": "Tiro a bola reserva que eu trouxe",
+          "D": "Confiro onde ela caiu exatamente",
+          "M": "Organizo a turma pro resgate",
+          "F": "Pego outra bola e bora jogar"
+        }
+      ],
+      [
+        "Na hora de tirar os times, você...",
+        {
+          "A": "Equilibro os times por posição",
+          "D": "Confiro se ninguém escolheu só os craques",
+          "M": "Monto os times e já a fila dos próximos",
+          "F": "Par ou ímpar e bora jogar"
+        }
+      ],
+      [
+        "Seu time tá perdendo por 10. Você...",
+        {
+          "A": "Peço tempo e mudo a estratégia",
+          "D": "Descubro onde a defesa tá falhando",
+          "M": "Animo o time, troco posições e passo mais",
+          "F": "Peço a bola e começo a arremessar"
+        }
+      ],
+      [
+        "Alguém grita \"foi falta!\". Você...",
+        {
+          "A": "Lembro a regra que combinamos antes",
+          "D": "Reconstituo o lance em detalhes",
+          "M": "Resolvo rápido pra ninguém se estressar",
+          "F": "Bola pro outro time e segue o jogo"
+        }
+      ],
+      [
+        "Seu papel no time é...",
+        {
+          "A": "Quem desenha as jogadas",
+          "D": "Quem sabe o placar certo",
+          "M": "Quem passa a bola pra todo mundo",
+          "F": "Quem arremessa no fim"
+        }
+      ],
+      [
+        "Último segundo, jogo empatado. Você...",
+        {
+          "A": "Já sei exatamente qual jogada chamar",
+          "D": "Vejo quem tá livre de verdade",
+          "M": "Organizo todo mundo em dois segundos",
+          "F": "Peço a bola. Eu arremesso."
+        }
+      ],
+      [
+        "Seu maior defeito na quadra:",
+        {
+          "A": "Explico tanto a jogada que o tempo acaba",
+          "D": "Paro o jogo pra conferir cada lance",
+          "M": "Passo tanto a bola que esqueço de arremessar",
+          "F": "Arremesso de qualquer lugar"
+        }
+      ],
+      [
+        "Fim de jogo. Você...",
+        {
+          "A": "Penso no que ajustar pro próximo",
+          "D": "Confirmo o placar final com todo mundo",
+          "M": "Já marco o jogo da semana que vem",
+          "F": "Pego minha água e vou embora feliz"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble at pickup basketball?",
+    "lead": "Every pickup basketball game has the same 4 types of player. Which are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You draw up the play before anyone bounces the ball.",
+        "For you, basketball starts with strategy: who guards who, who stays in the paint and which play to run in the final minute. Your team always knows what to do.",
+        "Building a team that works.",
+        "Explaining the play so long that half-time ends.",
+        "You cut, I set the screen, he shoots."
+      ],
+      "D": [
+        "The Detective",
+        "No foul gets past you.",
+        "You keep the score, check if that foot was on the three-point line and remember who stepped out. With you on court, the score is always fair.",
+        "Knowing the exact score at any moment.",
+        "Stopping play over something from two minutes ago.",
+        "Hold on, the foot was on the line."
+      ],
+      "M": [
+        "The Maestro",
+        "You play, referee and line up the next team at once.",
+        "You pass the ball, fire up the team, keep track of who's on next and still sort the water. With you, the game never stops.",
+        "Keeping the whole game rolling.",
+        "Passing so much you forget to shoot.",
+        "Next team's ready, let's go!"
+      ],
+      "F": [
+        "The Finisher",
+        "A shot taken beats a perfect play.",
+        "Catch, shoot. You don't wait for the ideal play: you step up and decide. While the others think, the ball's already in the air.",
+        "Winning it at the buzzer.",
+        "Shooting from anywhere on the court.",
+        "Give it here, I've got this."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the game needs: draw up a strategy, check the score, organise the court or take the shot nobody wants.",
+        "Being the player the team needs on that play.",
+        "Nobody knowing which position to put you in.",
+        "Depends. What's the team missing?"
+      ]
+    },
+    "S2": {
+      "A": "you still like having a play planned.",
+      "D": "you never let a play go unchecked.",
+      "M": "you juggle a thousand things at once.",
+      "F": "when it counts, you call for the ball and shoot."
+    },
+    "Q": [
+      [
+        "Your shot sails into the neighbour's garden. You...",
+        {
+          "A": "Grab the spare ball I brought",
+          "D": "Check exactly where it landed",
+          "M": "Organise a rescue team",
+          "F": "Grab another ball and play on"
+        }
+      ],
+      [
+        "When picking teams, you...",
+        {
+          "A": "Balance them by position",
+          "D": "Make sure nobody just picked the best players",
+          "M": "Pick the teams and the queue for next game",
+          "F": "Quick coin toss and let's play"
+        }
+      ],
+      [
+        "Your team is down by 10. You...",
+        {
+          "A": "Call a time-out and change the plan",
+          "D": "Work out where the defence is failing",
+          "M": "Fire everyone up, switch positions, pass more",
+          "F": "Call for the ball and start shooting"
+        }
+      ],
+      [
+        "Someone shouts \"foul!\". You...",
+        {
+          "A": "Remind everyone of the rule we agreed",
+          "D": "Replay the whole move in detail",
+          "M": "Settle it fast so nobody gets wound up",
+          "F": "Their ball, let's keep going"
+        }
+      ],
+      [
+        "Your role on the team is...",
+        {
+          "A": "The one drawing up the plays",
+          "D": "The one who knows the real score",
+          "M": "The one passing to everyone",
+          "F": "The one taking the last shot"
+        }
+      ],
+      [
+        "Last second, tied game. You...",
+        {
+          "A": "Know exactly which play to call",
+          "D": "Spot who's actually open",
+          "M": "Get everyone in place in two seconds",
+          "F": "Call for the ball. I'm shooting."
+        }
+      ],
+      [
+        "Your biggest flaw on court:",
+        {
+          "A": "I explain the play until time runs out",
+          "D": "I stop the game to check every play",
+          "M": "I pass so much I forget to shoot",
+          "F": "I shoot from anywhere"
+        }
+      ],
+      [
+        "Game over. You...",
+        {
+          "A": "Think about what to tweak next time",
+          "D": "Confirm the final score with everyone",
+          "M": "Already book next week's game",
+          "F": "Grab my water and head home happy"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "和朋友打篮球时你是哪个泡泡？",
+    "lead": "每场朋友间的篮球赛都有同样的4种人。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "还没人拍球，你就已经画好战术了。",
+        "对你来说，篮球从战术开始：谁防谁、谁守内线、最后一分钟打什么战术。你的队伍永远知道该怎么做。",
+        "组出一支真正能配合的队伍。",
+        "战术讲太久，中场休息都结束了。",
+        "你切入，我挡拆，他投篮。"
+      ],
+      "D": [
+        "侦探",
+        "任何犯规都逃不过你的眼睛。",
+        "你记比分，确认脚有没有踩三分线，还记得谁出界了。有你在场上，比分永远公平。",
+        "任何时候都知道准确比分。",
+        "为了两分钟前的一个球叫停比赛。",
+        "等等，脚踩线了。"
+      ],
+      "M": [
+        "指挥家",
+        "你同时打球、当裁判、安排下一队。",
+        "你传球、鼓舞队友、记住下一轮谁上场，还顺便管着大家的水。有你在，比赛永远不停。",
+        "让整场比赛转起来。",
+        "传球太多，忘了自己投篮。",
+        "下一队已经组好了，上！"
+      ],
+      "F": [
+        "终结者",
+        "出手总比完美战术强。",
+        "接球，出手。你不等完美的机会：你站出来做决定。别人还在想，球已经在空中了。",
+        "最后一秒绝杀。",
+        "在场上任何位置都敢出手。",
+        "给我，我来解决。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你会根据比赛需要换角色：制定战术、核对比分、组织场地，或者在没人敢投的时候出手。",
+        "成为球队在那一刻最需要的人。",
+        "没人知道该把你安排在哪个位置。",
+        "看情况。队里缺什么？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢提前想好战术。",
+      "D": "你不会放过任何一个没核实的球。",
+      "M": "你能同时照顾一千件事。",
+      "F": "关键时刻，你要球、出手。"
+    },
+    "Q": [
+      [
+        "你一投，球直接飞进了邻居家院子。你……",
+        {
+          "A": "拿出我带的备用球",
+          "D": "确认球到底掉在哪",
+          "M": "组织大家去找球",
+          "F": "换个球，接着打"
+        }
+      ],
+      [
+        "分队的时候，你……",
+        {
+          "A": "按位置把两队配平",
+          "D": "确认没人光挑高手",
+          "M": "分好队，顺便排好下一轮",
+          "F": "猜拳决定，开打"
+        }
+      ],
+      [
+        "你们队落后10分。你……",
+        {
+          "A": "叫暂停，换战术",
+          "D": "找出防守哪里出了问题",
+          "M": "给大家打气、换位置、多传球",
+          "F": "要球，开始投"
+        }
+      ],
+      [
+        "有人大喊“犯规！”。你……",
+        {
+          "A": "提醒大家赛前说好的规则",
+          "D": "把整个过程详细复盘一遍",
+          "M": "快速解决，别让大家上火",
+          "F": "给对方球权，继续打"
+        }
+      ],
+      [
+        "你在队里的角色是……",
+        {
+          "A": "画战术的人",
+          "D": "知道真实比分的人",
+          "M": "给所有人传球的人",
+          "F": "投最后一球的人"
+        }
+      ],
+      [
+        "最后一秒，比分打平。你……",
+        {
+          "A": "清楚知道该打哪个战术",
+          "D": "看清谁是真的空位",
+          "M": "两秒内让所有人站好位置",
+          "F": "要球。我来投。"
+        }
+      ],
+      [
+        "你在球场上最大的毛病：",
+        {
+          "A": "战术讲到时间都没了",
+          "D": "每个球都要停下来核实",
+          "M": "传球太多，忘了自己投",
+          "F": "在哪都敢出手"
+        }
+      ],
+      [
+        "比赛结束。你……",
+        {
+          "A": "想想下次要调整什么",
+          "D": "跟大家确认最终比分",
+          "M": "马上约好下周的比赛",
+          "F": "拿起水，开心回家"
+        }
+      ]
+    ]
+  }
+}

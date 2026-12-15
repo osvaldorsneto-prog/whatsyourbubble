@@ -1,0 +1,384 @@
+{
+  "slug": "fazer-brigadeiro",
+  "criado_em": "2026-12-15",
+  "categoria": "comida",
+  "mascote": "F",
+  "pt": {
+    "titulo": "Que bolha você é fazendo brigadeiro?",
+    "lead": "Brigadeiro de panela revela quem você é. Qual é o seu jeito?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você separa os ingredientes antes de ligar o fogo.",
+        "Pra você, brigadeiro bom tem receita seguida à risca: medida certa, fogo baixo e forminhas já separadas. Por isso o seu sempre dá o ponto.",
+        "Acertar o ponto de primeira.",
+        "Separar tanta coisa que a vontade passa.",
+        "Fogo baixo, mexendo sempre, sem pressa."
+      ],
+      "D": [
+        "O Detetive",
+        "Você testa o ponto até ter certeza absoluta.",
+        "Você inclina a panela, observa o fundo e prova com a colher. Nenhum brigadeiro sai do fogo sem passar pela sua inspeção.",
+        "Saber o ponto exato só de olhar.",
+        "Provar tanto que sobra menos pra enrolar.",
+        "Deixa eu ver se já descola do fundo."
+      ],
+      "M": [
+        "O Maestro",
+        "Você mexe a panela, separa as forminhas e põe música junto.",
+        "Na sua cozinha tudo acontece junto: panela no fogo, granulado na mesa, amigos ajudando a enrolar. Você comanda a doceria inteira.",
+        "Transformar brigadeiro em evento.",
+        "Esquecer a panela enquanto organiza o resto.",
+        "Quem enrola, quem passa no granulado?"
+      ],
+      "F": [
+        "O Finalizador",
+        "Brigadeiro de colher também é brigadeiro.",
+        "Você não espera esfriar pra enrolar: se tá pronto, come de colher direto da panela. Enquanto discutem o ponto, você já raspou o fundo.",
+        "Fazer o doce chegar na boca rápido.",
+        "Nunca chegar a enrolar nenhum.",
+        "Pra que forminha? Pega a colher."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de jeito conforme a ocasião: segue a receita pra festa, testa o ponto quando importa, comanda a cozinha quando tem gente e come de colher quando bate a vontade.",
+        "Ser o que a panela pede naquele dia.",
+        "Ninguém saber se vai ter brigadeiro enrolado ou de colher.",
+        "Depende. É pra festa ou pra agora?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de seguir a receita.",
+      "D": "você não tira nada do fogo sem conferir.",
+      "M": "você cuida de mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você pega a colher e resolve."
+    },
+    "Q": [
+      [
+        "Bateu vontade de brigadeiro às 23h. Você...",
+        {
+          "A": "Separo tudo e sigo a receita",
+          "D": "Confiro a validade de tudo",
+          "M": "Chamo geral pra noite do doce",
+          "F": "Faço e como de colher na panela"
+        }
+      ],
+      [
+        "Na hora de juntar os ingredientes, você...",
+        {
+          "A": "Separo tudo medido antes de começar",
+          "D": "Confiro se o chocolate é o certo",
+          "M": "Peço pra alguém pegar a manteiga enquanto ligo o fogo",
+          "F": "Jogo tudo na panela de uma vez"
+        }
+      ],
+      [
+        "Como você sabe que deu o ponto?",
+        {
+          "A": "Marquei o tempo no relógio",
+          "D": "Inclino a panela e vejo se descola do fundo",
+          "M": "Pergunto pra quem tá do lado enquanto separo as forminhas",
+          "F": "Quando cansei de mexer"
+        }
+      ],
+      [
+        "O brigadeiro grudou no fundo da panela. Você...",
+        {
+          "A": "Anoto: da próxima vez, fogo mais baixo",
+          "D": "Investigo se foi a panela ou o fogo",
+          "M": "Passo a colher pra alguém e salvo o resto",
+          "F": "Raspo o fundo e chamo de parte crocante"
+        }
+      ],
+      [
+        "Hora de enrolar. Seu papel:",
+        {
+          "A": "Quem deixa todos do mesmo tamanho",
+          "D": "Quem confere se o granulado cobriu tudo",
+          "M": "Quem organiza a linha de produção",
+          "F": "Quem enrola rápido pra comer logo"
+        }
+      ],
+      [
+        "Sobrou brigadeiro na panela. Você...",
+        {
+          "A": "Guardo num pote pra amanhã",
+          "D": "Confiro se ninguém já pegou",
+          "M": "Divido entre todo mundo que ajudou",
+          "F": "Já tô raspando com a colher"
+        }
+      ],
+      [
+        "Seu maior defeito fazendo brigadeiro:",
+        {
+          "A": "Sigo tanto a receita que demoro",
+          "D": "Provo tanto que sobra pouco",
+          "M": "Faço tanta coisa que esqueço a panela",
+          "F": "Como antes de esfriar"
+        }
+      ],
+      [
+        "Fim da noite do brigadeiro. Você...",
+        {
+          "A": "Já penso na receita da próxima",
+          "D": "Conto quantos sobraram",
+          "M": "Marco a próxima noite do doce",
+          "F": "Lavo a panela rapidinho e pronto"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble making chocolate truffles?",
+    "lead": "Homemade chocolate truffles reveal who you really are. What's your style?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You lay out the ingredients before turning on the hob.",
+        "For you, good truffles mean following the recipe to the letter: exact measures, low heat and cases already laid out. That's why yours always set just right.",
+        "Nailing the consistency first time.",
+        "Prepping so much the craving passes.",
+        "Low heat, keep stirring, no rush."
+      ],
+      "D": [
+        "The Detective",
+        "You test the mixture until you're absolutely sure.",
+        "You tilt the pan, check the bottom and taste from the spoon. No batch leaves the heat without passing your inspection.",
+        "Knowing it's ready just by looking.",
+        "Tasting so much there's less to roll.",
+        "Let me see if it pulls away from the pan."
+      ],
+      "M": [
+        "The Maestro",
+        "You stir the pan, set out the cases and pick the music at once.",
+        "In your kitchen everything happens together: pan on the hob, sprinkles on the table, friends helping to roll. You run the whole sweet shop.",
+        "Turning a sweet into an event.",
+        "Forgetting the pan while organising the rest.",
+        "Who's rolling, who's on sprinkles?"
+      ],
+      "F": [
+        "The Finisher",
+        "Truffle mix eaten with a spoon still counts.",
+        "You don't wait for it to cool to roll: if it's ready, you eat it with a spoon straight from the pan. While others debate if it's set, you've scraped the bottom.",
+        "Getting the sweet to your mouth fast.",
+        "Never actually rolling a single one.",
+        "Why bother with cases? Grab a spoon."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch styles with the occasion: follow the recipe for a party, test it when it matters, run the kitchen when friends are over and grab a spoon when the craving hits.",
+        "Being whatever the pan needs that day.",
+        "Nobody knowing if there'll be rolled truffles or just a spoon.",
+        "Depends. Is it for a party or for right now?"
+      ]
+    },
+    "S2": {
+      "A": "you still like following the recipe.",
+      "D": "you never take anything off the heat unchecked.",
+      "M": "you juggle a thousand things at once.",
+      "F": "when it counts, you grab a spoon and sort it."
+    },
+    "Q": [
+      [
+        "You crave chocolate truffles at 11pm. You...",
+        {
+          "A": "Check I've got everything and follow the recipe",
+          "D": "Check the condensed milk's date",
+          "M": "Invite everyone for a sweet night",
+          "F": "Make it and eat it from the pan"
+        }
+      ],
+      [
+        "Getting the ingredients together, you...",
+        {
+          "A": "Measure everything out before starting",
+          "D": "Check it's the right kind of chocolate",
+          "M": "Ask someone to grab the butter while I light the hob",
+          "F": "Tip it all into the pan at once"
+        }
+      ],
+      [
+        "How do you know it's ready?",
+        {
+          "A": "I timed it",
+          "D": "I tilt the pan and see if it comes away",
+          "M": "I ask whoever's nearby while I set out the cases",
+          "F": "When I'm tired of stirring"
+        }
+      ],
+      [
+        "The mixture sticks to the bottom of the pan. You...",
+        {
+          "A": "Make a note: lower heat next time",
+          "D": "Work out if it was the pan or the heat",
+          "M": "Hand the spoon to someone and save the rest",
+          "F": "Scrape it off and call it the crunchy bit"
+        }
+      ],
+      [
+        "Time to roll them. Your role:",
+        {
+          "A": "Making them all the same size",
+          "D": "Checking the sprinkles cover every one",
+          "M": "Running the production line",
+          "F": "Rolling fast so we can eat sooner"
+        }
+      ],
+      [
+        "There's mixture left in the pan. You...",
+        {
+          "A": "Save it in a tub for tomorrow",
+          "D": "Check nobody's already had some",
+          "M": "Share it out among the helpers",
+          "F": "I'm already scraping it with a spoon"
+        }
+      ],
+      [
+        "Your biggest flaw making truffles:",
+        {
+          "A": "I follow the recipe so closely it takes ages",
+          "D": "I taste so much there's not much left",
+          "M": "I do so much I forget the pan",
+          "F": "I eat them before they've cooled"
+        }
+      ],
+      [
+        "The truffle night's over. You...",
+        {
+          "A": "Already planning the next recipe",
+          "D": "Count how many are left",
+          "M": "Set a date for the next sweet night",
+          "F": "Wash the pan quickly and done"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "做巧克力球时你是哪个泡泡？",
+    "lead": "做一锅巧克力球，就能看出你是什么样的人。你是哪种做法？",
+    "T": {
+      "A": [
+        "建筑师",
+        "开火之前，你已经把材料都备好了。",
+        "对你来说，好吃的巧克力球就要严格照着食谱：用量精准、小火慢熬、纸托提前摆好。所以你做的总是刚刚好。",
+        "第一次就把火候拿捏准。",
+        "准备太久，馋劲都过了。",
+        "小火，一直搅，别着急。"
+      ],
+      "D": [
+        "侦探",
+        "不确定火候到了，你绝不关火。",
+        "你会把锅倾斜看看锅底，再用勺子尝一口。没有一锅能不经过你的检查就离火。",
+        "看一眼就知道好没好。",
+        "尝太多次，能搓的都少了。",
+        "让我看看是不是已经不粘锅底了。"
+      ],
+      "M": [
+        "指挥家",
+        "你一边搅锅、一边摆纸托、一边放音乐。",
+        "你的厨房里所有事同时进行：锅在火上，彩针在桌上，朋友们一起搓。整个甜品铺都归你指挥。",
+        "把做甜点变成一场派对。",
+        "忙着安排别的，忘了锅。",
+        "谁来搓？谁来裹彩针？"
+      ],
+      "F": [
+        "终结者",
+        "用勺子吃的巧克力球也算巧克力球。",
+        "你不等它凉了再搓：做好了就直接拿勺子从锅里挖着吃。别人还在讨论火候，你已经把锅底刮干净了。",
+        "最快让甜点进嘴。",
+        "一颗都没搓成球。",
+        "要什么纸托？拿勺子。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你会看场合换做法：做给派对就照食谱，重要时刻就仔细检查，朋友多就指挥厨房，嘴馋了就直接拿勺子。",
+        "成为那锅巧克力此刻需要的人。",
+        "没人知道今天是搓好的球还是一把勺子。",
+        "看情况。是做给派对，还是现在就要吃？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢照着食谱来。",
+      "D": "你不经检查绝不关火。",
+      "M": "你能同时照顾一千件事。",
+      "F": "关键时刻，你拿起勺子就解决。"
+    },
+    "Q": [
+      [
+        "晚上11点突然想吃巧克力球。你……",
+        {
+          "A": "确认材料齐全，照食谱做",
+          "D": "先看炼乳有没有过期",
+          "M": "叫大家来开个甜品夜",
+          "F": "做好直接从锅里挖着吃"
+        }
+      ],
+      [
+        "准备材料时，你……",
+        {
+          "A": "开始前把所有材料都称好",
+          "D": "确认巧克力买的是对的那种",
+          "M": "让别人拿黄油，我先开火",
+          "F": "一股脑全倒进锅里"
+        }
+      ],
+      [
+        "你怎么知道火候到了？",
+        {
+          "A": "我掐好了时间",
+          "D": "把锅倾斜，看会不会离开锅底",
+          "M": "一边摆纸托一边问旁边的人",
+          "F": "搅累了就是好了"
+        }
+      ],
+      [
+        "巧克力粘锅底了。你……",
+        {
+          "A": "记下来：下次火再小一点",
+          "D": "调查是锅的问题还是火的问题",
+          "M": "让别人接着搅，先救剩下的",
+          "F": "刮下来，就当是脆脆的部分"
+        }
+      ],
+      [
+        "开始搓球了。你的角色：",
+        {
+          "A": "让每颗大小都一样的人",
+          "D": "检查每颗彩针有没有裹满的人",
+          "M": "安排整条流水线的人",
+          "F": "搓得飞快好早点开吃的人"
+        }
+      ],
+      [
+        "锅里还剩一些。你……",
+        {
+          "A": "装进盒子留到明天",
+          "D": "确认有没有人已经偷吃了",
+          "M": "分给每个帮忙的人",
+          "F": "我已经拿勺子在刮了"
+        }
+      ],
+      [
+        "你做巧克力球时最大的毛病：",
+        {
+          "A": "太照着食谱，做得太慢",
+          "D": "尝太多，剩得太少",
+          "M": "同时做太多事，忘了锅",
+          "F": "还没凉就开吃"
+        }
+      ],
+      [
+        "甜品夜结束了。你……",
+        {
+          "A": "已经在想下一个食谱",
+          "D": "数数还剩几颗",
+          "M": "约好下一次甜品夜",
+          "F": "快速洗好锅，收工"
+        }
+      ]
+    ]
+  }
+}
