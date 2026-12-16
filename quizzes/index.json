@@ -1,6 +1,42 @@
 {
  "quizzes": [
   {
+   "slug": "responder-a-todos",
+   "url": "/q/?s=responder-a-todos",
+   "criado_em": "2026-12-16",
+   "categoria": "trabalho",
+   "mascote": "D",
+   "titulo": {
+    "pt": "Que bolha você é no \"responder a todos\"?",
+    "en": "What's your bubble in a reply-all storm?",
+    "zh": "遇到“全部回复”轰炸时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "lembrancinhas-de-viagem",
+   "url": "/q/?s=lembrancinhas-de-viagem",
+   "criado_em": "2026-12-16",
+   "categoria": "viagem",
+   "mascote": "M",
+   "titulo": {
+    "pt": "Que bolha você é nas lembrancinhas de viagem?",
+    "en": "What's your bubble buying travel souvenirs?",
+    "zh": "买旅行纪念品时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "domino",
+   "url": "/q/?s=domino",
+   "criado_em": "2026-12-16",
+   "categoria": "jogos",
+   "mascote": "A",
+   "titulo": {
+    "pt": "Que bolha você é no dominó?",
+    "en": "What's your bubble at dominoes?",
+    "zh": "玩多米诺骨牌时你是哪个泡泡？"
+   }
+  },
+  {
    "slug": "fone-embolado",
    "url": "/q/?s=fone-embolado",
    "criado_em": "2026-12-15",

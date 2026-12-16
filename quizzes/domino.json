@@ -1,0 +1,384 @@
+{
+  "slug": "domino",
+  "criado_em": "2026-12-16",
+  "categoria": "jogos",
+  "mascote": "A",
+  "pt": {
+    "titulo": "Que bolha você é no dominó?",
+    "lead": "Toda mesa de dominó tem os mesmos 4 tipos de jogador. Qual deles é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você pensa três jogadas antes de pôr a peça na mesa.",
+        "Pra você, dominó é estratégia. Você organiza as peças, calcula as pontas e sabe a hora de segurar a carta na manga. Por isso quase nunca fica trancado.",
+        "Prever a jogada de todo mundo.",
+        "Pensar tanto que a mesa fica esperando.",
+        "Calma, tô vendo uma coisa aqui."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhuma peça sai da mão de ninguém sem você reparar.",
+        "Você lembra quais peças já saíram, confere os pontinhos e conta o placar de cabeça. Com você na mesa, ninguém joga peça que não encaixa.",
+        "Saber exatamente o que cada um ainda tem.",
+        "Conferir tanto que parece que desconfia de todo mundo.",
+        "Peraí, o seis-cinco já não saiu?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você joga, conta os pontos e ainda anima a mesa.",
+        "Você embaralha, marca o placar, serve o café e puxa conversa, tudo ao mesmo tempo. Enquanto os outros pensam na própria peça, você mantém o jogo inteiro rodando.",
+        "Fazer a partida ficar divertida pra todo mundo.",
+        "Conversar tanto que perde a vez.",
+        "É minha vez? Já vou, só deixa eu anotar."
+      ],
+      "F": [
+        "O Finalizador",
+        "Bateu, ganhou, próxima rodada.",
+        "Você não fica horas pensando. Olha as peças, joga e segue. Enquanto os outros calculam, você já bateu e tá embaralhando de novo.",
+        "Fechar a partida antes de todo mundo.",
+        "Jogar rápido e se trancar sozinho.",
+        "Bati! Embaralha aí."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de estilo conforme a mesa pede: planeja quando o jogo tá apertado, confere quando a dúvida aparece, anima quando a mesa esfria e bate quando é hora.",
+        "Ser o parceiro que a mesa precisa naquela rodada.",
+        "Ninguém saber que jogada esperar de você.",
+        "Depende. Quem tá na minha dupla?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de pensar antes de jogar.",
+      "D": "você não deixa nenhuma peça passar sem conferir.",
+      "M": "você cuida da mesa inteira ao mesmo tempo.",
+      "F": "na hora certa, você bate e pronto."
+    },
+    "Q": [
+      [
+        "Alguém bateu a peça tão forte que a mesa pulou. Você...",
+        {
+          "A": "Arrumo tudo como estava",
+          "D": "Confiro se alguma peça mudou",
+          "M": "Arrumo e já chamo a próxima",
+          "F": "Bato a minha e fecho o jogo"
+        }
+      ],
+      [
+        "Quando recebe suas peças, você...",
+        {
+          "A": "Organizo por número e penso na estratégia",
+          "D": "Conto os pontos de cada uma",
+          "M": "Arrumo as peças conversando com a mesa toda",
+          "F": "Olho rápido e já quero jogar"
+        }
+      ],
+      [
+        "Você não tem peça pra jogar. Você...",
+        {
+          "A": "Já previa e guardei uma saída pra próxima",
+          "D": "Confiro de novo, peça por peça",
+          "M": "Passo a vez e aproveito pra servir o café",
+          "F": "Falo \"passo\" sem drama"
+        }
+      ],
+      [
+        "Seu papel na mesa de dominó é...",
+        {
+          "A": "Quem pensa três jogadas à frente",
+          "D": "Quem lembra quais peças já saíram",
+          "M": "Quem embaralha, marca o placar e anima a mesa",
+          "F": "Quem bate primeiro"
+        }
+      ],
+      [
+        "Alguém diz \"essa peça não encaixa aí\". Você...",
+        {
+          "A": "Explico a regra com calma",
+          "D": "Conto os pontinhos na frente de todo mundo",
+          "M": "Resolvo a discussão e o jogo continua",
+          "F": "Mudo a peça de lugar e pronto"
+        }
+      ],
+      [
+        "O jogo trancou e ninguém consegue jogar. Você...",
+        {
+          "A": "Eu já sabia, tava calculando isso",
+          "D": "Conto os pontos de cada um pra ver quem ganhou",
+          "M": "Organizo a contagem e já embaralho a próxima",
+          "F": "Proponho outra rodada na hora"
+        }
+      ],
+      [
+        "Seu maior defeito no dominó:",
+        {
+          "A": "Penso tanto que a mesa fica esperando",
+          "D": "Confiro tanto que pareço desconfiado",
+          "M": "Converso tanto que esqueço minha vez",
+          "F": "Jogo rápido e às vezes me tranco"
+        }
+      ],
+      [
+        "Fim da partida. Você...",
+        {
+          "A": "Analiso onde a estratégia funcionou",
+          "D": "Confiro o placar de todas as rodadas",
+          "M": "Já monto as duplas da próxima",
+          "F": "Embaralho e já começo outra"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble at dominoes?",
+    "lead": "Every dominoes table has the same 4 kinds of players. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You think three moves ahead before placing a tile.",
+        "For you, dominoes is strategy. You sort your tiles, work out the open ends and know when to hold your best tile back. That's why you almost never get blocked.",
+        "Predicting everyone's next move.",
+        "Thinking so long the table has to wait.",
+        "Hold on, I'm seeing something here."
+      ],
+      "D": [
+        "The Detective",
+        "No tile leaves anyone's hand without you noticing.",
+        "You remember which tiles have been played, count the pips and keep the score in your head. With you at the table, nobody sneaks in a tile that doesn't match.",
+        "Knowing exactly what everyone has left.",
+        "Checking so much it looks like you trust no one.",
+        "Wait, hasn't the six-five already gone?"
+      ],
+      "M": [
+        "The Maestro",
+        "You play, keep score and keep the table buzzing.",
+        "You shuffle, keep score, pour the coffee and keep the chat going, all at once. While others focus on their own tiles, you keep the whole game running.",
+        "Making the game fun for everyone.",
+        "Chatting so much you miss your turn.",
+        "Is it me? Coming, just let me write this down."
+      ],
+      "F": [
+        "The Finisher",
+        "Out of tiles, game won, next round.",
+        "You don't spend ages thinking. Look at your tiles, play, move on. While others are still calculating, you've gone out and you're shuffling again.",
+        "Finishing the game before everyone else.",
+        "Playing so fast you block yourself.",
+        "Domino! Shuffle them up."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch style with whatever the table needs: you plan when the game is tight, check when there's doubt, liven things up when it goes quiet and go out when it's time.",
+        "Being the partner the table needs that round.",
+        "Nobody knowing what move to expect from you.",
+        "Depends. Who's my partner?"
+      ]
+    },
+    "S2": {
+      "A": "you still like to think before you play.",
+      "D": "you never let a tile pass unchecked.",
+      "M": "you look after the whole table at once.",
+      "F": "when it counts, you just go out."
+    },
+    "Q": [
+      [
+        "Someone slammed a tile so hard the table jumped. You...",
+        {
+          "A": "Put it all back as it was",
+          "D": "Check if any tile moved",
+          "M": "Fix it and call the next go",
+          "F": "Play mine and win it"
+        }
+      ],
+      [
+        "When you get your tiles, you...",
+        {
+          "A": "Sort them by number and plan a strategy",
+          "D": "Count the pips on every one",
+          "M": "Arrange them while chatting with the whole table",
+          "F": "Glance at them and want to play already"
+        }
+      ],
+      [
+        "You've got no tile to play. You...",
+        {
+          "A": "Saw it coming and saved a way out for next turn",
+          "D": "Check again, tile by tile",
+          "M": "Pass and use the moment to pour the coffee",
+          "F": "Say \"pass\", no drama"
+        }
+      ],
+      [
+        "Your role at the dominoes table is...",
+        {
+          "A": "The one thinking three moves ahead",
+          "D": "The one who remembers every tile played",
+          "M": "The one shuffling, scoring and keeping it lively",
+          "F": "The one who goes out first"
+        }
+      ],
+      [
+        "Someone says \"that tile doesn't fit there\". You...",
+        {
+          "A": "Explain the rule calmly",
+          "D": "Count the pips in front of everyone",
+          "M": "Settle the argument so the game goes on",
+          "F": "Move the tile and carry on"
+        }
+      ],
+      [
+        "The game is blocked and nobody can play. You...",
+        {
+          "A": "Knew it, I'd worked that out",
+          "D": "Count everyone's pips to see who won",
+          "M": "Sort the scoring and shuffle for the next one",
+          "F": "Suggest another round straight away"
+        }
+      ],
+      [
+        "Your biggest flaw at dominoes:",
+        {
+          "A": "I think so long the table waits",
+          "D": "I check so much I look suspicious",
+          "M": "I chat so much I forget my turn",
+          "F": "I play fast and sometimes block myself"
+        }
+      ],
+      [
+        "The game's over. You...",
+        {
+          "A": "Look back at where the strategy worked",
+          "D": "Check the score for every round",
+          "M": "Already pick the pairs for the next game",
+          "F": "Shuffle and start another one"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "玩多米诺骨牌时你是哪个泡泡？",
+    "lead": "每张多米诺牌桌上都有同样的4种玩家。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "出牌之前，你已经想好了后面三步。",
+        "对你来说，多米诺就是策略。你会把牌排好，算清两头的点数，知道什么时候该留着关键牌。所以你几乎从来不会被堵死。",
+        "预判每个人的下一步。",
+        "想太久，全桌都在等你。",
+        "等一下，我好像看出点什么。"
+      ],
+      "D": [
+        "侦探",
+        "谁手里出了什么牌，都逃不过你的眼睛。",
+        "你记得哪些牌已经出过，会数点数，还在心里记着比分。有你在，谁也别想出一张接不上的牌。",
+        "清楚知道每个人还剩什么。",
+        "查得太仔细，好像谁都不信。",
+        "等等，六五不是已经出过了吗？"
+      ],
+      "M": [
+        "指挥家",
+        "你一边出牌一边记分，还能让全桌热闹起来。",
+        "你洗牌、记分、倒咖啡、聊天，全都同时进行。别人只顾着自己的牌，你让整局游戏一直转下去。",
+        "让每个人都玩得开心。",
+        "聊得太嗨，忘了轮到自己。",
+        "轮到我了？马上，我先记一下。"
+      ],
+      "F": [
+        "终结者",
+        "出完、赢了、下一局。",
+        "你不会想半天。看牌、出牌、继续。别人还在算，你已经出完了，正在洗下一局的牌。",
+        "比所有人都先结束这一局。",
+        "出得太快，把自己堵死了。",
+        "出完了！洗牌吧。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你会根据牌桌的需要换风格：局势紧张时规划，有疑问时检查，冷场时活跃气氛，该出完时就出完。",
+        "成为那一局牌桌最需要的搭档。",
+        "别人猜不到你会怎么出牌。",
+        "看情况。我的搭档是谁？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢先想后出。",
+      "D": "你不会让任何一张牌不经检查就过去。",
+      "M": "你能同时照顾整张牌桌。",
+      "F": "关键时刻，你直接出完。"
+    },
+    "Q": [
+      [
+        "有人拍牌太用力，整张桌子都跳了。你……",
+        {
+          "A": "把牌按原样摆回去",
+          "D": "检查有没有牌移了位",
+          "M": "摆好，叫下一位出牌",
+          "F": "出我的牌，直接赢"
+        }
+      ],
+      [
+        "拿到自己的牌时，你会……",
+        {
+          "A": "按点数排好，想想策略",
+          "D": "数清每张牌的点数",
+          "M": "一边跟全桌聊天一边理牌",
+          "F": "扫一眼就想马上开打"
+        }
+      ],
+      [
+        "你没有牌可以出。你……",
+        {
+          "A": "早就料到，下一轮留好了后路",
+          "D": "再一张一张检查一遍",
+          "M": "过一轮，顺便给大家倒咖啡",
+          "F": "说一声“过”，不纠结"
+        }
+      ],
+      [
+        "在多米诺牌桌上，你是……",
+        {
+          "A": "提前想三步的人",
+          "D": "记得每张出过的牌的人",
+          "M": "洗牌、记分、活跃气氛的人",
+          "F": "第一个出完的人"
+        }
+      ],
+      [
+        "有人说“这张牌接不上”。你……",
+        {
+          "A": "心平气和地解释规则",
+          "D": "当着大家的面数点数",
+          "M": "平息争论，让游戏继续",
+          "F": "把牌换个位置，继续"
+        }
+      ],
+      [
+        "牌局堵死了，谁都出不了。你……",
+        {
+          "A": "我早知道，我一直在算",
+          "D": "数每个人的点数看谁赢",
+          "M": "组织算分，顺便洗下一局的牌",
+          "F": "马上提议再来一局"
+        }
+      ],
+      [
+        "你玩多米诺最大的毛病：",
+        {
+          "A": "想太久，全桌都在等",
+          "D": "查太多，看起来像在怀疑别人",
+          "M": "聊太多，忘了轮到自己",
+          "F": "出得太快，有时把自己堵死"
+        }
+      ],
+      [
+        "一局结束了。你……",
+        {
+          "A": "回顾策略哪里奏效了",
+          "D": "核对每一轮的比分",
+          "M": "已经开始分下一局的搭档",
+          "F": "洗牌，马上再来一局"
+        }
+      ]
+    ]
+  }
+}

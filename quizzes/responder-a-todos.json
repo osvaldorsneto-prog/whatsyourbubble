@@ -1,0 +1,384 @@
+{
+  "slug": "responder-a-todos",
+  "criado_em": "2026-12-16",
+  "categoria": "trabalho",
+  "mascote": "D",
+  "pt": {
+    "titulo": "Que bolha você é no \"responder a todos\"?",
+    "lead": "Todo e-mail pra empresa inteira revela 4 tipos de gente. Qual deles é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você cria uma regra antes da thread virar bagunça.",
+        "Pra você, e-mail bom tem assunto claro, pasta certa e destinatário escolhido a dedo. Quando a caixa de todo mundo explode, a sua continua em ordem.",
+        "Manter a caixa organizada até no caos.",
+        "Passar tanto tempo nas regras que o e-mail espera.",
+        "Vou criar uma pasta só pra isso."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhum destinatário passa sem você conferir.",
+        "Você lê o histórico inteiro, confere o anexo e checa quem está em cópia. É graças a você que ninguém manda a planilha errada pro cliente.",
+        "Achar a informação perdida no meio da thread.",
+        "Conferir tanto que a resposta sai depois do almoço.",
+        "Peraí, quem colocou o diretor em cópia?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você responde três threads e ainda entra na reunião.",
+        "Você acompanha várias conversas ao mesmo tempo e ainda avisa o time do que importa. Enquanto a empresa responde a todos, você mantém o trabalho andando.",
+        "Cuidar de mil conversas sem perder o fio.",
+        "Responder na thread errada na pressa.",
+        "Vi sim, já respondo, só um minuto."
+      ],
+      "F": [
+        "O Finalizador",
+        "Caixa zerada é melhor que caixa perfeita.",
+        "Você não fica remoendo cada palavra. Lê, responde, arquiva e segue. Enquanto a thread cresce, você já resolveu o que precisava.",
+        "Encerrar o assunto com uma resposta só.",
+        "Mandar antes de anexar o arquivo.",
+        "Respondido. Próximo!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de jeito conforme a caixa de entrada pede: organiza quando precisa, confere quando é importante, cuida de várias conversas quando lota e resolve quando é hora.",
+        "Ser o que a caixa de entrada precisa naquele dia.",
+        "Ninguém saber que tipo de e-mail esperar de você.",
+        "Depende. Quem tá em cópia?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo em pastas.",
+      "D": "você não manda nada sem conferir.",
+      "M": "você acompanha mil conversas ao mesmo tempo.",
+      "F": "na hora certa, você responde e arquiva."
+    },
+    "Q": [
+      [
+        "Alguém respondeu a todos pra empresa inteira. Você...",
+        {
+          "A": "Crio uma regra pra filtrar",
+          "D": "Descubro quem começou",
+          "M": "Aviso o time e sigo o dia",
+          "F": "Arquivo tudo sem ler"
+        }
+      ],
+      [
+        "Antes de mandar um e-mail importante, você...",
+        {
+          "A": "Faço um rascunho com começo, meio e fim",
+          "D": "Confiro os destinatários três vezes",
+          "M": "Escrevo enquanto respondo outras duas conversas",
+          "F": "Escrevo, mando e sigo o dia"
+        }
+      ],
+      [
+        "Chega o 15º e-mail dizendo \"me tirem dessa lista\". Você...",
+        {
+          "A": "Penso num jeito de isso não se repetir",
+          "D": "Conto quantos já pediram a mesma coisa",
+          "M": "Comento no chat do time e acompanho as duas coisas",
+          "F": "Silencio a conversa e pronto"
+        }
+      ],
+      [
+        "Seu papel numa thread gigante é...",
+        {
+          "A": "Quem propõe um resumo com os próximos passos",
+          "D": "Quem acha a informação certa lá no meio",
+          "M": "Quem responde três pessoas de uma vez",
+          "F": "Quem manda a resposta que encerra o assunto"
+        }
+      ],
+      [
+        "Você mandou um e-mail pra pessoa errada. Você...",
+        {
+          "A": "Eu já tinha o atraso de envio ligado pra isso",
+          "D": "Releio pra ver o tamanho do estrago",
+          "M": "Peço desculpas e mando pra pessoa certa ao mesmo tempo",
+          "F": "Mando um \"desconsiderar\" e vida que segue"
+        }
+      ],
+      [
+        "Alguém pergunta \"vocês viram meu e-mail?\". Você...",
+        {
+          "A": "Mando o link da pasta onde tudo fica",
+          "D": "Já sei o horário exato e quem respondeu",
+          "M": "Respondo enquanto entro numa reunião",
+          "F": "Encaminho de novo e pronto"
+        }
+      ],
+      [
+        "Seu maior defeito com e-mail:",
+        {
+          "A": "Reescrevo a mesma frase cinco vezes",
+          "D": "Confiro tanto que demoro pra enviar",
+          "M": "Deixo dez rascunhos abertos ao mesmo tempo",
+          "F": "Às vezes mando sem o anexo"
+        }
+      ],
+      [
+        "Fim do dia. Sua caixa de entrada está...",
+        {
+          "A": "Organizada em pastas por projeto",
+          "D": "Toda lida, sem nada esquecido",
+          "M": "Cheia, mas eu sei tudo que tem lá",
+          "F": "Zerada: arquivei tudo"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble in a reply-all storm?",
+    "lead": "Every company-wide email brings out the same 4 kinds of people. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You set up a rule before the thread turns into chaos.",
+        "For you, a good email has a clear subject, the right folder and hand-picked recipients. When everyone's inbox blows up, yours stays tidy.",
+        "Keeping the inbox organised even in chaos.",
+        "Spending so long on rules that the email waits.",
+        "I'll make a folder just for this."
+      ],
+      "D": [
+        "The Detective",
+        "No recipient gets past you unchecked.",
+        "You read the whole history, check the attachment and see who's on CC. You're the reason nobody sends the wrong spreadsheet to the client.",
+        "Finding the lost detail buried mid-thread.",
+        "Checking so much your reply goes out after lunch.",
+        "Hang on, who CC'd the director?"
+      ],
+      "M": [
+        "The Maestro",
+        "You answer three threads and still join the meeting.",
+        "You follow several conversations at once and still tell the team what matters. While the company hits reply-all, you keep the actual work moving.",
+        "Juggling a thousand conversations without losing the thread.",
+        "Replying to the wrong thread in a rush.",
+        "Yep, seen it, replying in a sec."
+      ],
+      "F": [
+        "The Finisher",
+        "Inbox zero beats inbox perfect.",
+        "You don't agonise over every word. Read, reply, archive, move on. While the thread keeps growing, you've already sorted what you needed.",
+        "Closing the topic with a single reply.",
+        "Hitting send before attaching the file.",
+        "Done. Next!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You change style with whatever your inbox needs: you organise when it helps, check when it matters, juggle when it piles up and wrap things up when it's time.",
+        "Being exactly what your inbox needs that day.",
+        "Nobody knowing what kind of email to expect from you.",
+        "Depends. Who's on CC?"
+      ]
+    },
+    "S2": {
+      "A": "you still like everything in folders.",
+      "D": "you never send anything unchecked.",
+      "M": "you follow a thousand conversations at once.",
+      "F": "when it counts, you reply and archive."
+    },
+    "Q": [
+      [
+        "Someone hit reply-all to the whole company. You...",
+        {
+          "A": "Set up a filter rule",
+          "D": "Find out who started it",
+          "M": "Warn the team, carry on",
+          "F": "Archive it all unread"
+        }
+      ],
+      [
+        "Before sending an important email, you...",
+        {
+          "A": "Draft it with a clear beginning, middle and end",
+          "D": "Check the recipients three times",
+          "M": "Write it while answering two other chats",
+          "F": "Write it, send it, get on with the day"
+        }
+      ],
+      [
+        "The 15th \"please remove me from this list\" lands. You...",
+        {
+          "A": "Think of a way to stop it happening again",
+          "D": "Count how many people asked the same thing",
+          "M": "Joke about it in the team chat and keep up with both",
+          "F": "Mute the thread and that's that"
+        }
+      ],
+      [
+        "Your role in a giant thread is...",
+        {
+          "A": "The one suggesting a summary with next steps",
+          "D": "The one who finds the right info buried in it",
+          "M": "The one replying to three people at once",
+          "F": "The one whose reply ends the discussion"
+        }
+      ],
+      [
+        "You just emailed the wrong person. You...",
+        {
+          "A": "I had \"undo send\" switched on for exactly this",
+          "D": "Reread it to see how bad the damage is",
+          "M": "Apologise and send it to the right person at the same time",
+          "F": "Send a quick \"please ignore\" and move on"
+        }
+      ],
+      [
+        "Someone asks \"did anyone see my email?\". You...",
+        {
+          "A": "Send the link to the folder where it all lives",
+          "D": "Already know the exact time and who replied",
+          "M": "Answer while walking into a meeting",
+          "F": "Just forward it again"
+        }
+      ],
+      [
+        "Your biggest email flaw:",
+        {
+          "A": "Rewriting the same sentence five times",
+          "D": "Checking so much I send it late",
+          "M": "Having ten drafts open at once",
+          "F": "Sometimes forgetting the attachment"
+        }
+      ],
+      [
+        "End of the day. Your inbox is...",
+        {
+          "A": "Sorted into folders by project",
+          "D": "Fully read, nothing forgotten",
+          "M": "Full, but I know everything in it",
+          "F": "Zero: I archived it all"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "遇到“全部回复”轰炸时你是哪个泡泡？",
+    "lead": "每封发给全公司的邮件，都会炸出同样的4种人。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "邮件串还没乱，你已经设好了规则。",
+        "对你来说，好邮件要有清楚的主题、对的文件夹和精心挑选的收件人。别人的收件箱爆了，你的依然井井有条。",
+        "再乱也能让收件箱保持整齐。",
+        "规则设太久，邮件一直在等。",
+        "我专门为这个建个文件夹。"
+      ],
+      "D": [
+        "侦探",
+        "没有一个收件人能逃过你的检查。",
+        "你会读完整个历史记录，检查附件，看清楚谁在抄送里。多亏了你，才没人把错的表格发给客户。",
+        "在长长的邮件串里找到被埋掉的信息。",
+        "检查太久，午饭后才回复。",
+        "等等，谁把总监抄送进来了？"
+      ],
+      "M": [
+        "指挥家",
+        "你同时回三个邮件串，还能准时进会议。",
+        "你同时跟进好几个对话，还会提醒团队哪些重要。全公司都在“全部回复”时，你让正事继续往前走。",
+        "同时处理一千个对话还不乱。",
+        "一着急回错了邮件串。",
+        "看到了看到了，马上回。"
+      ],
+      "F": [
+        "终结者",
+        "清空的收件箱胜过完美的收件箱。",
+        "你不会纠结每一个字。读完、回复、归档、下一封。邮件串还在变长，你已经把要办的事办完了。",
+        "一封回复就让话题结束。",
+        "附件还没加就点了发送。",
+        "回完了，下一个！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你会根据收件箱的需要换风格：需要时整理，重要时检查，邮件堆积时同时处理，该收尾时就收尾。",
+        "成为收件箱那天最需要的人。",
+        "别人猜不到你会回什么样的邮件。",
+        "看情况。抄送了谁？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢什么都放进文件夹。",
+      "D": "你没检查过的东西绝不发出去。",
+      "M": "你能同时跟进一千个对话。",
+      "F": "关键时刻，你回复完就归档。"
+    },
+    "Q": [
+      [
+        "有人对全公司点了“全部回复”。你……",
+        {
+          "A": "设个规则自动过滤",
+          "D": "查查是谁先开始的",
+          "M": "提醒团队，继续干活",
+          "F": "不看，全部归档"
+        }
+      ],
+      [
+        "发重要邮件之前，你会……",
+        {
+          "A": "先打个草稿，有头有尾",
+          "D": "把收件人检查三遍",
+          "M": "一边写一边回另外两个聊天",
+          "F": "写完、发出、继续忙"
+        }
+      ],
+      [
+        "第15封“请把我移出这个列表”来了。你……",
+        {
+          "A": "想个办法别让这事再发生",
+          "D": "数一数已经有几个人说了同样的话",
+          "M": "在团队群里吐槽，两边都跟着",
+          "F": "把这个邮件串静音，完事"
+        }
+      ],
+      [
+        "在一个超长的邮件串里，你是……",
+        {
+          "A": "提议写个总结和下一步的人",
+          "D": "在中间找到关键信息的人",
+          "M": "一次回复三个人的人",
+          "F": "发出最后一封、结束话题的人"
+        }
+      ],
+      [
+        "你把邮件发错人了。你……",
+        {
+          "A": "我早就开了“撤回发送”，就为这个",
+          "D": "重读一遍，看看闯了多大的祸",
+          "M": "一边道歉一边发给对的人",
+          "F": "补一句“请忽略”，继续生活"
+        }
+      ],
+      [
+        "有人问“你们看到我的邮件了吗？”。你……",
+        {
+          "A": "发个链接，所有东西都在那个文件夹",
+          "D": "我连几点发的、谁回了都知道",
+          "M": "一边走进会议室一边回",
+          "F": "直接再转发一次"
+        }
+      ],
+      [
+        "你处理邮件最大的毛病：",
+        {
+          "A": "同一句话改五遍",
+          "D": "检查太久，发晚了",
+          "M": "同时开着十个草稿",
+          "F": "有时候忘了加附件"
+        }
+      ],
+      [
+        "下班了。你的收件箱……",
+        {
+          "A": "按项目分好了文件夹",
+          "D": "全部读完，什么都没漏",
+          "M": "满满的，但里面有什么我都清楚",
+          "F": "清零了：全部归档"
+        }
+      ]
+    ]
+  }
+}

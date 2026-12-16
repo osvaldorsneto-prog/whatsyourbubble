@@ -1,0 +1,384 @@
+{
+  "slug": "lembrancinhas-de-viagem",
+  "criado_em": "2026-12-16",
+  "categoria": "viagem",
+  "mascote": "M",
+  "pt": {
+    "titulo": "Que bolha você é nas lembrancinhas de viagem?",
+    "lead": "Toda viagem termina com 4 tipos de gente na lojinha. Qual deles é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você sai de casa com a lista de lembrancinhas pronta.",
+        "Pra você, lembrancinha boa é a que foi pensada antes. Você sabe quem vai ganhar o quê e quanto dá pra gastar. Por isso ninguém fica sem presente.",
+        "Acertar o presente de cada pessoa.",
+        "Planejar tanto que a viagem vira compras.",
+        "Tá na lista: ímã pra tia, caneca pro primo."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhuma lembrancinha entra na mala sem você conferir.",
+        "Você vira a peça, lê a etiqueta e compara o preço de três lojas. Ninguém te vende algo \"típico\" que tem igual na esquina de casa.",
+        "Achar a lembrancinha que é típica de verdade.",
+        "Comparar tanto que a loja fecha.",
+        "Feito aqui mesmo? Deixa eu ver a etiqueta."
+      ],
+      "M": [
+        "O Maestro",
+        "Você compra pra família, pros amigos e pro trabalho de uma vez.",
+        "Você lembra de todo mundo ao mesmo tempo: o que cada um gosta, quem pediu o quê e como tudo cabe na mala. Enquanto os outros escolhem um presente, você resolve a lista inteira.",
+        "Lembrar de todo mundo sem esquecer ninguém.",
+        "Comprar pra todos e esquecer de você.",
+        "Esse pra mãe, esse pro time, e esse... pra quem mesmo?"
+      ],
+      "F": [
+        "O Finalizador",
+        "Lembrancinha comprada é melhor que lembrancinha perfeita.",
+        "Você não perde a viagem escolhendo presente. Entra, pega, paga e volta pro passeio. Enquanto os outros ainda estão na loja, você já tá no próximo ponto turístico.",
+        "Resolver as compras em cinco minutos.",
+        "Todo mundo ganhar o mesmo chaveiro.",
+        "Ímã pra todo mundo. Próximo!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de jeito conforme a viagem pede: planeja quando dá tempo, confere quando vale a pena, cuida de todos quando a lista é grande e resolve quando o voo tá chegando.",
+        "Ser o que a viagem precisa naquele momento.",
+        "Ninguém saber que lembrancinha esperar de você.",
+        "Depende. Quanto tempo falta pro voo?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de uma boa lista.",
+      "D": "você não leva nada sem conferir.",
+      "M": "você lembra de todo mundo ao mesmo tempo.",
+      "F": "na hora certa, você pega e paga."
+    },
+    "Q": [
+      [
+        "Voo em 1 hora e zero lembrancinhas compradas. Você...",
+        {
+          "A": "Sigo a lista do 1º dia",
+          "D": "Comparo preço até o embarque",
+          "M": "Compro pra todos no celular",
+          "F": "Ímã pra todo mundo e pronto"
+        }
+      ],
+      [
+        "Antes da viagem, sobre lembrancinhas, você...",
+        {
+          "A": "Faço uma lista de quem ganha o quê",
+          "D": "Pesquiso o que é típico de verdade de lá",
+          "M": "Pergunto no grupo o que cada um quer",
+          "F": "Nem penso nisso, lá eu resolvo"
+        }
+      ],
+      [
+        "A mala não fecha por causa das compras. Você...",
+        {
+          "A": "Reorganizo tudo com um método",
+          "D": "Peso a mala pra ver quanto passou",
+          "M": "Distribuo coisas na mala de quem viajou junto",
+          "F": "Sento em cima até fechar"
+        }
+      ],
+      [
+        "Na lojinha de lembranças, seu papel é...",
+        {
+          "A": "Quem segue a lista e o orçamento",
+          "D": "Quem confere se não tem igual perto de casa",
+          "M": "Quem escolhe pra todo mundo ao mesmo tempo",
+          "F": "Quem já tá no caixa pagando"
+        }
+      ],
+      [
+        "O vendedor jura que é \"artesanal, feito aqui\". Você pensa:",
+        {
+          "A": "\"Ótimo, já tava no meu plano\"",
+          "D": "\"Deixa eu ver a etiqueta embaixo\"",
+          "M": "\"Levo um pra mãe, um pro chefe e um pra vizinha\"",
+          "F": "\"Então embrulha\""
+        }
+      ],
+      [
+        "Você esqueceu de comprar pra alguém. Você...",
+        {
+          "A": "Impossível, a pessoa tava na lista",
+          "D": "Reviso a lista pra ver quem mais ficou de fora",
+          "M": "Compro algo no aeroporto e embrulho no caminho",
+          "F": "Dou a minha e fico sem"
+        }
+      ],
+      [
+        "Seu maior defeito com lembrancinhas:",
+        {
+          "A": "Planejo tanto que a lista vira roteiro",
+          "D": "Comparo tanto que a loja fecha",
+          "M": "Compro pra todo mundo e esqueço de mim",
+          "F": "Todo mundo ganha ímã de geladeira"
+        }
+      ],
+      [
+        "De volta pra casa, você...",
+        {
+          "A": "Entrego tudo na ordem da lista",
+          "D": "Confiro se nada quebrou na mala",
+          "M": "Marco um encontro pra entregar e contar a viagem",
+          "F": "Distribuo tudo no primeiro dia e pronto"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble buying travel souvenirs?",
+    "lead": "Every trip ends with the same 4 kinds of people in the gift shop. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You leave home with the souvenir list already done.",
+        "For you, a good souvenir is one you thought about in advance. You know who gets what and how much you can spend. That's why nobody ends up empty-handed.",
+        "Picking the right gift for each person.",
+        "Planning so much the trip turns into shopping.",
+        "It's on the list: magnet for auntie, mug for my cousin."
+      ],
+      "D": [
+        "The Detective",
+        "No souvenir goes in the case until you've checked it.",
+        "You turn it over, read the label and compare prices in three shops. Nobody sells you something \"local\" that's also sold round the corner from home.",
+        "Finding the souvenir that's actually local.",
+        "Comparing so long the shop closes.",
+        "Made right here? Let me check the label."
+      ],
+      "M": [
+        "The Maestro",
+        "You shop for family, friends and work in one go.",
+        "You remember everyone at once: what each person likes, who asked for what and how it'll all fit in the case. While others pick one gift, you've sorted the whole list.",
+        "Remembering everyone without leaving anyone out.",
+        "Buying for everyone and forgetting yourself.",
+        "This one for Mum, this one for the team, and this one... for who?"
+      ],
+      "F": [
+        "The Finisher",
+        "A souvenir bought beats a souvenir perfect.",
+        "You don't waste the trip choosing gifts. In, grab, pay, back to sightseeing. While others are still browsing, you're already at the next sight.",
+        "Getting the shopping done in five minutes.",
+        "Everyone getting the same keyring.",
+        "Magnets for everyone. Next!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You change style with whatever the trip needs: you plan when there's time, check when it's worth it, think of everyone when the list is long and just buy when the flight's boarding.",
+        "Being what the trip needs right then.",
+        "Nobody knowing what souvenir to expect from you.",
+        "Depends. How long till the flight?"
+      ]
+    },
+    "S2": {
+      "A": "you still love a good list.",
+      "D": "you never take anything unchecked.",
+      "M": "you remember everyone at once.",
+      "F": "when it counts, you grab it and pay."
+    },
+    "Q": [
+      [
+        "Flight in 1 hour, zero souvenirs bought. You...",
+        {
+          "A": "Follow my day-one list",
+          "D": "Compare prices till boarding",
+          "M": "Shop for everyone on my phone",
+          "F": "Magnets for all, done"
+        }
+      ],
+      [
+        "Before the trip, when it comes to souvenirs, you...",
+        {
+          "A": "Make a list of who gets what",
+          "D": "Look up what's genuinely local there",
+          "M": "Ask the group chat what everyone wants",
+          "F": "Don't think about it, I'll sort it there"
+        }
+      ],
+      [
+        "Your suitcase won't close because of all the shopping. You...",
+        {
+          "A": "Repack everything with a system",
+          "D": "Weigh it to see how much over you are",
+          "M": "Spread things into your travel buddies' bags",
+          "F": "Sit on it until it zips"
+        }
+      ],
+      [
+        "In the gift shop, your role is...",
+        {
+          "A": "The one sticking to the list and budget",
+          "D": "The one checking it's not sold back home",
+          "M": "The one choosing for everyone at once",
+          "F": "The one already at the till"
+        }
+      ],
+      [
+        "The seller swears it's \"handmade, right here\". You think:",
+        {
+          "A": "\"Great, it was in my plan\"",
+          "D": "\"Let me check the label underneath\"",
+          "M": "\"One for Mum, one for my boss, one for the neighbour\"",
+          "F": "\"Wrap it up then\""
+        }
+      ],
+      [
+        "You forgot to buy something for someone. You...",
+        {
+          "A": "Impossible, they were on the list",
+          "D": "Go over the list to see who else got missed",
+          "M": "Buy something at the airport and wrap it on the way",
+          "F": "Give them mine and go without"
+        }
+      ],
+      [
+        "Your biggest souvenir flaw:",
+        {
+          "A": "My list turns into a full itinerary",
+          "D": "I compare so much the shop closes",
+          "M": "I buy for everyone and forget myself",
+          "F": "Everyone gets a fridge magnet"
+        }
+      ],
+      [
+        "Back home, you...",
+        {
+          "A": "Hand everything out in list order",
+          "D": "Check nothing broke in the case",
+          "M": "Set up a catch-up to give gifts and tell trip stories",
+          "F": "Hand it all out on day one and done"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "买旅行纪念品时你是哪个泡泡？",
+    "lead": "每次旅行的最后，纪念品店里总有同样的4种人。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "出门前，你的纪念品清单就已经写好了。",
+        "对你来说，好的纪念品是提前想好的。你知道谁拿什么、预算多少。所以没有人会空手而归。",
+        "给每个人挑到对的礼物。",
+        "规划太多，旅行变成了购物。",
+        "清单上写着：冰箱贴给姑姑，杯子给表弟。"
+      ],
+      "D": [
+        "侦探",
+        "每件纪念品进箱子之前都要经过你的检查。",
+        "你会翻过来看标签，还要比三家店的价格。谁也别想把家门口就能买到的东西当“特产”卖给你。",
+        "找到真正有当地特色的纪念品。",
+        "比价比到店都关门了。",
+        "真是本地做的？让我看看标签。"
+      ],
+      "M": [
+        "指挥家",
+        "家人、朋友、同事的礼物你一次全买齐。",
+        "你同时记得所有人：谁喜欢什么、谁要了什么、怎么全塞进箱子。别人还在挑一件，你已经搞定了整张清单。",
+        "记得每个人，一个都不落下。",
+        "给所有人都买了，忘了自己。",
+        "这个给妈妈，这个给同事，这个……给谁来着？"
+      ],
+      "F": [
+        "终结者",
+        "买到了胜过买完美。",
+        "你不会把旅行浪费在挑礼物上。进店、拿、付钱、继续玩。别人还在店里转，你已经到下一个景点了。",
+        "五分钟搞定所有购物。",
+        "每个人都收到一样的钥匙扣。",
+        "冰箱贴人手一个。下一个！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你会根据旅行的需要换风格：有时间就规划，值得就检查，清单长就照顾所有人，快登机了就直接买。",
+        "成为旅行那一刻最需要的人。",
+        "别人猜不到你会带什么纪念品回来。",
+        "看情况。离起飞还有多久？"
+      ]
+    },
+    "S2": {
+      "A": "你还是爱一张好清单。",
+      "D": "你没检查过的东西绝不带走。",
+      "M": "你能同时记得所有人。",
+      "F": "关键时刻，你拿了就付钱。"
+    },
+    "Q": [
+      [
+        "还有1小时起飞，纪念品一个没买。你……",
+        {
+          "A": "按第一天的清单买",
+          "D": "比价比到登机",
+          "M": "用手机给所有人下单",
+          "F": "冰箱贴人手一个，完事"
+        }
+      ],
+      [
+        "出发前，关于纪念品，你会……",
+        {
+          "A": "列好谁拿什么",
+          "D": "查查当地真正的特产",
+          "M": "在群里问大家想要什么",
+          "F": "不用想，到了再说"
+        }
+      ],
+      [
+        "买太多了，箱子合不上。你……",
+        {
+          "A": "按方法重新整理一遍",
+          "D": "称一下看超重多少",
+          "M": "分一些到同行朋友的箱子里",
+          "F": "坐在上面硬压到拉上"
+        }
+      ],
+      [
+        "在纪念品店里，你是……",
+        {
+          "A": "按清单和预算买的人",
+          "D": "检查家门口有没有同款的人",
+          "M": "同时帮所有人挑的人",
+          "F": "已经在收银台付钱的人"
+        }
+      ],
+      [
+        "老板发誓说是“本地手工做的”。你心想：",
+        {
+          "A": "“很好，正好在我的计划里”",
+          "D": "“让我看看底下的标签”",
+          "M": "“妈妈一个，老板一个，邻居一个”",
+          "F": "“那就包起来吧”"
+        }
+      ],
+      [
+        "你忘了给某个人买。你……",
+        {
+          "A": "不可能，清单上有他",
+          "D": "重新看清单，看看还漏了谁",
+          "M": "在机场买一个，路上包好",
+          "F": "把我自己的给他"
+        }
+      ],
+      [
+        "你买纪念品最大的毛病：",
+        {
+          "A": "清单写成了完整行程",
+          "D": "比价比到店关门",
+          "M": "给所有人都买了，忘了自己",
+          "F": "每个人都收到冰箱贴"
+        }
+      ],
+      [
+        "回到家，你……",
+        {
+          "A": "按清单顺序一个个送",
+          "D": "检查箱子里有没有东西碎了",
+          "M": "约个时间送礼物顺便讲旅行",
+          "F": "第一天就全发完，完事"
+        }
+      ]
+    ]
+  }
+}
