@@ -1,6 +1,42 @@
 {
  "quizzes": [
   {
+   "slug": "torneira-pingando",
+   "url": "/q/?s=torneira-pingando",
+   "criado_em": "2026-12-17",
+   "categoria": "casa",
+   "mascote": "D",
+   "titulo": {
+    "pt": "Que bolha você é com a torneira pingando?",
+    "en": "What's your bubble with a dripping tap?",
+    "zh": "水龙头一直滴水时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "gato-no-teclado",
+   "url": "/q/?s=gato-no-teclado",
+   "criado_em": "2026-12-17",
+   "categoria": "pets",
+   "mascote": "F",
+   "titulo": {
+    "pt": "Que bolha você é com o gato no teclado?",
+    "en": "What's your bubble when the cat's on the keyboard?",
+    "zh": "猫踩上键盘时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "escalada-indoor",
+   "url": "/q/?s=escalada-indoor",
+   "criado_em": "2026-12-17",
+   "categoria": "esporte",
+   "mascote": "A",
+   "titulo": {
+    "pt": "Que bolha você é na escalada indoor?",
+    "en": "What's your bubble at indoor climbing?",
+    "zh": "室内攀岩时你是哪个泡泡？"
+   }
+  },
+  {
    "slug": "responder-a-todos",
    "url": "/q/?s=responder-a-todos",
    "criado_em": "2026-12-16",

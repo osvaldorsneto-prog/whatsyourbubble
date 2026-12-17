@@ -1,0 +1,384 @@
+{
+  "slug": "gato-no-teclado",
+  "criado_em": "2026-12-17",
+  "categoria": "pets",
+  "mascote": "F",
+  "pt": {
+    "titulo": "Que bolha você é com o gato no teclado?",
+    "lead": "Todo mundo que trabalha com gato em casa vira um destes 4 tipos. Qual é o seu?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Sua mesa de trabalho já foi pensada à prova de gato.",
+        "Você conhece a rotina do gato melhor que a sua agenda. Tem caminha do lado do notebook, horário de brincadeira antes da reunião e o teclado nunca fica dando sopa.",
+        "Prever onde o gato vai deitar.",
+        "Planejar tanto que monta um escritório pro gato.",
+        "Calma, a caminha dele tá aqui do lado."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhuma tecla apertada pelo gato passa sem você ver.",
+        "Quando o gato atravessa o teclado, você confere a tela inteira: mensagem enviada, aba fechada, planilha alterada. Com você, nenhum \"jjjjjjj\" chega no chefe.",
+        "Achar exatamente o que o gato fez.",
+        "Conferir o teclado toda vez que ele passa perto.",
+        "Peraí, quem mandou esse emoji?"
+      ],
+      "M": [
+        "O Maestro",
+        "Gato no colo, mouse na mão e reunião rolando.",
+        "Você digita com uma mão, faz carinho com a outra e ainda apresenta a pauta. O gato vira parte da equipe e a reunião segue sem perder o ritmo.",
+        "Trabalhar e cuidar do gato ao mesmo tempo.",
+        "Fazer tanta coisa que nem vê o gato pisando no Enter.",
+        "Pessoal, esse aqui é o estagiário."
+      ],
+      "F": [
+        "O Finalizador",
+        "Gato fora do teclado, tarefa entregue, vida que segue.",
+        "Você não faz drama. Tira o gato com carinho, apaga o que ele escreveu e termina o trabalho. Enquanto os outros pedem desculpas, você já entregou.",
+        "Resolver qualquer bagunça do gato em segundos.",
+        "Resolver tão rápido que esquece de salvar.",
+        "Apaguei. Próximo."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de estilo conforme o gato pede: planeja quando o dia tá cheio, confere quando ele pisa no teclado, faz tudo junto quando ele quer colo e resolve quando o prazo aperta.",
+        "Ser o colega de trabalho que o gato aprova.",
+        "Ninguém saber se você vai rir ou tirar o gato da mesa.",
+        "Depende. Ele mandou pra quem?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de deixar a mesa planejada.",
+      "D": "você não deixa nenhuma tecla do gato passar sem conferir.",
+      "M": "você dá conta do gato e do trabalho ao mesmo tempo.",
+      "F": "na hora certa, você tira o gato e entrega."
+    },
+    "Q": [
+      [
+        "O gato mandou \"ççççççç\" no grupo do trabalho. Você...",
+        {
+          "A": "Agora o notebook fica fechado",
+          "D": "Confiro o que mais ele mandou",
+          "M": "Peço desculpas e tiro o gato",
+          "F": "Apago e sigo o dia"
+        }
+      ],
+      [
+        "Hora de trabalhar e o gato sentou em cima do notebook. Você...",
+        {
+          "A": "Já montei uma caminha do lado da mesa pra isso",
+          "D": "Confiro se ele não apertou nada",
+          "M": "Trabalho com ele no colo e o mouse na outra mão",
+          "F": "Tiro com carinho e começo"
+        }
+      ],
+      [
+        "O gato aparece na câmera no meio da reunião. Você...",
+        {
+          "A": "Sigo o roteiro, eu já contava com isso",
+          "D": "Confiro se o microfone tá mudo",
+          "M": "Apresento o gato e continuo a pauta",
+          "F": "Tiro ele da câmera e sigo"
+        }
+      ],
+      [
+        "Seu papel numa casa com gato é...",
+        {
+          "A": "Quem organiza a rotina dele",
+          "D": "Quem descobre o que ele derrubou",
+          "M": "Quem dá comida, brinca e trabalha ao mesmo tempo",
+          "F": "Quem resolve qualquer bagunça na hora"
+        }
+      ],
+      [
+        "O gato derrubou sua caneca da mesa olhando pra você. Você...",
+        {
+          "A": "Por isso as canecas ficam longe da borda",
+          "D": "Confiro se molhou algum cabo",
+          "M": "Limpo, acalmo o gato e volto pra reunião",
+          "F": "Pano, pronto, próximo assunto"
+        }
+      ],
+      [
+        "O gato descobriu o atalho que fecha todas as abas. Você...",
+        {
+          "A": "Configuro o computador pra bloquear quando eu levanto",
+          "D": "Vou no histórico e recupero aba por aba",
+          "M": "Reabro tudo enquanto distraio ele com um brinquedo",
+          "F": "Reabro só o que importa e sigo"
+        }
+      ],
+      [
+        "Seu maior defeito com gato em casa:",
+        {
+          "A": "Planejo tanto que monto um escritório pra ele",
+          "D": "Confiro o teclado toda vez que ele passa",
+          "M": "Faço tanta coisa que nem vejo ele pisando no Enter",
+          "F": "Resolvo rápido e esqueço de salvar"
+        }
+      ],
+      [
+        "Fim do expediente. Você...",
+        {
+          "A": "Já deixo a mesa de amanhã à prova de gato",
+          "D": "Confiro se ele não mandou nada estranho hoje",
+          "M": "Desligo tudo e já vou brincar com ele",
+          "F": "Fecho o notebook e pronto, a mesa é dele"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble when the cat's on the keyboard?",
+    "lead": "Everyone who works from home with a cat turns into one of these 4 types. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "Your desk setup was designed to be cat-proof.",
+        "You know the cat's schedule better than your own calendar. There's a cat bed next to the laptop, playtime before every meeting, and the keyboard is never left unguarded.",
+        "Predicting exactly where the cat will lie down.",
+        "Planning so much you build the cat its own office.",
+        "Relax, his bed is right there next to me."
+      ],
+      "D": [
+        "The Detective",
+        "No key the cat presses gets past you.",
+        "When the cat walks across the keyboard, you check the whole screen: message sent, tab closed, spreadsheet edited. With you around, no \"jjjjjjj\" ever reaches the boss.",
+        "Finding exactly what the cat did.",
+        "Checking the keyboard every time he walks past.",
+        "Hang on, who sent that emoji?"
+      ],
+      "M": [
+        "The Maestro",
+        "Cat on your lap, mouse in hand, meeting in full swing.",
+        "You type with one hand, pet the cat with the other and still run the agenda. The cat becomes part of the team and the meeting doesn't miss a beat.",
+        "Working and looking after the cat at the same time.",
+        "Doing so much you don't notice him stepping on Enter.",
+        "Everyone, meet our new intern."
+      ],
+      "F": [
+        "The Finisher",
+        "Cat off the keyboard, task delivered, moving on.",
+        "No drama. You lift the cat off gently, delete whatever he typed and finish the job. While others are still apologising, you've already shipped it.",
+        "Fixing any cat chaos in seconds.",
+        "Fixing it so fast you forget to save.",
+        "Deleted. Next."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch style with whatever the cat throws at you: you plan when the day is packed, check when he walks on the keyboard, multitask when he wants a cuddle and just get it done when the deadline is close.",
+        "Being the coworker the cat approves of.",
+        "Nobody knowing if you'll laugh or move the cat.",
+        "Depends. Who did he send it to?"
+      ]
+    },
+    "S2": {
+      "A": "you still like your desk planned out.",
+      "D": "you never let a cat keystroke go unchecked.",
+      "M": "you handle the cat and the work at the same time.",
+      "F": "when it counts, you move the cat and deliver."
+    },
+    "Q": [
+      [
+        "The cat just sent \"jjjjjjj\" to the work chat. You...",
+        {
+          "A": "Laptop stays shut from now on",
+          "D": "Check what else he sent",
+          "M": "Say sorry and move the cat",
+          "F": "Delete it and move on"
+        }
+      ],
+      [
+        "Time to work and the cat is sitting on your laptop. You...",
+        {
+          "A": "Already put a cat bed next to the desk for this",
+          "D": "Check he didn't press anything",
+          "M": "Work with him on my lap and the mouse in my other hand",
+          "F": "Gently lift him off and start"
+        }
+      ],
+      [
+        "The cat walks into frame mid-meeting. You...",
+        {
+          "A": "Stick to the plan, I saw this coming",
+          "D": "Check my mic is on mute",
+          "M": "Introduce the cat and carry on with the agenda",
+          "F": "Move him out of shot and keep going"
+        }
+      ],
+      [
+        "In a home with a cat, you're...",
+        {
+          "A": "The one who runs his routine",
+          "D": "The one who finds out what he knocked over",
+          "M": "The one feeding, playing and working all at once",
+          "F": "The one who sorts out any mess on the spot"
+        }
+      ],
+      [
+        "The cat pushed your mug off the desk while staring at you. You...",
+        {
+          "A": "That's why mugs live far from the edge",
+          "D": "Check if any cables got wet",
+          "M": "Clean up, calm the cat, back to the meeting",
+          "F": "Cloth, done, next item"
+        }
+      ],
+      [
+        "The cat found the shortcut that closes every tab. You...",
+        {
+          "A": "Set the computer to lock whenever I get up",
+          "D": "Go through the history and restore tab by tab",
+          "M": "Reopen everything while distracting him with a toy",
+          "F": "Reopen only what matters and carry on"
+        }
+      ],
+      [
+        "Your biggest flaw with a cat at home:",
+        {
+          "A": "I plan so much I build him an office",
+          "D": "I check the keyboard every time he walks by",
+          "M": "I'm so busy I don't see him stepping on Enter",
+          "F": "I fix things fast and forget to save"
+        }
+      ],
+      [
+        "End of the workday. You...",
+        {
+          "A": "Cat-proof tomorrow's desk already",
+          "D": "Check he didn't send anything weird today",
+          "M": "Switch everything off and go play with him",
+          "F": "Close the laptop, the desk is his now"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "猫踩上键盘时你是哪个泡泡？",
+    "lead": "在家和猫一起上班的人，都会变成这4种之一。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "你的办公桌从一开始就是防猫设计。",
+        "你对猫的作息比对自己的日程还熟。电脑旁边放着猫窝，开会前先陪它玩一会儿，键盘从来不会无人看守。",
+        "预判猫会躺在哪里。",
+        "计划太多，给猫也弄了一间办公室。",
+        "别急，它的猫窝就在我旁边。"
+      ],
+      "D": [
+        "侦探",
+        "猫按下的每一个键，都逃不过你的眼睛。",
+        "猫一走过键盘，你就把整个屏幕检查一遍：有没有发出消息、关掉网页、改了表格。有你在，老板永远收不到一串“jjjjjjj”。",
+        "准确找出猫干了什么。",
+        "猫每路过一次，你就检查一次键盘。",
+        "等等，这个表情是谁发的？"
+      ],
+      "M": [
+        "指挥家",
+        "猫在腿上，鼠标在手，会议照常进行。",
+        "你一只手打字，一只手撸猫，还能主持会议。猫成了团队的一员，会议节奏一点没乱。",
+        "一边工作一边照顾猫。",
+        "忙到没发现猫踩了回车键。",
+        "各位，这是我们新来的实习生。"
+      ],
+      "F": [
+        "终结者",
+        "猫抱走，活干完，继续生活。",
+        "你不纠结。轻轻把猫抱下来，删掉它打的字，把活干完。别人还在道歉，你已经交差了。",
+        "几秒钟搞定猫闯的任何祸。",
+        "处理得太快，忘了保存。",
+        "删了。下一个。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你会根据猫的状态换风格：事情多时提前规划，猫踩键盘时仔细检查，猫要抱抱时一心多用，截止时间快到时直接搞定。",
+        "成为猫认可的同事。",
+        "别人猜不到你是会笑还是会把猫抱走。",
+        "看情况。它发给谁了？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢把桌面规划好。",
+      "D": "猫按的每个键你都要检查。",
+      "M": "你能同时搞定猫和工作。",
+      "F": "关键时刻，你抱走猫，把活交了。"
+    },
+    "Q": [
+      [
+        "猫在工作群里发了一串“ffffff”。你……",
+        {
+          "A": "以后电脑都合上",
+          "D": "看看它还发了什么",
+          "M": "道个歉，把猫抱走",
+          "F": "撤回，继续干活"
+        }
+      ],
+      [
+        "该上班了，猫坐在你的笔记本上。你……",
+        {
+          "A": "早就在桌边给它放了猫窝",
+          "D": "检查它有没有按到什么",
+          "M": "让它趴腿上，另一只手用鼠标",
+          "F": "轻轻抱走，开始干活"
+        }
+      ],
+      [
+        "开会开到一半，猫走进了镜头。你……",
+        {
+          "A": "按计划继续，我早料到了",
+          "D": "确认麦克风是不是静音",
+          "M": "介绍一下猫，接着讲议程",
+          "F": "把它抱出镜头，继续"
+        }
+      ],
+      [
+        "在养猫的家里，你是……",
+        {
+          "A": "安排它作息的人",
+          "D": "查出它打翻了什么的人",
+          "M": "同时喂猫、陪玩、上班的人",
+          "F": "当场收拾任何残局的人"
+        }
+      ],
+      [
+        "猫盯着你，把你的杯子推下了桌。你……",
+        {
+          "A": "所以杯子从来不放桌边",
+          "D": "检查有没有线被弄湿",
+          "M": "收拾好，安抚猫，回去开会",
+          "F": "抹布一擦，下一项"
+        }
+      ],
+      [
+        "猫发现了一键关掉所有网页的快捷键。你……",
+        {
+          "A": "设置成一离开座位就锁屏",
+          "D": "翻历史记录，一个个找回来",
+          "M": "一边用玩具逗它一边全部重新打开",
+          "F": "只打开重要的，继续"
+        }
+      ],
+      [
+        "家里有猫，你最大的毛病：",
+        {
+          "A": "计划太多，给猫弄了间办公室",
+          "D": "猫每路过一次就检查一次键盘",
+          "M": "忙到没看见它踩回车键",
+          "F": "处理太快，忘了保存"
+        }
+      ],
+      [
+        "下班了。你……",
+        {
+          "A": "先把明天的桌子做好防猫",
+          "D": "检查它今天有没有乱发东西",
+          "M": "关掉一切，去陪它玩",
+          "F": "合上电脑，桌子归它了"
+        }
+      ]
+    ]
+  }
+}

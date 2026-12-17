@@ -1,0 +1,384 @@
+{
+  "slug": "escalada-indoor",
+  "criado_em": "2026-12-17",
+  "categoria": "esporte",
+  "mascote": "A",
+  "pt": {
+    "titulo": "Que bolha você é na escalada indoor?",
+    "lead": "Todo ginásio de escalada tem os mesmos 4 tipos de escalador. Qual deles é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você sobe a parede inteira na cabeça antes de pôr a mão.",
+        "Pra você, cada via é um quebra-cabeça. Você estuda as agarras do chão, desenha o caminho no ar com as mãos e só sobe quando o plano tá pronto. Por isso quase nunca trava.",
+        "Achar o caminho que ninguém tinha visto.",
+        "Planejar tanto que a mão esfria antes de subir.",
+        "Calma, tô lendo a via."
+      ],
+      "D": [
+        "O Detetive",
+        "Nó, cadeirinha e mosquetão: tudo passa pelo seu olho.",
+        "Você confere o equipamento seu e o dos amigos, lê o nível de cada via e repara em cada agarra solta. Com você no grupo, todo mundo sobe tranquilo.",
+        "Deixar todo mundo seguro e confiante.",
+        "Conferir o nó tantas vezes que a fila cresce.",
+        "Peraí, deixa eu ver esse nó de novo."
+      ],
+      "M": [
+        "O Maestro",
+        "Você escala, dá dica e ainda filma a galera.",
+        "Você organiza a turma, divide as vias, segura a corda, tira as fotos e incentiva quem tá lá em cima, tudo ao mesmo tempo. O treino vira um rolê graças a você.",
+        "Fazer o grupo inteiro curtir o treino.",
+        "Conversar tanto que esquece de subir.",
+        "Vai, vai, pé na azul!"
+      ],
+      "F": [
+        "O Finalizador",
+        "Subiu, bateu no topo, próxima via.",
+        "Você não fica muito tempo olhando a parede. Calça a sapatilha, sobe e descobre o caminho no meio. Enquanto os outros estudam, você já tá descendo.",
+        "Chegar no topo antes de todo mundo.",
+        "Subir tão rápido que pega a agarra errada.",
+        "Topo! Quem é o próximo?"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de estilo conforme a parede pede: planeja nas vias difíceis, confere quando é a vez de segurar a corda, anima a turma quando o treino esfria e sobe direto quando é hora.",
+        "Ser o parceiro de corda que todo mundo quer.",
+        "Ninguém saber se você vai estudar a via ou já subir.",
+        "Depende. Qual é a cor da via?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de ler a via antes de subir.",
+      "D": "você não deixa nenhum nó passar sem conferir.",
+      "M": "você cuida da turma inteira ao mesmo tempo.",
+      "F": "na hora certa, você sobe e bate no topo."
+    },
+    "Q": [
+      [
+        "Você travou no alto da parede e a galera tá torcendo. Você...",
+        {
+          "A": "Penso no próximo passo",
+          "D": "Confiro a corda de novo",
+          "M": "Rio e peço dica pra galera",
+          "F": "Vou na próxima agarra"
+        }
+      ],
+      [
+        "Chegou no ginásio de escalada. Você...",
+        {
+          "A": "Escolho a via e estudo o caminho antes",
+          "D": "Confiro sapatilha, cadeirinha e nó",
+          "M": "Cumprimento todo mundo e ajudo a montar a corda",
+          "F": "Calço a sapatilha e já subo"
+        }
+      ],
+      [
+        "Um amigo vai segurar sua corda. Você...",
+        {
+          "A": "Combino os sinais antes de subir",
+          "D": "Confiro o nó dele e o meu",
+          "M": "Subo conversando com ele lá embaixo",
+          "F": "Confio e subo direto"
+        }
+      ],
+      [
+        "Seu papel na turma da escalada é...",
+        {
+          "A": "Quem estuda as vias",
+          "D": "Quem confere todos os equipamentos",
+          "M": "Quem organiza a turma, a água e as fotos",
+          "F": "Quem chega no topo primeiro"
+        }
+      ],
+      [
+        "Abriram uma via nova, cheia de agarras coloridas. Você...",
+        {
+          "A": "Desenho o caminho no ar com as mãos",
+          "D": "Confiro o nível e a cor certa",
+          "M": "Chamo a galera toda pra tentar junto",
+          "F": "Vou subindo e descubro no caminho"
+        }
+      ],
+      [
+        "Você escorregou a um passo do topo e ficou pendurado na corda. Você...",
+        {
+          "A": "Analiso onde errei e monto outro plano",
+          "D": "Peço pra ver o vídeo da tentativa",
+          "M": "Desço, incentivo o próximo e volto pra fila",
+          "F": "Peço pra tentar de novo na hora"
+        }
+      ],
+      [
+        "Seu maior defeito na escalada:",
+        {
+          "A": "Planejo tanto que a mão esfria",
+          "D": "Confiro o nó cinco vezes",
+          "M": "Converso tanto que esqueço de subir",
+          "F": "Subo rápido e pego a agarra errada"
+        }
+      ],
+      [
+        "Fim do treino. Você...",
+        {
+          "A": "Anoto as vias pra próxima vez",
+          "D": "Confiro se guardei todo o equipamento",
+          "M": "Organizo o lanche da turma",
+          "F": "Tiro a sapatilha e já marco o próximo"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble at indoor climbing?",
+    "lead": "Every climbing gym has the same 4 kinds of climbers. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You climb the whole wall in your head before touching it.",
+        "For you, every route is a puzzle. You study the holds from the ground, trace the moves in the air with your hands and only start once the plan is ready. That's why you rarely get stuck.",
+        "Spotting the line nobody else saw.",
+        "Planning so long your hands go cold.",
+        "Hang on, I'm reading the route."
+      ],
+      "D": [
+        "The Detective",
+        "Knot, harness, carabiner: nothing gets past you.",
+        "You check your gear and your friends' gear, read the grade of every route and notice any loose hold. With you in the group, everyone climbs with confidence.",
+        "Making everyone feel safe and confident.",
+        "Checking the knot so many times the queue grows.",
+        "Wait, let me look at that knot again."
+      ],
+      "M": [
+        "The Maestro",
+        "You climb, give tips and film everyone too.",
+        "You organise the group, split the routes, hold the rope, take the photos and cheer whoever's up top, all at once. Thanks to you, training turns into a hangout.",
+        "Making the whole group enjoy the session.",
+        "Chatting so much you forget to climb.",
+        "Go, go, foot on the blue one!"
+      ],
+      "F": [
+        "The Finisher",
+        "Up, top tapped, next route.",
+        "You don't spend long staring at the wall. Shoes on, up you go, and you figure out the moves halfway. While others are still studying, you're already lowering off.",
+        "Reaching the top before everyone else.",
+        "Climbing so fast you grab the wrong hold.",
+        "Top! Who's next?"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch style with whatever the wall needs: you plan on hard routes, check when it's your turn to hold the rope, hype the group when energy drops and just send it when it's time.",
+        "Being the climbing partner everyone wants.",
+        "Nobody knowing if you'll study the route or just go.",
+        "Depends. What colour is the route?"
+      ]
+    },
+    "S2": {
+      "A": "you still like to read the route before you climb.",
+      "D": "you never let a knot go unchecked.",
+      "M": "you look after the whole group at once.",
+      "F": "when it counts, you go up and tap the top."
+    },
+    "Q": [
+      [
+        "You're stuck high on the wall and everyone's cheering. You...",
+        {
+          "A": "Plan my next move",
+          "D": "Check the rope again",
+          "M": "Laugh and ask for tips",
+          "F": "Go for the next hold"
+        }
+      ],
+      [
+        "You arrive at the climbing gym. You...",
+        {
+          "A": "Pick a route and study it first",
+          "D": "Check shoes, harness and knot",
+          "M": "Say hi to everyone and help set up the rope",
+          "F": "Shoes on and straight up"
+        }
+      ],
+      [
+        "A friend is going to hold your rope. You...",
+        {
+          "A": "Agree on signals before I start",
+          "D": "Check their knot and mine",
+          "M": "Chat with them all the way up",
+          "F": "Trust them and go"
+        }
+      ],
+      [
+        "Your role in the climbing crew is...",
+        {
+          "A": "The one who studies the routes",
+          "D": "The one who checks all the gear",
+          "M": "The one sorting the group, the water and the photos",
+          "F": "The one who tops out first"
+        }
+      ],
+      [
+        "A new route just went up, full of colourful holds. You...",
+        {
+          "A": "Trace the moves in the air with my hands",
+          "D": "Check the grade and the right colour",
+          "M": "Get the whole group to try it together",
+          "F": "Start climbing and figure it out on the way"
+        }
+      ],
+      [
+        "You slipped one move from the top and you're hanging on the rope. You...",
+        {
+          "A": "Work out what went wrong and make a new plan",
+          "D": "Ask to watch the video of the attempt",
+          "M": "Come down, cheer the next climber and rejoin the queue",
+          "F": "Ask to go again right away"
+        }
+      ],
+      [
+        "Your biggest flaw at climbing:",
+        {
+          "A": "I plan so long my hands go cold",
+          "D": "I check the knot five times",
+          "M": "I chat so much I forget to climb",
+          "F": "I rush and grab the wrong hold"
+        }
+      ],
+      [
+        "End of the session. You...",
+        {
+          "A": "Write down the routes for next time",
+          "D": "Check I've packed all my gear",
+          "M": "Organise snacks for the group",
+          "F": "Shoes off and next session booked"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "室内攀岩时你是哪个泡泡？",
+    "lead": "每个攀岩馆里都有同样的4种攀岩者。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "还没碰到岩壁，你已经在脑子里爬完了一遍。",
+        "对你来说，每条线路都是一道谜题。你站在地上研究岩点，用手在空中比划动作，计划好了才开始爬。所以你很少卡住。",
+        "找到别人没看出来的路线。",
+        "想太久，手都凉了。",
+        "别急，我在读线。"
+      ],
+      "D": [
+        "侦探",
+        "绳结、安全带、铁锁：都要过你这一关。",
+        "你会检查自己和朋友的装备，看清每条线路的难度，还能发现松动的岩点。有你在，大家都爬得很安心。",
+        "让每个人都安心又有信心。",
+        "绳结查太多遍，后面排起了长队。",
+        "等等，让我再看一下这个结。"
+      ],
+      "M": [
+        "指挥家",
+        "你一边爬，一边指导，还顺便给大家拍视频。",
+        "你组织大家、分配线路、帮忙保护、拍照，还给上面的人加油，全都同时进行。有你在，训练变成了聚会。",
+        "让整个小组都爱上这次训练。",
+        "聊太嗨，忘了自己要爬。",
+        "加油加油，脚踩那个蓝色的！"
+      ],
+      "F": [
+        "终结者",
+        "爬上去，拍到顶，下一条。",
+        "你不会盯着岩壁看很久。穿上鞋就开爬，动作在半路上想。别人还在研究，你已经下来了。",
+        "比所有人都先登顶。",
+        "爬太快，抓错了岩点。",
+        "到顶了！下一个是谁？"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你会根据岩壁换风格：难线路时先规划，轮到你保护时仔细检查，大家没劲时活跃气氛，该冲的时候直接冲。",
+        "成为人人都想要的攀岩搭档。",
+        "别人猜不到你是要研究线路还是直接开爬。",
+        "看情况。这条线是什么颜色？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢先读线再爬。",
+      "D": "你不会让任何一个绳结不经检查。",
+      "M": "你能同时照顾整个小组。",
+      "F": "关键时刻，你直接冲顶。"
+    },
+    "Q": [
+      [
+        "你卡在岩壁高处，下面的人都在给你加油。你……",
+        {
+          "A": "想好下一步",
+          "D": "再检查一遍绳子",
+          "M": "笑着问大家怎么爬",
+          "F": "直接抓下一个点"
+        }
+      ],
+      [
+        "到了攀岩馆。你……",
+        {
+          "A": "先选好线路研究一下",
+          "D": "检查鞋、安全带和绳结",
+          "M": "跟大家打招呼，帮忙挂绳",
+          "F": "穿上鞋直接爬"
+        }
+      ],
+      [
+        "朋友要给你做保护。你……",
+        {
+          "A": "爬之前先约好手势",
+          "D": "检查他的结和我的结",
+          "M": "一路爬一路跟他聊天",
+          "F": "相信他，直接上"
+        }
+      ],
+      [
+        "在攀岩小组里，你是……",
+        {
+          "A": "研究线路的人",
+          "D": "检查所有装备的人",
+          "M": "安排大家、水和拍照的人",
+          "F": "第一个登顶的人"
+        }
+      ],
+      [
+        "新开了一条线，五颜六色的岩点。你……",
+        {
+          "A": "用手在空中比划动作",
+          "D": "确认难度和颜色",
+          "M": "叫上大家一起试",
+          "F": "边爬边想"
+        }
+      ],
+      [
+        "离顶只差一步，你一滑挂在了绳子上。你……",
+        {
+          "A": "想想哪里错了，重新规划",
+          "D": "要求看这次的视频",
+          "M": "下来给下一个人加油，再排队",
+          "F": "马上要求再来一次"
+        }
+      ],
+      [
+        "你攀岩最大的毛病：",
+        {
+          "A": "想太久，手都凉了",
+          "D": "一个结检查五遍",
+          "M": "聊太嗨，忘了自己要爬",
+          "F": "爬太急，抓错岩点"
+        }
+      ],
+      [
+        "训练结束了。你……",
+        {
+          "A": "记下线路，下次再来",
+          "D": "确认装备都收好了",
+          "M": "给大家安排吃的",
+          "F": "脱鞋，约好下一次"
+        }
+      ]
+    ]
+  }
+}

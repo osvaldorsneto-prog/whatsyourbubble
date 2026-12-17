@@ -1,0 +1,384 @@
+{
+  "slug": "torneira-pingando",
+  "criado_em": "2026-12-17",
+  "categoria": "casa",
+  "mascote": "D",
+  "pt": {
+    "titulo": "Que bolha você é com a torneira pingando?",
+    "lead": "Toda torneira pingando revela um destes 4 tipos de pessoa. Qual é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Antes de abrir a caixa de ferramentas, o conserto já tá planejado.",
+        "Você assiste ao tutorial, mede a peça, faz a lista da loja e escolhe o melhor dia. Quando você põe a mão na torneira, já sabe exatamente o que vai fazer.",
+        "Consertar de primeira, sem surpresa.",
+        "Planejar tanto que a torneira pinga mais uma semana.",
+        "Calma, tô vendo o vídeo até o fim."
+      ],
+      "D": [
+        "O Detetive",
+        "Você descobre de onde vem cada pingo.",
+        "Você desmonta com cuidado, confere cada borrachinha e acha o defeito que ninguém tinha visto. Com você, o pingo não volta.",
+        "Achar o problema de verdade.",
+        "Conferir tanto que desmonta o que tava bom.",
+        "Peraí, o pingo tá vindo daqui ou dali?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você conserta a torneira, faz o almoço e atende o telefone.",
+        "Pra você, conserto é mais uma tarefa da lista. Você troca a peça, seca o chão, mexe a panela e ainda aproveita pra ajeitar o chuveiro. A casa inteira sai ganhando.",
+        "Resolver várias coisas da casa de uma vez.",
+        "Começar três consertos e terminar um.",
+        "Já que tô com a chave na mão..."
+      ],
+      "F": [
+        "O Finalizador",
+        "Pingou, apertou, resolvido.",
+        "Você não espera o fim de semana. Pega a ferramenta, troca a borrachinha e pronto. Enquanto os outros ainda tão vendo o tutorial, a torneira já parou.",
+        "Acabar com o pingo no mesmo dia.",
+        "Apertar com tanta força que espana a rosca.",
+        "Pronto, parou. Próximo."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de estilo conforme a casa pede: planeja quando o conserto é grande, confere quando o defeito é misterioso, faz tudo junto quando o dia tá cheio e resolve na hora quando o pingo não deixa dormir.",
+        "Ser quem todo mundo chama quando algo pinga.",
+        "Ninguém saber se você vai ver o tutorial ou já apertar.",
+        "Depende. Pinga muito ou pouco?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de planejar o conserto antes.",
+      "D": "você não deixa nenhum pingo sem explicação.",
+      "M": "você cuida do conserto e da casa ao mesmo tempo.",
+      "F": "na hora certa, você aperta e pronto."
+    },
+    "Q": [
+      [
+        "Pinga. Pinga. Pinga. São 3 da manhã. Você...",
+        {
+          "A": "Planejo o conserto pra amanhã",
+          "D": "Conto o tempo entre os pingos",
+          "M": "Ponho um pano e um podcast",
+          "F": "Levanto e aperto a torneira"
+        }
+      ],
+      [
+        "Chegou a hora de consertar. Você...",
+        {
+          "A": "Vejo um tutorial e listo as peças",
+          "D": "Desmonto e confiro peça por peça",
+          "M": "Conserto enquanto cozinho e falo ao telefone",
+          "F": "Troco a borrachinha e pronto"
+        }
+      ],
+      [
+        "Na loja de material de construção, você...",
+        {
+          "A": "Levo a lista e a medida anotada",
+          "D": "Levo a peça velha na mão pra comparar",
+          "M": "Compro a peça e mais três coisas pra casa",
+          "F": "Pego a primeira que parece certa"
+        }
+      ],
+      [
+        "Quando algo quebra em casa, seu papel é...",
+        {
+          "A": "Quem planeja o conserto",
+          "D": "Quem descobre o que deu errado",
+          "M": "Quem cuida do conserto e do resto da casa",
+          "F": "Quem resolve no mesmo dia"
+        }
+      ],
+      [
+        "Você esqueceu de fechar o registro e a água espirrou na sua cara. Você...",
+        {
+          "A": "Eu tinha um plano B pra isso",
+          "D": "Confiro de onde veio o jato",
+          "M": "Fecho o registro, seco o chão e rio da situação",
+          "F": "Fecho o registro e termino o serviço"
+        }
+      ],
+      [
+        "Consertou, mas continua pingando, só que mais devagar. Você...",
+        {
+          "A": "Revejo o plano e compro a peça certa",
+          "D": "Cronometro os pingos pra ver se melhorou",
+          "M": "Ponho um copo embaixo e resolvo no fim de semana",
+          "F": "Aperto mais um pouquinho e pronto"
+        }
+      ],
+      [
+        "Seu maior defeito na hora do conserto:",
+        {
+          "A": "Planejo tanto que a torneira pinga mais uma semana",
+          "D": "Confiro tanto que desmonto o que tava bom",
+          "M": "Começo três consertos e termino um",
+          "F": "Aperto com força demais"
+        }
+      ],
+      [
+        "Torneira consertada. Você...",
+        {
+          "A": "Anoto quando vou trocar a peça de novo",
+          "D": "Fico escutando um tempo pra ter certeza",
+          "M": "Aproveito e conserto o chuveiro também",
+          "F": "Lavo as mãos nela e sigo a vida"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble with a dripping tap?",
+    "lead": "Every dripping tap reveals one of these 4 kinds of people. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "Before the toolbox is open, the repair is already planned.",
+        "You watch the tutorial, measure the part, write the shopping list and pick the best day. By the time you touch the tap, you know exactly what you're going to do.",
+        "Fixing it first time, no surprises.",
+        "Planning so long the tap drips for another week.",
+        "Hold on, I'm watching the video to the end."
+      ],
+      "D": [
+        "The Detective",
+        "You find out where every single drip comes from.",
+        "You take it apart carefully, check every washer and spot the fault nobody else saw. With you on the job, the drip doesn't come back.",
+        "Finding the real problem.",
+        "Checking so much you take apart what was fine.",
+        "Wait, is the drip coming from here or there?"
+      ],
+      "M": [
+        "The Maestro",
+        "You fix the tap, cook lunch and answer the phone.",
+        "For you, a repair is just one more thing on the list. You swap the part, mop the floor, stir the pan and fix the shower while you're at it. The whole house wins.",
+        "Sorting out lots of house jobs in one go.",
+        "Starting three repairs and finishing one.",
+        "Well, since I've got the wrench out..."
+      ],
+      "F": [
+        "The Finisher",
+        "Drip, tighten, sorted.",
+        "You don't wait for the weekend. Grab the tool, swap the washer, done. While others are still watching tutorials, the tap has already stopped.",
+        "Ending the drip the same day.",
+        "Tightening so hard you strip the thread.",
+        "There, it's stopped. Next."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch style with whatever the house needs: you plan big repairs, investigate mysterious leaks, multitask on busy days and fix it on the spot when the drip won't let you sleep.",
+        "Being the one everyone calls when something drips.",
+        "Nobody knowing if you'll watch a tutorial or just tighten it.",
+        "Depends. A big drip or a small one?"
+      ]
+    },
+    "S2": {
+      "A": "you still like to plan the repair first.",
+      "D": "you never leave a drip unexplained.",
+      "M": "you handle the repair and the house at the same time.",
+      "F": "when it counts, you just tighten it and move on."
+    },
+    "Q": [
+      [
+        "Drip. Drip. Drip. It's 3am. You...",
+        {
+          "A": "Plan the repair for tomorrow",
+          "D": "Time the gap between drips",
+          "M": "Towel down, podcast on",
+          "F": "Get up and tighten it"
+        }
+      ],
+      [
+        "Time to fix it. You...",
+        {
+          "A": "Watch a tutorial and list the parts",
+          "D": "Take it apart and check piece by piece",
+          "M": "Fix it while cooking and on the phone",
+          "F": "Swap the washer and done"
+        }
+      ],
+      [
+        "At the hardware store, you...",
+        {
+          "A": "Bring the list and the measurements",
+          "D": "Bring the old part to compare",
+          "M": "Buy the part plus three other things for the house",
+          "F": "Grab the first one that looks right"
+        }
+      ],
+      [
+        "When something breaks at home, you're...",
+        {
+          "A": "The one who plans the repair",
+          "D": "The one who works out what went wrong",
+          "M": "The one fixing it while running the rest of the house",
+          "F": "The one who sorts it the same day"
+        }
+      ],
+      [
+        "You forgot to turn off the water and it sprayed you in the face. You...",
+        {
+          "A": "I had a plan B for this",
+          "D": "Check where the spray came from",
+          "M": "Turn off the water, mop up and laugh about it",
+          "F": "Turn off the water and finish the job"
+        }
+      ],
+      [
+        "You fixed it, but it's still dripping, just slower. You...",
+        {
+          "A": "Rethink the plan and buy the right part",
+          "D": "Time the drips to see if it improved",
+          "M": "Put a glass under it and deal with it at the weekend",
+          "F": "Give it one more little turn and done"
+        }
+      ],
+      [
+        "Your biggest flaw when fixing things:",
+        {
+          "A": "I plan so long it drips for another week",
+          "D": "I check so much I take apart what was fine",
+          "M": "I start three repairs and finish one",
+          "F": "I tighten way too hard"
+        }
+      ],
+      [
+        "Tap fixed. You...",
+        {
+          "A": "Note down when to replace the part again",
+          "D": "Stand there listening for a while to be sure",
+          "M": "Fix the shower too while I'm at it",
+          "F": "Wash my hands in it and get on with life"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "水龙头一直滴水时你是哪个泡泡？",
+    "lead": "一个滴水的水龙头，就能看出你是这4种人里的哪一种。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "工具箱还没打开，维修方案已经想好了。",
+        "你会看教程、量尺寸、列购物清单，再挑个最合适的日子。等你动手的时候，每一步都已经心里有数。",
+        "一次修好，没有意外。",
+        "计划太久，水龙头又滴了一个星期。",
+        "别急，我把视频看完。"
+      ],
+      "D": [
+        "侦探",
+        "每一滴水从哪来，你都查得清清楚楚。",
+        "你会小心拆开，检查每一个垫圈，找到别人都没发现的毛病。你修过的，就不会再滴。",
+        "找到真正的问题。",
+        "查得太细，把本来好好的也拆了。",
+        "等等，水是从这里滴的还是那里？"
+      ],
+      "M": [
+        "指挥家",
+        "你一边修水龙头，一边做饭，还一边接电话。",
+        "对你来说，修东西只是清单上的又一项。你换零件、拖地、翻锅，顺手还把花洒也修了。整个家都跟着受益。",
+        "一次搞定好几件家务。",
+        "开始修三样，只修完一样。",
+        "反正扳手都拿出来了……"
+      ],
+      "F": [
+        "终结者",
+        "一滴，一拧，搞定。",
+        "你不会等到周末。拿起工具，换个垫圈，完事。别人还在看教程，水龙头已经不滴了。",
+        "当天就让它不再滴。",
+        "拧得太用力，把螺纹拧滑了。",
+        "好了，不滴了。下一个。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你会根据家里的情况换风格：大修时先规划，漏水奇怪时仔细查，忙的时候一心多用，吵得睡不着时当场修好。",
+        "成为家里一滴水就会被叫到的人。",
+        "别人猜不到你是先看教程还是直接上手。",
+        "看情况。滴得多还是少？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢先把维修计划好。",
+      "D": "你不会放过任何一滴来历不明的水。",
+      "M": "你能同时搞定维修和整个家。",
+      "F": "关键时刻，你直接拧紧，继续生活。"
+    },
+    "Q": [
+      [
+        "滴答。滴答。滴答。凌晨3点。你……",
+        {
+          "A": "计划明天修",
+          "D": "数一下滴水间隔",
+          "M": "垫块布，放个播客",
+          "F": "起床去拧紧"
+        }
+      ],
+      [
+        "该修了。你……",
+        {
+          "A": "看教程，列零件清单",
+          "D": "拆开，一个零件一个零件检查",
+          "M": "一边做饭一边打电话一边修",
+          "F": "换个垫圈，搞定"
+        }
+      ],
+      [
+        "在五金店里，你……",
+        {
+          "A": "带着清单和量好的尺寸",
+          "D": "拿着旧零件来对比",
+          "M": "买了零件，又顺手买了三样家里用的",
+          "F": "拿第一个看起来对的"
+        }
+      ],
+      [
+        "家里东西坏了，你是……",
+        {
+          "A": "计划怎么修的人",
+          "D": "查出哪里出问题的人",
+          "M": "一边修一边照顾全家的人",
+          "F": "当天就修好的人"
+        }
+      ],
+      [
+        "你忘了关总阀，水喷了你一脸。你……",
+        {
+          "A": "我早有B计划",
+          "D": "查查水是从哪喷出来的",
+          "M": "关阀、拖地，自己先笑了",
+          "F": "关上总阀，把活干完"
+        }
+      ],
+      [
+        "修好了，但还在滴，只是慢了点。你……",
+        {
+          "A": "重新想方案，买对的零件",
+          "D": "给滴水计时，看看有没有好转",
+          "M": "下面放个杯子，周末再弄",
+          "F": "再拧一点点，搞定"
+        }
+      ],
+      [
+        "你修东西时最大的毛病：",
+        {
+          "A": "计划太久，又滴了一个星期",
+          "D": "查得太细，把好的也拆了",
+          "M": "开始修三样，只修完一样",
+          "F": "拧得太用力"
+        }
+      ],
+      [
+        "水龙头修好了。你……",
+        {
+          "A": "记下下次什么时候换零件",
+          "D": "站着听一会儿，确认真的不滴了",
+          "M": "顺便把花洒也修了",
+          "F": "用它洗个手，继续生活"
+        }
+      ]
+    ]
+  }
+}
