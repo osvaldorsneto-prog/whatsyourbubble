@@ -1,0 +1,384 @@
+{
+  "slug": "gaveta-de-cabos",
+  "criado_em": "2026-12-18",
+  "categoria": "casa",
+  "mascote": "D",
+  "pt": {
+    "titulo": "Que bolha você é com a gaveta de cabos?",
+    "lead": "Toda casa tem aquela gaveta cheia de fios. Qual tipo de gente é você diante dela?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Cada cabo tem etiqueta, saquinho e lugar.",
+        "Pra você, a gaveta de cabos é um sistema. Tudo enroladinho, etiquetado e separado por tipo. Quando alguém precisa de um carregador, você sabe exatamente onde está.",
+        "Achar o cabo certo em dez segundos.",
+        "Passar a tarde etiquetando em vez de usar.",
+        "Esse aqui fica no saquinho azul, ok?"
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhum fio misterioso escapa da sua investigação.",
+        "Você testa cada cabo em cada aparelho até descobrir de onde ele veio. Já identificou o carregador de uma câmera que ninguém lembrava ter. Mistério, com você, não dura.",
+        "Descobrir de qual aparelho é cada fio.",
+        "Investigar tanto que a bateria acaba no meio.",
+        "Calma, deixa eu ver se esse é do roteador."
+      ],
+      "M": [
+        "O Maestro",
+        "Você desembola cinco cabos e ainda atende o celular.",
+        "Enquanto desenrola o nó, você carrega o fone, empresta um cabo pro vizinho e acha o controle perdido. A gaveta vira central de operações e tudo funciona.",
+        "Resolver a confusão de todo mundo ao mesmo tempo.",
+        "Emprestar tanto cabo que sobra nenhum pra você.",
+        "Precisa de qual? Tenho, empresto e ainda carrego."
+      ],
+      "F": [
+        "O Finalizador",
+        "Cabo que não serve vai embora hoje.",
+        "Você não fica guardando fio \"pra um dia\". Testou, não serviu, tchau. Graças a você a gaveta fecha de novo e ainda sobra espaço.",
+        "Fazer a gaveta fechar de verdade.",
+        "Doar o cabo que alguém ia precisar amanhã.",
+        "Não serve? Já era."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a gaveta pede: organiza quando dá, investiga quando aparece um fio estranho, ajuda todo mundo quando a casa toda precisa de carregador e desapega quando é hora.",
+        "Ser o que a gaveta precisa naquele dia.",
+        "Ninguém saber se você guarda ou joga fora.",
+        "Depende. Qual aparelho tá sem bateria?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo no lugar.",
+      "D": "você não deixa nenhum fio sem explicação.",
+      "M": "você resolve mil cabos ao mesmo tempo.",
+      "F": "na hora certa, você desapega."
+    },
+    "Q": [
+      [
+        "Você acha um cabo misterioso na gaveta. Faz o quê?",
+        {
+          "A": "Etiqueto e guardo no lugar certo",
+          "D": "Testo em tudo até descobrir",
+          "M": "Uso pra amarrar outros três",
+          "F": "Jogo fora sem pensar duas vezes"
+        }
+      ],
+      [
+        "O celular tá com 2% e o carregador sumiu. Você...",
+        {
+          "A": "Vou na caixinha marcada \"carregadores\"",
+          "D": "Confiro qual cabo encaixa direitinho",
+          "M": "Pego um emprestado e sigo no que tava fazendo",
+          "F": "Ligo no primeiro que encaixar"
+        }
+      ],
+      [
+        "Os fios saíram todos embolados num nó só. Você...",
+        {
+          "A": "Desfaço com calma e enrolo cada um",
+          "D": "Sigo cada fio pra ver onde vai dar",
+          "M": "Desembolo enquanto vejo uma série",
+          "F": "Puxo o que eu preciso e pronto"
+        }
+      ],
+      [
+        "Alguém pede um cabo emprestado. Você...",
+        {
+          "A": "Empresto e anoto quem levou",
+          "D": "Pergunto pra qual aparelho, pra dar o certo",
+          "M": "Empresto dois, vai que precisa",
+          "F": "Falo \"pode ficar\""
+        }
+      ],
+      [
+        "Achou três carregadores iguais. Você pensa:",
+        {
+          "A": "\"Um pra cada cômodo, perfeito\"",
+          "D": "\"Será que algum tá com defeito?\"",
+          "M": "\"Já sei quem tava precisando\"",
+          "F": "\"Fico com um, o resto vai embora\""
+        }
+      ],
+      [
+        "Dia de arrumar a gaveta. Seu método:",
+        {
+          "A": "Separo por tipo, tamanho e cor",
+          "D": "Testo um por um antes de guardar",
+          "M": "Arrumo a gaveta e o resto da estante junto",
+          "F": "Tudo numa caixa, tampa e acabou"
+        }
+      ],
+      [
+        "Seu maior defeito com cabos:",
+        {
+          "A": "Etiqueto tanto que demoro pra usar",
+          "D": "Testo tanto que perco a tarde",
+          "M": "Empresto tanto que fico sem",
+          "F": "Jogo fora o que ia servir"
+        }
+      ],
+      [
+        "A gaveta finalmente fecha. Você...",
+        {
+          "A": "Tiro uma foto pra lembrar a organização",
+          "D": "Confiro se não ficou nada essencial de fora",
+          "M": "Já parto pra gaveta da cozinha",
+          "F": "Fecho e nunca mais penso nisso"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble with the cable drawer?",
+    "lead": "Every home has that drawer full of mystery cables. Which kind of person are you around it?",
+    "T": {
+      "A": [
+        "The Architect",
+        "Every cable has a label, a bag and a spot.",
+        "To you, the cable drawer is a system. Neatly coiled, labelled and sorted by type. When someone needs a charger, you know exactly where it is.",
+        "Finding the right cable in ten seconds.",
+        "Spending the afternoon labelling instead of using.",
+        "This one lives in the blue bag, okay?"
+      ],
+      "D": [
+        "The Detective",
+        "No mystery wire escapes your investigation.",
+        "You test every cable in every device until you work out where it came from. You once identified the charger for a camera nobody remembered owning. Mysteries don't last around you.",
+        "Working out which device every wire belongs to.",
+        "Investigating so long the battery runs out.",
+        "Hang on, let me check if this is the router's."
+      ],
+      "M": [
+        "The Maestro",
+        "You untangle five cables and still answer the phone.",
+        "While you work on the knot, you charge your headphones, lend a cable to the neighbour and find the lost remote. The drawer becomes mission control and everything works.",
+        "Sorting out everyone's mess at once.",
+        "Lending out so many cables you've got none left.",
+        "Which one do you need? Got it, lending it, charging it."
+      ],
+      "F": [
+        "The Finisher",
+        "If a cable's useless, it's gone today.",
+        "You don't keep wires \"just in case\". Tested it, didn't work, bye. Thanks to you the drawer actually closes again, with room to spare.",
+        "Making the drawer actually close.",
+        "Giving away the cable someone needs tomorrow.",
+        "Doesn't work? Gone."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the drawer needs: you organise when you can, investigate when a strange wire turns up, help everyone when the whole house needs a charger and let go when it's time.",
+        "Being whatever the drawer needs that day.",
+        "Nobody knowing if you'll keep it or bin it.",
+        "Depends. What's out of battery?"
+      ]
+    },
+    "S2": {
+      "A": "you still like everything in its place.",
+      "D": "you don't leave any wire unexplained.",
+      "M": "you handle a thousand cables at once.",
+      "F": "when it counts, you let things go."
+    },
+    "Q": [
+      [
+        "You find a mystery cable in the drawer. Now what?",
+        {
+          "A": "Label it and put it in the right spot",
+          "D": "Test it on everything until I know",
+          "M": "Use it to tie up three others",
+          "F": "Bin it without a second thought"
+        }
+      ],
+      [
+        "Phone's on 2% and the charger has vanished. You...",
+        {
+          "A": "Go to the box marked \"chargers\"",
+          "D": "Check which cable fits properly",
+          "M": "Borrow one and carry on with what I was doing",
+          "F": "Plug into the first one that fits"
+        }
+      ],
+      [
+        "All the wires came out in one giant knot. You...",
+        {
+          "A": "Undo it calmly and coil each one",
+          "D": "Follow each wire to see where it ends",
+          "M": "Untangle it while watching a show",
+          "F": "Yank out the one I need, done"
+        }
+      ],
+      [
+        "Someone asks to borrow a cable. You...",
+        {
+          "A": "Lend it and note who took it",
+          "D": "Ask which device, so I give the right one",
+          "M": "Lend two, just in case",
+          "F": "Say \"keep it\""
+        }
+      ],
+      [
+        "You find three identical chargers. You think:",
+        {
+          "A": "\"One for each room, perfect\"",
+          "D": "\"Is one of them faulty?\"",
+          "M": "\"I know exactly who needed one\"",
+          "F": "\"Keeping one, the rest can go\""
+        }
+      ],
+      [
+        "Drawer-tidying day. Your method:",
+        {
+          "A": "Sort by type, length and colour",
+          "D": "Test each one before putting it back",
+          "M": "Tidy the drawer and the whole shelf too",
+          "F": "Everything in a box, lid on, done"
+        }
+      ],
+      [
+        "Your biggest flaw with cables:",
+        {
+          "A": "I label so much it takes ages to use them",
+          "D": "I test so much I lose the afternoon",
+          "M": "I lend so many I run out",
+          "F": "I throw out the one that was useful"
+        }
+      ],
+      [
+        "The drawer finally closes. You...",
+        {
+          "A": "Take a photo to remember the layout",
+          "D": "Check nothing important got left out",
+          "M": "Move straight on to the kitchen drawer",
+          "F": "Shut it and never think about it again"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "面对一抽屉数据线，你是哪个泡泡？",
+    "lead": "每个家里都有一个塞满线的抽屉。面对它，你是哪种人？",
+    "T": {
+      "A": [
+        "建筑师",
+        "每根线都有标签、袋子和固定位置。",
+        "对你来说，数据线抽屉是一套系统。卷得整整齐齐、贴好标签、按种类分好。谁要充电器，你都知道在哪。",
+        "十秒内找到对的那根线。",
+        "整个下午都在贴标签，线却没用上。",
+        "这根放蓝色袋子里，记住了吗？"
+      ],
+      "D": [
+        "侦探",
+        "任何来路不明的线都逃不过你的调查。",
+        "你会把每根线插到每个设备上试，直到查出它的来历。你曾经认出一台大家都忘了的相机的充电器。在你这儿，谜团撑不了多久。",
+        "查清每根线属于哪个设备。",
+        "查得太久，手机都没电了。",
+        "等等，我看看这根是不是路由器的。"
+      ],
+      "M": [
+        "指挥家",
+        "你一边解五根线，一边还能接电话。",
+        "解线结的同时，你给耳机充上电、借邻居一根线、还顺手找到了丢失的遥控器。抽屉变成指挥中心，一切照常运转。",
+        "同时解决所有人的麻烦。",
+        "借出去太多线，自己反而没得用。",
+        "要哪根？有，借你，顺便充上。"
+      ],
+      "F": [
+        "终结者",
+        "没用的线，今天就走。",
+        "你不会把线留着“以防万一”。试过了，不行，拜拜。多亏了你，抽屉终于又能关上，还空出了位置。",
+        "让抽屉真正关得上。",
+        "把明天有人要用的线送走了。",
+        "不能用？扔了。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据抽屉的需要切换角色：有空就整理，冒出怪线就调查，全家都找充电器时帮所有人，该放手时就放手。",
+        "成为那天抽屉最需要的人。",
+        "没人知道你是爱留还是爱扔。",
+        "看情况。哪个设备没电了？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢一切各归其位。",
+      "D": "你不会放过任何一根说不清的线。",
+      "M": "你能同时搞定一千根线。",
+      "F": "关键时刻，你懂得放手。"
+    },
+    "Q": [
+      [
+        "抽屉里翻出一根来路不明的线。你会？",
+        {
+          "A": "贴上标签，放回该放的地方",
+          "D": "每个设备都插一遍，直到查清",
+          "M": "拿它把另外三根捆起来",
+          "F": "想都不想直接扔掉"
+        }
+      ],
+      [
+        "手机只剩2%，充电器不见了。你……",
+        {
+          "A": "去找写着“充电器”的那个盒子",
+          "D": "先确认哪根线插得最合适",
+          "M": "借一根，接着忙手上的事",
+          "F": "插上第一根能插的"
+        }
+      ],
+      [
+        "所有线缠成了一个大疙瘩。你……",
+        {
+          "A": "慢慢解开，每根卷好",
+          "D": "顺着每根线看它通到哪",
+          "M": "边追剧边解",
+          "F": "把要用的那根拽出来就行"
+        }
+      ],
+      [
+        "有人找你借线。你……",
+        {
+          "A": "借出去，顺手记下谁拿的",
+          "D": "先问是哪个设备，给对的那根",
+          "M": "借两根，以防万一",
+          "F": "说一句“送你了”"
+        }
+      ],
+      [
+        "翻出三个一模一样的充电器。你心想：",
+        {
+          "A": "“正好每个房间一个”",
+          "D": "“会不会有一个是坏的？”",
+          "M": "“我知道谁正需要”",
+          "F": "“留一个，其他的走人”"
+        }
+      ],
+      [
+        "整理抽屉日。你的方法：",
+        {
+          "A": "按种类、长度和颜色分好",
+          "D": "每根都试一遍再放回去",
+          "M": "抽屉和整个书架一起收拾",
+          "F": "全丢进一个盒子，盖上完事"
+        }
+      ],
+      [
+        "你对付数据线最大的毛病：",
+        {
+          "A": "标签贴太多，用起来反而慢",
+          "D": "试太多，一下午就没了",
+          "M": "借出去太多，自己没得用",
+          "F": "把有用的那根扔了"
+        }
+      ],
+      [
+        "抽屉终于关上了。你……",
+        {
+          "A": "拍张照，记住摆放方式",
+          "D": "检查有没有重要的线被落下",
+          "M": "马上转战厨房的抽屉",
+          "F": "关上，从此不再想它"
+        }
+      ]
+    ]
+  }
+}

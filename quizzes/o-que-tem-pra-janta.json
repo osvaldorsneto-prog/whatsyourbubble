@@ -1,0 +1,384 @@
+{
+  "slug": "o-que-tem-pra-janta",
+  "criado_em": "2026-12-18",
+  "categoria": "familia",
+  "mascote": "A",
+  "pt": {
+    "titulo": "Que bolha você é na hora da janta?",
+    "lead": "Toda casa ouve a mesma pergunta às 19h: \"o que tem pra janta?\". Qual é a sua resposta?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "O cardápio da semana já tá colado na geladeira.",
+        "Pra você, a janta começa no domingo, com a lista do mercado e o cardápio da semana. Ninguém fica perguntando o que tem, porque tá escrito. Em casa, todo mundo come bem graças ao seu plano.",
+        "Nunca deixar a família sem resposta.",
+        "Sofrer quando alguém quer trocar a segunda pela quarta.",
+        "Hoje é quinta, então é dia de sopa."
+      ],
+      "D": [
+        "O Detetive",
+        "Você abre a geladeira como quem abre um caso.",
+        "Você confere o que tem, o que tá perto de vencer e o que sobrou de ontem. Com três ingredientes esquecidos, você descobre uma janta inteira. Nada se perde na sua cozinha.",
+        "Achar a janta escondida na geladeira.",
+        "Cheirar tanto o pote que a fome passa.",
+        "Peraí, esse arroz é de quando?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você mexe a panela, ajuda no dever e põe a mesa.",
+        "Na hora da janta você está em todo lugar: fogo ligado, conversa rolando, alguém pondo os pratos porque você pediu. A cozinha vira um palco e você rege tudo.",
+        "Fazer a janta e a família andarem juntas.",
+        "Deixar o arroz grudar porque foi atender a porta.",
+        "Alguém vê o forno? Já volto, tô no telefone."
+      ],
+      "F": [
+        "O Finalizador",
+        "Janta feita é melhor que janta perfeita.",
+        "Você não fica debatendo cardápio. Ovo, arroz, o que tiver: em quinze minutos tá todo mundo comendo. Enquanto os outros pensam, você já serviu.",
+        "Pôr comida na mesa rapidinho.",
+        "Repetir o ovo mexido pela terceira vez na semana.",
+        "Tem ovo? Então tem janta."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme o dia pede: planeja quando a semana é corrida, investiga a geladeira quando ela tá vazia, comanda a cozinha quando tem visita e resolve em dez minutos quando a fome aperta.",
+        "Ser a janta que a casa precisa naquele dia.",
+        "Ninguém saber se hoje vai ter banquete ou miojo.",
+        "Depende. Quem tá com mais fome?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta da semana planejada.",
+      "D": "você confere tudo antes de pôr na panela.",
+      "M": "você cuida de mil coisas na cozinha.",
+      "F": "na hora da fome, você resolve."
+    },
+    "Q": [
+      [
+        "Alguém pergunta \"o que tem pra janta?\". Você...",
+        {
+          "A": "Aponto pro cardápio na geladeira",
+          "D": "Abro a geladeira pra investigar",
+          "M": "Ponho água pra ferver e penso depois",
+          "F": "Faço um ovo e tá resolvido"
+        }
+      ],
+      [
+        "Na hora de ir ao mercado, você...",
+        {
+          "A": "Levo a lista separada por corredor",
+          "D": "Confiro validade e preço de tudo",
+          "M": "Vou ao mercado, à farmácia e à padaria na mesma volta",
+          "F": "Pego o de sempre e volto rápido"
+        }
+      ],
+      [
+        "Sobrou comida de ontem. Você...",
+        {
+          "A": "Já estava no plano: hoje é dia de sobras",
+          "D": "Cheiro e confiro antes de aquecer",
+          "M": "Misturo tudo e invento um prato novo",
+          "F": "Esquento e sirvo, sem cerimônia"
+        }
+      ],
+      [
+        "Todo mundo quer uma coisa diferente pra janta. Você...",
+        {
+          "A": "Faço um rodízio: cada dia um escolhe",
+          "D": "Pergunto o motivo de cada pedido",
+          "M": "Faço uma base e cada um monta o seu",
+          "F": "Decido eu e pronto"
+        }
+      ],
+      [
+        "O arroz grudou no fundo da panela. Você pensa:",
+        {
+          "A": "\"Da próxima vez, timer\"",
+          "D": "\"Foi o fogo ou a água?\"",
+          "M": "\"Ninguém percebe se eu servir rápido\"",
+          "F": "\"Crocante é estilo\""
+        }
+      ],
+      [
+        "Seu papel na janta em família é...",
+        {
+          "A": "Quem decidiu o cardápio",
+          "D": "Quem prova o tempero antes de servir",
+          "M": "Quem cozinha, conversa e põe a mesa",
+          "F": "Quem garante que saiu na hora"
+        }
+      ],
+      [
+        "Seu maior defeito na cozinha:",
+        {
+          "A": "Planejo tanto que não aceito improviso",
+          "D": "Confiro tanto que a comida esfria",
+          "M": "Faço mil coisas e esqueço o forno",
+          "F": "Repito o mesmo prato a semana toda"
+        }
+      ],
+      [
+        "A janta acabou. Você...",
+        {
+          "A": "Já penso no cardápio de amanhã",
+          "D": "Confiro se guardaram tudo direito",
+          "M": "Organizo quem lava, quem seca e quem guarda",
+          "F": "Lavo tudo rapidinho e vou deitar"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble at dinner time?",
+    "lead": "Every home hears the same question at 7pm: \"what's for dinner?\". What's your answer?",
+    "T": {
+      "A": [
+        "The Architect",
+        "The weekly meal plan is already on the fridge.",
+        "For you, dinner starts on Sunday, with the shopping list and the meal plan for the week. Nobody asks what's for dinner, because it's written down. Everyone eats well thanks to your plan.",
+        "Never leaving the family without an answer.",
+        "Suffering when someone swaps Monday for Wednesday.",
+        "It's Thursday, so it's soup night."
+      ],
+      "D": [
+        "The Detective",
+        "You open the fridge like you're opening a case.",
+        "You check what's there, what's about to go off and what's left from yesterday. From three forgotten ingredients, you uncover a whole dinner. Nothing goes to waste in your kitchen.",
+        "Finding the dinner hiding in the fridge.",
+        "Sniffing the container so long you lose your appetite.",
+        "Hang on, when is this rice from?"
+      ],
+      "M": [
+        "The Maestro",
+        "You stir the pot, help with homework and set the table.",
+        "At dinner time you're everywhere: hob on, chat going, someone laying the table because you asked. The kitchen becomes a stage and you run the show.",
+        "Keeping dinner and the family moving together.",
+        "Letting the rice stick because you answered the door.",
+        "Can someone check the oven? Back in a sec, on the phone."
+      ],
+      "F": [
+        "The Finisher",
+        "A cooked dinner beats a perfect dinner.",
+        "You don't debate the menu. Eggs, rice, whatever's there: in fifteen minutes everyone's eating. While others are still thinking, you've already served.",
+        "Getting food on the table, fast.",
+        "Doing scrambled eggs for the third time this week.",
+        "Got eggs? Then we've got dinner."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the day needs: you plan when the week is busy, investigate the fridge when it's empty, run the kitchen when there are guests and sort it in ten minutes when everyone's starving.",
+        "Being the dinner the house needs that day.",
+        "Nobody knowing if tonight's a feast or instant noodles.",
+        "Depends. Who's hungriest?"
+      ]
+    },
+    "S2": {
+      "A": "you still like the week planned out.",
+      "D": "you check everything before it goes in the pan.",
+      "M": "you juggle a thousand things in the kitchen.",
+      "F": "when hunger hits, you sort it."
+    },
+    "Q": [
+      [
+        "Someone asks \"what's for dinner?\". You...",
+        {
+          "A": "Point at the meal plan on the fridge",
+          "D": "Open the fridge to investigate",
+          "M": "Boil some water and figure it out later",
+          "F": "Make eggs, sorted"
+        }
+      ],
+      [
+        "When you go food shopping, you...",
+        {
+          "A": "Bring a list sorted by aisle",
+          "D": "Check the dates and prices on everything",
+          "M": "Hit the shop, the pharmacy and the bakery in one trip",
+          "F": "Grab the usual and get back fast"
+        }
+      ],
+      [
+        "There are leftovers from yesterday. You...",
+        {
+          "A": "It was in the plan: tonight's leftovers night",
+          "D": "Sniff and check before reheating",
+          "M": "Mix it all up into a brand-new dish",
+          "F": "Heat it up and serve, no fuss"
+        }
+      ],
+      [
+        "Everyone wants something different for dinner. You...",
+        {
+          "A": "Set up a rota: everyone picks one night",
+          "D": "Ask why each person wants what they want",
+          "M": "Make a base and let everyone build their own",
+          "F": "I decide, end of story"
+        }
+      ],
+      [
+        "The rice stuck to the bottom of the pan. You think:",
+        {
+          "A": "\"Timer next time\"",
+          "D": "\"Was it the heat or the water?\"",
+          "M": "\"Nobody notices if I serve fast\"",
+          "F": "\"Crispy is a style\""
+        }
+      ],
+      [
+        "Your role at family dinner is...",
+        {
+          "A": "The one who decided the menu",
+          "D": "The one who tastes the seasoning first",
+          "M": "The one cooking, chatting and setting the table",
+          "F": "The one making sure it's on time"
+        }
+      ],
+      [
+        "Your biggest flaw in the kitchen:",
+        {
+          "A": "I plan so much I can't improvise",
+          "D": "I check so much the food goes cold",
+          "M": "I do a hundred things and forget the oven",
+          "F": "I make the same dish all week"
+        }
+      ],
+      [
+        "Dinner's over. You...",
+        {
+          "A": "Already thinking about tomorrow's menu",
+          "D": "Check everything got put away properly",
+          "M": "Organise who washes, who dries, who puts away",
+          "F": "Wash up quickly and head to bed"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "晚饭时间，你是哪个泡泡？",
+    "lead": "每个家里晚上七点都会响起同一句话：“晚饭吃什么？”你的回答是？",
+    "T": {
+      "A": [
+        "建筑师",
+        "一周菜单早就贴在冰箱上了。",
+        "对你来说，晚饭从周日就开始了：购物清单加一周菜单。没人需要问晚饭吃什么，因为都写好了。全家吃得好，靠的就是你的计划。",
+        "永远不让家人没有答案。",
+        "有人想把周一和周三的菜对调时会很痛苦。",
+        "今天周四，所以喝汤。"
+      ],
+      "D": [
+        "侦探",
+        "你打开冰箱，就像打开一桩案子。",
+        "你会检查有什么、什么快过期、昨天剩了什么。三样被遗忘的食材，你就能破解出一顿完整的晚饭。你的厨房里什么都不会浪费。",
+        "找到藏在冰箱里的晚饭。",
+        "闻饭盒闻太久，把胃口都闻没了。",
+        "等等，这碗米饭是哪天的？"
+      ],
+      "M": [
+        "指挥家",
+        "你一边搅锅，一边辅导作业，一边摆桌子。",
+        "晚饭时间你无处不在：火开着，聊天没停，有人在摆碗筷，因为是你安排的。厨房变成舞台，你指挥全场。",
+        "让晚饭和全家一起顺利运转。",
+        "去开个门，米饭就粘锅了。",
+        "谁看一下烤箱？我接个电话马上回来。"
+      ],
+      "F": [
+        "终结者",
+        "做好的晚饭胜过完美的晚饭。",
+        "你不讨论菜单。鸡蛋、米饭、有什么做什么：十五分钟后全家开吃。别人还在想，你已经端上桌了。",
+        "最快把饭端上桌。",
+        "一周第三次做炒蛋。",
+        "有鸡蛋？那就有晚饭。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据当天的需要切换角色：忙碌的一周就提前规划，冰箱空了就去调查，来客人时指挥厨房，大家饿坏时十分钟搞定。",
+        "成为那天家里最需要的那顿晚饭。",
+        "没人知道今晚是大餐还是泡面。",
+        "看情况。谁最饿？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢把一周安排好。",
+      "D": "下锅之前你都要检查一遍。",
+      "M": "你在厨房里能同时顾好一千件事。",
+      "F": "饿的时候，你直接搞定。"
+    },
+    "Q": [
+      [
+        "有人问“晚饭吃什么？”你……",
+        {
+          "A": "指指冰箱上的菜单",
+          "D": "打开冰箱开始调查",
+          "M": "先烧上水，边烧边想",
+          "F": "炒个蛋，搞定"
+        }
+      ],
+      [
+        "去超市买菜时，你……",
+        {
+          "A": "带着按货架分好的清单",
+          "D": "每样都看日期和价格",
+          "M": "超市、药店、面包店一趟全跑完",
+          "F": "拿老几样，速去速回"
+        }
+      ],
+      [
+        "昨天的饭菜还剩着。你……",
+        {
+          "A": "早在计划里了：今天吃剩菜",
+          "D": "先闻一闻、看一看再热",
+          "M": "全混在一起，发明一道新菜",
+          "F": "热一热直接上桌"
+        }
+      ],
+      [
+        "晚饭每个人想吃的都不一样。你……",
+        {
+          "A": "排个轮值：每人选一天",
+          "D": "问清楚每个人为什么想吃那个",
+          "M": "做个底，大家自己搭配",
+          "F": "我说了算"
+        }
+      ],
+      [
+        "米饭粘锅底了。你心想：",
+        {
+          "A": "“下次定个闹钟”",
+          "D": "“是火太大还是水太少？”",
+          "M": "“端得快就没人发现”",
+          "F": "“锅巴也是一种风格”"
+        }
+      ],
+      [
+        "家庭晚饭里，你的角色是……",
+        {
+          "A": "定菜单的那个人",
+          "D": "上桌前先尝咸淡的那个人",
+          "M": "边做饭边聊天边摆桌的那个人",
+          "F": "保证准时开饭的那个人"
+        }
+      ],
+      [
+        "你在厨房里最大的毛病：",
+        {
+          "A": "计划太多，接受不了临时变化",
+          "D": "检查太多，菜都凉了",
+          "M": "同时做太多事，忘了烤箱",
+          "F": "一整周都做同一道菜"
+        }
+      ],
+      [
+        "晚饭吃完了。你……",
+        {
+          "A": "已经在想明天的菜单",
+          "D": "检查东西有没有收好",
+          "M": "安排谁洗碗、谁擦干、谁收拾",
+          "F": "快速洗完碗，上床休息"
+        }
+      ]
+    ]
+  }
+}

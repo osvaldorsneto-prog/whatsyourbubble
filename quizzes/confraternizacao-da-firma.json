@@ -1,0 +1,384 @@
+{
+  "slug": "confraternizacao-da-firma",
+  "criado_em": "2026-12-18",
+  "categoria": "trabalho",
+  "mascote": "M",
+  "pt": {
+    "titulo": "Que bolha você é na confraternização da firma?",
+    "lead": "Fim de ano, festa do trabalho e os mesmos 4 tipos de colega. Qual deles é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você montou a planilha da festa em outubro.",
+        "Pra você, festa boa tem cronograma. Lugar reservado, lista de quem vai, horário do sorteio. Quando a firma confia a confraternização a você, tudo acontece na hora certa.",
+        "Fazer a festa sair do papel sem susto.",
+        "Cobrar confirmação de presença no corredor.",
+        "Quem ainda não respondeu a enquete?"
+      ],
+      "D": [
+        "O Detetive",
+        "Você confere o cardápio, a conta e o sorteio.",
+        "Você checa se o restaurante tem opção pra todo mundo, se a vaquinha fechou e se o sorteio foi justo. Graças a você, ninguém sai da festa reclamando.",
+        "Pegar o problema antes de virar fofoca.",
+        "Recontar a vaquinha no meio da sobremesa.",
+        "Peraí, o meu nome tava no sorteio?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você anima a mesa, organiza a foto e puxa o karaokê.",
+        "Você circula por todas as mesas, apresenta o estagiário pro diretor, junta a turma pra foto e ainda escolhe a próxima música. A festa só tem clima porque você está nela.",
+        "Fazer setores que nunca se falam virarem amigos.",
+        "Esquecer de comer porque tava em todo lugar.",
+        "Bora todo mundo pra foto! Depois tem karaokê!"
+      ],
+      "F": [
+        "O Finalizador",
+        "Você resolve o que falta e ainda chega no horário.",
+        "Faltou o presente do amigo secreto? Você compra no caminho. O som não liga? Você põe a playlist do celular. Enquanto a comissão debate, a festa já começou com você.",
+        "Destravar qualquer pepino em cinco minutos.",
+        "Decidir o lugar antes de ouvir todo mundo.",
+        "Deixa comigo, já resolvi."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a festa pede: planeja quando ninguém se mexe, confere quando a conta não fecha, anima quando o clima tá parado e resolve quando o tempo aperta.",
+        "Ser o colega que a festa precisa naquela hora.",
+        "Ninguém saber se você é da comissão ou convidado.",
+        "Depende. O que tá faltando?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo planejado.",
+      "D": "você não deixa nada passar sem conferir.",
+      "M": "você cuida de mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você resolve."
+    },
+    "Q": [
+      [
+        "O chefe pegou o microfone do karaokê. Você...",
+        {
+          "A": "Já sei a ordem das próximas músicas",
+          "D": "Confiro se o som tá ligado mesmo",
+          "M": "Puxo o coro com a mesa toda",
+          "F": "Pego o outro microfone e vou junto"
+        }
+      ],
+      [
+        "Chega o e-mail \"vamos fazer a festa de fim de ano?\". Você...",
+        {
+          "A": "Respondo com três datas e uma enquete",
+          "D": "Pergunto quanto vai custar e quem paga",
+          "M": "Crio o grupo e chamo todos os setores",
+          "F": "Respondo \"bora\" e sugiro um lugar"
+        }
+      ],
+      [
+        "Na hora de escolher o lugar, você...",
+        {
+          "A": "Comparo três opções numa tabela",
+          "D": "Leio todas as avaliações antes",
+          "M": "Pergunto pra todo mundo e junto as ideias",
+          "F": "Reservo o primeiro que tiver vaga"
+        }
+      ],
+      [
+        "O amigo secreto começa. Você...",
+        {
+          "A": "Já tinha comprado o presente em novembro",
+          "D": "Confiro se ninguém tirou a si mesmo",
+          "M": "Apresento cada pessoa e puxo as palmas",
+          "F": "Entrego rápido pra comida chegar logo"
+        }
+      ],
+      [
+        "A foto do grupo tá uma bagunça. Você...",
+        {
+          "A": "Organizo por altura, como na escola",
+          "D": "Olho cada foto pra ver se alguém piscou",
+          "M": "Junto todo mundo e faço a contagem",
+          "F": "Tiro uma só e já posto"
+        }
+      ],
+      [
+        "Seu papel na confraternização é...",
+        {
+          "A": "Quem fez o cronograma",
+          "D": "Quem conferiu a conta",
+          "M": "Quem animou todas as mesas",
+          "F": "Quem resolveu o que faltou"
+        }
+      ],
+      [
+        "Seu maior defeito na festa da firma:",
+        {
+          "A": "Planejo tanto que a festa vira reunião",
+          "D": "Confiro tanto que perco o sorteio",
+          "M": "Circulo tanto que esqueço de comer",
+          "F": "Decido rápido demais pelo grupo"
+        }
+      ],
+      [
+        "A festa acabou. Você...",
+        {
+          "A": "Anoto o que funcionou pro ano que vem",
+          "D": "Confiro se a vaquinha fechou certinho",
+          "M": "Já combino o almoço de janeiro",
+          "F": "Pego minha lembrancinha e vou pra casa"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble at the office party?",
+    "lead": "End of year, work party and the same 4 kinds of colleague. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You built the party spreadsheet back in October.",
+        "For you, a good party has a schedule. Venue booked, guest list ready, raffle time set. When work hands you the end-of-year party, everything happens right on time.",
+        "Getting the party off the ground with zero surprises.",
+        "Chasing RSVPs in the corridor.",
+        "Who still hasn't answered the poll?"
+      ],
+      "D": [
+        "The Detective",
+        "You check the menu, the bill and the raffle.",
+        "You make sure the restaurant has something for everyone, the kitty adds up and the raffle is fair. Thanks to you, nobody leaves the party grumbling.",
+        "Spotting the problem before it becomes gossip.",
+        "Recounting the kitty halfway through dessert.",
+        "Hang on, was my name in the raffle?"
+      ],
+      "M": [
+        "The Maestro",
+        "You liven up the table, set up the photo and start karaoke.",
+        "You go round every table, introduce the intern to the director, round everyone up for the photo and still pick the next song. The party has a vibe because you're in it.",
+        "Turning departments that never talk into friends.",
+        "Forgetting to eat because you were everywhere.",
+        "Everyone in for the photo! Karaoke after!"
+      ],
+      "F": [
+        "The Finisher",
+        "You fix whatever is missing and still arrive on time.",
+        "Secret Santa gift missing? You grab one on the way. Speakers won't work? You put on your phone's playlist. While the committee debates, the party has already started with you.",
+        "Sorting any snag in five minutes.",
+        "Picking the venue before hearing everyone out.",
+        "Leave it with me, it's sorted."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the party needs: you plan when nobody's moving, check when the bill doesn't add up, liven things up when it's quiet and sort it when time's short.",
+        "Being the colleague the party needs right then.",
+        "Nobody knowing if you're organising or just a guest.",
+        "Depends. What's missing?"
+      ]
+    },
+    "S2": {
+      "A": "you still like everything planned.",
+      "D": "you don't let anything slip past unchecked.",
+      "M": "you juggle a thousand things at once.",
+      "F": "when it counts, you get it done."
+    },
+    "Q": [
+      [
+        "The boss just grabbed the karaoke mic. You...",
+        {
+          "A": "Already know the next songs in order",
+          "D": "Check the sound is actually on",
+          "M": "Get the whole table singing along",
+          "F": "Grab the other mic and join in"
+        }
+      ],
+      [
+        "The email lands: \"shall we do an end-of-year party?\". You...",
+        {
+          "A": "Reply with three dates and a poll",
+          "D": "Ask how much it costs and who pays",
+          "M": "Make a group chat and invite every team",
+          "F": "Reply \"yes!\" and suggest a place"
+        }
+      ],
+      [
+        "When choosing the venue, you...",
+        {
+          "A": "Compare three options in a table",
+          "D": "Read every review first",
+          "M": "Ask everyone and pull the ideas together",
+          "F": "Book the first one that's free"
+        }
+      ],
+      [
+        "Secret Santa begins. You...",
+        {
+          "A": "Bought my gift back in November",
+          "D": "Check nobody drew their own name",
+          "M": "Introduce each person and lead the applause",
+          "F": "Hand mine over fast so the food comes sooner"
+        }
+      ],
+      [
+        "The group photo is chaos. You...",
+        {
+          "A": "Line people up by height, like at school",
+          "D": "Check every shot for closed eyes",
+          "M": "Gather everyone and do the countdown",
+          "F": "Take one and post it"
+        }
+      ],
+      [
+        "Your role at the office party is...",
+        {
+          "A": "The one who made the schedule",
+          "D": "The one who checked the bill",
+          "M": "The one who livened up every table",
+          "F": "The one who fixed what was missing"
+        }
+      ],
+      [
+        "Your biggest flaw at the office party:",
+        {
+          "A": "I plan so much the party feels like a meeting",
+          "D": "I check so much I miss the raffle",
+          "M": "I mingle so much I forget to eat",
+          "F": "I decide too fast for the group"
+        }
+      ],
+      [
+        "The party's over. You...",
+        {
+          "A": "Note what worked for next year",
+          "D": "Check the kitty added up exactly",
+          "M": "Already set up lunch in January",
+          "F": "Grab my goodie bag and head home"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "公司年会上，你是哪个泡泡？",
+    "lead": "年底了，公司聚会上总有同样的4种同事。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "你十月份就把年会表格做好了。",
+        "对你来说，好聚会要有时间表。场地订好、名单齐全、抽奖时间定好。公司把年会交给你，一切都准时发生。",
+        "让聚会顺利落地，毫无意外。",
+        "在走廊里追着人确认出席。",
+        "谁还没回投票？"
+      ],
+      "D": [
+        "侦探",
+        "菜单、账单和抽奖，你都要核对。",
+        "你会确认餐厅有适合所有人的菜、份子钱对得上、抽奖公平。多亏了你，没人带着怨气离开。",
+        "在问题变成八卦之前发现它。",
+        "吃甜点吃到一半又去数份子钱。",
+        "等等，我的名字在抽奖箱里吗？"
+      ],
+      "M": [
+        "指挥家",
+        "你活跃全桌、组织合影，还带头唱K。",
+        "你走遍每一桌，把实习生介绍给总监，召集大家合影，还顺手点好下一首歌。聚会有气氛，因为你在。",
+        "让从不说话的部门变成朋友。",
+        "到处跑，忘了吃饭。",
+        "大家来合影！拍完唱K！"
+      ],
+      "F": [
+        "终结者",
+        "缺什么你就补什么，还能准时到。",
+        "交换礼物还差一份？你路上顺手买了。音响连不上？你放手机歌单。筹备组还在讨论，聚会已经因为你开始了。",
+        "五分钟搞定任何小麻烦。",
+        "还没听完大家意见就定了地方。",
+        "交给我，已经搞定了。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据聚会的需要切换角色：没人动时就规划，账对不上时就核对，冷场时就活跃气氛，时间紧时就直接搞定。",
+        "成为聚会那一刻最需要的同事。",
+        "没人知道你是筹备组还是来宾。",
+        "看情况。还缺什么？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢一切都有计划。",
+      "D": "你不会让任何东西不经检查就过关。",
+      "M": "你能同时照顾一千件事。",
+      "F": "关键时刻，你直接搞定。"
+    },
+    "Q": [
+      [
+        "老板拿起了K歌麦克风。你……",
+        {
+          "A": "早就排好了接下来的歌单",
+          "D": "先确认音响真的开着",
+          "M": "带着全桌一起合唱",
+          "F": "抓起另一支麦一起唱"
+        }
+      ],
+      [
+        "收到邮件：“今年办个年会吧？”你……",
+        {
+          "A": "回复三个日期加一个投票",
+          "D": "先问要花多少钱、谁出",
+          "M": "建群，拉上所有部门",
+          "F": "回一句“好啊”，顺便推荐个地方"
+        }
+      ],
+      [
+        "选场地的时候，你……",
+        {
+          "A": "做个表格对比三个选项",
+          "D": "先把所有评价看一遍",
+          "M": "问遍所有人，汇总意见",
+          "F": "哪家有位就订哪家"
+        }
+      ],
+      [
+        "交换礼物开始了。你……",
+        {
+          "A": "礼物十一月就买好了",
+          "D": "确认没人抽到自己",
+          "M": "介绍每个人，带头鼓掌",
+          "F": "赶紧送出去，好早点上菜"
+        }
+      ],
+      [
+        "大合影乱成一团。你……",
+        {
+          "A": "按身高排队，像上学时那样",
+          "D": "每张都看看有没有人闭眼",
+          "M": "把大家聚齐，喊“一二三”",
+          "F": "拍一张就发出去"
+        }
+      ],
+      [
+        "你在年会上的角色是……",
+        {
+          "A": "做时间表的那个人",
+          "D": "核对账单的那个人",
+          "M": "活跃每一桌的那个人",
+          "F": "补上所有缺口的那个人"
+        }
+      ],
+      [
+        "你在公司年会上最大的毛病：",
+        {
+          "A": "计划太多，聚会像开会",
+          "D": "核对太多，错过了抽奖",
+          "M": "到处社交，忘了吃饭",
+          "F": "替大家做决定太快"
+        }
+      ],
+      [
+        "年会结束了。你……",
+        {
+          "A": "记下明年可以沿用的做法",
+          "D": "核对份子钱有没有对上",
+          "M": "已经约好一月的聚餐",
+          "F": "拿上伴手礼回家"
+        }
+      ]
+    ]
+  }
+}

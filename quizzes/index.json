@@ -1,6 +1,42 @@
 {
  "quizzes": [
   {
+   "slug": "o-que-tem-pra-janta",
+   "url": "/q/?s=o-que-tem-pra-janta",
+   "criado_em": "2026-12-18",
+   "categoria": "familia",
+   "mascote": "A",
+   "titulo": {
+    "pt": "Que bolha você é na hora da janta?",
+    "en": "What's your bubble at dinner time?",
+    "zh": "晚饭时间，你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "gaveta-de-cabos",
+   "url": "/q/?s=gaveta-de-cabos",
+   "criado_em": "2026-12-18",
+   "categoria": "casa",
+   "mascote": "D",
+   "titulo": {
+    "pt": "Que bolha você é com a gaveta de cabos?",
+    "en": "What's your bubble with the cable drawer?",
+    "zh": "面对一抽屉数据线，你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "confraternizacao-da-firma",
+   "url": "/q/?s=confraternizacao-da-firma",
+   "criado_em": "2026-12-18",
+   "categoria": "trabalho",
+   "mascote": "M",
+   "titulo": {
+    "pt": "Que bolha você é na confraternização da firma?",
+    "en": "What's your bubble at the office party?",
+    "zh": "公司年会上，你是哪个泡泡？"
+   }
+  },
+  {
    "slug": "torneira-pingando",
    "url": "/q/?s=torneira-pingando",
    "criado_em": "2026-12-17",
