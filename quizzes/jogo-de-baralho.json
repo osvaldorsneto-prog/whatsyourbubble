@@ -1,0 +1,384 @@
+{
+  "slug": "jogo-de-baralho",
+  "criado_em": "2026-12-19",
+  "categoria": "jogos",
+  "mascote": "F",
+  "pt": {
+    "titulo": "Que bolha você é no jogo de baralho?",
+    "lead": "Toda mesa de cartas tem os mesmos 4 tipos de jogador. Qual é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você já sabe as próximas três jogadas antes de comprar carta.",
+        "Pra você, baralho é estratégia. Você organiza a mão por naipe, conta o que já saiu e monta um plano pra rodada inteira. Por isso quase nunca é pego de surpresa.",
+        "Enxergar a rodada inteira antes de todo mundo.",
+        "Pensar tanto que a mesa inteira fica te esperando.",
+        "Calma, tô montando a estratégia."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhuma regra inventada passa pela sua mesa.",
+        "Você confere a contagem dos pontos, repara em quem embaralhou e sabe a regra oficial de cor. Ninguém ganha na malandragem com você na mesa, e todo mundo joga mais tranquilo por isso.",
+        "Perceber o erro de contagem na hora.",
+        "Parar o jogo pra discutir uma regra por dez minutos.",
+        "Peraí, isso aí não vale. Deixa eu ver."
+      ],
+      "M": [
+        "O Maestro",
+        "Você embaralha, distribui, anota os pontos e ainda serve o lanche.",
+        "Você cuida da mesa inteira: explica as regras pra quem chegou, marca o placar e garante que ninguém fique sem jogar. Enquanto os outros só olham as cartas, você mantém a noite rodando.",
+        "Fazer todo mundo se divertir ao mesmo tempo.",
+        "Cuidar de tudo e esquecer de quem é a vez.",
+        "Quem tá ganhando? Alguém quer mais pipoca?"
+      ],
+      "F": [
+        "O Finalizador",
+        "Você joga rápido e bate antes de todo mundo.",
+        "Você não fica dez minutos olhando pra mão. Compra, joga, bate e já pede a próxima rodada. Enquanto os outros calculam, você já está embaralhando de novo.",
+        "Manter o jogo animado e sem enrolação.",
+        "Jogar a carta antes de olhar direito.",
+        "Bati! Mais uma?"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a mesa pede: planeja quando o jogo exige, confere quando tem confusão, organiza quando a mesa enche e joga rápido quando a rodada está arrastada.",
+        "Ser o jogador que a mesa precisa naquela rodada.",
+        "Ninguém conseguir prever sua próxima jogada.",
+        "Depende. Qual é o jogo de hoje?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de jogar com estratégia.",
+      "D": "você não deixa nenhuma regra passar sem conferir.",
+      "M": "você cuida da mesa inteira ao mesmo tempo.",
+      "F": "na hora certa, você para de pensar e bate."
+    },
+    "Q": [
+      [
+        "Alguém \"lembra\" de uma regra nova bem na hora de perder. Você...",
+        {
+          "A": "Refaço minha estratégia",
+          "D": "Peço pra ver essa regra",
+          "M": "Faço uma votação na mesa",
+          "F": "Aceito e bato mesmo assim"
+        }
+      ],
+      [
+        "Você recebe suas cartas. Primeira coisa que faz:",
+        {
+          "A": "Organizo por naipe e já monto um plano",
+          "D": "Conto se vieram as cartas certas",
+          "M": "Olho rápido e ajudo quem está confuso",
+          "F": "Já estou pronto pra jogar"
+        }
+      ],
+      [
+        "Chega alguém que nunca jogou. Você...",
+        {
+          "A": "Explico a estratégia básica passo a passo",
+          "D": "Explico as regras oficiais com todos os detalhes",
+          "M": "Ensino jogando, enquanto marco os pontos",
+          "F": "Digo \"aprende jogando\" e distribuo"
+        }
+      ],
+      [
+        "Seu papel na mesa de baralho é...",
+        {
+          "A": "O estrategista",
+          "D": "O juiz",
+          "M": "O anfitrião",
+          "F": "O que bate primeiro"
+        }
+      ],
+      [
+        "Alguém demora demais pra jogar. Você pensa:",
+        {
+          "A": "\"Tá certo, eu também calcularia\"",
+          "D": "\"Será que tá escondendo alguma carta?\"",
+          "M": "\"Vou aproveitar pra repor o lanche\"",
+          "F": "\"Joga qualquer uma, vai!\""
+        }
+      ],
+      [
+        "Você está perdendo feio. Você...",
+        {
+          "A": "Mudo a estratégia pra próxima rodada",
+          "D": "Reconfiro a contagem dos pontos",
+          "M": "Animo a mesa e proponho trocar de dupla",
+          "F": "Peço revanche imediatamente"
+        }
+      ],
+      [
+        "Seu maior defeito no baralho:",
+        {
+          "A": "Penso tanto que a mesa cansa de esperar",
+          "D": "Paro o jogo por qualquer dúvida de regra",
+          "M": "Cuido tanto da mesa que perco a minha vez",
+          "F": "Jogo a carta antes de olhar direito"
+        }
+      ],
+      [
+        "Acabou a noite de cartas. Você...",
+        {
+          "A": "Anoto o que funcionou pra próxima",
+          "D": "Confiro se o placar final está certo",
+          "M": "Já marco a próxima noite com todo mundo",
+          "F": "Guardo o baralho e vou dormir"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble at a card game?",
+    "lead": "Every card table has the same 4 kinds of player. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You know your next three moves before you draw a card.",
+        "For you, cards are all about strategy. You sort your hand by suit, keep track of what's been played and plan the whole round. That's why you're hardly ever caught off guard.",
+        "Seeing the whole round before anyone else.",
+        "Thinking so long the whole table waits for you.",
+        "Hold on, I'm working out my strategy."
+      ],
+      "D": [
+        "The Detective",
+        "No made-up rule gets past your table.",
+        "You check the scoring, notice who shuffled and know the official rules by heart. Nobody wins by bending the rules with you around, and everyone plays more relaxed because of it.",
+        "Catching a scoring mistake on the spot.",
+        "Stopping the game to argue a rule for ten minutes.",
+        "Hang on, that doesn't count. Let me see."
+      ],
+      "M": [
+        "The Maestro",
+        "You shuffle, deal, keep score and still bring the snacks.",
+        "You look after the whole table: explaining the rules to newcomers, keeping score and making sure nobody sits out. While others stare at their cards, you keep the night going.",
+        "Getting everyone to have fun at the same time.",
+        "Looking after everything and forgetting whose turn it is.",
+        "Who's winning? Anyone want more popcorn?"
+      ],
+      "F": [
+        "The Finisher",
+        "You play fast and go out before anyone else.",
+        "You don't stare at your hand for ten minutes. Draw, play, out, and you're already asking for another round. While others calculate, you're shuffling again.",
+        "Keeping the game lively and moving.",
+        "Playing a card before looking properly.",
+        "I'm out! Another one?"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the table needs: you plan when the game demands it, check when there's confusion, organise when the table fills up and play fast when a round drags.",
+        "Being the player the table needs that round.",
+        "Nobody being able to predict your next move.",
+        "Depends. What are we playing tonight?"
+      ]
+    },
+    "S2": {
+      "A": "you still like playing with a strategy.",
+      "D": "you don't let a single rule slip past unchecked.",
+      "M": "you look after the whole table at once.",
+      "F": "when it counts, you stop thinking and go out."
+    },
+    "Q": [
+      [
+        "Someone \"remembers\" a new rule right as they're losing. You...",
+        {
+          "A": "Rework my strategy",
+          "D": "Ask to see that rule",
+          "M": "Put it to a table vote",
+          "F": "Accept it and win anyway"
+        }
+      ],
+      [
+        "You get dealt your cards. First thing you do:",
+        {
+          "A": "Sort them by suit and start planning",
+          "D": "Count that I got the right number",
+          "M": "Glance quickly and help whoever's confused",
+          "F": "I'm already ready to play"
+        }
+      ],
+      [
+        "Someone who's never played joins in. You...",
+        {
+          "A": "Walk them through basic strategy step by step",
+          "D": "Explain the official rules in full detail",
+          "M": "Teach them as we play while I keep score",
+          "F": "Say \"you'll learn by playing\" and deal"
+        }
+      ],
+      [
+        "Your role at the card table is...",
+        {
+          "A": "The strategist",
+          "D": "The referee",
+          "M": "The host",
+          "F": "The first one out"
+        }
+      ],
+      [
+        "Someone is taking forever to play. You think:",
+        {
+          "A": "\"Fair, I'd be calculating too\"",
+          "D": "\"Are they hiding a card?\"",
+          "M": "\"Good time to top up the snacks\"",
+          "F": "\"Just play anything, go!\""
+        }
+      ],
+      [
+        "You're losing badly. You...",
+        {
+          "A": "Change strategy for the next round",
+          "D": "Double-check the scoring",
+          "M": "Liven up the table and suggest swapping partners",
+          "F": "Demand a rematch immediately"
+        }
+      ],
+      [
+        "Your biggest flaw at cards:",
+        {
+          "A": "I think so long the table gets tired of waiting",
+          "D": "I stop the game over every rule question",
+          "M": "I'm so busy hosting I miss my turn",
+          "F": "I play a card before looking properly"
+        }
+      ],
+      [
+        "Card night is over. You...",
+        {
+          "A": "Note what worked for next time",
+          "D": "Check the final score is right",
+          "M": "Already set the next card night with everyone",
+          "F": "Put the deck away and go to bed"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "打牌时你是哪个泡泡？",
+    "lead": "每张牌桌上都有同样的4种玩家。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "还没摸牌，你就想好了接下来三步。",
+        "对你来说，打牌就是策略。你按花色理牌，记住出过哪些牌，给整局定好计划。所以你几乎从不被打个措手不及。",
+        "比别人先看清整局牌。",
+        "想得太久，全桌都在等你。",
+        "等一下，我在想策略。"
+      ],
+      "D": [
+        "侦探",
+        "在你的牌桌上，临时编的规则一条也别想通过。",
+        "你会核对计分，注意谁洗的牌，正式规则背得滚瓜烂熟。有你在，谁也别想耍小聪明赢牌，大家反而玩得更放心。",
+        "当场发现计分错误。",
+        "为了一条规则停下来争十分钟。",
+        "等等，这个不算。让我看看。"
+      ],
+      "M": [
+        "指挥家",
+        "你洗牌、发牌、记分，还顺便端上零食。",
+        "你照顾整张牌桌：给新来的人讲规则、记分、确保没人干坐着。别人只顾看牌，你让整个晚上都热热闹闹。",
+        "让所有人同时玩得开心。",
+        "什么都管，却忘了轮到谁。",
+        "谁赢了？还有人要爆米花吗？"
+      ],
+      "F": [
+        "终结者",
+        "你出牌飞快，总是第一个出完。",
+        "你不会盯着手里的牌看十分钟。摸牌、出牌、出完，然后马上喊再来一局。别人还在算，你已经在洗下一副了。",
+        "让牌局热闹又不拖沓。",
+        "还没看清就把牌打出去。",
+        "我出完了！再来一局？"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据牌桌的需要切换角色：需要时规划，乱的时候核对，人多时张罗，一局拖太久时就快速出牌。",
+        "成为那一局牌桌最需要的玩家。",
+        "没人猜得到你下一步要出什么。",
+        "看情况。今晚玩什么？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢有策略地打牌。",
+      "D": "你不会让任何一条规则不经核对就过关。",
+      "M": "你能同时照顾整张牌桌。",
+      "F": "关键时刻，你不再多想，直接出完。"
+    },
+    "Q": [
+      [
+        "有人快输的时候突然“想起”一条新规则。你……",
+        {
+          "A": "重新调整策略",
+          "D": "要求看看这条规则",
+          "M": "让全桌投票",
+          "F": "接受，照样赢"
+        }
+      ],
+      [
+        "牌发到你手里了。你第一件事是：",
+        {
+          "A": "按花色理好，开始计划",
+          "D": "数一数张数对不对",
+          "M": "扫一眼，然后帮搞不清楚的人",
+          "F": "我已经准备好出牌了"
+        }
+      ],
+      [
+        "来了一个从没玩过的人。你……",
+        {
+          "A": "一步一步教他基本策略",
+          "D": "把正式规则讲得清清楚楚",
+          "M": "边玩边教，同时记分",
+          "F": "说一句“玩着就会了”，然后发牌"
+        }
+      ],
+      [
+        "你在牌桌上的角色是……",
+        {
+          "A": "策略家",
+          "D": "裁判",
+          "M": "东道主",
+          "F": "第一个出完的人"
+        }
+      ],
+      [
+        "有人半天都不出牌。你心想：",
+        {
+          "A": "“可以理解，我也会算一算”",
+          "D": "“他是不是藏了一张牌？”",
+          "M": "“正好去补点零食”",
+          "F": "“随便出一张吧，快点！”"
+        }
+      ],
+      [
+        "你输得很惨。你……",
+        {
+          "A": "下一局换个策略",
+          "D": "再核对一遍计分",
+          "M": "活跃气氛，提议换搭档",
+          "F": "马上要求再来一局"
+        }
+      ],
+      [
+        "你打牌时最大的毛病：",
+        {
+          "A": "想太久，全桌都等烦了",
+          "D": "一有规则疑问就叫停",
+          "M": "忙着招呼大家，错过了自己的回合",
+          "F": "还没看清就出牌"
+        }
+      ],
+      [
+        "打牌之夜结束了。你……",
+        {
+          "A": "记下哪些打法有效，下次用",
+          "D": "确认最后的比分没算错",
+          "M": "马上和大家约好下一次",
+          "F": "收好牌，回去睡觉"
+        }
+      ]
+    ]
+  }
+}

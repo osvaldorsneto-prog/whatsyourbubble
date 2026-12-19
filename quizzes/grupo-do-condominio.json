@@ -1,0 +1,384 @@
+{
+  "slug": "grupo-do-condominio",
+  "criado_em": "2026-12-19",
+  "categoria": "celular",
+  "mascote": "D",
+  "pt": {
+    "titulo": "Que bolha você é no grupo do condomínio?",
+    "lead": "Todo grupo de prédio tem os mesmos 4 tipos de vizinho. Qual é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você já propôs uma tabela de horários pra lavanderia.",
+        "Pra você, grupo de prédio bom tem regra fixada no topo. Você organiza a planilha da festa, o mutirão do jardim e a lista de quem pode receber encomenda. Com você, o prédio funciona.",
+        "Transformar bagunça de grupo em plano claro.",
+        "Mandar uma proposta de regra pra cada mensagem.",
+        "Sugiro que a gente faça uma tabela."
+      ],
+      "D": [
+        "O Detetive",
+        "Você descobre de quem é o pacote antes do porteiro.",
+        "Você lê tudo, confere o número do apartamento e acha a mensagem de três meses atrás que prova quem combinou o quê. Nenhum boato sobrevive a você no grupo.",
+        "Achar a informação certa no meio de 500 mensagens.",
+        "Investigar demais o barulho do terceiro andar.",
+        "Só pra confirmar: foi o 302 ou o 203?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você responde o grupo, avisa o síndico e acalma a turma.",
+        "Você cuida de várias conversas ao mesmo tempo: a festa, o vazamento, o cachorro perdido e o carro na vaga errada. Enquanto todo mundo se perde, você mantém o grupo andando.",
+        "Manter o prédio inteiro conversando em paz.",
+        "Responder tanto que o celular não para de vibrar.",
+        "Deixa comigo, já falo com todo mundo."
+      ],
+      "F": [
+        "O Finalizador",
+        "Enquanto o grupo discute, você já resolveu.",
+        "Você não espera votação de 40 mensagens. Desce, pega o pacote, troca a lâmpada do corredor e manda um \"resolvido\" com foto. O prédio agradece mesmo sem saber.",
+        "Fazer o problema do prédio sumir de verdade.",
+        "Resolver antes de alguém terminar de explicar.",
+        "Já troquei. Resolvido."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme o grupo pede: organiza quando falta regra, confere quando tem confusão, conversa quando o clima esquenta e resolve quando é só descer e fazer.",
+        "Ser o vizinho que o prédio precisa naquele dia.",
+        "Ninguém saber se você vai sumir ou mandar 20 mensagens.",
+        "Depende. Qual é o problema da vez?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo combinado direitinho.",
+      "D": "você não deixa nenhuma mensagem passar sem conferir.",
+      "M": "você cuida de mil conversas ao mesmo tempo.",
+      "F": "na hora certa, você para de digitar e resolve."
+    },
+    "Q": [
+      [
+        "Chega no grupo: \"Quem deixou um sofá no elevador?\" Você...",
+        {
+          "A": "Proponho regra pra mudança",
+          "D": "Já sei quem foi",
+          "M": "Chamo o síndico e o porteiro",
+          "F": "Desço e ajudo a tirar"
+        }
+      ],
+      [
+        "Alguém pergunta pela décima vez a senha do salão de festas. Você...",
+        {
+          "A": "Sugiro fixar um resumo no topo do grupo",
+          "D": "Mando o print da mensagem antiga com a data",
+          "M": "Respondo enquanto tiro dúvidas de mais três vizinhos",
+          "F": "Mando a senha e silencio o grupo"
+        }
+      ],
+      [
+        "O grupo começa a planejar a festa do prédio. Você...",
+        {
+          "A": "Monto a planilha de quem leva o quê",
+          "D": "Confiro se o salão está livre mesmo nesse dia",
+          "M": "Cuido da música, dos convites e da decoração",
+          "F": "Digo que levo os salgados e levo mesmo"
+        }
+      ],
+      [
+        "Seu papel no grupo do condomínio é...",
+        {
+          "A": "Quem organiza as regras",
+          "D": "Quem confere quem disse o quê",
+          "M": "Quem conversa com todo mundo",
+          "F": "Quem resolve sem fazer alarde"
+        }
+      ],
+      [
+        "Alguém manda: \"Tem um barulho estranho vindo do teto\". Você pensa:",
+        {
+          "A": "\"Precisamos de um horário de silêncio combinado\"",
+          "D": "\"Que horas? Que lado? Mais detalhes, por favor\"",
+          "M": "\"Vou perguntar pros andares de cima e de baixo\"",
+          "F": "\"Vou lá bater na porta e perguntar\""
+        }
+      ],
+      [
+        "Sua encomenda sumiu da portaria. Você...",
+        {
+          "A": "Proponho um caderno de retirada de pacotes",
+          "D": "Rastreio, confiro a câmera e acho o pacote",
+          "M": "Aviso o grupo, o porteiro e a transportadora",
+          "F": "Desço e procuro na pilha até achar"
+        }
+      ],
+      [
+        "Seu maior defeito no grupo do prédio:",
+        {
+          "A": "Transformo qualquer assunto em pauta de reunião",
+          "D": "Faço investigação até de caneta perdida",
+          "M": "Respondo tanto que viro o porta-voz do prédio",
+          "F": "Às vezes resolvo sem avisar ninguém"
+        }
+      ],
+      [
+        "O grupo finalmente fica em silêncio. Você...",
+        {
+          "A": "Aproveito pra organizar a próxima assembleia",
+          "D": "Releio tudo pra ver se ficou alguma pendência",
+          "M": "Já mando um bom dia pra manter o clima",
+          "F": "Silencio o grupo por uma semana e pronto"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble in the building group chat?",
+    "lead": "Every building chat has the same 4 kinds of neighbour. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You've already proposed a rota for the laundry room.",
+        "For you, a good building chat has the rules pinned at the top. You run the party spreadsheet, the garden clean-up and the list of who can take in parcels. With you, the building just works.",
+        "Turning group chat chaos into a clear plan.",
+        "Proposing a new rule after every message.",
+        "Might I suggest we make a rota?"
+      ],
+      "D": [
+        "The Detective",
+        "You know whose parcel it is before the concierge does.",
+        "You read everything, check the flat number and dig up the message from three months ago proving who agreed to what. No rumour survives you in that chat.",
+        "Finding the right info among 500 messages.",
+        "Investigating the noise on the third floor a bit too hard.",
+        "Just to confirm: was it 302 or 203?"
+      ],
+      "M": [
+        "The Maestro",
+        "You answer the chat, ping the manager and calm everyone down.",
+        "You handle several conversations at once: the party, the leak, the lost dog and the car in the wrong space. While everyone else gets lost, you keep the chat moving.",
+        "Keeping the whole building talking in peace.",
+        "Replying so much your phone never stops buzzing.",
+        "Leave it with me, I'll talk to everyone."
+      ],
+      "F": [
+        "The Finisher",
+        "While the chat debates, you've already sorted it.",
+        "You don't wait for a 40-message vote. You go down, grab the parcel, change the hallway bulb and post \"done\" with a photo. The building thanks you without even knowing.",
+        "Making the building's problems actually go away.",
+        "Fixing it before anyone's finished explaining.",
+        "Changed it. Done."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the chat needs: you organise when rules are missing, check when there's confusion, talk when tempers rise and fix it when it's just a matter of going downstairs.",
+        "Being the neighbour the building needs that day.",
+        "Nobody knowing if you'll vanish or send 20 messages.",
+        "Depends. What's today's problem?"
+      ]
+    },
+    "S2": {
+      "A": "you still like everything properly agreed.",
+      "D": "you don't let a single message slip past unchecked.",
+      "M": "you juggle a thousand conversations at once.",
+      "F": "when it counts, you stop typing and fix it."
+    },
+    "Q": [
+      [
+        "In the chat: \"Who left a sofa in the lift?\" You...",
+        {
+          "A": "Propose a moving-day rule",
+          "D": "Already know who it was",
+          "M": "Ping the manager and concierge",
+          "F": "Go down and help shift it"
+        }
+      ],
+      [
+        "Someone asks for the party room code for the tenth time. You...",
+        {
+          "A": "Suggest pinning a summary at the top of the chat",
+          "D": "Send a screenshot of the old message with the date",
+          "M": "Reply while answering three other neighbours",
+          "F": "Send the code and mute the chat"
+        }
+      ],
+      [
+        "The chat starts planning a building party. You...",
+        {
+          "A": "Build the spreadsheet of who brings what",
+          "D": "Check the room is actually free that day",
+          "M": "Handle the music, the invites and the decorations",
+          "F": "Say I'll bring snacks, and actually bring them"
+        }
+      ],
+      [
+        "Your role in the building chat is...",
+        {
+          "A": "The one who sets the rules",
+          "D": "The one who checks who said what",
+          "M": "The one who talks to everyone",
+          "F": "The one who sorts it without fuss"
+        }
+      ],
+      [
+        "Someone posts: \"There's a weird noise coming from the ceiling\". You think:",
+        {
+          "A": "\"We need agreed quiet hours\"",
+          "D": "\"What time? Which side? More details, please\"",
+          "M": "\"I'll ask the floors above and below\"",
+          "F": "\"I'll just go knock and ask\""
+        }
+      ],
+      [
+        "Your parcel has vanished from the lobby. You...",
+        {
+          "A": "Propose a parcel sign-out book",
+          "D": "Track it, check the camera and find it",
+          "M": "Tell the chat, the concierge and the courier",
+          "F": "Go down and dig through the pile until I find it"
+        }
+      ],
+      [
+        "Your biggest flaw in the building chat:",
+        {
+          "A": "I turn every topic into a meeting agenda",
+          "D": "I open an investigation over a lost pen",
+          "M": "I reply so much I become the building's spokesperson",
+          "F": "Sometimes I fix things without telling anyone"
+        }
+      ],
+      [
+        "The chat finally goes quiet. You...",
+        {
+          "A": "Use the moment to organise the next residents' meeting",
+          "D": "Reread everything for anything left unresolved",
+          "M": "Send a good morning to keep the vibe up",
+          "F": "Mute it for a week and that's that"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "在小区业主群里你是哪个泡泡？",
+    "lead": "每个业主群里都有同样的4种邻居。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "你已经提议给洗衣房排一张时间表了。",
+        "对你来说，好的业主群要把规则置顶。你负责聚会的表格、花园大扫除，还有谁能代收快递的名单。有你在，整栋楼都井井有条。",
+        "把群里的混乱变成清楚的计划。",
+        "每条消息后面都要提一条新规定。",
+        "我建议我们做一张表。"
+      ],
+      "D": [
+        "侦探",
+        "门卫还没弄清，你就知道快递是谁的了。",
+        "你每条都看，核对门牌号，还能翻出三个月前的聊天记录证明谁答应过什么。在群里，没有一条谣言能在你面前活下来。",
+        "在500条消息里找到正确的信息。",
+        "对三楼的噪音调查得有点过头。",
+        "确认一下：是302还是203？"
+      ],
+      "M": [
+        "指挥家",
+        "你一边回群消息，一边找物业，一边安抚大家。",
+        "你同时处理好几件事：聚会、漏水、走丢的狗，还有停错位的车。别人都乱了，你还能让群聊顺利进行。",
+        "让整栋楼和和气气地沟通。",
+        "回得太多，手机震个不停。",
+        "交给我，我去跟大家说。"
+      ],
+      "F": [
+        "终结者",
+        "群里还在讨论，你已经搞定了。",
+        "你不等40条消息的投票。直接下楼拿快递、换走廊灯泡，再发一张照片说“搞定了”。整栋楼都受益，哪怕大家不知道是你。",
+        "让楼里的问题真正消失。",
+        "别人还没说完，你就解决了。",
+        "换好了。搞定。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据群里的需要切换角色：缺规则时就组织，乱的时候就核实，气氛紧张时就沟通，只需要下楼动手时就直接去做。",
+        "成为那天楼里最需要的邻居。",
+        "没人知道你是会消失还是一口气发20条。",
+        "看情况。今天又是什么问题？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢事情都商量得明明白白。",
+      "D": "你不会让任何一条消息不经核实就过去。",
+      "M": "你能同时照顾一千个对话。",
+      "F": "关键时刻，你放下手机直接解决。"
+    },
+    "Q": [
+      [
+        "群里有人问：“谁把沙发留在电梯里了？”你……",
+        {
+          "A": "提议制定搬家规定",
+          "D": "我早就知道是谁",
+          "M": "叫物业和门卫",
+          "F": "下楼帮忙搬出来"
+        }
+      ],
+      [
+        "有人第十次问活动室的密码。你……",
+        {
+          "A": "建议在群里置顶一份说明",
+          "D": "发一张带日期的旧消息截图",
+          "M": "一边回他，一边回另外三个邻居",
+          "F": "发了密码，然后把群设成免打扰"
+        }
+      ],
+      [
+        "群里开始筹划楼里的聚会。你……",
+        {
+          "A": "做一张谁带什么的表格",
+          "D": "确认那天活动室真的空着",
+          "M": "负责音乐、邀请和布置",
+          "F": "说我带零食，然后真的带来"
+        }
+      ],
+      [
+        "你在业主群里的角色是……",
+        {
+          "A": "定规矩的人",
+          "D": "核实谁说过什么的人",
+          "M": "跟每个人都聊得来的人",
+          "F": "不声不响就解决问题的人"
+        }
+      ],
+      [
+        "有人发：“天花板上传来奇怪的声音”。你心想：",
+        {
+          "A": "“我们需要约定安静时间”",
+          "D": "“几点？哪一边？请提供更多细节”",
+          "M": "“我去问问楼上楼下”",
+          "F": "“我直接去敲门问问”"
+        }
+      ],
+      [
+        "你的快递在门卫室不见了。你……",
+        {
+          "A": "提议设一本快递领取登记簿",
+          "D": "查物流、看监控，把它找出来",
+          "M": "通知群里、门卫和快递公司",
+          "F": "下楼翻那堆快递，翻到为止"
+        }
+      ],
+      [
+        "你在业主群里最大的毛病：",
+        {
+          "A": "什么话题都能变成会议议程",
+          "D": "丢支笔都要立案调查",
+          "M": "回得太多，成了整栋楼的发言人",
+          "F": "有时候解决了也不告诉任何人"
+        }
+      ],
+      [
+        "群里终于安静下来了。你……",
+        {
+          "A": "趁机筹备下一次业主大会",
+          "D": "从头再看一遍，看还有没有没解决的事",
+          "M": "发一句早上好，保持气氛",
+          "F": "免打扰一周，完事"
+        }
+      ]
+    ]
+  }
+}

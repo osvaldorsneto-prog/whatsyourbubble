@@ -1,6 +1,42 @@
 {
  "quizzes": [
   {
+   "slug": "separar-o-lixo",
+   "url": "/q/?s=separar-o-lixo",
+   "criado_em": "2026-12-19",
+   "categoria": "casa",
+   "mascote": "A",
+   "titulo": {
+    "pt": "Que bolha você é na hora de separar o lixo?",
+    "en": "What's your bubble when sorting the rubbish?",
+    "zh": "垃圾分类时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "jogo-de-baralho",
+   "url": "/q/?s=jogo-de-baralho",
+   "criado_em": "2026-12-19",
+   "categoria": "jogos",
+   "mascote": "F",
+   "titulo": {
+    "pt": "Que bolha você é no jogo de baralho?",
+    "en": "What's your bubble at a card game?",
+    "zh": "打牌时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "grupo-do-condominio",
+   "url": "/q/?s=grupo-do-condominio",
+   "criado_em": "2026-12-19",
+   "categoria": "celular",
+   "mascote": "D",
+   "titulo": {
+    "pt": "Que bolha você é no grupo do condomínio?",
+    "en": "What's your bubble in the building group chat?",
+    "zh": "在小区业主群里你是哪个泡泡？"
+   }
+  },
+  {
    "slug": "o-que-tem-pra-janta",
    "url": "/q/?s=o-que-tem-pra-janta",
    "criado_em": "2026-12-18",

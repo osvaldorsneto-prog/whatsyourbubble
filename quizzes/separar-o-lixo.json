@@ -1,0 +1,384 @@
+{
+  "slug": "separar-o-lixo",
+  "criado_em": "2026-12-19",
+  "categoria": "casa",
+  "mascote": "A",
+  "pt": {
+    "titulo": "Que bolha você é na hora de separar o lixo?",
+    "lead": "Toda casa tem 4 jeitos de lidar com o lixo. Qual é o seu?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você tem um sistema de lixeiras com etiqueta e tudo.",
+        "Pra você, separar o lixo começa no projeto: uma lixeira pra cada coisa, lugar certo na cozinha e dia certo de levar pra fora. Com você no comando, a casa nunca vira um depósito.",
+        "Montar um sistema que todo mundo consegue seguir.",
+        "Redesenhar o sistema toda semana.",
+        "Papel aqui, plástico ali. Tá na etiqueta."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhum pote vai pra lixeira errada na sua frente.",
+        "Você confere se o pote foi lavado, se a tampa é do mesmo material e se aquilo é reciclável mesmo. Ninguém passa um guardanapo engordurado no meio do papel com você por perto.",
+        "Achar o intruso na lixeira em dois segundos.",
+        "Fazer auditoria no lixo dos outros.",
+        "Peraí, isso aqui é plástico ou é papel?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você separa o lixo, lava a louça e coordena a casa junto.",
+        "Você cuida de tudo ao mesmo tempo: amassa as caixas, avisa quem é a vez de levar o lixo e ainda lembra do dia da coleta. A casa inteira funciona porque você mantém o ritmo.",
+        "Fazer a casa toda andar no mesmo compasso.",
+        "Começar mil tarefas e deixar o saco no meio do corredor.",
+        "Alguém amassa essas caixas? Já volto pro resto."
+      ],
+      "F": [
+        "O Finalizador",
+        "Lixo bom é lixo que já saiu de casa.",
+        "Você não fica filosofando sobre o material da tampinha. Separa o básico, fecha o saco e leva pra fora. Enquanto os outros discutem a lixeira, você já voltou da rua.",
+        "Fazer o lixo sumir antes de virar problema.",
+        "Separar só o que dava pra separar rápido.",
+        "Fechei o saco. Tô descendo!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a casa pede: organiza quando a bagunça aperta, confere quando vale a pena, coordena quando todo mundo está em casa e leva o lixo quando é hora.",
+        "Ser o que a casa precisa naquele momento.",
+        "Ninguém saber qual tarefa te passar.",
+        "Depende. Qual lixeira tá mais cheia?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo com lugar certo.",
+      "D": "você não deixa nada passar sem conferir.",
+      "M": "você cuida de mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você fecha o saco e resolve."
+    },
+    "Q": [
+      [
+        "O reciclável já virou uma torre na cozinha. Você...",
+        {
+          "A": "Projeto uma lixeira nova",
+          "D": "Vejo quem empilhou errado",
+          "M": "Divido a torre com todo mundo",
+          "F": "Desço com tudo agora"
+        }
+      ],
+      [
+        "Você acaba de esvaziar um pote de iogurte. Você...",
+        {
+          "A": "Já sei exatamente em qual lixeira ele vai",
+          "D": "Lavo, seco e confiro o símbolo embaixo",
+          "M": "Enxáguo enquanto mexo a panela e atendo o celular",
+          "F": "Jogo no reciclável e sigo a vida"
+        }
+      ],
+      [
+        "Chega uma caixa enorme de encomenda. Você...",
+        {
+          "A": "Desmonto no formato certo pra caber na lixeira",
+          "D": "Tiro a fita e a etiqueta antes de qualquer coisa",
+          "M": "Peço pra alguém desmontar e já organizo o resto",
+          "F": "Piso em cima até ela ficar achatada"
+        }
+      ],
+      [
+        "Seu papel no lixo da casa é...",
+        {
+          "A": "Quem criou o sistema",
+          "D": "Quem fiscaliza as lixeiras",
+          "M": "Quem lembra todo mundo do que fazer",
+          "F": "Quem efetivamente leva o lixo pra fora"
+        }
+      ],
+      [
+        "Alguém joga uma casca de banana no reciclável. Você pensa:",
+        {
+          "A": "\"Preciso de uma etiqueta maior\"",
+          "D": "\"Eu vi. Eu sempre vejo\"",
+          "M": "\"Tiro daí e aproveito pra explicar pra todo mundo\"",
+          "F": "\"Tiro, jogo no lugar certo e pronto\""
+        }
+      ],
+      [
+        "Você esqueceu que hoje era dia de coleta. Você...",
+        {
+          "A": "Coloco um lembrete fixo no calendário",
+          "D": "Confiro se o caminhão passou mesmo",
+          "M": "Mando no grupo da casa e reorganizo o espaço",
+          "F": "Saio correndo atrás do caminhão com o saco"
+        }
+      ],
+      [
+        "Seu maior defeito na hora do lixo:",
+        {
+          "A": "Planejo tanto que as lixeiras não cabem na cozinha",
+          "D": "Confiro tanto que demoro meia hora num pote",
+          "M": "Começo a separar e vou fazer outra coisa no meio",
+          "F": "Às vezes separo só no olho"
+        }
+      ],
+      [
+        "Lixo levado, cozinha limpa. Você...",
+        {
+          "A": "Anoto uma melhoria pro sistema da semana que vem",
+          "D": "Dou uma última olhada nas lixeiras vazias",
+          "M": "Já combino quem leva da próxima vez",
+          "F": "Lavo a mão e caio no sofá"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble when sorting the rubbish?",
+    "lead": "Every home has 4 ways of dealing with the bins. Which one is yours?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You've got a bin system, labels and all.",
+        "For you, recycling starts with a design: one bin for each thing, the right spot in the kitchen and the right day to put it out. With you in charge, the house never turns into a tip.",
+        "Building a system everyone can actually follow.",
+        "Redesigning the system every week.",
+        "Paper here, plastic there. It's on the label."
+      ],
+      "D": [
+        "The Detective",
+        "No tub goes in the wrong bin on your watch.",
+        "You check the tub's been rinsed, whether the lid is the same material and whether that thing is really recyclable. Nobody sneaks a greasy napkin in with the paper while you're around.",
+        "Spotting the odd one out in the bin in two seconds.",
+        "Auditing everyone else's rubbish.",
+        "Hang on, is this plastic or paper?"
+      ],
+      "M": [
+        "The Maestro",
+        "You sort the bins, do the dishes and run the house at once.",
+        "You handle it all together: flattening boxes, reminding whose turn it is and remembering collection day. The whole house works because you keep the rhythm going.",
+        "Keeping the whole house in sync.",
+        "Starting a dozen jobs and leaving the bag in the hallway.",
+        "Can someone flatten these boxes? Back in a sec."
+      ],
+      "F": [
+        "The Finisher",
+        "The best rubbish is rubbish that's already outside.",
+        "You don't debate what the bottle cap is made of. You sort the basics, tie the bag and take it out. While others argue about the bins, you're already back inside.",
+        "Making the rubbish disappear before it's a problem.",
+        "Only sorting what can be sorted quickly.",
+        "Bag's tied. I'm taking it out!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the house needs: you organise when it gets messy, check when it's worth it, coordinate when everyone's home and take the bins out when it's time.",
+        "Being whatever the house needs right now.",
+        "Nobody knowing which chore to give you.",
+        "Depends. Which bin is fullest?"
+      ]
+    },
+    "S2": {
+      "A": "you still like everything in its place.",
+      "D": "you don't let anything slip past unchecked.",
+      "M": "you juggle a thousand things at once.",
+      "F": "when it counts, you tie the bag and get it done."
+    },
+    "Q": [
+      [
+        "The recycling is now a tower in the kitchen. You...",
+        {
+          "A": "Design a new bin",
+          "D": "Find who stacked it wrong",
+          "M": "Split the tower with everyone",
+          "F": "Take it all out right now"
+        }
+      ],
+      [
+        "You've just finished a yoghurt pot. You...",
+        {
+          "A": "Already know exactly which bin it goes in",
+          "D": "Rinse it, dry it and check the symbol underneath",
+          "M": "Rinse it while stirring a pan and answering the phone",
+          "F": "Chuck it in the recycling and move on"
+        }
+      ],
+      [
+        "A massive delivery box turns up. You...",
+        {
+          "A": "Fold it down the right way so it fits the bin",
+          "D": "Peel off the tape and the label before anything else",
+          "M": "Ask someone to flatten it while I sort the rest",
+          "F": "Stand on it until it's flat"
+        }
+      ],
+      [
+        "Your role with the household rubbish is...",
+        {
+          "A": "The one who invented the system",
+          "D": "The one who inspects the bins",
+          "M": "The one reminding everyone what to do",
+          "F": "The one who actually takes it out"
+        }
+      ],
+      [
+        "Someone throws a banana peel in the recycling. You think:",
+        {
+          "A": "\"I need a bigger label\"",
+          "D": "\"I saw that. I always see\"",
+          "M": "\"I'll fish it out and explain it to everyone\"",
+          "F": "\"Out, right bin, done\""
+        }
+      ],
+      [
+        "You forgot it was collection day. You...",
+        {
+          "A": "Set a recurring reminder in the calendar",
+          "D": "Check whether the lorry has really been",
+          "M": "Message the house chat and rearrange the space",
+          "F": "Run after the lorry with the bag"
+        }
+      ],
+      [
+        "Your biggest flaw when it comes to the bins:",
+        {
+          "A": "I plan so many bins they don't fit in the kitchen",
+          "D": "I check so much I spend half an hour on one tub",
+          "M": "I start sorting and wander off to do something else",
+          "F": "Sometimes I sort by eye"
+        }
+      ],
+      [
+        "Bins out, kitchen clean. You...",
+        {
+          "A": "Note an upgrade to the system for next week",
+          "D": "Take one last look at the empty bins",
+          "M": "Already agree who's doing it next time",
+          "F": "Wash my hands and collapse on the sofa"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "垃圾分类时你是哪个泡泡？",
+    "lead": "每个家里对付垃圾都有4种人。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "你家的垃圾桶连标签都贴好了。",
+        "对你来说，垃圾分类要先有设计：每种垃圾一个桶，厨房里固定的位置，固定哪天拿出去。有你管着，家里永远不会堆成仓库。",
+        "建立一套大家都能照着做的系统。",
+        "每周都要重新设计一遍系统。",
+        "纸放这儿，塑料放那儿。标签上写着呢。"
+      ],
+      "D": [
+        "侦探",
+        "有你在，没有一个盒子能扔错桶。",
+        "你会检查盒子有没有洗干净、盖子是不是同一种材料、那东西到底能不能回收。有你在旁边，谁也别想把油乎乎的纸巾混进废纸里。",
+        "两秒钟就找出桶里的“卧底”。",
+        "去检查别人扔的垃圾。",
+        "等等，这个是塑料还是纸？"
+      ],
+      "M": [
+        "指挥家",
+        "你一边分垃圾，一边洗碗，一边安排全家。",
+        "你什么都一起管：压扁纸箱、提醒今天轮到谁倒垃圾、还记得哪天收垃圾。全家能运转，是因为你一直在打节拍。",
+        "让全家步调一致。",
+        "同时开工十件事，把垃圾袋落在走廊里。",
+        "谁来压一下这些纸箱？我马上回来。"
+      ],
+      "F": [
+        "终结者",
+        "最好的垃圾，就是已经出门的垃圾。",
+        "你不会研究瓶盖是什么材料。基本分一分，扎好袋子，拿出去。别人还在争论垃圾桶，你已经扔完回来了。",
+        "在垃圾变成问题之前让它消失。",
+        "只分那些能快速分好的。",
+        "袋子扎好了，我下楼了！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据家里的需要切换角色：乱的时候整理，值得的时候检查，全家都在时统筹安排，该倒垃圾时就去倒。",
+        "成为此刻家里最需要的人。",
+        "别人不知道该给你分配什么家务。",
+        "看情况。哪个桶最满？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢东西都放在该放的地方。",
+      "D": "你不会让任何东西不经检查就过关。",
+      "M": "你能同时照顾一千件事。",
+      "F": "关键时刻，你扎好袋子直接搞定。"
+    },
+    "Q": [
+      [
+        "可回收垃圾在厨房堆成了一座塔。你……",
+        {
+          "A": "设计一个新垃圾桶",
+          "D": "查查是谁堆错了",
+          "M": "让大家分着拿走",
+          "F": "现在就全拿下楼"
+        }
+      ],
+      [
+        "你刚吃完一盒酸奶。你……",
+        {
+          "A": "早就知道它该进哪个桶",
+          "D": "洗干净、擦干，再看看底部的标志",
+          "M": "一边冲洗一边搅锅一边接电话",
+          "F": "扔进可回收，继续生活"
+        }
+      ],
+      [
+        "来了一个超大的快递箱。你……",
+        {
+          "A": "按正确方式拆开，刚好放进垃圾桶",
+          "D": "先把胶带和快递单撕掉",
+          "M": "叫人去拆，我先收拾别的",
+          "F": "站上去踩到它扁为止"
+        }
+      ],
+      [
+        "你在家里垃圾这件事上的角色是……",
+        {
+          "A": "发明这套系统的人",
+          "D": "检查垃圾桶的人",
+          "M": "提醒大家该做什么的人",
+          "F": "真正把垃圾拿出去的人"
+        }
+      ],
+      [
+        "有人把香蕉皮扔进了可回收。你心想：",
+        {
+          "A": "“我需要一个更大的标签”",
+          "D": "“我看到了。我总是能看到”",
+          "M": "“我捡出来，顺便给大家讲一遍”",
+          "F": "“捡出来，扔对地方，完事”"
+        }
+      ],
+      [
+        "你忘了今天是收垃圾的日子。你……",
+        {
+          "A": "在日历上设一个固定提醒",
+          "D": "确认垃圾车是不是真的来过了",
+          "M": "在家庭群里说一声，再重新腾地方",
+          "F": "拎着袋子追垃圾车"
+        }
+      ],
+      [
+        "你处理垃圾时最大的毛病：",
+        {
+          "A": "规划了太多桶，厨房都放不下",
+          "D": "检查太仔细，一个盒子弄半小时",
+          "M": "分到一半就跑去做别的事",
+          "F": "有时候只是凭感觉分"
+        }
+      ],
+      [
+        "垃圾倒完了，厨房干净了。你……",
+        {
+          "A": "记下下周系统可以改进的地方",
+          "D": "最后再看一眼空垃圾桶",
+          "M": "马上约好下次轮到谁",
+          "F": "洗个手，瘫在沙发上"
+        }
+      ]
+    ]
+  }
+}
