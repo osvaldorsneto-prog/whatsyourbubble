@@ -1,6 +1,42 @@
 {
  "quizzes": [
   {
+   "slug": "museu",
+   "url": "/q/?s=museu",
+   "criado_em": "2026-12-20",
+   "categoria": "role",
+   "mascote": "D",
+   "titulo": {
+    "pt": "Que bolha você é no museu?",
+    "en": "What's your bubble at a museum?",
+    "zh": "逛博物馆时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "macarrao",
+   "url": "/q/?s=macarrao",
+   "criado_em": "2026-12-20",
+   "categoria": "comida",
+   "mascote": "F",
+   "titulo": {
+    "pt": "Que bolha você é fazendo macarrão?",
+    "en": "What's your bubble when you're making pasta?",
+    "zh": "煮意面时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "gps-recalculando",
+   "url": "/q/?s=gps-recalculando",
+   "criado_em": "2026-12-20",
+   "categoria": "viagem",
+   "mascote": "M",
+   "titulo": {
+    "pt": "Que bolha você é quando o GPS se perde?",
+    "en": "What's your bubble when the GPS gets lost?",
+    "zh": "导航迷路时你是哪个泡泡？"
+   }
+  },
+  {
    "slug": "separar-o-lixo",
    "url": "/q/?s=separar-o-lixo",
    "criado_em": "2026-12-19",

@@ -1,0 +1,384 @@
+{
+  "slug": "macarrao",
+  "criado_em": "2026-12-20",
+  "categoria": "comida",
+  "mascote": "F",
+  "pt": {
+    "titulo": "Que bolha você é fazendo macarrão?",
+    "lead": "Toda cozinha tem os mesmos 4 tipos de gente na hora do macarrão. Qual é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você sabe o cardápio antes da água ferver.",
+        "Pra você, macarrão bom começa na conta. Você sabe quantos vão comer, quanto pôr na panela e a que horas o molho fica pronto. Por isso nunca sobra meio pacote cru.",
+        "Acertar a quantidade de primeira.",
+        "Planejar tanto que a água evapora.",
+        "Cem gramas por pessoa, nem mais nem menos."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhum fio de macarrão escapa da sua prova.",
+        "Você lê o tempo na embalagem, prova o ponto e confere o sal do molho. Ninguém serve macarrão mole perto de você. É por sua causa que o jantar sai no ponto.",
+        "Achar o ponto exato.",
+        "Provar tanto que sobra menos pra mesa.",
+        "Espera, deixa eu provar mais um."
+      ],
+      "M": [
+        "O Maestro",
+        "Você cuida da panela, do molho e da mesa ao mesmo tempo.",
+        "Você faz tudo junto: a água, o molho, o queijo ralado e quem pergunta se já tá pronto. Enquanto os outros mexem uma panela, você comanda a cozinha inteira.",
+        "Fazer tudo ficar pronto na mesma hora.",
+        "Abrir mil frentes e esquecer o macarrão na água.",
+        "Alguém põe a mesa? Já tô escorrendo."
+      ],
+      "F": [
+        "O Finalizador",
+        "Macarrão pronto é melhor que macarrão perfeito.",
+        "Você não fica medindo nem lendo receita. Põe na água, escorre, joga o molho e todo mundo come. Enquanto discutem o ponto, você já serviu o segundo prato.",
+        "Botar comida na mesa rapidinho.",
+        "Servir um pouquinho antes do ponto.",
+        "Tá bom assim. Pega o prato!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a cozinha pede: planeja quando tem visita, prova quando vale a pena, cuida de tudo quando a casa enche e serve rápido quando a fome aperta.",
+        "Ser o que o jantar precisa naquela hora.",
+        "Ninguém saber se te dá a colher ou o escorredor.",
+        "Depende. Quem tá com fome?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo medido.",
+      "D": "você não serve nada sem provar.",
+      "M": "você cuida de mil panelas ao mesmo tempo.",
+      "F": "na hora certa, você para de medir e serve."
+    },
+    "Q": [
+      [
+        "A água ferveu e ninguém sabe quanto macarrão pôr. Você...",
+        {
+          "A": "Peso 100 g por pessoa",
+          "D": "Leio a embalagem toda",
+          "M": "Pergunto quem tá com fome",
+          "F": "Jogo o pacote inteiro"
+        }
+      ],
+      [
+        "Alguém diz \"bora fazer um macarrão?\". Você...",
+        {
+          "A": "Já penso no molho e no que tem na despensa",
+          "D": "Confiro se tem macarrão e se não venceu",
+          "M": "Divido: um faz o molho, outro rala o queijo",
+          "F": "Ponho a água pra ferver na hora"
+        }
+      ],
+      [
+        "Na hora do sal na água, você...",
+        {
+          "A": "Sigo a medida que eu já sei",
+          "D": "Provo a água antes",
+          "M": "Ponho o sal enquanto pico o alho",
+          "F": "Uma mão cheia e pronto"
+        }
+      ],
+      [
+        "Como você descobre se o macarrão tá no ponto?",
+        {
+          "A": "Marquei o tempo no relógio",
+          "D": "Provo um fio a cada minuto",
+          "M": "Peço pra alguém provar enquanto mexo o molho",
+          "F": "Quando parece pronto, tá pronto"
+        }
+      ],
+      [
+        "O molho ficou pronto antes do macarrão. Você pensa:",
+        {
+          "A": "\"Errei a ordem, anoto pra próxima\"",
+          "D": "\"Será que o fogo tá baixo demais?\"",
+          "M": "\"Ótimo, dá tempo de pôr a mesa\"",
+          "F": "\"Tampa e espera, sem drama\""
+        }
+      ],
+      [
+        "Seu papel quando tem macarrão pra muita gente é...",
+        {
+          "A": "Quem fez a conta de tudo",
+          "D": "Quem prova o ponto e o sal",
+          "M": "Quem cuida das panelas, da mesa e das visitas",
+          "F": "Quem garante que todo mundo comeu"
+        }
+      ],
+      [
+        "Seu maior defeito na cozinha:",
+        {
+          "A": "Planejo tanto que o jantar atrasa",
+          "D": "Provo tanto que o prato encolhe",
+          "M": "Faço mil coisas e o macarrão passa",
+          "F": "Sirvo antes do ponto ideal"
+        }
+      ],
+      [
+        "Sobrou macarrão. Você...",
+        {
+          "A": "Anoto pra acertar a quantidade da próxima vez",
+          "D": "Vejo se dá pra guardar e até quando",
+          "M": "Já planejo o almoço de amanhã pra todo mundo",
+          "F": "Como direto da panela"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble when you're making pasta?",
+    "lead": "Every kitchen has the same 4 kinds of people when pasta's on. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You know the menu before the water boils.",
+        "For you, good pasta starts with maths. You know how many are eating, how much goes in the pot and when the sauce will be ready. That's why there's never half a bag of dry pasta left over.",
+        "Getting the amount right first time.",
+        "Planning so long the water boils away.",
+        "A hundred grams each, no more, no less."
+      ],
+      "D": [
+        "The Detective",
+        "No strand of pasta escapes your taste test.",
+        "You read the time on the packet, test the bite and check the salt in the sauce. Nobody serves soggy pasta when you're around. You're the reason dinner comes out just right.",
+        "Finding the exact moment it's done.",
+        "Tasting so much there's less for the table.",
+        "Wait, let me try one more."
+      ],
+      "M": [
+        "The Maestro",
+        "You run the pot, the sauce and the table all at once.",
+        "You do it all together: the water, the sauce, the grated cheese and whoever keeps asking if it's ready. While others stir one pan, you run the whole kitchen.",
+        "Getting everything ready at the same moment.",
+        "Starting too many things and forgetting the pasta.",
+        "Can someone lay the table? I'm draining it now."
+      ],
+      "F": [
+        "The Finisher",
+        "Done beats perfect.",
+        "You don't measure or read recipes. In the water, drain it, sauce on, everyone eats. While others debate how firm it should be, you've served seconds.",
+        "Getting food on the table fast.",
+        "Serving it a touch before it's ready.",
+        "That'll do. Grab a plate!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the kitchen needs: you plan when there are guests, taste when it's worth it, juggle everything when the house is full and serve fast when everyone's starving.",
+        "Being whatever dinner needs right now.",
+        "Nobody knowing whether to hand you the spoon or the colander.",
+        "Depends. Who's hungry?"
+      ]
+    },
+    "S2": {
+      "A": "you still like everything measured.",
+      "D": "you don't serve anything without tasting it.",
+      "M": "you juggle a hundred pans at once.",
+      "F": "when it counts, you stop measuring and serve."
+    },
+    "Q": [
+      [
+        "The water's boiling and nobody knows how much pasta to add. You...",
+        {
+          "A": "Weigh 100 g each",
+          "D": "Read the whole packet",
+          "M": "Ask who's actually hungry",
+          "F": "Tip in the whole bag"
+        }
+      ],
+      [
+        "Someone says \"shall we just do pasta?\". You...",
+        {
+          "A": "Already think about the sauce and what's in the cupboard",
+          "D": "Check there's pasta and it's in date",
+          "M": "Split it up: one does sauce, one grates cheese",
+          "F": "Put the water on right away"
+        }
+      ],
+      [
+        "Salting the water, you...",
+        {
+          "A": "Use the amount I always use",
+          "D": "Taste the water first",
+          "M": "Add the salt while chopping garlic",
+          "F": "One big handful and done"
+        }
+      ],
+      [
+        "How do you know the pasta's done?",
+        {
+          "A": "I set a timer",
+          "D": "I test a strand every minute",
+          "M": "I get someone to taste it while I stir the sauce",
+          "F": "If it looks done, it's done"
+        }
+      ],
+      [
+        "The sauce is ready before the pasta. You think:",
+        {
+          "A": "\"Got the order wrong, noting that for next time\"",
+          "D": "\"Is the heat too low?\"",
+          "M": "\"Great, time to lay the table\"",
+          "F": "\"Lid on and wait, no drama\""
+        }
+      ],
+      [
+        "Your role when there's pasta for a crowd is...",
+        {
+          "A": "The one who did all the maths",
+          "D": "The one checking the bite and the salt",
+          "M": "The one handling the pans, the table and the guests",
+          "F": "The one making sure everyone's eaten"
+        }
+      ],
+      [
+        "Your biggest flaw in the kitchen:",
+        {
+          "A": "I plan so much dinner runs late",
+          "D": "I taste so much the portions shrink",
+          "M": "I do a hundred things and the pasta overcooks",
+          "F": "I serve before it's quite ready"
+        }
+      ],
+      [
+        "There's leftover pasta. You...",
+        {
+          "A": "Note it to get the amount right next time",
+          "D": "Check if it'll keep and for how long",
+          "M": "Already plan tomorrow's lunch for everyone",
+          "F": "Eat it straight from the pan"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "煮意面时你是哪个泡泡？",
+    "lead": "一到煮意面的时候，厨房里总有同样的4种人。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "水还没开，你就已经想好菜单了。",
+        "对你来说，好吃的意面从计算开始。你知道几个人吃、下多少面、酱几点好。所以从来不会剩下半包没煮的面。",
+        "第一次就把量算准。",
+        "规划太久，水都快烧干了。",
+        "每人一百克，不多不少。"
+      ],
+      "D": [
+        "侦探",
+        "每一根面都逃不过你的试吃。",
+        "你会看包装上的时间，尝面的软硬，再检查酱的咸淡。有你在，谁也别想端上一盘煮烂的面。晚饭刚刚好，全靠你。",
+        "找到最准的火候。",
+        "尝得太多，端上桌的少了。",
+        "等等，我再尝一根。"
+      ],
+      "M": [
+        "指挥家",
+        "你同时照顾锅、酱和餐桌。",
+        "你什么都一起管：水、酱、芝士碎，还有一直问“好了没”的人。别人只搅一口锅，你在指挥整个厨房。",
+        "让所有东西同时做好。",
+        "开的头太多，忘了锅里的面。",
+        "谁去摆一下桌子？我在沥水了。"
+      ],
+      "F": [
+        "终结者",
+        "煮熟胜过煮得完美。",
+        "你不量也不看菜谱。下锅、沥水、浇酱，大家开吃。别人还在讨论软硬，你已经盛第二盘了。",
+        "飞快地把饭端上桌。",
+        "还差一点点就端上桌了。",
+        "差不多了，拿盘子！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据厨房的需要切换角色：有客人时规划，值得时试吃，人多时什么都管，大家饿坏了就飞快上菜。",
+        "成为此刻晚饭最需要的人。",
+        "别人不知道该递给你勺子还是沥水篮。",
+        "看情况。谁饿了？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢一切都量好。",
+      "D": "不尝一口你什么都不端上桌。",
+      "M": "你能同时照顾一百口锅。",
+      "F": "关键时刻，你不量了，直接上菜。"
+    },
+    "Q": [
+      [
+        "水开了，可没人知道该下多少面。你……",
+        {
+          "A": "每人称100克",
+          "D": "把包装说明全看一遍",
+          "M": "先问谁真的饿了",
+          "F": "整包倒进去"
+        }
+      ],
+      [
+        "有人说“要不就煮个意面吧？”。你……",
+        {
+          "A": "马上想酱料和柜子里有什么",
+          "D": "先确认有没有面、过没过期",
+          "M": "分工：一个做酱，一个擦芝士",
+          "F": "立刻烧水"
+        }
+      ],
+      [
+        "往水里放盐时，你……",
+        {
+          "A": "按我一直用的量放",
+          "D": "先尝一下水",
+          "M": "一边切蒜一边放盐",
+          "F": "抓一大把，完事"
+        }
+      ],
+      [
+        "你怎么知道面煮好了？",
+        {
+          "A": "我定了计时器",
+          "D": "每分钟捞一根尝",
+          "M": "我搅酱，让别人尝面",
+          "F": "看着熟了就是熟了"
+        }
+      ],
+      [
+        "酱比面先好了。你心想：",
+        {
+          "A": "“顺序错了，记下来下次改”",
+          "D": "“是不是火太小了？”",
+          "M": "“正好，有时间摆桌子”",
+          "F": "“盖上盖子等着，没事”"
+        }
+      ],
+      [
+        "给一大群人煮意面时，你的角色是……",
+        {
+          "A": "算好所有量的那个人",
+          "D": "检查软硬和咸淡的那个人",
+          "M": "同时管锅、餐桌和客人的那个人",
+          "F": "确保每个人都吃上的那个人"
+        }
+      ],
+      [
+        "你在厨房最大的毛病：",
+        {
+          "A": "规划太多，晚饭开得太晚",
+          "D": "尝得太多，每份都变少了",
+          "M": "同时做太多事，面煮过头了",
+          "F": "还没到最佳状态就上桌"
+        }
+      ],
+      [
+        "意面剩下了。你……",
+        {
+          "A": "记下来，下次把量算准",
+          "D": "看看能不能放、能放多久",
+          "M": "马上规划明天大家的午饭",
+          "F": "直接端着锅吃"
+        }
+      ]
+    ]
+  }
+}

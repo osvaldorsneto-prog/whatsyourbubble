@@ -1,0 +1,384 @@
+{
+  "slug": "museu",
+  "criado_em": "2026-12-20",
+  "categoria": "role",
+  "mascote": "D",
+  "pt": {
+    "titulo": "Que bolha você é no museu?",
+    "lead": "Todo passeio no museu tem os mesmos 4 tipos de gente. Qual deles é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você chega no museu com o roteiro das salas pronto.",
+        "Pra você, museu bom começa no mapa. Você sabe o horário, as salas que valem a pena e onde fica o café. Por isso nunca sai sem ver a obra principal.",
+        "Ver tudo o que importa sem cansar.",
+        "Seguir tanto o roteiro que pula a surpresa.",
+        "Primeiro o segundo andar, depois o café."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhuma plaquinha passa sem ser lida.",
+        "Você lê cada legenda, confere o ano e repara no detalhe que ninguém viu. Ninguém te engana com uma réplica. É com você que o grupo aprende alguma coisa.",
+        "Notar o detalhe escondido na obra.",
+        "Ler tanto que o grupo te perde de vista.",
+        "Espera, aqui diz que tem um gato no canto."
+      ],
+      "M": [
+        "O Maestro",
+        "Você guia o grupo, tira as fotos e acha o banheiro ao mesmo tempo.",
+        "Você cuida de tudo junto: os ingressos, o grupo, as fotos e quem já quer ir embora. Enquanto os outros olham um quadro, você mantém o passeio inteiro andando.",
+        "Fazer o passeio funcionar pra todo mundo.",
+        "Cuidar tanto do grupo que esquece de olhar as obras.",
+        "Todo mundo junto! Depois a gente vai na loja."
+      ],
+      "F": [
+        "O Finalizador",
+        "Você vê o museu inteiro em uma hora.",
+        "Você não fica parado em cada sala. Vê o que chama atenção, tira a foto e segue. Enquanto os outros leem a primeira placa, você já está na saída escolhendo o lanche.",
+        "Aproveitar o passeio sem enrolar.",
+        "Passar rápido por uma obra incrível.",
+        "Já vi. Próxima sala!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme o passeio pede: planeja quando o museu é enorme, lê tudo quando a obra te pega, cuida do grupo quando ele é grande e acelera quando o pé cansa.",
+        "Ser o que o passeio precisa naquele momento.",
+        "Ninguém saber se te segue ou se te espera.",
+        "Depende. Qual sala tá mais vazia?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de um roteiro pronto.",
+      "D": "você não deixa nenhum detalhe passar.",
+      "M": "você cuida do grupo inteiro ao mesmo tempo.",
+      "F": "na hora certa, você para de enrolar e segue."
+    },
+    "Q": [
+      [
+        "A obra é só um sofá. A placa diz \"não sente\". Você...",
+        {
+          "A": "Sigo meu roteiro",
+          "D": "Leio a placa duas vezes",
+          "M": "Chamo o grupo pra ver",
+          "F": "Sento no banco do lado"
+        }
+      ],
+      [
+        "Alguém chama pra ir num museu no domingo. Você...",
+        {
+          "A": "Já vejo horário, ingresso e quais salas valem",
+          "D": "Pergunto se a exposição ainda tá aberta mesmo",
+          "M": "Monto o grupo e combino o almoço depois",
+          "F": "Falo \"bora\" e apareço na porta"
+        }
+      ],
+      [
+        "Na entrada oferecem o guia em áudio. Você...",
+        {
+          "A": "Pego e já sei quais faixas vou ouvir",
+          "D": "Pego e ouço todas, sem pular nenhuma",
+          "M": "Pego um pra mim e explico pro resto",
+          "F": "Dispenso e vou entrando"
+        }
+      ],
+      [
+        "Seu papel no passeio é...",
+        {
+          "A": "Quem montou o roteiro",
+          "D": "Quem lê todas as plaquinhas",
+          "M": "Quem cuida do grupo, das fotos e dos ingressos",
+          "F": "Quem garante que a gente sai a tempo do lanche"
+        }
+      ],
+      [
+        "Alguém diz \"isso aí até eu fazia\". Você pensa:",
+        {
+          "A": "\"Mas você planejaria isso tudo?\"",
+          "D": "\"Deixa eu ler o que o artista quis dizer\"",
+          "M": "\"Boa, foto engraçada do grupo aqui\"",
+          "F": "\"Então faz, e vamos pra próxima\""
+        }
+      ],
+      [
+        "O museu é enorme e falta uma hora pra fechar. Você...",
+        {
+          "A": "Já tinha priorizado as três salas principais",
+          "D": "Escolho uma sala e vejo cada detalhe",
+          "M": "Divido o grupo e depois cada um conta o que viu",
+          "F": "Passo correndo e vejo tudo por cima"
+        }
+      ],
+      [
+        "Seu maior defeito no museu:",
+        {
+          "A": "Sigo tanto o roteiro que perco a surpresa",
+          "D": "Leio tanto que o grupo me perde",
+          "M": "Cuido de todo mundo e esqueço de olhar as obras",
+          "F": "Passo rápido por uma obra incrível"
+        }
+      ],
+      [
+        "Fim do passeio. Você...",
+        {
+          "A": "Anoto as salas que ficaram pra próxima",
+          "D": "Confiro se vi a obra mais famosa mesmo",
+          "M": "Já marco o próximo passeio com o grupo",
+          "F": "Vou direto pra loja e pro lanche"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble at a museum?",
+    "lead": "Every museum trip has the same 4 kinds of people. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You walk into the museum with your room plan ready.",
+        "For you, a good museum visit starts with the map. You know the opening hours, the rooms worth seeing and where the café is. That's why you never leave without seeing the big piece.",
+        "Seeing everything that matters without wearing out.",
+        "Sticking to the plan so hard you skip the surprises.",
+        "Second floor first, then the café."
+      ],
+      "D": [
+        "The Detective",
+        "No little label goes unread.",
+        "You read every caption, check the year and spot the detail nobody else saw. Nobody fools you with a replica. You're the reason the group actually learns something.",
+        "Noticing the hidden detail in the painting.",
+        "Reading so long the group loses you.",
+        "Wait, it says there's a cat in the corner."
+      ],
+      "M": [
+        "The Maestro",
+        "You guide the group, take the photos and find the toilets at once.",
+        "You handle it all together: the tickets, the group, the photos and whoever already wants to leave. While others look at one painting, you keep the whole outing moving.",
+        "Making the trip work for everyone.",
+        "Looking after the group so much you forget the art.",
+        "Everyone together! Gift shop after."
+      ],
+      "F": [
+        "The Finisher",
+        "You see the whole museum in an hour.",
+        "You don't stand still in every room. You see what catches your eye, snap a photo and move on. While others read the first label, you're at the exit choosing a snack.",
+        "Enjoying the trip without dragging it out.",
+        "Rushing past something amazing.",
+        "Seen it. Next room!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the trip needs: you plan when the museum is huge, read everything when a piece grabs you, herd the group when it's big and speed up when your feet hurt.",
+        "Being whatever the outing needs right now.",
+        "Nobody knowing whether to follow you or wait for you.",
+        "Depends. Which room is quietest?"
+      ]
+    },
+    "S2": {
+      "A": "you still like a plan in your pocket.",
+      "D": "you don't let a single detail slip.",
+      "M": "you look after the whole group at once.",
+      "F": "when it counts, you stop lingering and move on."
+    },
+    "Q": [
+      [
+        "The artwork is just a sofa. The sign says \"do not sit\". You...",
+        {
+          "A": "Stick to my route",
+          "D": "Read the sign twice",
+          "M": "Call the group over",
+          "F": "Sit on the bench next to it"
+        }
+      ],
+      [
+        "Someone suggests a museum on Sunday. You...",
+        {
+          "A": "Check the hours, tickets and which rooms are worth it",
+          "D": "Ask if the exhibition is actually still on",
+          "M": "Get the group together and plan lunch after",
+          "F": "Say \"sure\" and turn up at the door"
+        }
+      ],
+      [
+        "They offer an audio guide at the entrance. You...",
+        {
+          "A": "Take it and already know which tracks I'll play",
+          "D": "Take it and listen to every single track",
+          "M": "Take one and explain it to everyone else",
+          "F": "Skip it and walk straight in"
+        }
+      ],
+      [
+        "Your role on the outing is...",
+        {
+          "A": "The one who planned the route",
+          "D": "The one reading every label",
+          "M": "The one handling the group, photos and tickets",
+          "F": "The one making sure we're out in time for food"
+        }
+      ],
+      [
+        "Someone says \"I could have made that\". You think:",
+        {
+          "A": "\"But would you have planned all this?\"",
+          "D": "\"Let me read what the artist meant\"",
+          "M": "\"Nice, funny group photo here\"",
+          "F": "\"Then make it, and let's move on\""
+        }
+      ],
+      [
+        "The museum is huge and it closes in an hour. You...",
+        {
+          "A": "Had already picked the three main rooms",
+          "D": "Choose one room and see every detail",
+          "M": "Split the group up and swap stories after",
+          "F": "Rush through and see it all quickly"
+        }
+      ],
+      [
+        "Your biggest flaw at a museum:",
+        {
+          "A": "I follow the plan so hard I miss the surprises",
+          "D": "I read so much the group loses me",
+          "M": "I look after everyone and forget to look at the art",
+          "F": "I rush past something amazing"
+        }
+      ],
+      [
+        "The visit's over. You...",
+        {
+          "A": "Note the rooms I'll see next time",
+          "D": "Check I really saw the most famous piece",
+          "M": "Already book the next outing with the group",
+          "F": "Head straight to the shop and the snacks"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "逛博物馆时你是哪个泡泡？",
+    "lead": "每次逛博物馆都有同样的4种人。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "你走进博物馆时，展厅路线已经规划好了。",
+        "对你来说，好的参观从地图开始。你知道开放时间、哪些展厅值得看、咖啡厅在哪儿。所以你从来不会错过镇馆之宝。",
+        "不累也能看完所有重点。",
+        "太按路线走，错过了惊喜。",
+        "先去二楼，再去喝咖啡。"
+      ],
+      "D": [
+        "侦探",
+        "每一块小标签你都不放过。",
+        "你会读每段说明，核对年份，发现别人都没注意到的细节。谁也别想拿复制品糊弄你。大家能学到点东西，全靠你。",
+        "发现画里藏着的细节。",
+        "读得太久，大家都找不到你了。",
+        "等等，这里说角落里有只猫。"
+      ],
+      "M": [
+        "指挥家",
+        "你一边带队，一边拍照，一边找洗手间。",
+        "你什么都一起管：门票、队伍、照片，还有已经想走的人。别人在看一幅画，你在让整个行程顺利进行。",
+        "让每个人都玩得开心。",
+        "太照顾大家，忘了看展品。",
+        "大家跟上！一会儿去纪念品店。"
+      ],
+      "F": [
+        "终结者",
+        "一个小时你就逛完整个博物馆。",
+        "你不会在每个展厅都停很久。看到感兴趣的拍张照，继续走。别人还在读第一块标签，你已经在出口挑零食了。",
+        "不拖拉地享受参观。",
+        "飞快地错过了一件精彩的作品。",
+        "看过了，下一个展厅！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据参观的需要切换角色：博物馆很大时规划，作品打动你时细读，人多时带队，脚累了就加速。",
+        "成为此刻参观最需要的人。",
+        "别人不知道该跟着你还是等你。",
+        "看情况。哪个展厅人最少？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢手里有份路线。",
+      "D": "你不放过任何一个细节。",
+      "M": "你能同时照顾整个队伍。",
+      "F": "关键时刻，你不磨蹭，继续往前走。"
+    },
+    "Q": [
+      [
+        "这件展品看起来就是张旧沙发，牌子写着“请勿坐”。你……",
+        {
+          "A": "按我的路线继续走",
+          "D": "把牌子读两遍",
+          "M": "叫大家过来看",
+          "F": "坐到旁边的长椅上"
+        }
+      ],
+      [
+        "有人约你周日去博物馆。你……",
+        {
+          "A": "马上查开放时间、门票和值得看的展厅",
+          "D": "先问展览是不是真的还在",
+          "M": "拉个群，顺便约好之后吃午饭",
+          "F": "说“走”，然后直接出现在门口"
+        }
+      ],
+      [
+        "入口处提供语音导览。你……",
+        {
+          "A": "拿一个，早就想好听哪几段",
+          "D": "拿一个，每一段都听完",
+          "M": "拿一个，再讲给大家听",
+          "F": "不要了，直接进去"
+        }
+      ],
+      [
+        "你在参观中的角色是……",
+        {
+          "A": "规划路线的那个人",
+          "D": "读每块标签的那个人",
+          "M": "同时管队伍、照片和门票的那个人",
+          "F": "确保大家准时去吃东西的那个人"
+        }
+      ],
+      [
+        "有人说“这个我也能做”。你心想：",
+        {
+          "A": "“那你能规划得这么好吗？”",
+          "D": "“我看看艺术家想表达什么”",
+          "M": "“好，在这儿拍张搞笑合照”",
+          "F": "“那你去做，我们去下一个”"
+        }
+      ],
+      [
+        "博物馆很大，还有一小时闭馆。你……",
+        {
+          "A": "早就选好了三个重点展厅",
+          "D": "挑一个展厅，把每个细节看完",
+          "M": "大家分头看，之后互相分享",
+          "F": "一路小跑，全部快速看一遍"
+        }
+      ],
+      [
+        "你逛博物馆时最大的毛病：",
+        {
+          "A": "太按路线走，错过了惊喜",
+          "D": "读得太久，大家找不到我",
+          "M": "照顾所有人，忘了看展品",
+          "F": "飞快地错过了精彩的作品"
+        }
+      ],
+      [
+        "参观结束了。你……",
+        {
+          "A": "记下下次要看的展厅",
+          "D": "确认自己真的看到了最有名的那件",
+          "M": "马上和大家约下一次",
+          "F": "直奔纪念品店和零食"
+        }
+      ]
+    ]
+  }
+}
