@@ -1,0 +1,384 @@
+{
+  "slug": "pendurar-quadro",
+  "criado_em": "2026-12-21",
+  "categoria": "casa",
+  "mascote": "A",
+  "pt": {
+    "titulo": "Que bolha você é pendurando um quadro?",
+    "lead": "Um prego, uma parede e quatro jeitos de lidar com isso. Qual é o seu?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você mede a parede três vezes antes do primeiro furo.",
+        "Pra você, quadro bom começa com trena, lápis e nível. Você calcula a altura dos olhos, o meio da parede e a distância do sofá. Por isso seus quadros ficam retinhos logo na primeira tentativa.",
+        "Acertar o lugar do furo de primeira.",
+        "Medir tanto que o quadro passa um mês encostado no chão.",
+        "Espera, deixa eu marcar com o lápis."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhum furo acontece antes de saber o que tem dentro da parede.",
+        "Você confere se a parede é de tijolo ou gesso, se o prego aguenta o peso e se o nível está calibrado. Ninguém te convence de que \"tá reto\" sem prova. Graças a você, o quadro não cai de madrugada.",
+        "Evitar o furo no lugar errado.",
+        "Investigar tanto que a bateria da furadeira acaba.",
+        "Tá reto mesmo? Cadê o nível?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você pendura o quadro, organiza a escada e dirige a plateia.",
+        "Você cuida de tudo junto: um segura o quadro, outro olha de longe, outro pega a bucha, e você ainda escolhe o próximo da parede. Com você, pendurar um quadro vira mutirão animado.",
+        "Botar todo mundo pra ajudar ao mesmo tempo.",
+        "Começar a galeria inteira e deixar três furos sem quadro.",
+        "Segura aí, olha de longe e me passa o martelo."
+      ],
+      "F": [
+        "O Finalizador",
+        "Quadro pendurado é melhor que quadro planejado.",
+        "Você não espera trena nem nível. Pega o martelo, acha um prego e em dois minutos o quadro está na parede. Enquanto os outros discutem a altura, você já está admirando o resultado.",
+        "Tirar o quadro do chão de verdade.",
+        "Deixar levemente torto (mas com charme).",
+        "Tá ótimo. Próximo!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a parede pede: mede quando o quadro é grande, confere quando a parede é estranha, chama ajuda quando são vários e pendura logo quando é só um.",
+        "Ser o que a parede precisa naquele momento.",
+        "Ninguém saber se te passa a trena ou o martelo.",
+        "Depende. Que parede é essa?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de medir antes de furar.",
+      "D": "você não deixa nenhum furo passar sem conferir.",
+      "M": "você cuida de mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você para de medir e pendura."
+    },
+    "Q": [
+      [
+        "O quadro tá torto e cada um vê um lado. Você...",
+        {
+          "A": "Pego a trena e o lápis",
+          "D": "Abro o app de nível",
+          "M": "Mando alguém olhar de longe",
+          "F": "Entorto a cabeça e pronto"
+        }
+      ],
+      [
+        "Você ganhou um quadro novo. Primeira coisa?",
+        {
+          "A": "Escolho a parede e a altura ideal",
+          "D": "Confiro o peso e o gancho atrás",
+          "M": "Penso numa galeria com os outros quadros",
+          "F": "Acho um prego e penduro hoje mesmo"
+        }
+      ],
+      [
+        "Na hora de furar a parede, você...",
+        {
+          "A": "Marco o ponto com lápis e fita crepe",
+          "D": "Confiro se não passa cano ou fio ali",
+          "M": "Furo enquanto alguém segura o aspirador",
+          "F": "Furo onde der e vejo no que dá"
+        }
+      ],
+      [
+        "A broca bateu em algo duro. Você...",
+        {
+          "A": "Recalculo a posição com calma",
+          "D": "Investigo: é concreto ou ferro?",
+          "M": "Chamo reforço e troco a broca",
+          "F": "Troco por fita dupla face"
+        }
+      ],
+      [
+        "Seu papel quando a família pendura quadros é...",
+        {
+          "A": "Quem decide a altura de cada um",
+          "D": "Quem segura o nível",
+          "M": "Quem coordena quem segura o quê",
+          "F": "Quem dá as marteladas"
+        }
+      ],
+      [
+        "Alguém diz \"tá reto!\". Você pensa:",
+        {
+          "A": "\"Claro, eu medi\"",
+          "D": "\"Deixa eu conferir com o nível\"",
+          "M": "\"Ótimo, bora pro próximo\"",
+          "F": "\"Então solta e vamos almoçar\""
+        }
+      ],
+      [
+        "Seu maior defeito pendurando quadro:",
+        {
+          "A": "Meço tanto que leva uma semana",
+          "D": "Confiro tanto que ninguém aguenta mais",
+          "M": "Começo cinco quadros e termino dois",
+          "F": "Às vezes fica um pouquinho torto"
+        }
+      ],
+      [
+        "Quadro na parede. Você...",
+        {
+          "A": "Guardo a trena e anoto a altura pra próxima",
+          "D": "Dou um puxãozinho pra ver se tá firme",
+          "M": "Já penso em qual parede vem depois",
+          "F": "Tiro uma foto e mando pro grupo"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble when hanging a picture?",
+    "lead": "One nail, one wall and four ways to handle it. Which one is yours?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You measure the wall three times before drilling once.",
+        "For you, a good picture starts with a tape measure, a pencil and a spirit level. You work out eye height, the middle of the wall and the gap above the sofa. That's why your frames are straight on the first try.",
+        "Getting the hole in the right spot first time.",
+        "Measuring so long the picture leans on the floor for a month.",
+        "Hang on, let me mark it in pencil."
+      ],
+      "D": [
+        "The Detective",
+        "No hole gets drilled until you know what's inside the wall.",
+        "You check whether it's brick or plasterboard, whether the nail can hold the weight and whether the level is level. Nobody convinces you it's \"straight\" without proof. Thanks to you, nothing crashes down at 3 a.m.",
+        "Avoiding the hole in the wrong place.",
+        "Investigating so long the drill battery runs out.",
+        "Is it really straight? Where's the level?"
+      ],
+      "M": [
+        "The Maestro",
+        "You hang the frame, run the ladder and direct the audience.",
+        "You handle it all at once: one person holds the frame, another steps back to look, another fetches the wall plugs, and you're already picking the next spot. With you, hanging a picture becomes a team event.",
+        "Getting everyone helping at the same time.",
+        "Starting a whole gallery wall and leaving three empty holes.",
+        "Hold it there, step back, and pass me the hammer."
+      ],
+      "F": [
+        "The Finisher",
+        "A hung picture beats a planned one.",
+        "You don't wait for a tape measure or a level. Hammer, nail, two minutes, done. While everyone else argues about the height, you're already admiring the result.",
+        "Actually getting the picture off the floor.",
+        "Leaving it slightly crooked (but charming).",
+        "Looks great. Next!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the wall demands: you measure for the big frames, check when the wall seems odd, call for help when there are lots and just hang it when there's only one.",
+        "Being whatever the wall needs right now.",
+        "Nobody knowing whether to hand you the tape or the hammer.",
+        "Depends. What kind of wall is it?"
+      ]
+    },
+    "S2": {
+      "A": "you still like to measure before you drill.",
+      "D": "you don't let a single hole go unchecked.",
+      "M": "you juggle a thousand things at once.",
+      "F": "when it counts, you stop measuring and hang it."
+    },
+    "Q": [
+      [
+        "The picture's crooked and everyone sees it differently. You...",
+        {
+          "A": "Grab the tape and a pencil",
+          "D": "Open a level app",
+          "M": "Send someone to look from afar",
+          "F": "Tilt my head. Fixed."
+        }
+      ],
+      [
+        "You've been given a new picture. First thing?",
+        {
+          "A": "Pick the wall and the perfect height",
+          "D": "Check the weight and the hook on the back",
+          "M": "Plan a gallery wall with the others",
+          "F": "Find a nail and hang it today"
+        }
+      ],
+      [
+        "Time to drill the wall. You...",
+        {
+          "A": "Mark the spot with pencil and masking tape",
+          "D": "Check there's no pipe or cable behind it",
+          "M": "Drill while someone holds the hoover",
+          "F": "Drill wherever and see what happens"
+        }
+      ],
+      [
+        "The drill hits something hard. You...",
+        {
+          "A": "Calmly rework the position",
+          "D": "Investigate: concrete or metal?",
+          "M": "Call for backup and swap the bit",
+          "F": "Switch to double-sided tape"
+        }
+      ],
+      [
+        "When the family hangs pictures, your role is...",
+        {
+          "A": "Deciding the height of each one",
+          "D": "Holding the level",
+          "M": "Coordinating who holds what",
+          "F": "Doing the hammering"
+        }
+      ],
+      [
+        "Someone says \"it's straight!\". You think:",
+        {
+          "A": "\"Of course, I measured\"",
+          "D": "\"Let me check with the level\"",
+          "M": "\"Great, on to the next one\"",
+          "F": "\"Then let go, it's lunchtime\""
+        }
+      ],
+      [
+        "Your biggest flaw when hanging pictures:",
+        {
+          "A": "I measure so much it takes a week",
+          "D": "I check so much nobody can take it",
+          "M": "I start five frames and finish two",
+          "F": "Sometimes it's a tiny bit crooked"
+        }
+      ],
+      [
+        "The picture's up. You...",
+        {
+          "A": "Put the tape away and note the height for next time",
+          "D": "Give it a little tug to check it's solid",
+          "M": "Already think about which wall is next",
+          "F": "Take a photo and send it to the group"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "挂画时你是哪个泡泡？",
+    "lead": "一颗钉子、一面墙，四种搞定方式。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "钻第一个孔之前，你已经把墙量了三遍。",
+        "对你来说，挂好一幅画要从卷尺、铅笔和水平仪开始。你会算好视线高度、墙的中线和离沙发的距离。所以你的画第一次就挂得笔直。",
+        "第一次就把孔打在对的位置。",
+        "量得太久，画在地上靠了一个月。",
+        "等一下，我先用铅笔做个记号。"
+      ],
+      "D": [
+        "侦探",
+        "不弄清墙里有什么，绝不打孔。",
+        "你会确认墙是砖墙还是石膏板，钉子能不能承重，水平仪准不准。没有证据，谁也别想说服你“已经正了”。多亏有你，画才不会半夜掉下来。",
+        "避免把孔打错地方。",
+        "调查太久，电钻都没电了。",
+        "真的正了吗？水平仪呢？"
+      ],
+      "M": [
+        "指挥家",
+        "你一边挂画，一边扶梯子，一边指挥观众。",
+        "你什么都一起管：一个人扶画，一个人退后看，一个人拿膨胀管，你还顺便挑好下一幅的位置。有你在，挂一幅画也能变成热闹的集体活动。",
+        "让大家同时动起来帮忙。",
+        "开始弄一整面照片墙，结果留下三个空孔。",
+        "扶住，退后看看，把锤子递给我。"
+      ],
+      "F": [
+        "终结者",
+        "挂上去的画，胜过计划中的画。",
+        "你不等卷尺，也不等水平仪。拿起锤子、找颗钉子，两分钟画就上墙了。别人还在争论高度，你已经在欣赏成果了。",
+        "真正把画从地上挂到墙上。",
+        "挂得有点歪（但很有个性）。",
+        "挺好的，下一幅！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你会根据墙的情况切换角色：大画就先量，墙怪就先查，画多就叫人帮忙，只有一幅就直接挂。",
+        "成为这面墙此刻最需要的人。",
+        "别人不知道该递给你卷尺还是锤子。",
+        "看情况。这是什么墙？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢先量再打孔。",
+      "D": "你不会让任何一个孔不经检查。",
+      "M": "你能同时照顾一千件事。",
+      "F": "关键时刻，你不再量了，直接挂。"
+    },
+    "Q": [
+      [
+        "画挂歪了，每个人看法都不一样。你……",
+        {
+          "A": "拿出卷尺和铅笔",
+          "D": "打开水平仪App",
+          "M": "叫人站远点看看",
+          "F": "歪一下头，搞定"
+        }
+      ],
+      [
+        "你收到一幅新画。第一件事？",
+        {
+          "A": "选好墙面和最佳高度",
+          "D": "检查重量和背后的挂钩",
+          "M": "想着和别的画组成照片墙",
+          "F": "找颗钉子，今天就挂"
+        }
+      ],
+      [
+        "要在墙上打孔了，你会……",
+        {
+          "A": "用铅笔和纸胶带标好位置",
+          "D": "确认后面没有水管或电线",
+          "M": "一边打孔一边让人举着吸尘器",
+          "F": "随便找个地方打，打了再说"
+        }
+      ],
+      [
+        "钻头碰到了硬东西。你……",
+        {
+          "A": "冷静地重新算位置",
+          "D": "调查一下：是水泥还是钢筋？",
+          "M": "叫人帮忙，换个钻头",
+          "F": "改用双面胶"
+        }
+      ],
+      [
+        "家里一起挂画时，你的角色是……",
+        {
+          "A": "决定每幅画高度的人",
+          "D": "扶水平仪的人",
+          "M": "安排谁扶什么的人",
+          "F": "负责敲钉子的人"
+        }
+      ],
+      [
+        "有人说“正了！”。你心想：",
+        {
+          "A": "“当然，我量过了”",
+          "D": "“让我用水平仪确认一下”",
+          "M": "“好，下一幅”",
+          "F": "“那就松手，吃饭去”"
+        }
+      ],
+      [
+        "你挂画时最大的毛病：",
+        {
+          "A": "量得太多，一挂就是一星期",
+          "D": "检查太多，大家都受不了",
+          "M": "开始挂五幅，只挂完两幅",
+          "F": "有时候会稍微歪一点"
+        }
+      ],
+      [
+        "画挂好了。你……",
+        {
+          "A": "收好卷尺，记下高度备用",
+          "D": "轻轻拽一下看牢不牢",
+          "M": "已经在想下一面墙了",
+          "F": "拍张照发到群里"
+        }
+      ]
+    ]
+  }
+}

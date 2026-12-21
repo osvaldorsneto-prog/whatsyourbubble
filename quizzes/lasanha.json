@@ -1,0 +1,384 @@
+{
+  "slug": "lasanha",
+  "criado_em": "2026-12-21",
+  "categoria": "comida",
+  "mascote": "M",
+  "pt": {
+    "titulo": "Que bolha você é fazendo lasanha?",
+    "lead": "Massa, molho, queijo e quatro jeitos de montar. Qual é o seu?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você planeja cada camada antes de acender o fogo.",
+        "Pra você, lasanha boa começa no papel. Você sabe quantas camadas cabem na travessa, quanto molho vai em cada uma e a que horas ela sai do forno. Por isso nunca falta nada pra última camada.",
+        "Fazer o molho e o queijo durarem até o topo.",
+        "Planejar tanto que o almoço vira lanche da tarde.",
+        "Quatro camadas. Já contei."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhuma camada vai pro forno sem inspeção.",
+        "Você prova o molho, confere o sal e espia o forno pela janelinha. Ninguém te engana com massa crua no meio. Graças a você, a lasanha sai perfeita por dentro.",
+        "Descobrir o que falta antes de ir pro forno.",
+        "Abrir o forno tantas vezes que ele esfria.",
+        "Tá cozida mesmo? Deixa eu espetar o garfo."
+      ],
+      "M": [
+        "O Maestro",
+        "Você cuida do molho, da massa e da mesa ao mesmo tempo.",
+        "Você mexe o molho, cozinha a massa, rala o queijo e ainda põe a mesa. Enquanto os outros fazem uma coisa, você mantém a cozinha inteira funcionando.",
+        "Fazer todas as panelas andarem juntas.",
+        "Sujar todas as panelas da casa.",
+        "Alguém mexe o molho? Eu ralo o queijo."
+      ],
+      "F": [
+        "O Finalizador",
+        "Lasanha no forno é melhor que receita perfeita.",
+        "Você não fica medindo camada nem esperando o molho apurar. Monta, cobre de queijo e põe pra assar. Enquanto os outros debatem a receita, você já está servindo.",
+        "Botar a lasanha na mesa de verdade.",
+        "Cortar antes de descansar e ela desmontar no prato.",
+        "Tá dourada. Serve!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a cozinha pede: planeja quando tem visita, prova quando a receita é nova, cuida de tudo quando a casa enche e serve quando a fome aperta.",
+        "Ser o que a cozinha precisa naquele momento.",
+        "Ninguém saber se te dá a colher ou o ralador.",
+        "Depende. Quantos vão comer?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo planejado.",
+      "D": "você não deixa nada ir pro forno sem conferir.",
+      "M": "você cuida de mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você para de enrolar e serve."
+    },
+    "Q": [
+      [
+        "Última camada da lasanha e o queijo acabou. Você...",
+        {
+          "A": "Eu tinha comprado a mais",
+          "D": "Reviro a geladeira toda",
+          "M": "Mando alguém no mercado",
+          "F": "Cubro com batata palha"
+        }
+      ],
+      [
+        "Pedem lasanha pro almoço de domingo. Primeira reação?",
+        {
+          "A": "Faço a lista de ingredientes por camada",
+          "D": "Pergunto quantos vão comer, pra não faltar",
+          "M": "Divido: um faz o molho, outro rala o queijo",
+          "F": "Compro massa pronta e já começo"
+        }
+      ],
+      [
+        "Na hora do molho, você...",
+        {
+          "A": "Sigo a receita com o tempo marcado",
+          "D": "Provo a cada cinco minutos",
+          "M": "Faço o molho enquanto cozinho a massa",
+          "F": "Abro um molho pronto e esquento"
+        }
+      ],
+      [
+        "Montando as camadas, você...",
+        {
+          "A": "Conto quantas camadas vão caber",
+          "D": "Confiro se a massa cobre tudo certinho",
+          "M": "Monto enquanto converso e ponho a mesa",
+          "F": "Vou empilhando até a travessa encher"
+        }
+      ],
+      [
+        "Seu papel na cozinha é...",
+        {
+          "A": "Quem planejou o cardápio",
+          "D": "Quem prova tudo antes",
+          "M": "Quem cuida de todas as panelas",
+          "F": "Quem tira a lasanha do forno"
+        }
+      ],
+      [
+        "O forno tá demorando mais que o esperado. Você...",
+        {
+          "A": "Já tinha contado com isso no horário",
+          "D": "Espio pela janelinha a cada minuto",
+          "M": "Sirvo uma entrada pra distrair o pessoal",
+          "F": "Aumento o forno e seguimos"
+        }
+      ],
+      [
+        "Seu maior defeito fazendo lasanha:",
+        {
+          "A": "Planejo tanto que o almoço atrasa",
+          "D": "Abro o forno tanto que ele esfria",
+          "M": "Sujo todas as panelas da casa",
+          "F": "Corto cedo e ela desmonta"
+        }
+      ],
+      [
+        "Acabou o almoço. Você...",
+        {
+          "A": "Anoto o que ajustar na receita",
+          "D": "Confiro se sobrou pra todo mundo levar",
+          "M": "Já combino quem faz a próxima",
+          "F": "Guardo a sobra pro almoço de amanhã"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble when making lasagne?",
+    "lead": "Pasta, sauce, cheese and four ways to build it. Which one is yours?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You plan every layer before you turn on the hob.",
+        "For you, a good lasagne starts on paper. You know how many layers fit in the dish, how much sauce goes in each and exactly when it comes out of the oven. That's why there's always enough for the top layer.",
+        "Making the sauce and cheese last all the way up.",
+        "Planning so long that lunch turns into afternoon tea.",
+        "Four layers. I've counted."
+      ],
+      "D": [
+        "The Detective",
+        "No layer goes in the oven without inspection.",
+        "You taste the sauce, check the salt and peek through the oven door. Nobody fools you with raw pasta in the middle. Thanks to you, the lasagne comes out perfect all the way through.",
+        "Spotting what's missing before it goes in.",
+        "Opening the oven so often it cools down.",
+        "Is it really done? Let me poke it with a fork."
+      ],
+      "M": [
+        "The Maestro",
+        "You run the sauce, the pasta and the table all at once.",
+        "You stir the sauce, boil the sheets, grate the cheese and still lay the table. While everyone else does one thing, you keep the whole kitchen running.",
+        "Keeping every pan moving at the same time.",
+        "Using every single pan in the house.",
+        "Can someone stir the sauce? I'll grate the cheese."
+      ],
+      "F": [
+        "The Finisher",
+        "A lasagne in the oven beats a perfect recipe.",
+        "You don't measure layers or wait for the sauce to reduce. Build it, cover it in cheese, into the oven. While others debate the recipe, you're already serving.",
+        "Actually getting the lasagne on the table.",
+        "Cutting it too soon so it collapses on the plate.",
+        "It's golden. Serve it!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the kitchen needs: you plan when guests are coming, taste when the recipe is new, juggle everything when the house is full and serve when hunger strikes.",
+        "Being whatever the kitchen needs right now.",
+        "Nobody knowing whether to hand you the spoon or the grater.",
+        "Depends. How many are eating?"
+      ]
+    },
+    "S2": {
+      "A": "you still like everything planned.",
+      "D": "you don't let anything into the oven unchecked.",
+      "M": "you juggle a thousand things at once.",
+      "F": "when it counts, you stop fussing and serve."
+    },
+    "Q": [
+      [
+        "Last layer of lasagne and the cheese is gone. You...",
+        {
+          "A": "I bought extra, obviously",
+          "D": "Raid the whole fridge",
+          "M": "Send someone to the shop",
+          "F": "Top it with crisps"
+        }
+      ],
+      [
+        "Someone asks for lasagne for Sunday lunch. First reaction?",
+        {
+          "A": "Write a shopping list layer by layer",
+          "D": "Ask how many are eating so nothing runs short",
+          "M": "Split it up: one does sauce, one grates cheese",
+          "F": "Buy ready-made sheets and get going"
+        }
+      ],
+      [
+        "When it's time for the sauce, you...",
+        {
+          "A": "Follow the recipe with a timer",
+          "D": "Taste it every five minutes",
+          "M": "Make the sauce while the pasta boils",
+          "F": "Open a jar and heat it up"
+        }
+      ],
+      [
+        "Building the layers, you...",
+        {
+          "A": "Count how many layers will fit",
+          "D": "Check the sheets cover everything neatly",
+          "M": "Build it while chatting and laying the table",
+          "F": "Keep stacking until the dish is full"
+        }
+      ],
+      [
+        "Your role in the kitchen is...",
+        {
+          "A": "The one who planned the menu",
+          "D": "The one who tastes everything first",
+          "M": "The one running all the pans",
+          "F": "The one taking it out of the oven"
+        }
+      ],
+      [
+        "The oven's taking longer than expected. You...",
+        {
+          "A": "Already built that into the timing",
+          "D": "Peek through the oven door every minute",
+          "M": "Serve a starter to keep everyone busy",
+          "F": "Turn it up and carry on"
+        }
+      ],
+      [
+        "Your biggest flaw when making lasagne:",
+        {
+          "A": "I plan so much lunch runs late",
+          "D": "I open the oven so often it cools",
+          "M": "I use every pan in the house",
+          "F": "I cut it too soon and it collapses"
+        }
+      ],
+      [
+        "Lunch is over. You...",
+        {
+          "A": "Note what to tweak in the recipe",
+          "D": "Check there's enough left for everyone to take some",
+          "M": "Already agree who's making the next one",
+          "F": "Save the leftovers for tomorrow's lunch"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "做千层面时你是哪个泡泡？",
+    "lead": "面皮、酱汁、芝士，四种叠法。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "开火之前，你已经规划好了每一层。",
+        "对你来说，好吃的千层面从纸上开始。你知道烤盘能放几层、每层放多少酱、几点出炉。所以最后一层永远不会缺料。",
+        "让酱汁和芝士刚好用到最上面一层。",
+        "规划太久，午饭变成了下午茶。",
+        "四层，我已经数过了。"
+      ],
+      "D": [
+        "侦探",
+        "每一层都要检查过才能进烤箱。",
+        "你会尝酱汁、确认咸淡，还隔着烤箱玻璃偷看。谁也别想用中间没熟的面皮糊弄你。正因为有你，千层面里里外外都刚刚好。",
+        "进烤箱前就发现还缺什么。",
+        "开烤箱门太多次，温度都降了。",
+        "真的熟了吗？让我拿叉子戳一下。"
+      ],
+      "M": [
+        "指挥家",
+        "你同时照顾酱汁、面皮和餐桌。",
+        "你一边搅酱汁，一边煮面皮，一边擦芝士，还顺便摆好餐桌。别人只做一件事，你让整个厨房都转起来。",
+        "让所有锅同时开工。",
+        "把家里所有的锅都用上了。",
+        "谁帮我搅一下酱？我来擦芝士。"
+      ],
+      "F": [
+        "终结者",
+        "烤箱里的千层面，胜过完美的食谱。",
+        "你不量每一层，也不等酱汁收汁。叠好、铺满芝士、送进烤箱。别人还在讨论做法，你已经开始分了。",
+        "真正把千层面端上桌。",
+        "切得太早，一到盘子里就塌了。",
+        "金黄了，开吃！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你会根据厨房的情况切换角色：有客人就先规划，新食谱就多尝尝，人多就什么都管，大家饿了就直接上菜。",
+        "成为厨房此刻最需要的人。",
+        "别人不知道该递给你勺子还是擦丝器。",
+        "看情况。几个人吃？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢一切都有计划。",
+      "D": "你不会让任何东西不经检查就进烤箱。",
+      "M": "你能同时照顾一千件事。",
+      "F": "关键时刻，你不再磨蹭，直接上菜。"
+    },
+    "Q": [
+      [
+        "千层面最后一层，芝士没了。你……",
+        {
+          "A": "我早就多买了",
+          "D": "把冰箱翻个底朝天",
+          "M": "派人去超市",
+          "F": "撒一层薯片顶上"
+        }
+      ],
+      [
+        "有人想周日午饭吃千层面。你的第一反应？",
+        {
+          "A": "按每一层列出食材清单",
+          "D": "先问几个人吃，免得不够",
+          "M": "分工：一个做酱，一个擦芝士",
+          "F": "买现成面皮，马上开做"
+        }
+      ],
+      [
+        "做酱汁的时候，你会……",
+        {
+          "A": "照食谱掐着时间做",
+          "D": "每五分钟尝一次",
+          "M": "一边做酱一边煮面皮",
+          "F": "打开一罐现成酱汁加热"
+        }
+      ],
+      [
+        "叠千层面的时候，你会……",
+        {
+          "A": "先算好能放几层",
+          "D": "检查面皮有没有铺满",
+          "M": "一边聊天一边叠，顺便摆桌",
+          "F": "一直往上叠，直到烤盘满了"
+        }
+      ],
+      [
+        "你在厨房里的角色是……",
+        {
+          "A": "规划菜单的人",
+          "D": "什么都先尝一口的人",
+          "M": "同时看着所有锅的人",
+          "F": "把千层面从烤箱端出来的人"
+        }
+      ],
+      [
+        "烤箱比预想的慢。你……",
+        {
+          "A": "早就把这个算进时间里了",
+          "D": "每分钟都隔着玻璃看一眼",
+          "M": "先上个前菜让大家别急",
+          "F": "调高温度，继续等"
+        }
+      ],
+      [
+        "你做千层面时最大的毛病：",
+        {
+          "A": "规划太多，午饭推迟了",
+          "D": "开烤箱门太多次，温度降了",
+          "M": "把家里所有锅都用上了",
+          "F": "切得太早，千层面塌了"
+        }
+      ],
+      [
+        "午饭结束了。你……",
+        {
+          "A": "记下食谱哪里要调整",
+          "D": "看看剩下的够不够大家打包",
+          "M": "马上约好下次谁来做",
+          "F": "把剩的留到明天午饭"
+        }
+      ]
+    ]
+  }
+}

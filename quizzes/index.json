@@ -1,6 +1,42 @@
 {
  "quizzes": [
   {
+   "slug": "pendurar-quadro",
+   "url": "/q/?s=pendurar-quadro",
+   "criado_em": "2026-12-21",
+   "categoria": "casa",
+   "mascote": "A",
+   "titulo": {
+    "pt": "Que bolha você é pendurando um quadro?",
+    "en": "What's your bubble when hanging a picture?",
+    "zh": "挂画时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "partida-de-tenis",
+   "url": "/q/?s=partida-de-tenis",
+   "criado_em": "2026-12-21",
+   "categoria": "esporte",
+   "mascote": "F",
+   "titulo": {
+    "pt": "Que bolha você é na partida de tênis?",
+    "en": "What's your bubble in a tennis match?",
+    "zh": "网球比赛中你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "lasanha",
+   "url": "/q/?s=lasanha",
+   "criado_em": "2026-12-21",
+   "categoria": "comida",
+   "mascote": "M",
+   "titulo": {
+    "pt": "Que bolha você é fazendo lasanha?",
+    "en": "What's your bubble when making lasagne?",
+    "zh": "做千层面时你是哪个泡泡？"
+   }
+  },
+  {
    "slug": "museu",
    "url": "/q/?s=museu",
    "criado_em": "2026-12-20",

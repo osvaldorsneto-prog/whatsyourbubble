@@ -1,0 +1,384 @@
+{
+  "slug": "partida-de-tenis",
+  "criado_em": "2026-12-21",
+  "categoria": "esporte",
+  "mascote": "F",
+  "pt": {
+    "titulo": "Que bolha você é na partida de tênis?",
+    "lead": "Raquete na mão, bolinha no ar e quatro estilos de jogo. Qual é o seu?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você já tem uma estratégia antes do primeiro saque.",
+        "Pra você, jogo bom começa antes de entrar na quadra. Você sabe o ponto fraco do adversário, de que lado bate o sol e qual golpe usar em cada ponto. Por isso seu jogo parece ensaiado.",
+        "Ler o jogo dois pontos à frente.",
+        "Pensar tanto na jogada que a bolinha passa.",
+        "Joga no backhand dele. Confia."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhuma bola na linha passa sem você conferir.",
+        "Você confere a marca na quadra, a tensão da raquete e o placar a cada game. Ninguém te engana com um \"foi fora\". Graças a você, o jogo é justo do começo ao fim.",
+        "Ver exatamente onde a bola quicou.",
+        "Parar o jogo toda hora pra olhar a marca.",
+        "Peraí. Deixa eu ver a marca."
+      ],
+      "M": [
+        "O Maestro",
+        "Você joga, conta o placar e anima a turma ao mesmo tempo.",
+        "Você cuida de tudo junto: a partida, a água, a reserva da quadra e quem joga depois. Com você, um jogo de tênis vira encontro fixo toda semana.",
+        "Manter o jogo e a turma rodando.",
+        "Conversar tanto que esquece de quem é o saque.",
+        "De quem é o saque? E quem traz bolinha semana que vem?"
+      ],
+      "F": [
+        "O Finalizador",
+        "Bola do outro lado da rede é ponto encaminhado.",
+        "Você não fica esperando a jogada perfeita. Saca, corre, devolve e segue. Enquanto os outros ajustam o boné, você já fechou o set.",
+        "Fechar o ponto sem enrolar.",
+        "Bater tão forte que a bolinha vai parar no vizinho.",
+        "Bora, próximo ponto!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a partida pede: planeja contra quem joga bem, confere quando a bola é duvidosa, organiza quando a turma é grande e fecha o ponto quando aparece a chance.",
+        "Ser o que a partida precisa naquele momento.",
+        "Ninguém saber se te coloca no fundo ou na rede.",
+        "Depende. Simples ou duplas?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de entrar em quadra com um plano.",
+      "D": "você não deixa nenhuma bola duvidosa passar.",
+      "M": "você cuida de mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você para de pensar e fecha o ponto."
+    },
+    "Q": [
+      [
+        "A bola quicou na linha. O outro jura que foi fora. Você...",
+        {
+          "A": "Cito a regra de cor",
+          "D": "Agacho e examino a marca",
+          "M": "Pergunto pra torcida",
+          "F": "Repito o ponto e sigo"
+        }
+      ],
+      [
+        "Te chamam pra jogar tênis no sábado. Primeira reação?",
+        {
+          "A": "Já penso no horário com menos sol",
+          "D": "Pergunto se a quadra tá reservada mesmo",
+          "M": "Chamo mais gente pra jogar duplas",
+          "F": "Falo \"fechou\" e separo a raquete"
+        }
+      ],
+      [
+        "Antes do jogo, você...",
+        {
+          "A": "Faço um aquecimento com roteiro",
+          "D": "Confiro a raquete e as bolinhas",
+          "M": "Aqueço, encho as garrafas e arrumo o placar",
+          "F": "Pulo duas vezes e tô pronto"
+        }
+      ],
+      [
+        "Você perdeu o primeiro set. Você...",
+        {
+          "A": "Mudo a estratégia pro segundo",
+          "D": "Analiso onde errei mais",
+          "M": "Animo a dupla e peço uma água",
+          "F": "Esqueço e jogo mais rápido"
+        }
+      ],
+      [
+        "Seu papel numa dupla é...",
+        {
+          "A": "Quem decide a tática",
+          "D": "Quem diz se a bola foi dentro",
+          "M": "Quem cobre a quadra e ainda conversa",
+          "F": "Quem fecha o ponto na rede"
+        }
+      ],
+      [
+        "A bolinha voou por cima do muro. Você...",
+        {
+          "A": "Já tinha trazido um tubo reserva",
+          "D": "Calculo onde ela deve ter caído",
+          "M": "Organizo a busca enquanto os outros aquecem",
+          "F": "Saco com a próxima e procuro depois"
+        }
+      ],
+      [
+        "Seu maior defeito no tênis:",
+        {
+          "A": "Penso demais antes de cada golpe",
+          "D": "Discuto toda bola na linha",
+          "M": "Falo tanto que perco a vez de sacar",
+          "F": "Bato tão forte que a bola some"
+        }
+      ],
+      [
+        "Fim do jogo. Você...",
+        {
+          "A": "Penso no que treinar pra próxima",
+          "D": "Confiro se o placar final bateu",
+          "M": "Já marco a próxima partida",
+          "F": "Aperto a mão, bebo água e vou embora"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble in a tennis match?",
+    "lead": "Racket in hand, ball in the air and four styles of play. Which one is yours?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You've got a game plan before the first serve.",
+        "For you, a good match starts before you step on court. You know your opponent's weak side, where the sun will be and which shot to play on every point. That's why your game looks rehearsed.",
+        "Reading the match two points ahead.",
+        "Thinking so hard about the shot that the ball goes past.",
+        "Hit it to their backhand. Trust me."
+      ],
+      "D": [
+        "The Detective",
+        "No ball on the line goes unchecked.",
+        "You check the mark on the court, the string tension and the score after every game. Nobody gets away with a dodgy \"that was out\". Thanks to you, the match is fair from start to finish.",
+        "Seeing exactly where the ball bounced.",
+        "Stopping play every few minutes to inspect a mark.",
+        "Hold on. Let me see the mark."
+      ],
+      "M": [
+        "The Maestro",
+        "You play, keep score and keep the group going at once.",
+        "You handle it all: the match, the water, the court booking and who's playing next. With you around, a game of tennis turns into a weekly fixture.",
+        "Keeping the match and the group rolling.",
+        "Chatting so much you forget whose serve it is.",
+        "Whose serve is it? And who's bringing balls next week?"
+      ],
+      "F": [
+        "The Finisher",
+        "Ball over the net is a point half won.",
+        "You don't wait for the perfect shot. Serve, run, return, repeat. While everyone else adjusts their cap, you've already closed out the set.",
+        "Finishing the point without fuss.",
+        "Hitting so hard the ball ends up in the next court.",
+        "Come on, next point!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the match demands: you plan against strong players, check the close calls, organise when the group is big and go for the winner when the chance appears.",
+        "Being whatever the match needs right now.",
+        "Nobody knowing whether to put you at the baseline or the net.",
+        "Depends. Singles or doubles?"
+      ]
+    },
+    "S2": {
+      "A": "you still like to walk on court with a plan.",
+      "D": "you never let a close call slide.",
+      "M": "you juggle a thousand things at once.",
+      "F": "when it counts, you stop thinking and win the point."
+    },
+    "Q": [
+      [
+        "The ball hit the line. They swear it was out. You...",
+        {
+          "A": "Quote the rule by heart",
+          "D": "Crouch and study the mark",
+          "M": "Ask the spectators",
+          "F": "Replay the point, move on"
+        }
+      ],
+      [
+        "Someone invites you to play tennis on Saturday. First reaction?",
+        {
+          "A": "Think about the least sunny time slot",
+          "D": "Ask if the court's actually booked",
+          "M": "Invite more people for doubles",
+          "F": "Say \"deal\" and grab my racket"
+        }
+      ],
+      [
+        "Before the match, you...",
+        {
+          "A": "Do a warm-up with a set routine",
+          "D": "Check the racket and the balls",
+          "M": "Warm up, fill the bottles and set up the score",
+          "F": "Jump twice and I'm ready"
+        }
+      ],
+      [
+        "You lost the first set. You...",
+        {
+          "A": "Change tactics for the second",
+          "D": "Work out where I made most mistakes",
+          "M": "Cheer up my partner and grab some water",
+          "F": "Forget it and play faster"
+        }
+      ],
+      [
+        "Your role in doubles is...",
+        {
+          "A": "Deciding the tactics",
+          "D": "Calling whether it was in",
+          "M": "Covering the whole court while chatting",
+          "F": "Finishing the point at the net"
+        }
+      ],
+      [
+        "The ball flew over the fence. You...",
+        {
+          "A": "Brought a spare tube, obviously",
+          "D": "Work out where it probably landed",
+          "M": "Organise a search while the others warm up",
+          "F": "Serve with the next one, look later"
+        }
+      ],
+      [
+        "Your biggest flaw at tennis:",
+        {
+          "A": "I overthink every shot",
+          "D": "I argue every line call",
+          "M": "I chat so much I miss my turn to serve",
+          "F": "I hit so hard the ball disappears"
+        }
+      ],
+      [
+        "Match over. You...",
+        {
+          "A": "Think about what to practise next time",
+          "D": "Check the final score added up",
+          "M": "Already book the next match",
+          "F": "Shake hands, drink water and head off"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "网球比赛中你是哪个泡泡？",
+    "lead": "拿起球拍，抛起网球，四种打法。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "第一次发球之前，你就已经有了战术。",
+        "对你来说，好比赛从进场前就开始了。你知道对手哪边弱、太阳在哪边、每一分该用什么球路。所以你的比赛看起来像排练过一样。",
+        "提前两分读懂比赛。",
+        "想战术想太久，球已经过去了。",
+        "打他反手，相信我。"
+      ],
+      "D": [
+        "侦探",
+        "压线球，一个都逃不过你的检查。",
+        "你会检查场上的球印、球拍的拉线和每局的比分。谁也别想随便一句“出界了”就糊弄你。正因为有你，比赛从头到尾都很公平。",
+        "看清球到底落在哪里。",
+        "动不动就停下来看球印。",
+        "等一下，让我看看球印。"
+      ],
+      "M": [
+        "指挥家",
+        "你一边打球，一边记分，一边带动气氛。",
+        "你什么都一起管：比赛、喝的水、场地预订，还有下一场谁上。有你在，一场网球就变成了每周固定的聚会。",
+        "让比赛和朋友们一直转起来。",
+        "聊得太开心，忘了该谁发球。",
+        "该谁发球了？下周谁带球？"
+      ],
+      "F": [
+        "终结者",
+        "球过了网，这分就赢了一半。",
+        "你不等完美的一击。发球、跑动、回球，继续。别人还在调帽子，你已经拿下这一盘了。",
+        "干脆利落地拿下这一分。",
+        "打得太用力，球飞到隔壁场地。",
+        "来，下一分！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你会根据比赛切换角色：遇到强手就先想战术，球有争议就仔细检查，人多就负责组织，机会来了就一拍终结。",
+        "成为这场比赛此刻最需要的人。",
+        "别人不知道该让你守底线还是上网。",
+        "看情况。单打还是双打？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢带着计划上场。",
+      "D": "你不会放过任何一个有争议的球。",
+      "M": "你能同时照顾一千件事。",
+      "F": "关键时刻，你不再多想，直接拿分。"
+    },
+    "Q": [
+      [
+        "球压线了，对方硬说出界。你……",
+        {
+          "A": "背出规则原文",
+          "D": "蹲下来研究球印",
+          "M": "问问场边观众",
+          "F": "重打这一分，继续"
+        }
+      ],
+      [
+        "有人约你周六打网球。你的第一反应？",
+        {
+          "A": "先想哪个时段太阳最小",
+          "D": "问场地是不是真的订好了",
+          "M": "多叫几个人打双打",
+          "F": "说一句“行”，拿出球拍"
+        }
+      ],
+      [
+        "比赛前，你会……",
+        {
+          "A": "按固定流程热身",
+          "D": "检查球拍和网球",
+          "M": "热身、灌水、摆好记分牌",
+          "F": "跳两下就准备好了"
+        }
+      ],
+      [
+        "你输了第一盘。你……",
+        {
+          "A": "第二盘换个战术",
+          "D": "分析哪里失误最多",
+          "M": "给搭档打气，喝口水",
+          "F": "忘掉它，打得更快"
+        }
+      ],
+      [
+        "双打时你的角色是……",
+        {
+          "A": "决定战术的人",
+          "D": "判断球是不是界内的人",
+          "M": "一边聊天一边满场跑的人",
+          "F": "在网前终结的人"
+        }
+      ],
+      [
+        "球飞过了围栏。你……",
+        {
+          "A": "当然带了一筒备用球",
+          "D": "推算它大概落在哪儿",
+          "M": "大家热身，我组织找球",
+          "F": "先用下一个球发，回头再找"
+        }
+      ],
+      [
+        "你打网球时最大的毛病：",
+        {
+          "A": "每一拍都想太多",
+          "D": "每个压线球都要争",
+          "M": "聊太多，错过自己的发球",
+          "F": "打太用力，球直接不见了"
+        }
+      ],
+      [
+        "比赛结束了。你……",
+        {
+          "A": "想想下次该练什么",
+          "D": "核对最终比分对不对",
+          "M": "马上约好下一场",
+          "F": "握手、喝水、回家"
+        }
+      ]
+    ]
+  }
+}
