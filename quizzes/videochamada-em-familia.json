@@ -1,0 +1,384 @@
+{
+  "slug": "videochamada-em-familia",
+  "criado_em": "2026-12-22",
+  "categoria": "familia",
+  "mascote": "M",
+  "pt": {
+    "titulo": "Que bolha você é na videochamada em família?",
+    "lead": "Toda videochamada em família tem os mesmos 4 tipos de gente. Qual deles é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você marca a chamada com horário, link e pauta.",
+        "Pra você, videochamada em família boa é a que foi combinada antes. Você manda o link, avisa o horário certo pra cada um e até testa o som. Por isso a chamada começa quando você diz que começa.",
+        "Juntar todo mundo no mesmo horário.",
+        "Mandar tantos lembretes que o grupo silencia você.",
+        "Domingo, 11h. O link tá fixado no grupo."
+      ],
+      "D": [
+        "O Detetive",
+        "Você percebe na hora quem tá no mudo.",
+        "Você nota o microfone fechado, a câmera virada e o cachorro que entrou no fundo. Nenhum detalhe passa por você. É graças a você que todo mundo se escuta.",
+        "Achar o problema da conexão antes de todo mundo.",
+        "Parar a conversa pra investigar um eco.",
+        "Espera. Quem é que tá com eco?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você rege a chamada como um programa de auditório.",
+        "Você passa a palavra pra cada um, apresenta o sobrinho, mostra a casa e ainda fala com quem tá no fone. Enquanto os outros esperam a vez, você mantém a chamada inteira rindo.",
+        "Fazer todo mundo falar e ninguém ficar de fora.",
+        "Ter três conversas ao mesmo tempo e perder o fio.",
+        "Agora a tia! Depois mostra o cachorro!"
+      ],
+      "F": [
+        "O Finalizador",
+        "Chamada boa é chamada que acontece.",
+        "Você não espera o horário perfeito nem a internet perfeita. Liga, dá oi, conta as novidades e desliga feliz. Enquanto os outros ainda procuram o link, você já falou com a família toda.",
+        "Fazer a chamada sair de verdade.",
+        "Desligar antes de todo mundo se despedir.",
+        "Tá todo mundo bem? Beijo, tchau!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a chamada pede: organiza quando ninguém marca, confere quando o som some, anima quando a conversa esfria e encerra quando é hora.",
+        "Ser o que a chamada precisa naquele momento.",
+        "Ninguém saber se você vai marcar ou só aparecer.",
+        "Depende. Quem tá online agora?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo combinado antes.",
+      "D": "você não deixa um microfone mudo passar.",
+      "M": "você dá voz pra todo mundo ao mesmo tempo.",
+      "F": "na hora certa, você liga e resolve."
+    },
+    "Q": [
+      [
+        "O tio atende a chamada mostrando só a testa. Você...",
+        {
+          "A": "Mando um tutorial pro próximo domingo",
+          "D": "Peço pra ver se é a câmera de trás",
+          "M": "Guio ele e animo o resto",
+          "F": "Converso com a testa mesmo"
+        }
+      ],
+      [
+        "Alguém sugere uma chamada com a família toda. Você...",
+        {
+          "A": "Já proponho dia, hora e mando o link",
+          "D": "Pergunto quem consegue mesmo entrar",
+          "M": "Aviso cada um e combino quem traz as crianças",
+          "F": "Ligo agora e quem entrar, entrou"
+        }
+      ],
+      [
+        "Começou a chamada e ninguém se escuta. Você...",
+        {
+          "A": "Sugiro todo mundo sair e entrar de novo, um por vez",
+          "D": "Descubro quem tá no mudo pela boca mexendo",
+          "M": "Escrevo no chat, aceno e sigo a conversa",
+          "F": "Ligo no telefone e coloco no viva-voz"
+        }
+      ],
+      [
+        "Seu papel na videochamada é...",
+        {
+          "A": "Quem marcou e mandou o link",
+          "D": "Quem avisa \"você tá no mudo\"",
+          "M": "Quem passa a palavra pra cada um",
+          "F": "Quem conta as novidades sem enrolar"
+        }
+      ],
+      [
+        "A imagem de alguém congela numa careta. Você...",
+        {
+          "A": "Anoto: na próxima, todo mundo no wi-fi",
+          "D": "Confiro se travou ou se é a cara normal",
+          "M": "Tiro print e já mando no grupo",
+          "F": "Continuo falando até ela voltar"
+        }
+      ],
+      [
+        "Alguém entra do carro, com o vento batendo. Você...",
+        {
+          "A": "Proponho remarcar pra quando ele chegar",
+          "D": "Pergunto se ele tá dirigindo mesmo",
+          "M": "Peço pra ele só escutar e sigo com os outros",
+          "F": "Falo rápido o importante antes do túnel"
+        }
+      ],
+      [
+        "Seu maior defeito na videochamada:",
+        {
+          "A": "Marco com tanta antecedência que todo mundo esquece",
+          "D": "Paro tudo pra descobrir de onde vem o eco",
+          "M": "Puxo três assuntos e ninguém termina nenhum",
+          "F": "Desligo antes da despedida coletiva"
+        }
+      ],
+      [
+        "Fim da chamada. Você...",
+        {
+          "A": "Já deixo a próxima marcada no calendário",
+          "D": "Confiro se todo mundo saiu ou se a câmera ficou ligada",
+          "M": "Mando no grupo o print com todo mundo",
+          "F": "Desligo feliz e vou almoçar"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble on a family video call?",
+    "lead": "Every family video call has the same 4 kinds of people. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You set up the call with a time, a link and an agenda.",
+        "For you, a good family call is one that was arranged in advance. You send the link, give everyone the right time and even test your mic. That's why the call starts when you say it starts.",
+        "Getting everyone online at the same time.",
+        "Sending so many reminders the group mutes you.",
+        "Sunday, 11am. The link is pinned in the chat."
+      ],
+      "D": [
+        "The Detective",
+        "You spot who's on mute instantly.",
+        "You notice the muted mic, the sideways camera and the dog wandering into frame. No detail gets past you. You're the reason everyone can actually hear each other.",
+        "Finding the connection problem before anyone else.",
+        "Stopping the conversation to investigate an echo.",
+        "Hang on. Who's got the echo?"
+      ],
+      "M": [
+        "The Maestro",
+        "You host the call like a TV variety show.",
+        "You hand the mic to everyone, introduce the baby, give a house tour and chat to whoever's on headphones. While others wait their turn, you keep the whole call laughing.",
+        "Getting everyone to talk and nobody left out.",
+        "Running three conversations and losing the thread.",
+        "Now Auntie! Then show us the dog!"
+      ],
+      "F": [
+        "The Finisher",
+        "A call that happens beats a perfect call.",
+        "You don't wait for the perfect time or perfect Wi-Fi. You call, say hi, share the news and hang up happy. While others are still hunting for the link, you've caught up with the whole family.",
+        "Actually making the call happen.",
+        "Hanging up before everyone's said goodbye.",
+        "Everyone good? Love you, bye!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the call needs: you organise when nobody else does, check when the sound drops, liven things up when it goes quiet and wrap up when it's time.",
+        "Being whatever the call needs right now.",
+        "Nobody knowing if you'll set it up or just turn up.",
+        "Depends. Who's online right now?"
+      ]
+    },
+    "S2": {
+      "A": "you still like things arranged in advance.",
+      "D": "you never let a muted mic slip by.",
+      "M": "you give everyone a voice at once.",
+      "F": "when it counts, you just hit call."
+    },
+    "Q": [
+      [
+        "Your uncle joins the call showing only his forehead. You...",
+        {
+          "A": "Send a how-to before next Sunday",
+          "D": "Ask if it's the back camera",
+          "M": "Guide him while hosting the rest",
+          "F": "Just chat to the forehead"
+        }
+      ],
+      [
+        "Someone suggests a call with the whole family. You...",
+        {
+          "A": "Propose a day and time and send the link",
+          "D": "Ask who can actually make it",
+          "M": "Message everyone and sort out who brings the kids",
+          "F": "Call right now and whoever joins, joins"
+        }
+      ],
+      [
+        "The call starts and nobody can hear anyone. You...",
+        {
+          "A": "Suggest everyone leaves and rejoins, one at a time",
+          "D": "Work out who's on mute from their moving lips",
+          "M": "Type in the chat, wave and keep things going",
+          "F": "Phone someone and put them on speaker"
+        }
+      ],
+      [
+        "Your role on the video call is...",
+        {
+          "A": "The one who set it up and sent the link",
+          "D": "The one saying \"you're on mute\"",
+          "M": "The one passing the mic around",
+          "F": "The one sharing the news with no waffle"
+        }
+      ],
+      [
+        "Someone's screen freezes mid-grimace. You...",
+        {
+          "A": "Make a note: next time, everyone on Wi-Fi",
+          "D": "Check if it's frozen or just their face",
+          "M": "Screenshot it and post it in the group",
+          "F": "Keep talking until they come back"
+        }
+      ],
+      [
+        "Someone joins from the car, wind blasting. You...",
+        {
+          "A": "Suggest moving it to when they get home",
+          "D": "Ask if they're the one driving",
+          "M": "Ask them to just listen and carry on with the rest",
+          "F": "Say the important bit fast before the tunnel"
+        }
+      ],
+      [
+        "Your biggest flaw on a video call:",
+        {
+          "A": "I book it so far ahead everyone forgets",
+          "D": "I stop everything to find where the echo's coming from",
+          "M": "I start three topics and nobody finishes any",
+          "F": "I hang up before the group goodbye"
+        }
+      ],
+      [
+        "The call's over. You...",
+        {
+          "A": "Already put the next one in the calendar",
+          "D": "Check everyone left and no camera's still on",
+          "M": "Post the screenshot of everyone in the group",
+          "F": "Hang up happy and go have lunch"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "家庭视频通话时你是哪个泡泡？",
+    "lead": "每次家庭视频通话都有同样的4种人。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "你会提前定好时间、发好链接、列好要聊的事。",
+        "对你来说，好的家庭视频通话一定是提前约好的。你发链接、提醒每个人准确的时间，甚至提前试好麦克风。所以通话几点开始，由你说了算。",
+        "让所有人同一时间上线。",
+        "提醒发太多，被家人群设成免打扰。",
+        "周日上午11点，链接已经置顶了。"
+      ],
+      "D": [
+        "侦探",
+        "谁开着静音，你一眼就看出来。",
+        "你会注意到没开的麦克风、歪掉的镜头，还有闯进画面的狗。任何细节都逃不过你。正是因为有你，大家才能互相听见。",
+        "比别人先找到网络问题。",
+        "为了查回音，把聊天停下来。",
+        "等等，是谁那边有回音？"
+      ],
+      "M": [
+        "指挥家",
+        "你像主持综艺节目一样主持这通视频。",
+        "你轮流请每个人发言，介绍小宝宝，带大家参观房间，还顾着戴耳机的那位。别人在等着轮到自己，你让整通视频笑声不断。",
+        "让每个人都说上话，谁也不落下。",
+        "同时聊三个话题，结果全乱了。",
+        "现在轮到小姨！然后给大家看看狗！"
+      ],
+      "F": [
+        "终结者",
+        "打通的视频，胜过完美的视频。",
+        "你不等完美的时间，也不等完美的网络。打过去、打招呼、讲讲近况，开开心心挂断。别人还在找链接，你已经和全家聊完了。",
+        "真正把视频打起来。",
+        "大家还没说完再见，你就挂了。",
+        "都挺好的吧？拜拜！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据通话的需要切换角色：没人张罗时你来约，没声音时你来查，冷场时你来活跃气氛，该结束时你来收尾。",
+        "成为此刻通话最需要的人。",
+        "没人知道你是来组织的，还是只是来露个脸。",
+        "看情况。现在谁在线？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢一切都提前约好。",
+      "D": "你不会放过任何一个静音的麦克风。",
+      "M": "你能同时让每个人都说上话。",
+      "F": "关键时刻，你直接拨过去。"
+    },
+    "Q": [
+      [
+        "舅舅接通视频，屏幕里只有他的额头。你……",
+        {
+          "A": "下周日前发个教程",
+          "D": "问他是不是开了后置镜头",
+          "M": "一边指导他一边招呼大家",
+          "F": "那就对着额头聊"
+        }
+      ],
+      [
+        "有人提议全家一起视频。你……",
+        {
+          "A": "马上定好日子和时间，发出链接",
+          "D": "先问清楚到底谁能上线",
+          "M": "挨个通知，再安排谁带孩子",
+          "F": "现在就打，谁进来算谁"
+        }
+      ],
+      [
+        "视频开始了，可谁也听不见谁。你……",
+        {
+          "A": "建议大家退出，一个一个重新进",
+          "D": "看嘴型判断谁开着静音",
+          "M": "在聊天框打字、挥手，让大家继续聊",
+          "F": "直接打电话，开免提"
+        }
+      ],
+      [
+        "你在家庭视频里的角色是……",
+        {
+          "A": "约时间、发链接的那个人",
+          "D": "提醒“你静音了”的那个人",
+          "M": "轮流请大家发言的那个人",
+          "F": "不绕弯子直接讲近况的那个人"
+        }
+      ],
+      [
+        "有人的画面卡在一个鬼脸上。你……",
+        {
+          "A": "记下来：下次大家都连Wi-Fi",
+          "D": "确认是卡了，还是他本来就这表情",
+          "M": "截图，马上发到家人群",
+          "F": "继续说，等他恢复"
+        }
+      ],
+      [
+        "有人在车里上线，风声呼呼的。你……",
+        {
+          "A": "建议等他到家再聊",
+          "D": "问他是不是正在开车",
+          "M": "让他先听着，和其他人继续聊",
+          "F": "趁进隧道前赶紧说重点"
+        }
+      ],
+      [
+        "你在视频通话中最大的毛病：",
+        {
+          "A": "约得太早，结果大家都忘了",
+          "D": "为了找回音来源，让所有人停下",
+          "M": "开了三个话题，一个都没聊完",
+          "F": "大家集体说再见之前我就挂了"
+        }
+      ],
+      [
+        "视频结束了。你……",
+        {
+          "A": "把下一次直接写进日历",
+          "D": "确认大家都退出了，没人忘关摄像头",
+          "M": "把全家截图发到群里",
+          "F": "开心地挂断，去吃午饭"
+        }
+      ]
+    ]
+  }
+}

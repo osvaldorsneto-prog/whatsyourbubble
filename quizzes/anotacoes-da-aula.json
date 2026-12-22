@@ -1,0 +1,384 @@
+{
+  "slug": "anotacoes-da-aula",
+  "criado_em": "2026-12-22",
+  "categoria": "estudos",
+  "mascote": "A",
+  "pt": {
+    "titulo": "Que bolha você é nas anotações da aula?",
+    "lead": "Todo caderno tem os mesmos 4 tipos de dono. Qual deles é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Seu caderno tem índice, cores e legenda.",
+        "Pra você, anotação boa começa antes da aula. Você separa as canetas, monta os títulos e sabe onde cada matéria vai ficar. Por isso, na véspera da prova, todo mundo pede o seu caderno.",
+        "Transformar a aula num resumo que dá gosto de ler.",
+        "Passar tanto tempo nas cores que perde uma parte da explicação.",
+        "Título em azul, exemplo em verde. Pronto."
+      ],
+      "D": [
+        "O Detetive",
+        "Você pega o erro no quadro antes do professor.",
+        "Você confere cada fórmula, cada data e cada sinal de menos. Se algo não bate, você pergunta. É graças a você que a turma não estuda pela conta errada.",
+        "Achar o detalhe que todo mundo deixou passar.",
+        "Conferir tanto que fica três linhas atrás.",
+        "Professor, ali não era menos?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você anota, grava, fotografa e ainda ajuda o colega.",
+        "Você usa caderno, celular e post-it ao mesmo tempo, e ainda divide tudo com o grupo. Enquanto os outros copiam uma coisa, você registra a aula inteira de vários jeitos.",
+        "Não deixar nenhuma parte da aula se perder.",
+        "Ter a matéria espalhada em quatro lugares diferentes.",
+        "Tá no áudio, na foto ou no post-it. Calma."
+      ],
+      "F": [
+        "O Finalizador",
+        "Anotação feita é melhor que anotação bonita.",
+        "Você não espera a caneta certa nem a folha perfeita. Escreve o essencial, com suas abreviações, e segue. Enquanto os outros ainda fazem o título, você já anotou a aula toda.",
+        "Pegar o principal sem perder tempo.",
+        "Escrever tão rápido que nem você entende depois.",
+        "Tá anotado. Do meu jeito, mas tá."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de estilo conforme a aula pede: organiza quando a matéria é longa, confere quando tem conta, junta tudo quando a aula corre e anota rápido quando falta tempo.",
+        "Ser o caderno que a aula precisa naquele momento.",
+        "Cada página do seu caderno parecer de uma pessoa diferente.",
+        "Depende. É aula de conta ou de texto?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo organizado em títulos.",
+      "D": "você não deixa um erro passar no quadro.",
+      "M": "você registra tudo de vários jeitos ao mesmo tempo.",
+      "F": "na hora certa, você anota só o que importa."
+    },
+    "Q": [
+      [
+        "O professor apaga o quadro antes de você copiar. Você...",
+        {
+          "A": "Peço o slide pro meu resumo",
+          "D": "Confiro no caderno do colega",
+          "M": "Já tinha tirado foto",
+          "F": "Copio de cabeça e sigo"
+        }
+      ],
+      [
+        "Primeiro dia de aula. Seu caderno...",
+        {
+          "A": "Já tem uma seção pra cada matéria",
+          "D": "Tem a data e o nome do professor conferidos",
+          "M": "Divide espaço com o celular e os post-its",
+          "F": "Ainda é o do ano passado, com folha sobrando"
+        }
+      ],
+      [
+        "O professor fala rápido demais. Você...",
+        {
+          "A": "Deixo espaço pra completar depois, no lugar certo",
+          "D": "Levanto a mão e peço pra repetir",
+          "M": "Gravo o áudio e anoto as palavras-chave",
+          "F": "Invento abreviações na hora"
+        }
+      ],
+      [
+        "Seu papel no grupo de estudos é...",
+        {
+          "A": "Quem faz o resumo organizado",
+          "D": "Quem acha o erro na anotação dos outros",
+          "M": "Quem junta foto, áudio e caderno de todo mundo",
+          "F": "Quem resume tudo em uma página"
+        }
+      ],
+      [
+        "Alguém pede seu caderno emprestado. Você pensa:",
+        {
+          "A": "\"Vai entender, tem legenda\"",
+          "D": "\"Vou ver se ele devolve com todas as folhas\"",
+          "M": "\"Mando a foto, o áudio e o caderno\"",
+          "F": "\"Boa sorte com a minha letra\""
+        }
+      ],
+      [
+        "Sua caneta acaba no meio da aula. Você...",
+        {
+          "A": "Pego a reserva que sempre trago no estojo",
+          "D": "Testo as outras pra ver qual ainda funciona",
+          "M": "Passo a anotar no celular sem parar",
+          "F": "Peço uma emprestada e nem perco a frase"
+        }
+      ],
+      [
+        "Seu maior defeito nas anotações:",
+        {
+          "A": "Capricho tanto que perco parte da explicação",
+          "D": "Confiro tanto que fico para trás",
+          "M": "A matéria fica espalhada em quatro lugares",
+          "F": "Depois nem eu entendo minha letra"
+        }
+      ],
+      [
+        "Véspera de prova. Você...",
+        {
+          "A": "Revejo o resumo na ordem que montei",
+          "D": "Confiro se não faltou nenhuma matéria",
+          "M": "Junto tudo que tenho e mando pro grupo",
+          "F": "Leio as partes sublinhadas e vou dormir"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble when taking class notes?",
+    "lead": "Every notebook has the same 4 kinds of owner. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "Your notebook has a contents page, colours and a key.",
+        "For you, good notes start before class does. You lay out your pens, set up the headings and know where every topic will go. That's why, the night before the exam, everyone asks for your notes.",
+        "Turning a lesson into a summary that's a joy to read.",
+        "Spending so long on colours you miss part of the lesson.",
+        "Headings in blue, examples in green. Done."
+      ],
+      "D": [
+        "The Detective",
+        "You spot the mistake on the board before the teacher does.",
+        "You check every formula, every date and every minus sign. If something doesn't add up, you ask. You're the reason the class doesn't revise the wrong answer.",
+        "Finding the detail everyone else missed.",
+        "Checking so much you fall three lines behind.",
+        "Sorry, shouldn't that be a minus?"
+      ],
+      "M": [
+        "The Maestro",
+        "You write, record, snap photos and still help your mate.",
+        "You use a notebook, your phone and sticky notes all at once, and share it all with the group. While others copy one thing, you capture the whole lesson in several ways.",
+        "Making sure no part of the lesson gets lost.",
+        "Having your notes scattered across four places.",
+        "It's in the audio, the photo or a sticky note. Relax."
+      ],
+      "F": [
+        "The Finisher",
+        "Notes taken beat pretty notes.",
+        "You don't wait for the right pen or the perfect page. You write the essentials in your own shorthand and keep going. While others are still writing the heading, you've noted the whole lesson.",
+        "Catching the main points without wasting time.",
+        "Writing so fast even you can't read it later.",
+        "It's written down. My way, but it's there."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You change style as the lesson needs: you organise when the topic is long, check when there's maths, gather everything when it moves fast and scribble when time is short.",
+        "Being the notebook the lesson needs right now.",
+        "Every page of your notebook looking like a different person's.",
+        "Depends. Is it a maths lesson or a reading one?"
+      ]
+    },
+    "S2": {
+      "A": "you still like everything sorted under headings.",
+      "D": "you never let a mistake on the board slip by.",
+      "M": "you capture everything in several ways at once.",
+      "F": "when it counts, you write only what matters."
+    },
+    "Q": [
+      [
+        "The teacher wipes the board before you've copied it. You...",
+        {
+          "A": "Ask for the slides for my summary",
+          "D": "Check a classmate's notes",
+          "M": "Already took a photo",
+          "F": "Write it from memory and move on"
+        }
+      ],
+      [
+        "First day of class. Your notebook...",
+        {
+          "A": "Already has a section for each subject",
+          "D": "Has the date and the teacher's name double-checked",
+          "M": "Shares the desk with your phone and sticky notes",
+          "F": "Is last year's one, with pages to spare"
+        }
+      ],
+      [
+        "The teacher talks way too fast. You...",
+        {
+          "A": "Leave gaps to fill in later, in the right place",
+          "D": "Put my hand up and ask them to repeat it",
+          "M": "Record the audio and jot down keywords",
+          "F": "Invent abbreviations on the spot"
+        }
+      ],
+      [
+        "Your role in the study group is...",
+        {
+          "A": "The one who makes the tidy summary",
+          "D": "The one who finds mistakes in everyone's notes",
+          "M": "The one who gathers everyone's photos, audio and notes",
+          "F": "The one who sums it all up on one page"
+        }
+      ],
+      [
+        "Someone asks to borrow your notes. You think:",
+        {
+          "A": "\"They'll get it, there's a key\"",
+          "D": "\"I'll check they come back with every page\"",
+          "M": "\"I'll send the photo, the audio and the notebook\"",
+          "F": "\"Good luck with my handwriting\""
+        }
+      ],
+      [
+        "Your pen runs out mid-lesson. You...",
+        {
+          "A": "Grab the spare I always keep in my pencil case",
+          "D": "Test the others to see which still works",
+          "M": "Switch to my phone without missing a beat",
+          "F": "Borrow one and don't even lose the sentence"
+        }
+      ],
+      [
+        "Your biggest flaw when taking notes:",
+        {
+          "A": "I'm so neat I miss part of the explanation",
+          "D": "I check so much I fall behind",
+          "M": "My notes end up in four different places",
+          "F": "Later, even I can't read my writing"
+        }
+      ],
+      [
+        "Night before the exam. You...",
+        {
+          "A": "Go over my summary in the order I built it",
+          "D": "Check no topic is missing",
+          "M": "Gather everything I've got and send it to the group",
+          "F": "Read the underlined bits and go to bed"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "记课堂笔记时你是哪个泡泡？",
+    "lead": "每本笔记本都有同样的4种主人。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "你的笔记本有目录、有颜色、还有图例。",
+        "对你来说，好笔记在上课前就开始了。你摆好笔、写好标题，知道每个知识点该放在哪里。所以考试前一晚，大家都来借你的笔记。",
+        "把一节课变成赏心悦目的总结。",
+        "花太多时间配颜色，漏听了一段讲解。",
+        "标题用蓝色，例子用绿色。搞定。"
+      ],
+      "D": [
+        "侦探",
+        "黑板上的错，你比老师先发现。",
+        "你会核对每个公式、每个日期、每个负号。有不对的地方你就问。正是因为有你，全班才没有照着错的答案复习。",
+        "发现大家都漏掉的细节。",
+        "核对太多，落后了三行。",
+        "老师，那里是不是应该是减号？"
+      ],
+      "M": [
+        "指挥家",
+        "你一边记、一边录音、一边拍照，还顺手帮同学。",
+        "你同时用笔记本、手机和便利贴，还把所有东西分享给小组。别人只抄一样东西，你用好几种方式记下整节课。",
+        "不让课上任何一部分溜走。",
+        "笔记分散在四个不同的地方。",
+        "在录音里、照片里，或者便利贴上。别急。"
+      ],
+      "F": [
+        "终结者",
+        "记下来，胜过记得漂亮。",
+        "你不等合适的笔，也不等完美的纸。用自己的缩写记下重点，继续听。别人还在写标题，你已经记完整节课了。",
+        "不浪费时间就抓住重点。",
+        "写得太快，过后连自己都看不懂。",
+        "记下来了。虽然是我的写法，但都在。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据课堂的需要切换风格：内容多时就整理，有计算时就核对，讲得快时就多管齐下，时间紧时就快速记。",
+        "成为这节课此刻最需要的笔记本。",
+        "笔记本的每一页看起来都像不同的人写的。",
+        "看情况。是数学课还是语文课？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢一切都整理在标题下面。",
+      "D": "你不会放过黑板上的任何一个错。",
+      "M": "你能同时用好几种方式记下一切。",
+      "F": "关键时刻，你只记最重要的。"
+    },
+    "Q": [
+      [
+        "你还没抄完，老师就把黑板擦了。你……",
+        {
+          "A": "找老师要课件放进总结",
+          "D": "去对一下同桌的笔记",
+          "M": "我早就拍照了",
+          "F": "凭记忆写下来，继续"
+        }
+      ],
+      [
+        "开学第一天。你的笔记本……",
+        {
+          "A": "已经给每门课分好了区",
+          "D": "日期和老师的名字都核对过了",
+          "M": "和手机、便利贴一起占满桌子",
+          "F": "还是去年那本，还剩不少页"
+        }
+      ],
+      [
+        "老师讲得太快了。你……",
+        {
+          "A": "留好空位，之后在对的地方补上",
+          "D": "举手请老师再说一遍",
+          "M": "录音，同时记下关键词",
+          "F": "当场发明缩写"
+        }
+      ],
+      [
+        "你在学习小组里的角色是……",
+        {
+          "A": "整理清楚总结的那个人",
+          "D": "找出别人笔记里错误的那个人",
+          "M": "收集所有人照片、录音和笔记的那个人",
+          "F": "把一切总结成一页的那个人"
+        }
+      ],
+      [
+        "有人想借你的笔记。你心想：",
+        {
+          "A": "“他看得懂，有图例”",
+          "D": "“我得确认还回来时一页不少”",
+          "M": "“照片、录音和笔记本一起发给他”",
+          "F": "“祝他能看懂我的字”"
+        }
+      ],
+      [
+        "上课上到一半，笔没水了。你……",
+        {
+          "A": "拿出笔袋里一直备着的那支",
+          "D": "试试其他笔，看哪支还能写",
+          "M": "无缝切换到手机上记",
+          "F": "借一支，一句话都没漏"
+        }
+      ],
+      [
+        "你记笔记时最大的毛病：",
+        {
+          "A": "写得太工整，漏听了讲解",
+          "D": "核对太多，跟不上进度",
+          "M": "笔记散落在四个地方",
+          "F": "过后连我自己都认不出我的字"
+        }
+      ],
+      [
+        "考试前一晚。你……",
+        {
+          "A": "按我整理的顺序复习总结",
+          "D": "检查有没有漏掉哪一章",
+          "M": "把我所有的资料整理好发到小组",
+          "F": "看看划线的部分，然后睡觉"
+        }
+      ]
+    ]
+  }
+}

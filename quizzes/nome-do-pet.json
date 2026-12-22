@@ -1,0 +1,384 @@
+{
+  "slug": "nome-do-pet",
+  "criado_em": "2026-12-22",
+  "categoria": "pets",
+  "mascote": "F",
+  "pt": {
+    "titulo": "Que bolha você é na hora de escolher o nome do pet?",
+    "lead": "Toda escolha de nome de pet tem os mesmos 4 tipos de gente. Qual deles é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você tem uma lista de nomes antes de o pet chegar.",
+        "Pra você, nome de pet se escolhe com calma. Você pensa se combina com o sobrenome da família, se dá apelido bom e se soa bem chamando no parque. Por isso o nome que você escolhe dura a vida toda.",
+        "Achar um nome que funciona em qualquer situação.",
+        "Planejar tanto que o pet passa uma semana sem nome.",
+        "Fica bonito gritado no parque? Então serve."
+      ],
+      "D": [
+        "O Detetive",
+        "Você testa cada nome antes de aprovar.",
+        "Você confere se o pet olha quando chamam, se o nome não parece com \"não\" e se o vizinho já não tem um cachorro igual. Nada passa sem teste. É graças a você que o nome realmente pega.",
+        "Pegar o problema do nome antes de virar costume.",
+        "Testar tantos nomes que o pet atende por todos.",
+        "Calma. Vamos ver se ele olha quando chama."
+      ],
+      "M": [
+        "O Maestro",
+        "Você transforma a escolha do nome num evento da família.",
+        "Você abre votação no grupo, ouve a sugestão das crianças, consulta os amigos e ainda faz o anúncio oficial. Enquanto os outros discutem, você coloca todo mundo pra participar.",
+        "Fazer todo mundo sentir que escolheu junto.",
+        "Abrir tantas rodadas de votação que nunca termina.",
+        "Última rodada! Quem vota em Pipoca?"
+      ],
+      "F": [
+        "O Finalizador",
+        "Nome dado é melhor que nome perfeito.",
+        "Você não precisa de lista nem de votação. Olha pro pet, sente o nome e pronto. Enquanto os outros ainda debatem, o pet já atende pelo nome que você deu.",
+        "Resolver o nome em cinco segundos.",
+        "Batizar o pet com o nome da primeira coisa que viu.",
+        "Olha a cara dele. É Batata."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a escolha pede: faz lista quando ninguém tem ideia, testa quando há dúvida, chama a família quando todo mundo quer opinar e decide quando é hora.",
+        "Ser o que a escolha do nome precisa naquele momento.",
+        "Ninguém saber se você vai sugerir, votar ou decidir sozinho.",
+        "Depende. Ele tem cara de quê?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de pensar no nome com calma.",
+      "D": "você não aprova um nome sem testar.",
+      "M": "você coloca a família inteira pra opinar.",
+      "F": "na hora certa, você olha pro pet e decide."
+    },
+    "Q": [
+      [
+        "O pet novo chegou e alguém quer chamar de Batata. Você...",
+        {
+          "A": "Mostro minha lista de nomes",
+          "D": "Vejo se ele tem cara de Batata",
+          "M": "Abro uma votação na família",
+          "F": "Batata. Tá decidido"
+        }
+      ],
+      [
+        "Antes de o pet chegar em casa, você...",
+        {
+          "A": "Já tem três nomes favoritos e um reserva",
+          "D": "Pesquisa se o nome não é igual ao de outro pet da rua",
+          "M": "Cria um grupo só pra decidir o nome",
+          "F": "Espera ver a carinha dele"
+        }
+      ],
+      [
+        "Cada pessoa da família quer um nome diferente. Você...",
+        {
+          "A": "Proponho critérios: curto, fácil e sem rimar com \"não\"",
+          "D": "Chamo cada nome e vejo qual ele atende",
+          "M": "Faço um sorteio com todo mundo em volta",
+          "F": "Escolho um, e os outros viram apelido"
+        }
+      ],
+      [
+        "Seu papel na escolha do nome é...",
+        {
+          "A": "Quem fez a lista de opções",
+          "D": "Quem testa se o pet reage ao nome",
+          "M": "Quem organiza a votação",
+          "F": "Quem bate o martelo"
+        }
+      ],
+      [
+        "O pet atende por \"psiu\" e ignora o nome oficial. Você pensa:",
+        {
+          "A": "\"Vou ajustar o nome pra ter o mesmo som\"",
+          "D": "\"Será que é o nome ou ele só gosta do barulho?\"",
+          "M": "\"Peço pra família toda chamar igual\"",
+          "F": "\"Então o nome dele é Psiu\""
+        }
+      ],
+      [
+        "A criança da casa quer chamar o gato de Cachorro. Você...",
+        {
+          "A": "Sugiro um nome do meio pra todo mundo ganhar",
+          "D": "Pergunto se ela tem certeza mesmo",
+          "M": "Transformo em apelido oficial e sigo a votação",
+          "F": "Acho genial e aprovo na hora"
+        }
+      ],
+      [
+        "Seu maior defeito ao escolher o nome do pet:",
+        {
+          "A": "Planejo tanto que ele fica dias sem nome",
+          "D": "Testo tanto que ele atende por cinco nomes",
+          "M": "Abro votação demais e ninguém decide",
+          "F": "Escolho rápido e depois descubro que é nome do vizinho"
+        }
+      ],
+      [
+        "Nome escolhido! Você...",
+        {
+          "A": "Já penso no apelido e no nome completo",
+          "D": "Confiro se ficou escrito certo na coleira",
+          "M": "Anuncio no grupo com foto e tudo",
+          "F": "Chamo ele pro lanche e pronto"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble when naming a new pet?",
+    "lead": "Every pet-naming has the same 4 kinds of people. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You've got a list of names before the pet even arrives.",
+        "For you, a pet's name is chosen with care. You think about how it sounds with the family surname, whether it makes a good nickname and how it'll sound shouted across the park. That's why the names you pick last a lifetime.",
+        "Finding a name that works in every situation.",
+        "Planning so long the pet goes a week without a name.",
+        "Does it sound good shouted in the park? Then it works."
+      ],
+      "D": [
+        "The Detective",
+        "You test every name before signing it off.",
+        "You check whether the pet looks up when called, whether the name sounds like \"no\" and whether the neighbour's dog is already called that. Nothing gets through untested. You're the reason the name actually sticks.",
+        "Spotting a name problem before it becomes a habit.",
+        "Testing so many names the pet answers to all of them.",
+        "Hang on. Let's see if he looks up when we call."
+      ],
+      "M": [
+        "The Maestro",
+        "You turn naming the pet into a family event.",
+        "You open a vote in the group chat, hear the kids' ideas, ask your friends and even make the official announcement. While others argue, you get everyone involved.",
+        "Making everyone feel they chose it together.",
+        "Running so many voting rounds it never ends.",
+        "Final round! Who's voting for Popcorn?"
+      ],
+      "F": [
+        "The Finisher",
+        "A name given beats a perfect name.",
+        "You don't need a list or a vote. You look at the pet, feel the name and that's it. While others are still debating, the pet is already answering to the name you gave.",
+        "Settling the name in five seconds.",
+        "Naming the pet after the first thing you saw.",
+        "Look at his face. He's Potato."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the choice needs: you make a list when nobody has ideas, test when there's doubt, bring in the family when everyone wants a say and decide when it's time.",
+        "Being whatever the naming needs right now.",
+        "Nobody knowing if you'll suggest, vote or just decide.",
+        "Depends. What does he look like?"
+      ]
+    },
+    "S2": {
+      "A": "you still like to think a name through.",
+      "D": "you never approve a name without testing it.",
+      "M": "you get the whole family weighing in.",
+      "F": "when it counts, you look at the pet and decide."
+    },
+    "Q": [
+      [
+        "The new pet arrives and someone wants to call it Potato. You...",
+        {
+          "A": "Bring out my list of names",
+          "D": "Check if it looks like a Potato",
+          "M": "Open a family vote",
+          "F": "Potato. Done"
+        }
+      ],
+      [
+        "Before the pet comes home, you...",
+        {
+          "A": "Already have three favourite names and a backup",
+          "D": "Check no other pet on the street has that name",
+          "M": "Make a group chat just to pick the name",
+          "F": "Wait to see its little face"
+        }
+      ],
+      [
+        "Everyone in the family wants a different name. You...",
+        {
+          "A": "Set some rules: short, easy, doesn't sound like \"no\"",
+          "D": "Call out each name and see which one it reacts to",
+          "M": "Hold a draw with everyone gathered round",
+          "F": "Pick one, and the rest become nicknames"
+        }
+      ],
+      [
+        "Your role in naming the pet is...",
+        {
+          "A": "The one who made the shortlist",
+          "D": "The one testing whether the pet reacts",
+          "M": "The one running the vote",
+          "F": "The one who makes the final call"
+        }
+      ],
+      [
+        "The pet answers to \"psst\" and ignores its official name. You think:",
+        {
+          "A": "\"I'll tweak the name so it sounds similar\"",
+          "D": "\"Is it the name, or does it just like the noise?\"",
+          "M": "\"I'll get the whole family to call it the same way\"",
+          "F": "\"Then its name is Psst\""
+        }
+      ],
+      [
+        "The youngest at home wants to call the cat Dog. You...",
+        {
+          "A": "Suggest a middle name so everyone wins",
+          "D": "Ask if they're really sure",
+          "M": "Make it the official nickname and carry on with the vote",
+          "F": "Think it's genius and approve it on the spot"
+        }
+      ],
+      [
+        "Your biggest flaw when naming a pet:",
+        {
+          "A": "I plan so much it goes days without a name",
+          "D": "I test so much it answers to five names",
+          "M": "I hold so many votes nobody decides",
+          "F": "I pick fast and then find out it's the neighbour's name"
+        }
+      ],
+      [
+        "Name chosen! You...",
+        {
+          "A": "Already think up the nickname and full name",
+          "D": "Check it's spelled right on the collar",
+          "M": "Announce it in the group with a photo and all",
+          "F": "Call it over for a treat and that's that"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "给宠物取名时你是哪个泡泡？",
+    "lead": "每次给宠物取名都有同样的4种人。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "宠物还没到家，你的名字清单就准备好了。",
+        "对你来说，宠物的名字要慢慢挑。你会考虑名字好不好叫、能不能起个可爱的小名、在公园里喊起来响不响亮。所以你取的名字能用一辈子。",
+        "找到一个在任何场合都好用的名字。",
+        "想太久，宠物一周都没有名字。",
+        "在公园里喊起来好听吗？好听就定了。"
+      ],
+      "D": [
+        "侦探",
+        "每个名字你都要先测试再通过。",
+        "你会确认叫它时它会不会回头、名字听起来像不像“不行”、邻居家的狗是不是已经叫这个了。没测试过的都不算数。正是因为有你，名字才真的叫得开。",
+        "在名字叫惯之前就发现问题。",
+        "测试了太多名字，结果它对每个都有反应。",
+        "等等，先看看叫它的时候它会不会回头。"
+      ],
+      "M": [
+        "指挥家",
+        "你把给宠物取名变成了全家的大事。",
+        "你在群里发起投票，听孩子们的点子，问问朋友，最后还要正式宣布。别人还在争论，你已经让所有人都参与进来了。",
+        "让每个人都觉得名字是大家一起选的。",
+        "投票一轮又一轮，永远选不完。",
+        "最后一轮！谁投“爆米花”？"
+      ],
+      "F": [
+        "终结者",
+        "先取个名字，胜过取个完美的名字。",
+        "你不需要清单，也不需要投票。看一眼宠物，感觉对了就定。别人还在讨论，它已经听得懂你取的名字了。",
+        "五秒钟搞定名字。",
+        "看到什么就用什么给宠物取名。",
+        "看它这张脸，就叫土豆。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据情况切换角色：没人有主意时你列清单，有疑问时你来测试，大家都想发言时你召集全家，该拍板时你来决定。",
+        "成为取名这件事此刻最需要的人。",
+        "没人知道你会提建议、投票，还是直接拍板。",
+        "看情况。它长得像什么？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢慢慢想好名字。",
+      "D": "没测试过的名字你不会通过。",
+      "M": "你会让全家人都来出主意。",
+      "F": "关键时刻，你看一眼宠物就决定了。"
+    },
+    "Q": [
+      [
+        "新宠物到家了，有人想叫它“土豆”。你……",
+        {
+          "A": "拿出我的名字清单",
+          "D": "看看它像不像土豆",
+          "M": "发起全家投票",
+          "F": "土豆，就这么定了"
+        }
+      ],
+      [
+        "宠物到家之前，你……",
+        {
+          "A": "已经有三个最爱的名字和一个备选",
+          "D": "查查这条街上有没有别的宠物叫这个名字",
+          "M": "专门建个群来选名字",
+          "F": "等看到它的小脸再说"
+        }
+      ],
+      [
+        "家里每个人都想要不同的名字。你……",
+        {
+          "A": "定几条标准：短、好叫、别像“不行”",
+          "D": "挨个喊名字，看它对哪个有反应",
+          "M": "大家围在一起抽签",
+          "F": "选一个，其他的当小名"
+        }
+      ],
+      [
+        "你在给宠物取名中的角色是……",
+        {
+          "A": "列出候选清单的那个人",
+          "D": "测试宠物有没有反应的那个人",
+          "M": "组织投票的那个人",
+          "F": "最后拍板的那个人"
+        }
+      ],
+      [
+        "宠物只对“嘘嘘”有反应，完全不理正式名字。你心想：",
+        {
+          "A": "“调整一下名字，让发音接近点”",
+          "D": "“是名字的问题，还是它只是喜欢这个声音？”",
+          "M": "“让全家都用同一种叫法”",
+          "F": "“那它就叫嘘嘘吧”"
+        }
+      ],
+      [
+        "家里的小朋友想给猫取名叫“狗狗”。你……",
+        {
+          "A": "建议再加个中间名，大家都满意",
+          "D": "问问他是不是真的确定",
+          "M": "把它定为官方小名，继续投票",
+          "F": "觉得太有才了，当场通过"
+        }
+      ],
+      [
+        "你给宠物取名时最大的毛病：",
+        {
+          "A": "想太久，它好几天都没名字",
+          "D": "测试太多，它对五个名字都有反应",
+          "M": "投票太多次，最后谁也没决定",
+          "F": "选得太快，后来发现跟邻居家宠物重名"
+        }
+      ],
+      [
+        "名字定好了！你……",
+        {
+          "A": "已经想好了小名和全名",
+          "D": "检查项圈上的名字有没有写错",
+          "M": "带着照片在群里正式宣布",
+          "F": "叫它过来吃零食，完事"
+        }
+      ]
+    ]
+  }
+}

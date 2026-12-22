@@ -1,6 +1,42 @@
 {
  "quizzes": [
   {
+   "slug": "videochamada-em-familia",
+   "url": "/q/?s=videochamada-em-familia",
+   "criado_em": "2026-12-22",
+   "categoria": "familia",
+   "mascote": "M",
+   "titulo": {
+    "pt": "Que bolha você é na videochamada em família?",
+    "en": "What's your bubble on a family video call?",
+    "zh": "家庭视频通话时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "nome-do-pet",
+   "url": "/q/?s=nome-do-pet",
+   "criado_em": "2026-12-22",
+   "categoria": "pets",
+   "mascote": "F",
+   "titulo": {
+    "pt": "Que bolha você é na hora de escolher o nome do pet?",
+    "en": "What's your bubble when naming a new pet?",
+    "zh": "给宠物取名时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "anotacoes-da-aula",
+   "url": "/q/?s=anotacoes-da-aula",
+   "criado_em": "2026-12-22",
+   "categoria": "estudos",
+   "mascote": "A",
+   "titulo": {
+    "pt": "Que bolha você é nas anotações da aula?",
+    "en": "What's your bubble when taking class notes?",
+    "zh": "记课堂笔记时你是哪个泡泡？"
+   }
+  },
+  {
    "slug": "pendurar-quadro",
    "url": "/q/?s=pendurar-quadro",
    "criado_em": "2026-12-21",
