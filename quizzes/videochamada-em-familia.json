@@ -58,7 +58,7 @@
       [
         "O tio atende a chamada mostrando só a testa. Você...",
         {
-          "A": "Mando um tutorial pro próximo domingo",
+          "A": "Mando um tutorial pra ele",
           "D": "Peço pra ver se é a câmera de trás",
           "M": "Guio ele e animo o resto",
           "F": "Converso com a testa mesmo"
@@ -184,7 +184,7 @@
       [
         "Your uncle joins the call showing only his forehead. You...",
         {
-          "A": "Send a how-to before next Sunday",
+          "A": "Send him a how-to",
           "D": "Ask if it's the back camera",
           "M": "Guide him while hosting the rest",
           "F": "Just chat to the forehead"
@@ -310,7 +310,7 @@
       [
         "舅舅接通视频，屏幕里只有他的额头。你……",
         {
-          "A": "下周日前发个教程",
+          "A": "给他发个教程",
           "D": "问他是不是开了后置镜头",
           "M": "一边指导他一边招呼大家",
           "F": "那就对着额头聊"
