@@ -1,0 +1,384 @@
+{
+  "slug": "galeria-de-fotos",
+  "criado_em": "2026-12-23",
+  "categoria": "celular",
+  "mascote": "D",
+  "pt": {
+    "titulo": "Que bolha você é na galeria de fotos?",
+    "lead": "Toda galeria de celular revela um dos 4 tipos de gente. Qual deles é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Sua galeria tem álbuns antes mesmo de ter fotos.",
+        "Pra você, foto boa é foto que se acha. Você cria álbuns, dá nome a tudo e sabe onde está cada viagem. Por isso, quando alguém pede uma foto, você acha em segundos.",
+        "Achar qualquer foto em segundos.",
+        "Planejar tanto a organização que ela nunca começa.",
+        "Tá no álbum 'Praia 2023, parte 2'."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhuma foto é apagada sem investigação.",
+        "Você dá zoom, confere a data e compara as parecidas antes de decidir. Ninguém te convence de que aquele print não serve pra nada. É graças a você que a foto importante nunca some.",
+        "Achar o detalhe que ninguém viu na foto.",
+        "Guardar quarenta fotos iguais, por precaução.",
+        "Espera, dá zoom aqui."
+      ],
+      "M": [
+        "O Maestro",
+        "Você edita, organiza e compartilha ao mesmo tempo.",
+        "Você manda fotos pra família, escolhe a do perfil e ainda monta o álbum da viagem, tudo junto. Enquanto os outros procuram uma foto, você já distribuiu dez.",
+        "Fazer a foto certa chegar em todo mundo.",
+        "Abrir mil álbuns e não terminar nenhum.",
+        "Já mandei no grupo. E no outro também."
+      ],
+      "F": [
+        "O Finalizador",
+        "Galeria leve é galeria resolvida.",
+        "Você não perde tempo comparando fotos iguais. Escolhe uma, apaga o resto e segue. Enquanto os outros pensam em organizar, sua galeria já tem espaço de sobra.",
+        "Liberar espaço em dois minutos.",
+        "Apagar a foto que alguém ia pedir.",
+        "Selecionar tudo. Apagar. Pronto."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de jeito conforme a galeria pede: organiza quando precisa, confere quando vale a pena, compartilha quando todo mundo pede e apaga sem dó quando é hora.",
+        "Ser o que a sua galeria precisa naquele momento.",
+        "Ninguém entender a lógica das suas pastas.",
+        "Depende. Que foto você quer?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo no álbum certo.",
+      "D": "você não apaga nada sem conferir.",
+      "M": "você cuida de mil fotos ao mesmo tempo.",
+      "F": "na hora certa, você aperta apagar sem medo."
+    },
+    "Q": [
+      [
+        "Você tem 14 mil fotos e 9 mil são prints. Você...",
+        {
+          "A": "Faço um plano de limpeza",
+          "D": "Abro um por um, vai saber",
+          "M": "Apago enquanto mando no grupo",
+          "F": "Seleciono tudo e apago"
+        }
+      ],
+      [
+        "Alguém pede aquela foto de três anos atrás. Você...",
+        {
+          "A": "Abro o álbum certo, que eu mesmo criei",
+          "D": "Procuro pela data e pelo lugar até achar",
+          "M": "Procuro enquanto respondo outras cinco conversas",
+          "F": "Mando a primeira parecida que aparecer"
+        }
+      ],
+      [
+        "Você tirou 30 fotos iguais do pôr do sol. Você...",
+        {
+          "A": "Já sei qual é a boa: a que eu planejei",
+          "D": "Comparo uma por uma, com zoom",
+          "M": "Escolho três: pro grupo, pro perfil e pra mim",
+          "F": "Fico com a primeira e apago o resto"
+        }
+      ],
+      [
+        "O celular mostra 'lembranças de 5 anos atrás'. Você...",
+        {
+          "A": "Aproveito pra montar um álbum daquele ano",
+          "D": "Confiro se a data e o lugar estão certos",
+          "M": "Mando pra família, pros amigos e pro grupo da escola",
+          "F": "Dou uma olhada rápida e sigo o dia"
+        }
+      ],
+      [
+        "Seu jeito de organizar a galeria:",
+        {
+          "A": "Álbuns por ano, viagem e assunto",
+          "D": "Favoritas marcadas e repetidas apagadas",
+          "M": "Um pouco de cada, conforme dá tempo",
+          "F": "Organizar? A busca resolve"
+        }
+      ],
+      [
+        "A foto em grupo saiu com alguém de olho fechado. Você...",
+        {
+          "A": "Já tinha combinado de tirar três seguidas",
+          "D": "Dou zoom em cada rosto antes de postar",
+          "M": "Junto todo mundo pra tirar outra rapidinho",
+          "F": "Posto assim mesmo, ficou divertida"
+        }
+      ],
+      [
+        "Seu maior defeito com fotos:",
+        {
+          "A": "Planejo o álbum e nunca termino",
+          "D": "Confiro tanto que nunca posto",
+          "M": "Começo a organizar e me perco em mil pastas",
+          "F": "Apago rápido demais e depois me arrependo"
+        }
+      ],
+      [
+        "Terminou a faxina na galeria. Você...",
+        {
+          "A": "Crio uma regra pra não acumular de novo",
+          "D": "Confiro se o backup pegou tudo",
+          "M": "Já aproveito e organizo os contatos também",
+          "F": "Tiro um print pra comemorar"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble in your photo gallery?",
+    "lead": "Every phone gallery gives away one of 4 kinds of people. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "Your gallery has albums before it even has photos.",
+        "For you, a good photo is one you can find. You make albums, name everything and know where every trip lives. So when someone asks for a photo, you find it in seconds.",
+        "Finding any photo in seconds.",
+        "Planning the tidy-up so much it never starts.",
+        "It's in 'Beach 2023, part 2'."
+      ],
+      "D": [
+        "The Detective",
+        "No photo gets deleted without an investigation.",
+        "You zoom in, check the date and compare the near-duplicates before deciding. Nobody can convince you that screenshot is useless. You're the reason the important photo never goes missing.",
+        "Spotting the detail nobody else saw.",
+        "Keeping forty identical photos, just in case.",
+        "Wait, zoom in on that."
+      ],
+      "M": [
+        "The Maestro",
+        "You edit, sort and share all at once.",
+        "You send photos to family, pick the new profile picture and build the trip album, all at the same time. While others are still looking for one photo, you've sent out ten.",
+        "Getting the right photo to everyone.",
+        "Opening a hundred albums and finishing none.",
+        "Sent it to the group. And the other group."
+      ],
+      "F": [
+        "The Finisher",
+        "A light gallery is a sorted gallery.",
+        "You don't waste time comparing identical shots. Pick one, delete the rest, move on. While others think about organising, your phone already has space to spare.",
+        "Freeing up space in two minutes.",
+        "Deleting the one photo someone was about to ask for.",
+        "Select all. Delete. Done."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You change approach as your gallery needs: you organise when it matters, check when it counts, share when everyone asks and delete without mercy when it’s time.",
+        "Being whatever your gallery needs right now.",
+        "Nobody understanding the logic of your folders.",
+        "Depends. Which photo do you want?"
+      ]
+    },
+    "S2": {
+      "A": "you still like everything in the right album.",
+      "D": "you don't delete anything without checking.",
+      "M": "you juggle a thousand photos at once.",
+      "F": "when it counts, you hit delete without fear."
+    },
+    "Q": [
+      [
+        "You have 14,000 photos and 9,000 are screenshots. You...",
+        {
+          "A": "Make a clean-up plan",
+          "D": "Check each one, just in case",
+          "M": "Delete while sharing to the group",
+          "F": "Select all and delete"
+        }
+      ],
+      [
+        "Someone asks for that photo from three years ago. You...",
+        {
+          "A": "Open the right album, which I made myself",
+          "D": "Search by date and place until I find it",
+          "M": "Search while replying to five other chats",
+          "F": "Send the first similar one that comes up"
+        }
+      ],
+      [
+        "You took 30 identical sunset photos. You...",
+        {
+          "A": "I know the good one: the one I planned",
+          "D": "Compare them one by one, zoomed in",
+          "M": "Pick three: for the group, my profile and me",
+          "F": "Keep the first and delete the rest"
+        }
+      ],
+      [
+        "Your phone shows 'memories from 5 years ago'. You...",
+        {
+          "A": "Use it to build an album for that year",
+          "D": "Check the date and place are right",
+          "M": "Send it to family, friends and the old school group",
+          "F": "Take a quick look and get on with the day"
+        }
+      ],
+      [
+        "How you organise your gallery:",
+        {
+          "A": "Albums by year, trip and topic",
+          "D": "Favourites starred and duplicates gone",
+          "M": "A bit of everything, when I find time",
+          "F": "Organise? That’s what search is for"
+        }
+      ],
+      [
+        "The group photo has someone with their eyes shut. You...",
+        {
+          "A": "We’d already agreed to take three in a row",
+          "D": "Zoom in on every face before posting",
+          "M": "Gather everyone for a quick retake",
+          "F": "Post it anyway, it’s funnier"
+        }
+      ],
+      [
+        "Your biggest photo flaw:",
+        {
+          "A": "I plan the album and never finish it",
+          "D": "I check so much I never post",
+          "M": "I start sorting and get lost in folders",
+          "F": "I delete too fast and regret it later"
+        }
+      ],
+      [
+        "Gallery clean-up done. You...",
+        {
+          "A": "Set a rule so it never piles up again",
+          "D": "Check the backup got everything",
+          "M": "Might as well sort my contacts too",
+          "F": "Take a screenshot to celebrate"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "相册里你是哪个泡泡？",
+    "lead": "每个手机相册都暴露了4种人中的一种。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "你的相册还没有照片，就已经先建好了文件夹。",
+        "对你来说，好照片就是找得到的照片。你建相册、给所有东西起名字，每次旅行放在哪里都清清楚楚。所以有人要照片时，你几秒就能找到。",
+        "几秒钟找到任何一张照片。",
+        "整理计划做太久，一直没开始。",
+        "在“海边2023（二）”那个相册里。"
+      ],
+      "D": [
+        "侦探",
+        "没有一张照片能不经调查就被删掉。",
+        "你会放大、看日期、比较相似的照片，然后才决定。谁也说服不了你那张截图没用。正因为有你，重要的照片从来不会丢。",
+        "发现照片里别人没注意到的细节。",
+        "为了保险，留着四十张一样的照片。",
+        "等等，把这里放大看看。"
+      ],
+      "M": [
+        "指挥家",
+        "你同时修图、整理和分享。",
+        "你一边给家人发照片，一边挑新头像，还顺手做好旅行相册。别人还在找一张照片，你已经发出去十张了。",
+        "让对的照片送到每个人手里。",
+        "开了一百个相册，一个都没整理完。",
+        "已经发群里了，另一个群也发了。"
+      ],
+      "F": [
+        "终结者",
+        "相册轻了，事情就解决了。",
+        "你不浪费时间比较一模一样的照片。留一张，删掉其他，继续生活。别人还在想怎么整理，你的手机早就空间充足了。",
+        "两分钟腾出一大片空间。",
+        "删掉了别人正想要的那张照片。",
+        "全选，删除，搞定。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据相册的需要切换方式：该整理时整理，该检查时检查，大家要照片时就分享，该删的时候毫不手软。",
+        "成为相册此刻最需要的那种人。",
+        "没人看得懂你的文件夹逻辑。",
+        "看情况。你要哪张？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢每张照片都在对的相册里。",
+      "D": "你不检查就不会删任何东西。",
+      "M": "你能同时照顾一千张照片。",
+      "F": "关键时刻，你毫不犹豫按下删除。"
+    },
+    "Q": [
+      [
+        "你有一万四千张照片，九千张是截图。你……",
+        {
+          "A": "先定个清理计划",
+          "D": "一张张看，万一有用",
+          "M": "边删边往群里发",
+          "F": "全选，直接删"
+        }
+      ],
+      [
+        "有人要三年前的那张照片。你……",
+        {
+          "A": "打开我自己建的那个相册",
+          "D": "按日期和地点一直搜到为止",
+          "M": "一边找一边回另外五个聊天",
+          "F": "发第一张看起来差不多的"
+        }
+      ],
+      [
+        "你拍了30张一模一样的日落。你……",
+        {
+          "A": "我知道哪张最好：我计划好的那张",
+          "D": "放大后一张一张比较",
+          "M": "挑三张：发群、当头像、留给自己",
+          "F": "留第一张，其他全删"
+        }
+      ],
+      [
+        "手机弹出“五年前的回忆”。你……",
+        {
+          "A": "顺便做一个那一年的相册",
+          "D": "核对日期和地点对不对",
+          "M": "发给家人、朋友和老同学群",
+          "F": "看一眼就继续过日子"
+        }
+      ],
+      [
+        "你整理相册的方式：",
+        {
+          "A": "按年份、旅行和主题分相册",
+          "D": "收藏好的，删掉重复的",
+          "M": "每样都做一点，有空再说",
+          "F": "整理？有搜索就够了"
+        }
+      ],
+      [
+        "合照里有人闭眼了。你……",
+        {
+          "A": "早就说好连拍三张",
+          "D": "发之前把每张脸都放大检查",
+          "M": "把大家叫回来快速重拍",
+          "F": "照样发，这样更好玩"
+        }
+      ],
+      [
+        "你对待照片最大的毛病：",
+        {
+          "A": "相册规划好了却从没做完",
+          "D": "检查太多，从来不发",
+          "M": "开始整理就迷失在一堆文件夹里",
+          "F": "删得太快，事后后悔"
+        }
+      ],
+      [
+        "相册大扫除完成了。你……",
+        {
+          "A": "定个规矩，以后不再堆积",
+          "D": "确认备份全部都存上了",
+          "M": "顺便把通讯录也整理一下",
+          "F": "截个图庆祝一下"
+        }
+      ]
+    ]
+  }
+}

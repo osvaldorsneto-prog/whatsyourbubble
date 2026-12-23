@@ -1,0 +1,384 @@
+{
+  "slug": "comprar-um-sofa",
+  "criado_em": "2026-12-23",
+  "categoria": "casa",
+  "mascote": "A",
+  "pt": {
+    "titulo": "Que bolha você é na hora de comprar um sofá?",
+    "lead": "Toda compra de sofá tem os mesmos 4 tipos de gente. Qual deles é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você mede a sala antes de olhar qualquer sofá.",
+        "Pra você, sofá bom começa na fita métrica. Você sabe a largura da porta, o espaço da sala e quanto quer gastar. Por isso o sofá que você escolhe sempre cabe, e ainda combina.",
+        "Acertar o tamanho de primeira.",
+        "Planejar tanto que a sala fica meses sem sofá.",
+        "Dois metros e dez. Eu medi três vezes."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhum sofá chega na sua sala sem inspeção.",
+        "Você confere costura, espuma, tecido e garantia. Ninguém te vende um sofá que afunda em seis meses. É graças a você que a compra não vira arrependimento.",
+        "Achar o defeito que a loja não mostrou.",
+        "Conferir tanto que a promoção acaba.",
+        "E essa costura aqui, é normal?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você cuida da loja, da família e da entrega ao mesmo tempo.",
+        "Você manda fotos pra casa, negocia com o vendedor e ainda arruma quem fique com o sofá antigo. Enquanto os outros escolhem a cor, você já reorganizou a sala inteira.",
+        "Fazer a troca de sofá acontecer sem caos.",
+        "Ouvir tanta opinião que ninguém decide.",
+        "Mandei foto no grupo. Votem!"
+      ],
+      "F": [
+        "O Finalizador",
+        "Sofá bom é sofá que já está na sala.",
+        "Você não passa semanas comparando. Senta, gosta, compra. Enquanto os outros ainda estão lendo avaliações, você já está deitado vendo série.",
+        "Resolver a compra numa tarde.",
+        "Comprar antes de medir a porta.",
+        "Confortável? Fechou, pode embrulhar!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a compra pede: mede quando precisa, confere quando vale a pena, organiza todo mundo quando a família entra na história e decide quando é hora.",
+        "Ser o que a compra precisa naquele momento.",
+        "Ninguém saber se você vai medir ou já comprar.",
+        "Depende. Qual cabe na porta?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo medido e planejado.",
+      "D": "você não compra nada sem conferir.",
+      "M": "você cuida de mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você bate o martelo."
+    },
+    "Q": [
+      [
+        "O sofá novo não passa pela porta. Você...",
+        {
+          "A": "Eu medi. Ninguém me ouviu",
+          "D": "Meço porta, sofá e corredor",
+          "M": "Chamo o vizinho e tiro a porta",
+          "F": "Vai de lado, vai de pé, vai"
+        }
+      ],
+      [
+        "Decidiu trocar o sofá. Primeiro passo?",
+        {
+          "A": "Medir a sala e definir quanto gastar",
+          "D": "Ler avaliações e comparar tecidos",
+          "M": "Pedir a opinião de todo mundo de casa",
+          "F": "Ir na loja e sentar em todos"
+        }
+      ],
+      [
+        "Na loja, você...",
+        {
+          "A": "Leva a fita métrica e uma lista de exigências",
+          "D": "Confere costura, espuma e garantia",
+          "M": "Testa o sofá enquanto manda foto pra casa",
+          "F": "Senta, gosta e leva"
+        }
+      ],
+      [
+        "O vendedor diz: 'esse é o mais confortável'. Você pensa:",
+        {
+          "A": "\"Será que cabe no que eu planejei?\"",
+          "D": "\"Vou deitar dez minutos pra conferir\"",
+          "M": "\"Manda foto que eu mostro pra todo mundo\"",
+          "F": "\"Então pode embrulhar\""
+        }
+      ],
+      [
+        "A entrega vai levar 45 dias. Você...",
+        {
+          "A": "Já preparo a sala pra chegada",
+          "D": "Confiro no contrato se o prazo é esse mesmo",
+          "M": "Arrumo a sala, desapego do sofá antigo e marco a entrega",
+          "F": "Pergunto se dá pra levar o do mostruário hoje"
+        }
+      ],
+      [
+        "Seu papel na compra do sofá:",
+        {
+          "A": "Quem mediu tudo",
+          "D": "Quem leu todas as letras miúdas",
+          "M": "Quem coordenou a família, a loja e a entrega",
+          "F": "Quem bateu o martelo"
+        }
+      ],
+      [
+        "Seu maior defeito nessa compra:",
+        {
+          "A": "Planejo tanto que levo meses pra decidir",
+          "D": "Confiro tanto que a promoção acaba",
+          "M": "Peço tanta opinião que ninguém concorda",
+          "F": "Compro rápido e só depois vejo a cor da parede"
+        }
+      ],
+      [
+        "O sofá finalmente chegou. Você...",
+        {
+          "A": "Coloco exatamente onde estava no desenho",
+          "D": "Confiro se veio sem nenhum arranhão",
+          "M": "Arrumo as almofadas e já chamo gente pra estrear",
+          "F": "Deito e só levanto amanhã"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble when buying a sofa?",
+    "lead": "Every sofa purchase has the same 4 kinds of people. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You measure the room before looking at a single sofa.",
+        "For you, a good sofa starts with a tape measure. You know the width of the door, the space in the living room and the budget. That's why the sofa you pick always fits, and matches.",
+        "Getting the size right first time.",
+        "Planning so long the living room goes months without a sofa.",
+        "Two metres ten. I measured three times."
+      ],
+      "D": [
+        "The Detective",
+        "No sofa reaches your living room without inspection.",
+        "You check the stitching, the foam, the fabric and the warranty. Nobody sells you a sofa that sags in six months. You're the reason the purchase doesn't turn into regret.",
+        "Finding the flaw the shop didn't mention.",
+        "Checking so long the sale ends.",
+        "And this stitching here, is that normal?"
+      ],
+      "M": [
+        "The Maestro",
+        "You handle the shop, the family and the delivery at once.",
+        "You send photos home, haggle with the salesperson and still find someone to take the old sofa. While others are choosing the colour, you've rearranged the whole room.",
+        "Making the sofa swap happen without chaos.",
+        "Asking for so many opinions nobody decides.",
+        "Sent a photo to the group. Vote!"
+      ],
+      "F": [
+        "The Finisher",
+        "The best sofa is the one already in your living room.",
+        "You don't spend weeks comparing. Sit, like it, buy it. While others are still reading reviews, you're already stretched out watching a series.",
+        "Sorting the whole purchase in one afternoon.",
+        "Buying before measuring the door.",
+        "Comfy? Done, wrap it up!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the purchase needs: you measure when it matters, check when it counts, organise everyone when the family gets involved and decide when it’s time.",
+        "Being whatever the purchase needs right now.",
+        "Nobody knowing if you'll measure or just buy.",
+        "Depends. Which one fits through the door?"
+      ]
+    },
+    "S2": {
+      "A": "you still like everything measured and planned.",
+      "D": "you don't buy anything without checking.",
+      "M": "you juggle a thousand things at once.",
+      "F": "when it counts, you make the call."
+    },
+    "Q": [
+      [
+        "The new sofa won't fit through the door. You...",
+        {
+          "A": "I measured. Nobody listened",
+          "D": "Measure door, sofa and hallway",
+          "M": "Get a neighbour, take the door off",
+          "F": "Sideways, upright, just push"
+        }
+      ],
+      [
+        "You decide to replace the sofa. First step?",
+        {
+          "A": "Measure the room and set a budget",
+          "D": "Read reviews and compare fabrics",
+          "M": "Ask everyone at home what they think",
+          "F": "Go to the shop and sit on all of them"
+        }
+      ],
+      [
+        "In the shop, you...",
+        {
+          "A": "Bring a tape measure and a list of must-haves",
+          "D": "Check the stitching, foam and warranty",
+          "M": "Test the sofa while sending photos home",
+          "F": "Sit, like it, take it"
+        }
+      ],
+      [
+        "The salesperson says \"this is the comfiest one\". You think:",
+        {
+          "A": "\"Does it fit what I planned?\"",
+          "D": "\"I'll lie on it for ten minutes to check\"",
+          "M": "\"Send me a photo, I'll show everyone\"",
+          "F": "\"Then wrap it up\""
+        }
+      ],
+      [
+        "Delivery will take 45 days. You...",
+        {
+          "A": "Start getting the room ready",
+          "D": "Check the contract says that’s really the deadline",
+          "M": "Tidy the room, rehome the old sofa and book the delivery",
+          "F": "Ask if I can take the display one today"
+        }
+      ],
+      [
+        "Your role in buying the sofa:",
+        {
+          "A": "The one who measured everything",
+          "D": "The one who read all the small print",
+          "M": "The one coordinating family, shop and delivery",
+          "F": "The one who made the call"
+        }
+      ],
+      [
+        "Your biggest flaw in this purchase:",
+        {
+          "A": "I plan so much it takes months to decide",
+          "D": "I check so much the sale ends",
+          "M": "I ask so many people nobody agrees",
+          "F": "I buy fast and only then look at the wall colour"
+        }
+      ],
+      [
+        "The sofa finally arrives. You...",
+        {
+          "A": "Put it exactly where it was in my sketch",
+          "D": "Check it arrived without a single scratch",
+          "M": "Arrange the cushions and invite people over to try it",
+          "F": "Lie down and don't get up until tomorrow"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "买沙发时你是哪个泡泡？",
+    "lead": "每次买沙发都有同样的4种人。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "还没看沙发，你就先把客厅量好了。",
+        "对你来说，好沙发从卷尺开始。你知道门有多宽、客厅有多大、预算是多少。所以你选的沙发总是放得下，还很搭。",
+        "第一次就选对尺寸。",
+        "规划太久，客厅好几个月没沙发。",
+        "两米一，我量了三遍。"
+      ],
+      "D": [
+        "侦探",
+        "没有一张沙发能不经检查就进你家客厅。",
+        "你会检查缝线、海绵、面料和保修。谁也别想卖给你半年就塌的沙发。正因为有你，这次购物才不会变成后悔。",
+        "发现店家没说的瑕疵。",
+        "检查太久，促销都结束了。",
+        "这里的缝线，正常吗？"
+      ],
+      "M": [
+        "指挥家",
+        "你同时搞定商店、家人和送货。",
+        "你一边给家里发照片，一边和店员砍价，还顺手给旧沙发找好了下家。别人还在挑颜色，你已经把整个客厅重新布置好了。",
+        "让换沙发这件事顺顺利利。",
+        "问了太多人的意见，结果谁也决定不了。",
+        "照片发群里了，大家投票！"
+      ],
+      "F": [
+        "终结者",
+        "最好的沙发，就是已经摆在客厅里的那张。",
+        "你不会花几个星期比较。坐一下，喜欢，买。别人还在看评价，你已经躺在上面追剧了。",
+        "一个下午就把沙发买好。",
+        "还没量门就先买了。",
+        "舒服？好，包起来！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据需要切换角色：该量的时候量，该检查时检查，全家都有意见时负责协调，该决定时就拍板。",
+        "成为这次购物此刻最需要的人。",
+        "没人知道你是要先量还是直接买。",
+        "看情况。哪张能进门？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢一切都量好、规划好。",
+      "D": "你不检查就不会买任何东西。",
+      "M": "你能同时照顾一千件事。",
+      "F": "关键时刻，你直接拍板。"
+    },
+    "Q": [
+      [
+        "新沙发进不了门。你……",
+        {
+          "A": "我量过，没人听我的",
+          "D": "重新量门、沙发和走廊",
+          "M": "叫邻居帮忙，把门拆了",
+          "F": "侧着、竖着，硬塞进去"
+        }
+      ],
+      [
+        "决定换沙发了。第一步？",
+        {
+          "A": "量客厅，定预算",
+          "D": "看评价，比较面料",
+          "M": "问问家里每个人的意见",
+          "F": "去店里每张都坐一遍"
+        }
+      ],
+      [
+        "在店里，你会……",
+        {
+          "A": "带上卷尺和一张要求清单",
+          "D": "检查缝线、海绵和保修",
+          "M": "一边试坐一边给家里发照片",
+          "F": "坐一下，喜欢，带走"
+        }
+      ],
+      [
+        "店员说“这张最舒服”。你心想：",
+        {
+          "A": "“符合我的规划吗？”",
+          "D": "“我躺十分钟验证一下”",
+          "M": "“拍张照，我发给大家看”",
+          "F": "“那就包起来吧”"
+        }
+      ],
+      [
+        "送货要等45天。你……",
+        {
+          "A": "开始提前布置客厅",
+          "D": "查合同看看工期是不是真的这么长",
+          "M": "收拾客厅、送走旧沙发、约好送货",
+          "F": "问能不能今天就把样品带走"
+        }
+      ],
+      [
+        "你在买沙发这件事里的角色：",
+        {
+          "A": "把一切都量好的那个人",
+          "D": "把小字条款全读完的那个人",
+          "M": "协调家人、商店和送货的那个人",
+          "F": "最后拍板的那个人"
+        }
+      ],
+      [
+        "这次购物你最大的毛病：",
+        {
+          "A": "规划太多，几个月都决定不了",
+          "D": "检查太多，促销都结束了",
+          "M": "问了太多人，谁都意见不一",
+          "F": "买得太快，回家才发现和墙不搭"
+        }
+      ],
+      [
+        "沙发终于到了。你……",
+        {
+          "A": "按我画的图精确摆好",
+          "D": "检查有没有一点划痕",
+          "M": "摆好靠垫，马上叫朋友来试坐",
+          "F": "躺上去，明天再起来"
+        }
+      ]
+    ]
+  }
+}

@@ -1,6 +1,42 @@
 {
  "quizzes": [
   {
+   "slug": "hamburguer-caseiro",
+   "url": "/q/?s=hamburguer-caseiro",
+   "criado_em": "2026-12-23",
+   "categoria": "comida",
+   "mascote": "F",
+   "titulo": {
+    "pt": "Que bolha você é no hambúrguer caseiro?",
+    "en": "What's your bubble at burger night?",
+    "zh": "自制汉堡时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "galeria-de-fotos",
+   "url": "/q/?s=galeria-de-fotos",
+   "criado_em": "2026-12-23",
+   "categoria": "celular",
+   "mascote": "D",
+   "titulo": {
+    "pt": "Que bolha você é na galeria de fotos?",
+    "en": "What's your bubble in your photo gallery?",
+    "zh": "相册里你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "comprar-um-sofa",
+   "url": "/q/?s=comprar-um-sofa",
+   "criado_em": "2026-12-23",
+   "categoria": "casa",
+   "mascote": "A",
+   "titulo": {
+    "pt": "Que bolha você é na hora de comprar um sofá?",
+    "en": "What's your bubble when buying a sofa?",
+    "zh": "买沙发时你是哪个泡泡？"
+   }
+  },
+  {
    "slug": "videochamada-em-familia",
    "url": "/q/?s=videochamada-em-familia",
    "criado_em": "2026-12-22",

@@ -1,0 +1,384 @@
+{
+  "slug": "hamburguer-caseiro",
+  "criado_em": "2026-12-23",
+  "categoria": "comida",
+  "mascote": "F",
+  "pt": {
+    "titulo": "Que bolha você é no hambúrguer caseiro?",
+    "lead": "Toda noite de hambúrguer em casa tem os mesmos 4 tipos de gente. Qual deles é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você planeja o hambúrguer antes de ligar o fogo.",
+        "Pra você, hambúrguer bom começa na lista. Você sabe quantos pães, quanto de carne e em que ordem montar. Por isso nunca falta queijo quando você organiza.",
+        "Fazer a conta certa de pão e carne.",
+        "Planejar tanto que a fome vira impaciência.",
+        "Cento e cinquenta gramas cada. Já pesei."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhum hambúrguer sai da chapa sem inspeção.",
+        "Você confere o ponto, o tempero e se o pão tostou dos dois lados. Ninguém te passa um hambúrguer cru por dentro. É graças a você que ninguém morde e se decepciona.",
+        "Achar o problema antes da primeira mordida.",
+        "Conferir tanto que o queijo endurece.",
+        "Espera. Deixa eu ver o ponto."
+      ],
+      "M": [
+        "O Maestro",
+        "Você rege a chapa, os molhos e a mesa ao mesmo tempo.",
+        "Você vira a carne, tosta o pão, separa os molhos e ainda recebe quem chega. Enquanto os outros fazem um hambúrguer, você mantém a cozinha inteira rodando.",
+        "Fazer cinco hambúrgueres saírem juntos.",
+        "Abrir mil frentes e esquecer um pão na chapa.",
+        "Quem quer bacon? Já vai o próximo!"
+      ],
+      "F": [
+        "O Finalizador",
+        "Hambúrguer pronto é melhor que hambúrguer perfeito.",
+        "Você não espera o disco perfeito nem a montagem de foto. Põe na chapa, monta e entrega. Enquanto discutem o molho ideal, você já encheu os pratos.",
+        "Fazer a fome passar de verdade.",
+        "Servir antes do queijo derreter.",
+        "Tá ótimo assim. Come!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a noite pede: planeja quando precisa, confere quando vale a pena, cuida de tudo quando a cozinha enche e serve quando é hora.",
+        "Ser o que a cozinha precisa naquele momento.",
+        "Ninguém saber se te põe na chapa ou na mesa.",
+        "Depende. Me diz o que tá faltando."
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo planejado.",
+      "D": "você não deixa nada passar sem conferir.",
+      "M": "você cuida de mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você para de falar e serve."
+    },
+    "Q": [
+      [
+        "O hambúrguer desmontou na primeira mordida. Você...",
+        {
+          "A": "Eu avisei a ordem certa",
+          "D": "Foi o molho ou o pão?",
+          "M": "Seguro e viro a outra leva",
+          "F": "Como de garfo e pronto"
+        }
+      ],
+      [
+        "Bateu vontade de hambúrguer em casa. Primeira coisa?",
+        {
+          "A": "Monto a lista de ingredientes por pessoa",
+          "D": "Confiro se tem pão, queijo e gás mesmo",
+          "M": "Chamo a galera e divido quem traz o quê",
+          "F": "Vou no mercado e pego o que tiver"
+        }
+      ],
+      [
+        "Na hora de moldar a carne, você...",
+        {
+          "A": "Peso cada disco pra ficar tudo igual",
+          "D": "Confiro a espessura de um por um",
+          "M": "Moldo, tempero e já aqueço a chapa",
+          "F": "Faço do tamanho da mão e vai"
+        }
+      ],
+      [
+        "A chapa começa a soltar fumaça. Você...",
+        {
+          "A": "Abaixo o fogo, como estava no plano",
+          "D": "Quero entender se é a gordura ou a chapa",
+          "M": "Abro a janela, viro a carne e ligo o exaustor",
+          "F": "Viro tudo de uma vez e sirvo"
+        }
+      ],
+      [
+        "Alguém pede o dele sem cebola, com queijo em dobro e pão tostado. Você...",
+        {
+          "A": "Anoto o pedido pra não errar",
+          "D": "Confiro duas vezes antes de entregar",
+          "M": "Faço o dele junto com outros três",
+          "F": "Entrego e digo que é o especial da casa"
+        }
+      ],
+      [
+        "Seu papel na noite do hambúrguer:",
+        {
+          "A": "Quem montou o cardápio",
+          "D": "Quem garante o ponto de cada carne",
+          "M": "Quem cuida da chapa, dos molhos e da mesa",
+          "F": "Quem faz a fila andar"
+        }
+      ],
+      [
+        "Seu maior defeito na cozinha:",
+        {
+          "A": "Planejo tanto que a fome aperta",
+          "D": "Confiro tanto que o pão esfria",
+          "M": "Faço tudo junto e queimo um pão",
+          "F": "Sirvo antes do queijo derreter direito"
+        }
+      ],
+      [
+        "Acabou a noite. Você...",
+        {
+          "A": "Anoto a receita que deu certo",
+          "D": "Confiro se a conta do mercado fechou",
+          "M": "Já marco a próxima rodada",
+          "F": "Monto mais um com o que sobrou"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble at burger night?",
+    "lead": "Every homemade burger night has the same 4 kinds of people. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You plan the burgers before the stove is even on.",
+        "For you, a good burger starts with a list. You know how many buns, how much meat and the exact stacking order. That's why the cheese never runs out when you're in charge.",
+        "Getting the buns-to-patties maths exactly right.",
+        "Planning so long that hunger turns into grumpiness.",
+        "A hundred and fifty grams each. I've weighed them."
+      ],
+      "D": [
+        "The Detective",
+        "No burger leaves the pan without inspection.",
+        "You check the doneness, the seasoning and whether the bun is toasted on both sides. Nobody sneaks a raw-in-the-middle burger past you. You're the reason no one bites in and gets disappointed.",
+        "Spotting the problem before the first bite.",
+        "Checking so long the cheese goes hard.",
+        "Hang on. Let me check it's done."
+      ],
+      "M": [
+        "The Maestro",
+        "You run the pan, the sauces and the table at once.",
+        "You flip the patties, toast the buns, line up the sauces and still greet whoever walks in. While others make one burger, you keep the whole kitchen moving.",
+        "Getting five burgers out at the same time.",
+        "Starting too many things and forgetting a bun in the pan.",
+        "Who wants bacon? Next one's coming!"
+      ],
+      "F": [
+        "The Finisher",
+        "A burger served beats a perfect burger.",
+        "You don't wait for the perfect patty or the picture-perfect stack. Into the pan, onto the bun, onto the plate. While others debate the ideal sauce, everyone's already eating.",
+        "Actually making the hunger go away.",
+        "Serving before the cheese has melted.",
+        "Looks great. Eat!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the night needs: you plan when it matters, check when it counts, juggle everything when the kitchen fills up and serve when it’s time.",
+        "Being whatever the kitchen needs right now.",
+        "Nobody knowing whether to put you on the pan or the table.",
+        "Depends. Tell me what's missing."
+      ]
+    },
+    "S2": {
+      "A": "you still like everything planned.",
+      "D": "you don't let anything slip past unchecked.",
+      "M": "you juggle a thousand things at once.",
+      "F": "when it counts, you stop talking and serve."
+    },
+    "Q": [
+      [
+        "Your burger falls apart on the first bite. You...",
+        {
+          "A": "I said stack it properly",
+          "D": "Was it the sauce or the bun?",
+          "M": "Hold it and flip the next batch",
+          "F": "Grab a fork. Still great"
+        }
+      ],
+      [
+        "You fancy homemade burgers. First move?",
+        {
+          "A": "Write a shopping list per person",
+          "D": "Check we actually have buns, cheese and gas",
+          "M": "Invite people and split who brings what",
+          "F": "Pop to the shop and grab whatever they have"
+        }
+      ],
+      [
+        "Shaping the patties, you...",
+        {
+          "A": "Weigh each one so they all match",
+          "D": "Check the thickness of every single one",
+          "M": "Shape, season and heat the pan all at once",
+          "F": "Make them hand-sized and go"
+        }
+      ],
+      [
+        "The pan starts smoking. You...",
+        {
+          "A": "Turn the heat down, as planned",
+          "D": "Want to know if it’s the grease or the pan",
+          "M": "Open the window, flip the meat and switch on the fan",
+          "F": "Flip everything at once and serve"
+        }
+      ],
+      [
+        "Someone wants theirs with no onion, double cheese and a toasted bun. You...",
+        {
+          "A": "Write the order down so it’s right",
+          "D": "Double-check it before handing it over",
+          "M": "Make theirs alongside three others",
+          "F": "Hand it over and call it the house special"
+        }
+      ],
+      [
+        "Your role at burger night:",
+        {
+          "A": "The one who planned the menu",
+          "D": "The one in charge of doneness",
+          "M": "The one handling the pan, the sauces and the table",
+          "F": "The one keeping the queue moving"
+        }
+      ],
+      [
+        "Your biggest kitchen flaw:",
+        {
+          "A": "I plan so much everyone gets hungry",
+          "D": "I check so much the buns go cold",
+          "M": "I do it all at once and burn a bun",
+          "F": "I serve before the cheese has properly melted"
+        }
+      ],
+      [
+        "The night's over. You...",
+        {
+          "A": "Write down the recipe that worked",
+          "D": "Check the shopping bill adds up",
+          "M": "Already set a date for round two",
+          "F": "Build one more out of the leftovers"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "自制汉堡时你是哪个泡泡？",
+    "lead": "每次在家做汉堡，都有同样的4种人。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "还没开火，你就已经把汉堡规划好了。",
+        "对你来说，好汉堡从清单开始。你知道要几个面包、多少肉、按什么顺序叠。所以只要你来安排，芝士永远不会缺。",
+        "把面包和肉饼的数量算得刚刚好。",
+        "规划太久，大家饿到没耐心。",
+        "每个一百五十克，我称过了。"
+      ],
+      "D": [
+        "侦探",
+        "没有一个汉堡能逃过你的检查就出锅。",
+        "你会检查熟度、调味，还有面包两面是不是都烤香了。谁也别想用里面没熟的肉饼糊弄你。正因为有你，没人咬下去会失望。",
+        "在第一口之前发现问题。",
+        "检查太久，芝士都硬了。",
+        "等一下，让我看看熟了没。"
+      ],
+      "M": [
+        "指挥家",
+        "你同时指挥煎锅、酱料和整张餐桌。",
+        "你翻肉饼、烤面包、摆酱料，还顺便招呼刚进门的朋友。别人做一个汉堡，你让整个厨房都转起来。",
+        "让五个汉堡同时出锅。",
+        "开的头太多，忘了锅里的面包。",
+        "谁要培根？下一个马上好！"
+      ],
+      "F": [
+        "终结者",
+        "做好的汉堡胜过完美的汉堡。",
+        "你不等完美的肉饼，也不追求拍照级的摆盘。下锅、夹好、上桌。别人还在讨论哪种酱最好，大家已经吃上了。",
+        "真正把大家喂饱。",
+        "芝士还没化就端上桌。",
+        "挺好的，开吃！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据当晚的需要切换角色：该规划时规划，该检查时检查，厨房挤满人时什么都管，该上菜时就上菜。",
+        "成为此刻厨房最需要的人。",
+        "别人不知道该让你看锅还是摆桌。",
+        "看情况。告诉我还缺什么。"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢一切都有计划。",
+      "D": "你不会让任何东西不经检查就过关。",
+      "M": "你能同时照顾一千件事。",
+      "F": "关键时刻，你少说话直接上菜。"
+    },
+    "Q": [
+      [
+        "汉堡第一口就散架了。你……",
+        {
+          "A": "早说了要按顺序叠",
+          "D": "是酱的问题还是面包？",
+          "M": "扶住它，顺手翻下一批",
+          "F": "拿叉子吃，照样香"
+        }
+      ],
+      [
+        "突然想在家做汉堡。第一件事？",
+        {
+          "A": "按人数列出食材清单",
+          "D": "先确认面包、芝士和燃气都有",
+          "M": "叫上朋友，分好谁带什么",
+          "F": "去超市，有什么买什么"
+        }
+      ],
+      [
+        "捏肉饼的时候，你会……",
+        {
+          "A": "每个都称重，保证一样大",
+          "D": "一个一个检查厚度",
+          "M": "一边捏一边调味，顺便热锅",
+          "F": "捏成手掌大小就行"
+        }
+      ],
+      [
+        "锅开始冒烟了。你……",
+        {
+          "A": "按计划把火调小",
+          "D": "想搞清楚是油的问题还是锅的问题",
+          "M": "开窗、翻肉、打开抽油烟机",
+          "F": "一口气全翻面，直接上菜"
+        }
+      ],
+      [
+        "有人要不加洋葱、双份芝士、面包烤脆。你……",
+        {
+          "A": "把要求记下来，免得做错",
+          "D": "交给他之前再核对两遍",
+          "M": "和另外三个一起做",
+          "F": "递过去说这是招牌款"
+        }
+      ],
+      [
+        "你在汉堡之夜的角色：",
+        {
+          "A": "定菜单的那个人",
+          "D": "负责每块肉熟度的那个人",
+          "M": "同时管锅、酱料和餐桌的那个人",
+          "F": "让队伍往前走的那个人"
+        }
+      ],
+      [
+        "你下厨时最大的毛病：",
+        {
+          "A": "规划太久，大家都饿了",
+          "D": "检查太多，面包都凉了",
+          "M": "同时做太多，烤焦一个面包",
+          "F": "芝士还没化好就上桌"
+        }
+      ],
+      [
+        "汉堡之夜结束了。你……",
+        {
+          "A": "把成功的做法记下来",
+          "D": "核对超市账单对不对",
+          "M": "马上约好下一轮",
+          "F": "用剩下的材料再做一个"
+        }
+      ]
+    ]
+  }
+}
