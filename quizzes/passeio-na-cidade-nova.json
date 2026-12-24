@@ -1,0 +1,384 @@
+{
+  "slug": "passeio-na-cidade-nova",
+  "criado_em": "2026-12-24",
+  "categoria": "viagem",
+  "mascote": "M",
+  "pt": {
+    "titulo": "Que bolha você é passeando numa cidade nova?",
+    "lead": "Todo passeio numa cidade nova tem os mesmos 4 tipos de gente. Qual deles é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você tem o roteiro do dia antes de sair do hotel.",
+        "Pra você, passeio bom começa no mapa. Você sabe a ordem dos pontos, o horário de cada museu e onde almoçar no caminho. Por isso o grupo vê tudo sem andar em círculos.",
+        "Montar o roteiro perfeito pra cidade.",
+        "Planejar tanto que sobra pouco tempo pra passear.",
+        "Às 10h a gente já tem que estar na praça."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhum restaurante passa sem você ler as avaliações.",
+        "Você confere horário, preço, distância e se o lugar ainda existe. Placa de rua, ônibus, troco: nada escapa. É graças a você que ninguém pega o trem pro lado errado.",
+        "Evitar a furada antes de todo mundo.",
+        "Conferir tanto que o grupo fica com fome.",
+        "Peraí, esse ônibus vai mesmo pro centro?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você guia o grupo, tira as fotos e acha o café ao mesmo tempo.",
+        "Você cuida do mapa, das fotos, de quem ficou pra trás e ainda puxa conversa com o garçom pra pedir dica. Com você, o passeio rende e ninguém se perde.",
+        "Fazer o grupo inteiro curtir junto.",
+        "Abrir mil frentes e esquecer o casaco no café.",
+        "Alguém tira a foto? Já achei onde almoçar."
+      ],
+      "F": [
+        "O Finalizador",
+        "Passeio feito é melhor que passeio perfeito.",
+        "Você não fica uma hora decidindo pra onde ir. Escolhe uma rua, começa a andar e descobre a cidade no caminho. Enquanto os outros comparam mapas, você já achou a melhor vista.",
+        "Fazer o passeio acontecer de verdade.",
+        "Andar tanto que o grupo pede arrego.",
+        "Vamos por aqui que parece legal!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme o passeio pede: planeja quando precisa, confere quando vale a pena, cuida do grupo quando ele cresce e decide quando é hora.",
+        "Ser o que o passeio precisa naquele momento.",
+        "Ninguém saber se você trouxe roteiro ou não.",
+        "Depende. O que a gente ainda não viu?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo planejado.",
+      "D": "você não deixa nada passar sem conferir.",
+      "M": "você cuida de mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você para de pensar e resolve."
+    },
+    "Q": [
+      [
+        "O GPS mandou você entrar num rio. Você...",
+        {
+          "A": "Volto pro roteiro que eu imprimi",
+          "D": "Confiro em outro app e no mapa",
+          "M": "Pergunto e aviso o grupo",
+          "F": "Vou pela ponte que parece certa"
+        }
+      ],
+      [
+        "Chegou na cidade nova. Primeira coisa?",
+        {
+          "A": "Abro o roteiro do dia",
+          "D": "Confiro horários e como funciona o transporte",
+          "M": "Pergunto o que cada um quer ver e junto tudo",
+          "F": "Largo a mala e saio andando"
+        }
+      ],
+      [
+        "Hora do almoço. Você...",
+        {
+          "A": "Já tinha reservado no caminho",
+          "D": "Leio as avaliações de três lugares",
+          "M": "Acho um lugar que agrade todo mundo",
+          "F": "Entro no primeiro que tiver cheiro bom"
+        }
+      ],
+      [
+        "O museu que você queria tá fechado. Você...",
+        {
+          "A": "Puxo o plano B que já estava anotado",
+          "D": "Confiro se abre amanhã e em que horário",
+          "M": "Proponho outra coisa pro grupo todo",
+          "F": "Entro na sorveteria do lado e tá ótimo"
+        }
+      ],
+      [
+        "Seu papel no grupo de viagem:",
+        {
+          "A": "Quem fez o roteiro",
+          "D": "Quem confere mapa e horários",
+          "M": "Quem guia, fotografa e cuida de todo mundo",
+          "F": "Quem decide pra onde ir quando ninguém decide"
+        }
+      ],
+      [
+        "Começa a chover no meio do passeio. Você...",
+        {
+          "A": "Já tinha um guarda-chuva na mochila",
+          "D": "Olho a previsão pra ver se vai passar",
+          "M": "Levo todo mundo pro café mais perto",
+          "F": "Sigo o passeio, chuva também é paisagem"
+        }
+      ],
+      [
+        "Seu maior defeito numa cidade nova:",
+        {
+          "A": "Planejo tanto que o dia fica corrido",
+          "D": "Confiro tanto que a fome bate",
+          "M": "Faço mil coisas e esqueço algo no café",
+          "F": "Ando sem rumo e o grupo cansa"
+        }
+      ],
+      [
+        "Fim do dia. Você...",
+        {
+          "A": "Já monto o roteiro de amanhã",
+          "D": "Confiro os gastos e as fotos",
+          "M": "Mando as fotos no grupo e marco o jantar",
+          "F": "Deito e durmo feliz"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble exploring a new city?",
+    "lead": "Every day out in a new city has the same 4 kinds of people. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You have the day mapped out before leaving the hotel.",
+        "For you, a good day out starts with the map. You know the order of the sights, every museum's hours and where to grab lunch on the way. That's why the group sees everything without walking in circles.",
+        "Building the perfect route through the city.",
+        "Planning so much there is little time left to explore.",
+        "We need to be at the square by 10."
+      ],
+      "D": [
+        "The Detective",
+        "No restaurant gets in without you reading the reviews.",
+        "You check hours, prices, distance and whether the place still exists. Street signs, buses, change: nothing slips by. Thanks to you, nobody boards the train going the wrong way.",
+        "Dodging the tourist trap before anyone else.",
+        "Checking so long the group gets hungry.",
+        "Wait, does this bus really go downtown?"
+      ],
+      "M": [
+        "The Maestro",
+        "You lead the group, take the photos and find coffee at once.",
+        "You handle the map, the photos, whoever's lagging behind, and still chat up the waiter for tips. With you, the day is packed and nobody gets lost.",
+        "Getting the whole group to enjoy it together.",
+        "Doing a hundred things and leaving your jacket at the cafe.",
+        "Who wants a photo? I found lunch."
+      ],
+      "F": [
+        "The Finisher",
+        "A day out beats a perfect day out.",
+        "You don't spend an hour deciding where to go. You pick a street, start walking and discover the city along the way. While others compare maps, you've found the best view.",
+        "Actually making the trip happen.",
+        "Walking so much the group begs for a break.",
+        "Let's go this way, it looks cool!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the day demands: plan when needed, check when it matters, look after the group when it grows and decide when it is time.",
+        "Being what the day out needs right then.",
+        "Nobody knows if you brought a plan or not.",
+        "Depends. What haven't we seen yet?"
+      ]
+    },
+    "S2": {
+      "A": "you still like everything planned.",
+      "D": "you never let anything slip by unchecked.",
+      "M": "you juggle a thousand things at once.",
+      "F": "when it counts, you stop thinking and get it done."
+    },
+    "Q": [
+      [
+        "The GPS just told you to drive into a river. You...",
+        {
+          "A": "Go back to the route I printed",
+          "D": "Double-check on another app and a map",
+          "M": "Ask a local and update the group",
+          "F": "Take the bridge that looks right"
+        }
+      ],
+      [
+        "You arrive in a new city. First thing?",
+        {
+          "A": "Open the day's itinerary",
+          "D": "Check opening hours and how transit works",
+          "M": "Ask what everyone wants to see and combine it",
+          "F": "Drop the bags and start walking"
+        }
+      ],
+      [
+        "It's lunchtime. You...",
+        {
+          "A": "I booked somewhere on the route",
+          "D": "Read reviews for three places",
+          "M": "Find a spot that works for everyone",
+          "F": "Walk into the first place that smells good"
+        }
+      ],
+      [
+        "The museum you wanted is closed. You...",
+        {
+          "A": "Pull out the plan B I wrote down",
+          "D": "Check if it opens tomorrow and when",
+          "M": "Suggest something else for the whole group",
+          "F": "Duck into the ice cream shop next door"
+        }
+      ],
+      [
+        "Your role in the travel group:",
+        {
+          "A": "The one who made the itinerary",
+          "D": "The one who checks maps and times",
+          "M": "The one who guides, shoots photos and looks after everyone",
+          "F": "The one who decides when nobody else will"
+        }
+      ],
+      [
+        "It starts raining mid-tour. You...",
+        {
+          "A": "I already had an umbrella in my bag",
+          "D": "Check the forecast to see if it'll pass",
+          "M": "Lead everyone to the nearest cafe",
+          "F": "Keep going, rain is scenery too"
+        }
+      ],
+      [
+        "Your biggest flaw in a new city:",
+        {
+          "A": "I plan so much the day feels rushed",
+          "D": "I check so much we all get hungry",
+          "M": "I juggle so much I leave stuff at the cafe",
+          "F": "I wander off and wear out the group"
+        }
+      ],
+      [
+        "End of the day. You...",
+        {
+          "A": "Start planning tomorrow's route",
+          "D": "Check spending and photos",
+          "M": "Share the photos and book dinner",
+          "F": "Hit the bed, happy"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "逛一座新城市时你是哪个泡泡？",
+    "lead": "每次逛新城市，都有同样的4种人。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "还没走出酒店，你已经排好一天的路线了。",
+        "对你来说，好的旅行从地图开始。你知道景点的顺序、每个博物馆的开放时间，还有路上在哪吃午饭。所以大家什么都看到了，也不用绕圈子。",
+        "为这座城市排出完美路线。",
+        "计划太多，留给逛的时间反而少了。",
+        "十点前我们得到广场。"
+      ],
+      "D": [
+        "侦探",
+        "没看过评价的餐厅，你绝不进去。",
+        "你会查营业时间、价格、距离，还有这家店还在不在。路牌、公交、找零，什么都逃不过你。多亏有你，没人坐反方向的车。",
+        "比大家先避开坑。",
+        "查太久，大家都饿了。",
+        "等一下，这班车真的去市中心吗？"
+      ],
+      "M": [
+        "指挥家",
+        "你一边带路、一边拍照，还顺便找到咖啡店。",
+        "你同时管地图、拍照、照顾落在后面的人，还能跟服务员聊天打听推荐。有你在，行程满满，也没人走丢。",
+        "让整个团一起玩得开心。",
+        "同时做太多事，把外套忘在咖啡店。",
+        "谁要拍照？午饭的地方我找到了。"
+      ],
+      "F": [
+        "终结者",
+        "出发去逛，比完美的计划更重要。",
+        "你不会花一小时决定去哪。随便选一条街，走起来，一路发现这座城市。别人还在对比地图，你已经找到了最好的风景。",
+        "让旅行真的开始。",
+        "走太多，大家都喊累。",
+        "走这边吧，看起来不错！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "你不只属于一个泡泡。",
+        "你会根据当天的情况换角色：需要时做计划，重要时仔细检查，人多时照顾大家，该做决定时就拍板。",
+        "成为这次出行需要的那个人。",
+        "谁也不知道你到底有没有带计划。",
+        "看情况，我们还有什么没看过？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢一切都有计划。",
+      "D": "你不会让任何东西不经检查就过关。",
+      "M": "你能同时照顾一千件事。",
+      "F": "关键时刻，你不再犹豫，直接搞定。"
+    },
+    "Q": [
+      [
+        "导航让你直接开进河里。你会……",
+        {
+          "A": "回到我打印好的路线",
+          "D": "换个App再对照地图",
+          "M": "问问路人，再通知大家",
+          "F": "走那座看起来对的桥"
+        }
+      ],
+      [
+        "刚到一座新城市。第一件事？",
+        {
+          "A": "打开今天的行程",
+          "D": "查开放时间和交通怎么坐",
+          "M": "问每个人想看什么，再合在一起",
+          "F": "放下行李就出门走"
+        }
+      ],
+      [
+        "到午饭时间了。你会……",
+        {
+          "A": "我早就在路上订好了",
+          "D": "看三家店的评价",
+          "M": "找一家大家都满意的",
+          "F": "走进第一家闻起来很香的店"
+        }
+      ],
+      [
+        "你想去的博物馆关门了。你会……",
+        {
+          "A": "拿出早就写好的备选计划",
+          "D": "查查明天几点开门",
+          "M": "给大家提议去别的地方",
+          "F": "走进旁边的冰淇淋店，也很好"
+        }
+      ],
+      [
+        "你在旅行团里的角色：",
+        {
+          "A": "做行程的人",
+          "D": "核对地图和时间的人",
+          "M": "带路、拍照、照顾所有人的人",
+          "F": "没人做决定时拍板的人"
+        }
+      ],
+      [
+        "逛到一半开始下雨。你会……",
+        {
+          "A": "我包里早就带了伞",
+          "D": "看天气预报，看看会不会停",
+          "M": "带大家去最近的咖啡店",
+          "F": "继续逛，下雨也是风景"
+        }
+      ],
+      [
+        "你在新城市最大的缺点：",
+        {
+          "A": "计划太多，一天变得很赶",
+          "D": "查太多，大家都饿了",
+          "M": "同时做太多，把东西忘在咖啡店",
+          "F": "随便乱走，把大家走累了"
+        }
+      ],
+      [
+        "一天结束了。你会……",
+        {
+          "A": "开始排明天的路线",
+          "D": "核对花费和照片",
+          "M": "把照片发到群里，再约晚饭",
+          "F": "倒头就睡，很开心"
+        }
+      ]
+    ]
+  }
+}

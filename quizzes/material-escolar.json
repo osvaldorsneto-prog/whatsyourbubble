@@ -1,0 +1,384 @@
+{
+  "slug": "material-escolar",
+  "criado_em": "2026-12-24",
+  "categoria": "estudos",
+  "mascote": "A",
+  "pt": {
+    "titulo": "Que bolha você é comprando material escolar?",
+    "lead": "Toda compra de material escolar tem os mesmos 4 tipos de gente. Qual deles é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você tem a lista organizada por matéria antes de sair de casa.",
+        "Pra você, a volta às aulas começa na lista. Você separa por matéria, marca o que já tem e sabe exatamente quantos cadernos faltam. Por isso nunca falta nada no primeiro dia.",
+        "Chegar na loja sabendo exatamente o que comprar.",
+        "Planejar tanto que a loja fecha.",
+        "Caderno de 10 matérias? Já tá na lista."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhum caderno vai pro carrinho sem inspeção.",
+        "Você confere o número de folhas, a ponta do lápis e se a cola não tá seca. Preço também: você compara três vezes. É graças a você que ninguém leva o modelo errado.",
+        "Pegar o item errado antes de pagar.",
+        "Conferir tanto que a fila do caixa cresce.",
+        "Peraí, essa régua é de 30 ou de 20?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você compra o material de três pessoas ao mesmo tempo.",
+        "Você cuida da sua lista, da do irmão e ainda manda foto pro grupo perguntando a cor da pasta. Divide quem pega o quê e no fim ninguém fica sem nada.",
+        "Dar conta de várias listas de uma vez.",
+        "Misturar os estojos de todo mundo.",
+        "Alguém aí precisa de cola? Tô no corredor dela."
+      ],
+      "F": [
+        "O Finalizador",
+        "Material comprado é melhor que material perfeito.",
+        "Você não passa uma hora escolhendo capa de caderno. Pega o que tá na lista, passa no caixa e pronto. Enquanto os outros ainda comparam canetas, você já tá em casa.",
+        "Resolver a compra em tempo recorde.",
+        "Levar a capa que ninguém escolheria.",
+        "Caneta azul é caneta azul. Bora!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de jeito conforme a compra pede: organiza a lista, confere os itens importantes, ajuda os outros e fecha a compra quando é hora.",
+        "Ser quem a compra precisa naquele momento.",
+        "Ninguém saber se você vai demorar ou voar.",
+        "Depende. Me passa a lista que eu vejo."
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo planejado.",
+      "D": "você não deixa nada passar sem conferir.",
+      "M": "você cuida de mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você para de pensar e resolve."
+    },
+    "Q": [
+      [
+        "Você foi comprar um lápis e voltou com...",
+        {
+          "A": "Só o lápis, tava na lista",
+          "D": "Três lápis, testei a ponta de todos",
+          "M": "Lápis pra família inteira",
+          "F": "Um estojo inteiro, já tava ali"
+        }
+      ],
+      [
+        "Chegou a lista de material. Primeira reação?",
+        {
+          "A": "Organizo por matéria e marco o que já tenho",
+          "D": "Leio duas vezes pra ver se não tem pegadinha",
+          "M": "Mando no grupo e divido quem compra o quê",
+          "F": "Vou na loja hoje mesmo"
+        }
+      ],
+      [
+        "A loja tá lotada. Você...",
+        {
+          "A": "Já tinha planejado ir num horário vazio",
+          "D": "Procuro o corredor certo no mapa da loja",
+          "M": "Divido a lista com quem tá junto",
+          "F": "Pego tudo rápido e encaro a fila"
+        }
+      ],
+      [
+        "O caderno que você queria acabou. Você...",
+        {
+          "A": "Já tinha uma segunda opção anotada",
+          "D": "Confiro se tem no estoque ou em outra loja",
+          "M": "Pergunto no grupo qual levar no lugar",
+          "F": "Pego o primeiro parecido e sigo"
+        }
+      ],
+      [
+        "Seu papel nessa compra:",
+        {
+          "A": "Quem fez a lista organizada",
+          "D": "Quem confere preço e quantidade",
+          "M": "Quem cuida das listas de todo mundo",
+          "F": "Quem faz a compra acontecer"
+        }
+      ],
+      [
+        "Na hora de escolher a mochila, você...",
+        {
+          "A": "Penso no peso e no que vai caber",
+          "D": "Testo zíper, alça e costura",
+          "M": "Peço a opinião de todo mundo pelo celular",
+          "F": "Levo a primeira que gostei"
+        }
+      ],
+      [
+        "Seu maior defeito comprando material:",
+        {
+          "A": "Planejo tanto que deixo pra última hora",
+          "D": "Confiro tanto que a fila cresce",
+          "M": "Cuido de tantas listas que esqueço a minha",
+          "F": "Compro rápido e esqueço a borracha"
+        }
+      ],
+      [
+        "Chegou em casa com tudo. Você...",
+        {
+          "A": "Etiqueto e guardo cada coisa no lugar",
+          "D": "Confiro a nota com a lista",
+          "M": "Separo o que é de cada um",
+          "F": "Largo a sacola e pronto, missão cumprida"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble buying school supplies?",
+    "lead": "Every school supply run has the same 4 kinds of people. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "Your list is sorted by subject before you leave the house.",
+        "For you, back to school starts with the list. You sort it by subject, tick off what you already have and know exactly how many notebooks you still need. That's why nothing is ever missing on day one.",
+        "Walking into the store knowing exactly what to buy.",
+        "Planning so long the store closes.",
+        "Five-subject notebook? Already on the list."
+      ],
+      "D": [
+        "The Detective",
+        "No notebook goes in the cart without inspection.",
+        "You check the page count, the pencil tips and whether the glue has dried out. Prices too: you compare three times. Thanks to you, nobody brings home the wrong model.",
+        "Catching the wrong item before paying.",
+        "Checking so much the checkout line grows.",
+        "Wait, is this ruler 12 inches or 6?"
+      ],
+      "M": [
+        "The Maestro",
+        "You're shopping for three people's supplies at once.",
+        "You handle your list, your sibling's, and still send photos to the group chat asking which folder color. You split who grabs what, and in the end nobody's missing a thing.",
+        "Juggling several lists at once.",
+        "Mixing up everyone's pencil cases.",
+        "Anyone need glue? I'm in that aisle."
+      ],
+      "F": [
+        "The Finisher",
+        "Supplies bought beat supplies perfect.",
+        "You don't spend an hour picking notebook covers. You grab what's on the list, pay and done. While others are still comparing pens, you're already home.",
+        "Finishing the run in record time.",
+        "Picking the cover nobody else would.",
+        "A blue pen is a blue pen. Let's go!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch modes as the trip demands: you organize the list, check what matters, help everyone else and wrap it up when it is time.",
+        "Being who the shopping trip needs right then.",
+        "Nobody knows if you'll take ages or fly through.",
+        "Depends. Pass me the list and I will see."
+      ]
+    },
+    "S2": {
+      "A": "you still like everything planned.",
+      "D": "you never let anything slip by unchecked.",
+      "M": "you juggle a thousand things at once.",
+      "F": "when it counts, you stop thinking and get it done."
+    },
+    "Q": [
+      [
+        "You went out for one pencil and came back with...",
+        {
+          "A": "Just the pencil, it was on the list",
+          "D": "Three pencils, I tested every tip",
+          "M": "Pencils for me, my sibling and the neighbor",
+          "F": "A whole pencil case, it was right there"
+        }
+      ],
+      [
+        "The supply list just arrived. First reaction?",
+        {
+          "A": "Sort it by subject and tick what I have",
+          "D": "Read it twice to catch any surprises",
+          "M": "Post it in the group and split who buys what",
+          "F": "Head to the store today"
+        }
+      ],
+      [
+        "The store is packed. You...",
+        {
+          "A": "I already planned to go at a quiet time",
+          "D": "Find the right aisle on the store map",
+          "M": "Split the list with whoever's with me",
+          "F": "Grab it all fast and face the line"
+        }
+      ],
+      [
+        "The notebook you wanted is sold out. You...",
+        {
+          "A": "I had a second option written down",
+          "D": "Check if it's in stock or at another store",
+          "M": "Ask the group what to get instead",
+          "F": "Grab the closest one and move on"
+        }
+      ],
+      [
+        "Your role on this shopping trip:",
+        {
+          "A": "The one who made the organized list",
+          "D": "The one who checks prices and quantities",
+          "M": "The one handling everyone's lists",
+          "F": "The one who gets it done"
+        }
+      ],
+      [
+        "Picking a backpack, you...",
+        {
+          "A": "Think about weight and what will fit",
+          "D": "Test the zipper, straps and stitching",
+          "M": "Ask everyone for opinions by phone",
+          "F": "Take the first one I like"
+        }
+      ],
+      [
+        "Your biggest flaw buying supplies:",
+        {
+          "A": "I plan so much I end up going last minute",
+          "D": "I check so much the line gets longer",
+          "M": "I handle so many lists I forget mine",
+          "F": "I shop fast and forget the eraser"
+        }
+      ],
+      [
+        "You get home with everything. You...",
+        {
+          "A": "Label it all and put each thing away",
+          "D": "Check the receipt against the list",
+          "M": "Split up what belongs to whom",
+          "F": "Drop the bag. Mission accomplished"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "买文具时你是哪个泡泡？",
+    "lead": "每次买开学文具，都有同样的4种人。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "出门前，你的清单已经按科目排好了。",
+        "对你来说，开学从清单开始。你按科目分类，勾掉家里已有的，清楚知道还差几本本子。所以开学第一天什么都不缺。",
+        "进店前就知道要买什么。",
+        "计划太久，商店都关门了。",
+        "十科笔记本？已经在清单上了。"
+      ],
+      "D": [
+        "侦探",
+        "没检查过的本子，绝不放进购物车。",
+        "你会检查页数、铅笔尖，还有胶水有没有干。价格也一样，你要比三遍。多亏有你，没人买错型号。",
+        "付钱前就发现拿错了东西。",
+        "检查太多，结账的队越排越长。",
+        "等一下，这把尺子是30厘米还是20厘米？"
+      ],
+      "M": [
+        "指挥家",
+        "你同时在帮三个人买文具。",
+        "你一边管自己的清单，一边管弟弟妹妹的，还在群里发照片问文件夹要什么颜色。你分配好谁买什么，最后谁都不缺。",
+        "同时搞定好几张清单。",
+        "把大家的笔袋弄混。",
+        "谁要胶水？我正好在那一排。"
+      ],
+      "F": [
+        "终结者",
+        "买到的文具比完美的文具更好。",
+        "你不会花一小时挑本子封面。照着清单拿，结账，搞定。别人还在比较哪支笔好的时候，你已经到家了。",
+        "用最短的时间买完。",
+        "拿了一个没人会选的封面。",
+        "蓝笔就是蓝笔，走吧！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "你不只属于一个泡泡。",
+        "你会根据情况换模式：整理清单，检查重要的东西，帮大家的忙，该结束的时候就结束。",
+        "成为这次购物需要的那个人。",
+        "谁也不知道你会慢慢挑还是一下买完。",
+        "看情况，把清单给我看看。"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢一切都有计划。",
+      "D": "你不会让任何东西不经检查就过关。",
+      "M": "你能同时照顾一千件事。",
+      "F": "关键时刻，你不再犹豫，直接搞定。"
+    },
+    "Q": [
+      [
+        "你出门买一支铅笔，结果带回来……",
+        {
+          "A": "就一支铅笔，清单上写的",
+          "D": "三支铅笔，每支都试过笔尖",
+          "M": "给自己、弟弟和邻居都买了",
+          "F": "一整个笔袋，正好就在旁边"
+        }
+      ],
+      [
+        "开学文具清单来了。第一反应？",
+        {
+          "A": "按科目整理，勾掉家里有的",
+          "D": "读两遍，看看有没有坑",
+          "M": "发到群里，分配谁买什么",
+          "F": "今天就去店里"
+        }
+      ],
+      [
+        "店里人超多。你会……",
+        {
+          "A": "我早就计划好在人少的时候去",
+          "D": "先看店里的地图找对货架",
+          "M": "和一起来的人分开买",
+          "F": "快速拿完，直接排队"
+        }
+      ],
+      [
+        "你想要的本子卖完了。你会……",
+        {
+          "A": "我早就记好了备选",
+          "D": "问问库存或者去别的店看看",
+          "M": "在群里问换哪一种",
+          "F": "拿个差不多的，继续"
+        }
+      ],
+      [
+        "你在这次购物里的角色：",
+        {
+          "A": "列出整齐清单的人",
+          "D": "核对价格和数量的人",
+          "M": "照顾所有人清单的人",
+          "F": "让购物顺利完成的人"
+        }
+      ],
+      [
+        "挑书包的时候，你会……",
+        {
+          "A": "考虑重量和能装多少",
+          "D": "试拉链、背带和针脚",
+          "M": "用手机问所有人的意见",
+          "F": "拿第一个喜欢的"
+        }
+      ],
+      [
+        "你买文具最大的缺点：",
+        {
+          "A": "计划太久，最后拖到最后一刻",
+          "D": "检查太多，队越排越长",
+          "M": "帮太多人，忘了自己的清单",
+          "F": "买得太快，忘了橡皮"
+        }
+      ],
+      [
+        "东西全买回家了。你会……",
+        {
+          "A": "贴好标签，每样都放到位",
+          "D": "拿小票对照清单",
+          "M": "分好哪些是谁的",
+          "F": "袋子一放，任务完成"
+        }
+      ]
+    ]
+  }
+}

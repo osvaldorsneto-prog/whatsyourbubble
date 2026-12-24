@@ -1,6 +1,42 @@
 {
  "quizzes": [
   {
+   "slug": "passeio-na-cidade-nova",
+   "url": "/q/?s=passeio-na-cidade-nova",
+   "criado_em": "2026-12-24",
+   "categoria": "viagem",
+   "mascote": "M",
+   "titulo": {
+    "pt": "Que bolha você é passeando numa cidade nova?",
+    "en": "What's your bubble exploring a new city?",
+    "zh": "逛一座新城市时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "partida-de-xadrez",
+   "url": "/q/?s=partida-de-xadrez",
+   "criado_em": "2026-12-24",
+   "categoria": "jogos",
+   "mascote": "D",
+   "titulo": {
+    "pt": "Que bolha você é numa partida de xadrez?",
+    "en": "What's your bubble in a chess game?",
+    "zh": "下国际象棋时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "material-escolar",
+   "url": "/q/?s=material-escolar",
+   "criado_em": "2026-12-24",
+   "categoria": "estudos",
+   "mascote": "A",
+   "titulo": {
+    "pt": "Que bolha você é comprando material escolar?",
+    "en": "What's your bubble buying school supplies?",
+    "zh": "买文具时你是哪个泡泡？"
+   }
+  },
+  {
    "slug": "hamburguer-caseiro",
    "url": "/q/?s=hamburguer-caseiro",
    "criado_em": "2026-12-23",

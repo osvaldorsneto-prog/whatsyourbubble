@@ -1,0 +1,384 @@
+{
+  "slug": "partida-de-xadrez",
+  "criado_em": "2026-12-24",
+  "categoria": "jogos",
+  "mascote": "D",
+  "pt": {
+    "titulo": "Que bolha você é numa partida de xadrez?",
+    "lead": "Toda partida de xadrez tem os mesmos 4 tipos de jogador. Qual deles é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você já sabe seu décimo lance antes do primeiro.",
+        "Pra você, xadrez é estratégia de longo prazo. Você pensa três lances na frente e monta o ataque peça por peça. Quando a armadilha fecha, o outro nem viu chegar.",
+        "Enxergar a partida inteira lá na frente.",
+        "Pensar tanto que o relógio acaba.",
+        "Calma, isso tudo faz parte do plano."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhum lance passa sem você checar o tabuleiro todo.",
+        "Você confere cada casa atacada antes de mexer. Peça solta, xeque escondido, cavalo sorrateiro: nada escapa. É por isso que é tão difícil te pegar desprevenido.",
+        "Achar a jogada perigosa antes do adversário.",
+        "Conferir tanto que trava a partida.",
+        "Peraí. Esse bispo tá protegido mesmo?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você joga, explica as regras e cuida do lanche ao mesmo tempo.",
+        "Você cuida da partida, da torcida e do próximo da fila. Ensina quem tá começando, comenta o lance e ainda acha a peça que caiu embaixo do sofá. Com você, o xadrez vira programa.",
+        "Fazer todo mundo querer jogar.",
+        "Se distrair e esquecer de quem é a vez.",
+        "Joga você, que eu já vi esse lance."
+      ],
+      "F": [
+        "O Finalizador",
+        "Xeque-mate rápido é melhor que xeque-mate bonito.",
+        "Você não fica uma eternidade parado no lance. Vê a chance, mexe a peça e parte pra cima. Enquanto o outro ainda calcula, você já disse xeque.",
+        "Decidir rápido e manter o jogo andando.",
+        "Mexer a peça antes de ver a armadilha.",
+        "Xeque. Sua vez!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de estilo conforme o tabuleiro pede: planeja na abertura, confere no meio do jogo, anima a mesa e fecha a partida quando surge a chance.",
+        "Ser o jogador que a partida precisa.",
+        "Ninguém conseguir prever o seu próximo lance.",
+        "Depende. Vamos ver o que o tabuleiro diz."
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo planejado.",
+      "D": "você não deixa nada passar sem conferir.",
+      "M": "você cuida de mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você para de pensar e resolve."
+    },
+    "Q": [
+      [
+        "Perdeu a rainha no terceiro lance. Você...",
+        {
+          "A": "Era um sacrifício planejado",
+          "D": "Quero rever onde errei",
+          "M": "Ataco com todo o resto",
+          "F": "Sigo jogando, e mais rápido"
+        }
+      ],
+      [
+        "Alguém te chama pra uma partida. Primeira reação?",
+        {
+          "A": "Já penso em qual abertura usar",
+          "D": "Pergunto se vai ter relógio e quais regras",
+          "M": "Monto o tabuleiro e chamo mais gente pra assistir",
+          "F": "Sento e mexo o primeiro peão"
+        }
+      ],
+      [
+        "O adversário demora dez minutos num lance. Você...",
+        {
+          "A": "Aproveito pra planejar os próximos",
+          "D": "Fico tentando adivinhar o que ele viu",
+          "M": "Pego um café e confiro a outra mesa",
+          "F": "Olho pro relógio com carinho de quem tem pressa"
+        }
+      ],
+      [
+        "Faltou um peão na caixa. Você...",
+        {
+          "A": "Já tinha separado uma tampinha reserva",
+          "D": "Procuro em cada canto até achar",
+          "M": "Ponho uma moeda e organizo o resto",
+          "F": "Uso uma borracha e bora jogar"
+        }
+      ],
+      [
+        "Seu papel no clube de xadrez é...",
+        {
+          "A": "Quem monta o torneio",
+          "D": "Quem confere as regras e o placar",
+          "M": "Quem ensina, comenta e chama mais gente",
+          "F": "Quem joga o maior número de partidas"
+        }
+      ],
+      [
+        "Você vê um xeque-mate em dois lances. Você...",
+        {
+          "A": "Sorrio. Eu montei isso desde o começo",
+          "D": "Confiro três vezes se não é armadilha",
+          "M": "Aviso a torcida que vai ter final bonito",
+          "F": "Jogo na hora, antes que ele perceba"
+        }
+      ],
+      [
+        "Seu maior defeito no xadrez:",
+        {
+          "A": "Planejo tanto que o tempo acaba",
+          "D": "Confiro tanto que a partida trava",
+          "M": "Converso tanto que esqueço de quem é a vez",
+          "F": "Mexo antes de ver a armadilha"
+        }
+      ],
+      [
+        "A partida acabou. Você...",
+        {
+          "A": "Anoto a abertura pra usar de novo",
+          "D": "Revejo os lances pra achar o erro",
+          "M": "Já organizo a revanche e a próxima dupla",
+          "F": "Arrumo as peças e peço outra"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble in a chess game?",
+    "lead": "Every chess game has the same 4 kinds of players. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You know your tenth move before you make your first.",
+        "For you, chess is the long game. You think three moves ahead and build the attack piece by piece. By the time the trap closes, your opponent never saw it coming.",
+        "Seeing the whole game way ahead.",
+        "Thinking so long the clock runs out.",
+        "Relax, this is all part of the plan."
+      ],
+      "D": [
+        "The Detective",
+        "No move happens until you have checked the whole board.",
+        "You check every square under attack before you touch a piece. Loose pieces, hidden checks, sneaky knights: nothing gets past you. That's why you're so hard to catch off guard.",
+        "Spotting the dangerous move before your opponent does.",
+        "Checking so much the game grinds to a halt.",
+        "Hold on. Is that bishop really protected?"
+      ],
+      "M": [
+        "The Maestro",
+        "You play, explain the rules and handle the snacks at once.",
+        "You run the game, the audience and whoever's next in line. You teach the beginners, comment on every move and still find the piece that rolled under the couch. With you, chess becomes an event.",
+        "Making everyone want to play.",
+        "Getting distracted and forgetting whose turn it is.",
+        "You play, I've seen this move before."
+      ],
+      "F": [
+        "The Finisher",
+        "A quick checkmate beats a pretty one.",
+        "You don't sit frozen over a move forever. You see a chance, move the piece and go for it. While they're still calculating, you've already said check.",
+        "Deciding fast and keeping the game moving.",
+        "Moving before you spot the trap.",
+        "Check. Your move!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch styles as the board demands: you plan the opening, check the middle game, liven up the table and close it out when the chance shows up.",
+        "Being the player the game needs.",
+        "Nobody can predict your next move.",
+        "Depends. Let's see what the board says."
+      ]
+    },
+    "S2": {
+      "A": "you still like everything planned.",
+      "D": "you never let anything slip by unchecked.",
+      "M": "you juggle a thousand things at once.",
+      "F": "when it counts, you stop thinking and get it done."
+    },
+    "Q": [
+      [
+        "You lost your queen on move three. You...",
+        {
+          "A": "It was a planned sacrifice",
+          "D": "I need to see where it went wrong",
+          "M": "Attack with everything else",
+          "F": "Keep going, just faster"
+        }
+      ],
+      [
+        "Someone asks you for a game. First reaction?",
+        {
+          "A": "I'm already picking an opening",
+          "D": "Ask if there is a clock and which rules",
+          "M": "Set up the board and call people to watch",
+          "F": "Sit down and push the first pawn"
+        }
+      ],
+      [
+        "Your opponent spends ten minutes on one move. You...",
+        {
+          "A": "Use the time to plan my next ones",
+          "D": "Try to guess what they spotted",
+          "M": "Grab a coffee and check the other table",
+          "F": "Glance at the clock, politely impatient"
+        }
+      ],
+      [
+        "There's a pawn missing from the box. You...",
+        {
+          "A": "I already kept a bottle cap as a spare",
+          "D": "Search every corner until it turns up",
+          "M": "Use a coin and sort out the rest",
+          "F": "Use an eraser and get playing"
+        }
+      ],
+      [
+        "Your role at the chess club is...",
+        {
+          "A": "The one who sets up the tournament",
+          "D": "The one who checks rules and scores",
+          "M": "The one who teaches, comments and brings people in",
+          "F": "The one who plays the most games"
+        }
+      ],
+      [
+        "You spot mate in two. You...",
+        {
+          "A": "Smile. I set this up from the start",
+          "D": "Check three times it isn't a trap",
+          "M": "Tell everyone a great ending is coming",
+          "F": "Play it now, before they notice"
+        }
+      ],
+      [
+        "Your biggest flaw at chess:",
+        {
+          "A": "I plan so much the clock runs out",
+          "D": "I check so much the game stalls",
+          "M": "I chat so much I forget whose turn it is",
+          "F": "I move before I see the trap"
+        }
+      ],
+      [
+        "The game's over. You...",
+        {
+          "A": "Write down the opening to use again",
+          "D": "Replay the moves to find the mistake",
+          "M": "Set up the rematch and the next pair",
+          "F": "Reset the pieces and ask for another"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "下国际象棋时你是哪个泡泡？",
+    "lead": "每盘国际象棋都有同样的4种棋手。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "第一步还没走，你已经想好第十步了。",
+        "对你来说，下棋就是长远布局。你总是提前想三步，一个棋子一个棋子地搭好进攻。等陷阱收网，对手根本没反应过来。",
+        "一眼看到整盘棋的走向。",
+        "想太久，时间先用完了。",
+        "别急，这都在我的计划里。"
+      ],
+      "D": [
+        "侦探",
+        "不把整个棋盘看一遍，你绝不落子。",
+        "你每走一步前都要检查哪些格子被攻击。没保护的子、暗藏的将军、偷偷摸摸的马，什么都逃不过你的眼睛。所以很难让你措手不及。",
+        "比对手先发现危险的一步。",
+        "检查太多，整盘棋都卡住了。",
+        "等一下，这个象真的有人保护吗？"
+      ],
+      "M": [
+        "指挥家",
+        "你一边下棋，一边讲规则，还顺便管零食。",
+        "你同时照顾棋局、观众和下一个排队的人。教新手、点评每一步，还能找到滚到沙发底下的棋子。有你在，下棋就成了一场聚会。",
+        "让每个人都想来下一盘。",
+        "一分心就忘了该谁走。",
+        "你来下吧，这步我见过。"
+      ],
+      "F": [
+        "终结者",
+        "快的将死比漂亮的将死更好。",
+        "你不会对着一步棋发呆半天。看到机会就动手，直接进攻。对手还在算的时候，你已经喊将军了。",
+        "决定快，让棋局一直往前走。",
+        "还没看清陷阱就先落子。",
+        "将军！该你了！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "你不只属于一个泡泡。",
+        "你会根据棋盘的需要换风格：开局时布局，中局时检查，带动全桌的气氛，机会一来就收官。",
+        "成为这盘棋需要的那种棋手。",
+        "谁也猜不到你的下一步。",
+        "看情况，先听听棋盘怎么说。"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢一切都有计划。",
+      "D": "你不会让任何东西不经检查就过关。",
+      "M": "你能同时照顾一千件事。",
+      "F": "关键时刻，你不再犹豫，直接搞定。"
+    },
+    "Q": [
+      [
+        "第三步就丢了皇后。你会……",
+        {
+          "A": "这是计划好的弃子",
+          "D": "我要回看哪里走错了",
+          "M": "用剩下的子全力进攻",
+          "F": "继续下，而且下得更快"
+        }
+      ],
+      [
+        "有人约你下一盘。第一反应？",
+        {
+          "A": "已经在想用哪种开局",
+          "D": "先问有没有计时器、按什么规则",
+          "M": "摆好棋盘，再叫人来围观",
+          "F": "坐下就推第一个兵"
+        }
+      ],
+      [
+        "对手一步棋想了十分钟。你会……",
+        {
+          "A": "趁机规划接下来几步",
+          "D": "猜他到底看到了什么",
+          "M": "去倒杯咖啡，顺便看看隔壁桌",
+          "F": "礼貌地看了一眼计时器"
+        }
+      ],
+      [
+        "盒子里少了一个兵。你会……",
+        {
+          "A": "我早就准备了一个瓶盖当备用",
+          "D": "每个角落都找，直到找到为止",
+          "M": "先拿硬币代替，再把其他的整理好",
+          "F": "拿块橡皮顶上，开下"
+        }
+      ],
+      [
+        "你在棋社里的角色是……",
+        {
+          "A": "组织比赛的人",
+          "D": "核对规则和比分的人",
+          "M": "教新手、点评、拉人来的人",
+          "F": "下得最多的人"
+        }
+      ],
+      [
+        "你发现两步就能将死。你会……",
+        {
+          "A": "微笑。这是我一开始就布好的局",
+          "D": "检查三遍，确认不是陷阱",
+          "M": "告诉大家精彩结局要来了",
+          "F": "马上走，趁他还没发现"
+        }
+      ],
+      [
+        "你下棋最大的缺点：",
+        {
+          "A": "计划太久，时间用完了",
+          "D": "检查太多，棋局卡住了",
+          "M": "聊得太开心，忘了该谁走",
+          "F": "还没看到陷阱就落子"
+        }
+      ],
+      [
+        "这盘棋结束了。你会……",
+        {
+          "A": "把开局记下来，下次再用",
+          "D": "复盘每一步，找出失误",
+          "M": "马上安排复仇赛和下一组",
+          "F": "摆好棋子，再来一盘"
+        }
+      ]
+    ]
+  }
+}
