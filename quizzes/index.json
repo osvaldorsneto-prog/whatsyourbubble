@@ -1,6 +1,42 @@
 {
  "quizzes": [
   {
+   "slug": "procurar-o-celular",
+   "url": "/q/?s=procurar-o-celular",
+   "criado_em": "2026-12-25",
+   "categoria": "celular",
+   "mascote": "D",
+   "titulo": {
+    "pt": "Que bolha você é procurando o celular?",
+    "en": "What's your bubble when looking for your phone?",
+    "zh": "找手机时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "frescobol",
+   "url": "/q/?s=frescobol",
+   "criado_em": "2026-12-25",
+   "categoria": "esporte",
+   "mascote": "F",
+   "titulo": {
+    "pt": "Que bolha você é no frescobol?",
+    "en": "What's your bubble at beach paddleball?",
+    "zh": "玩沙滩板球时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "brinquedo-do-pet",
+   "url": "/q/?s=brinquedo-do-pet",
+   "criado_em": "2026-12-25",
+   "categoria": "pets",
+   "mascote": "A",
+   "titulo": {
+    "pt": "Que bolha você é com o brinquedo do pet?",
+    "en": "What's your bubble with your pet's toys?",
+    "zh": "面对宠物玩具，你是哪个泡泡？"
+   }
+  },
+  {
    "slug": "passeio-na-cidade-nova",
    "url": "/q/?s=passeio-na-cidade-nova",
    "criado_em": "2026-12-24",

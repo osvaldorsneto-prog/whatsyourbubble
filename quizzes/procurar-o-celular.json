@@ -1,0 +1,384 @@
+{
+  "slug": "procurar-o-celular",
+  "criado_em": "2026-12-25",
+  "categoria": "celular",
+  "mascote": "D",
+  "pt": {
+    "titulo": "Que bolha você é procurando o celular?",
+    "lead": "Todo mundo já procurou o celular que estava na própria mão. Qual bolha é você nessa busca?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Seu celular tem endereço fixo, e quase sempre está lá.",
+        "Você criou um sistema: carregador na mesinha, bolso esquerdo na rua, nunca no sofá. Quando o celular some, você refaz o caminho com método e acha em dois minutos.",
+        "Ter um lugar certo pra cada coisa.",
+        "Ficar bravo quando o sistema falha uma vez.",
+        "Ele só pode estar em três lugares."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhuma almofada fica sem ser revistada.",
+        "Você investiga como numa cena de crime: última mensagem, último cômodo, última vez que viu a tela acesa. Levanta almofada, abre gaveta, olha até na geladeira. E acha.",
+        "Reconstruir os últimos dez minutos com precisão.",
+        "Revistar a casa inteira antes de olhar o próprio bolso.",
+        "Onde foi a última vez que alguém viu esse aparelho?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você procura o celular e faz mais três coisas no caminho.",
+        "Você não para tudo pra procurar: pede pra alguém ligar, segue arrumando a mesa, dá uma olhada no sofá no caminho e ainda avisa no computador que já volta. A busca vira só mais uma tarefa.",
+        "Não deixar nada parado por causa de um celular sumido.",
+        "Começar a procurar o celular e esquecer o que estava procurando.",
+        "Alguém liga pra mim? Enquanto isso eu vou adiantando aqui."
+      ],
+      "F": [
+        "O Finalizador",
+        "Celular perdido? Liga pra ele e pronto.",
+        "Você não perde tempo levantando almofada. Liga do notebook, segue o som e resolve. Se não tocar, espera ele aparecer e vai viver a vida.",
+        "Resolver o sumiço em trinta segundos.",
+        "Esquecer que ele está no silencioso.",
+        "Liga aí. Achei."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de tática conforme o sumiço: às vezes refaz o caminho, às vezes investiga, às vezes pede ajuda pra todo mundo, às vezes só liga e acha.",
+        "Usar o jeito certo pra cada sumiço.",
+        "Ninguém saber como te ajudar a procurar.",
+        "Depende. Ele estava tocando ou no silencioso?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de cada coisa no seu lugar.",
+      "D": "você não descansa até refazer o caminho todo.",
+      "M": "você procura enquanto resolve outras coisas.",
+      "F": "na hora certa, você liga e acabou."
+    },
+    "Q": [
+      [
+        "Você procura o celular usando a lanterna dele. Você...",
+        {
+          "A": "Decido um lugar fixo pra ele",
+          "D": "Confiro se é mesmo o meu",
+          "M": "Rio, conto pra todos e sigo",
+          "F": "Achei. Próximo assunto"
+        }
+      ],
+      [
+        "O celular sumiu e você está atrasado. Primeiro passo?",
+        {
+          "A": "Refaço meu caminho, cômodo por cômodo",
+          "D": "Penso na última vez que vi a tela acesa",
+          "M": "Peço pra alguém ligar e vou me arrumando",
+          "F": "Ligo do notebook e sigo o som"
+        }
+      ],
+      [
+        "Ele está no silencioso. Você...",
+        {
+          "A": "Penso nos três lugares onde ele sempre fica",
+          "D": "Levanto todas as almofadas do sofá",
+          "M": "Chamo a família toda pra uma busca",
+          "F": "Abro o localizador e vou direto"
+        }
+      ],
+      [
+        "Seu papel quando alguém da casa perde o celular:",
+        {
+          "A": "Lembro onde ele costuma deixar",
+          "D": "Interrogo: onde você estava?",
+          "M": "Organizo a busca por cômodo",
+          "F": "Ligo pro número e pronto"
+        }
+      ],
+      [
+        "Você achou o celular na geladeira. Você pensa:",
+        {
+          "A": "\"Preciso de um lugar fixo pra ele\"",
+          "D": "\"Como ele veio parar aqui?\"",
+          "M": "\"Já que abri, vou pegar o suco\"",
+          "F": "\"Achei, é o que importa\""
+        }
+      ],
+      [
+        "Você sai de casa e bate a dúvida: peguei o celular?",
+        {
+          "A": "Sempre confiro: chave, carteira, celular",
+          "D": "Apalpo todos os bolsos duas vezes",
+          "M": "Pergunto pra quem está comigo e sigo andando",
+          "F": "Tá no bolso, confia"
+        }
+      ],
+      [
+        "Seu maior defeito na hora de procurar:",
+        {
+          "A": "Fico bravo quando meu sistema falha",
+          "D": "Reviro a casa antes de olhar o bolso",
+          "M": "Começo a procurar e esqueço o que era",
+          "F": "Esqueço que ele está no silencioso"
+        }
+      ],
+      [
+        "Celular encontrado. E agora?",
+        {
+          "A": "Coloco no lugar certo pra não sumir de novo",
+          "D": "Descubro onde foi que eu errei",
+          "M": "Respondo as mensagens que chegaram na busca",
+          "F": "Sigo o dia como se nada tivesse acontecido"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble when looking for your phone?",
+    "lead": "Everyone has searched for the phone that was in their own hand. Which bubble are you on the hunt?",
+    "T": {
+      "A": [
+        "The Architect",
+        "Your phone has a home address, and it's usually there.",
+        "You built a system: charger on the bedside table, left pocket when you're out, never on the sofa. When the phone vanishes, you retrace your steps with a method and find it in two minutes.",
+        "Having the right place for everything.",
+        "Getting grumpy when the system fails once.",
+        "It can only be in three places."
+      ],
+      "D": [
+        "The Detective",
+        "No sofa cushion goes unsearched.",
+        "You investigate like it's a crime scene: last message, last room, last time you saw the screen light up. Cushions lifted, drawers opened, even the fridge checked. And you find it.",
+        "Rebuilding the last ten minutes in perfect detail.",
+        "Searching the whole house before checking your own pocket.",
+        "When was this device last seen?"
+      ],
+      "M": [
+        "The Maestro",
+        "You look for your phone and do three other things on the way.",
+        "You don't stop everything to search: you get someone to ring it, keep tidying the table, glance at the sofa as you pass and tell your laptop you'll be right back. The hunt is just one more task.",
+        "Never letting a missing phone stop the day.",
+        "Starting to look for the phone and forgetting what you were looking for.",
+        "Can someone call me? I'll carry on here meanwhile."
+      ],
+      "F": [
+        "The Finisher",
+        "Lost phone? Ring it and done.",
+        "You don't waste time lifting cushions. Ring it from the laptop, follow the sound, sorted. If it doesn't ring, you wait for it to turn up and get on with life.",
+        "Solving the disappearance in thirty seconds.",
+        "Forgetting it's on silent.",
+        "Ring it. Found it."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You change tactics depending on the disappearance: sometimes you retrace your steps, sometimes you investigate, sometimes you get everyone helping, sometimes you just ring it.",
+        "Using the right method for every vanishing act.",
+        "Nobody knowing how to help you look.",
+        "Depends. Was it ringing or on silent?"
+      ]
+    },
+    "S2": {
+      "A": "you still like everything in its place.",
+      "D": "you won't rest until you've retraced every step.",
+      "M": "you search while sorting out other things.",
+      "F": "when it counts, you just ring it and move on."
+    },
+    "Q": [
+      [
+        "You're looking for your phone with its own flashlight. You...",
+        {
+          "A": "Give it a permanent spot",
+          "D": "Check it's actually mine",
+          "M": "Laugh, tell everyone, carry on",
+          "F": "Found it. Next"
+        }
+      ],
+      [
+        "Your phone's gone and you're running late. First move?",
+        {
+          "A": "Retrace my steps room by room",
+          "D": "Think back to when the screen last lit up",
+          "M": "Ask someone to ring it while I get ready",
+          "F": "Ring it from my laptop and follow the sound"
+        }
+      ],
+      [
+        "It's on silent. You...",
+        {
+          "A": "Think of the three places it always ends up",
+          "D": "Lift every cushion on the sofa",
+          "M": "Get the whole household searching",
+          "F": "Open the phone locator and head straight there"
+        }
+      ],
+      [
+        "Your role when someone at home loses their phone:",
+        {
+          "A": "I remember where they usually leave it",
+          "D": "I question them: where were you?",
+          "M": "I organise the search room by room",
+          "F": "I ring the number and that's it"
+        }
+      ],
+      [
+        "You find your phone in the fridge. You think:",
+        {
+          "A": "\"It needs a permanent spot\"",
+          "D": "\"How did it end up here?\"",
+          "M": "\"While I'm here, I'll grab the juice\"",
+          "F": "\"Found it, that's what matters\""
+        }
+      ],
+      [
+        "You leave the house and wonder: did I grab my phone?",
+        {
+          "A": "I always check: keys, wallet, phone",
+          "D": "I pat every pocket twice",
+          "M": "I ask whoever's with me and keep walking",
+          "F": "It's in my pocket, trust me"
+        }
+      ],
+      [
+        "Your biggest flaw when searching:",
+        {
+          "A": "I get grumpy when my system fails",
+          "D": "I search the house before my pocket",
+          "M": "I start looking and forget what for",
+          "F": "I forget it's on silent"
+        }
+      ],
+      [
+        "Phone found. Now what?",
+        {
+          "A": "Put it in its spot so it doesn't vanish again",
+          "D": "Work out where I went wrong",
+          "M": "Reply to the messages from during the hunt",
+          "F": "Get on with my day like nothing happened"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "找手机时你是哪个泡泡？",
+    "lead": "每个人都找过明明握在自己手里的手机。找手机时，你是哪个泡泡？",
+    "T": {
+      "A": [
+        "建筑师",
+        "你的手机有固定的家，而且它基本都在那儿。",
+        "你有一套系统：充电器在床头，出门放左边口袋，从不扔在沙发上。手机一不见，你就按步骤原路返回，两分钟就找到。",
+        "给每样东西都安排好位置。",
+        "系统失灵一次就不开心。",
+        "它只可能在三个地方。"
+      ],
+      "D": [
+        "侦探",
+        "沙发上的每个靠垫都逃不过你的搜查。",
+        "你像勘察现场一样调查：最后一条消息、最后去的房间、最后一次看到屏幕亮。掀靠垫、开抽屉，连冰箱都查。然后真找到了。",
+        "精准还原过去十分钟。",
+        "把整个家翻遍了才摸自己的口袋。",
+        "这台设备最后一次出现是在哪儿？"
+      ],
+      "M": [
+        "指挥家",
+        "你一边找手机，一边顺手做完三件事。",
+        "你不会为了找手机停下一切：让人帮忙打电话，继续收拾桌子，路过沙发顺便看一眼，还在电脑上说一声马上回来。找手机只是又一件待办事项。",
+        "不让一部失踪的手机耽误一整天。",
+        "开始找手机，结果忘了自己在找什么。",
+        "谁帮我打个电话？我先忙这边。"
+      ],
+      "F": [
+        "终结者",
+        "手机丢了？打个电话就完事。",
+        "你不浪费时间掀靠垫。用电脑一拨，跟着声音找，搞定。要是没响，就等它自己出现，先去过日子。",
+        "三十秒解决失踪案。",
+        "忘了它开着静音。",
+        "打一下。找到了。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据情况换战术：有时原路返回，有时仔细调查，有时发动全家帮忙，有时直接打个电话。",
+        "每次失踪都用对的方法。",
+        "别人不知道怎么帮你找。",
+        "看情况。它是响铃还是静音？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢东西各归其位。",
+      "D": "不把路线还原一遍你不罢休。",
+      "M": "你一边找一边解决别的事。",
+      "F": "关键时刻，你直接拨号，然后继续。"
+    },
+    "Q": [
+      [
+        "你正用手机的手电筒找手机。你会……",
+        {
+          "A": "从此给它定个固定位置",
+          "D": "先确认这真是我的手机",
+          "M": "笑着告诉大家，然后继续",
+          "F": "找到了，下一件事"
+        }
+      ],
+      [
+        "手机不见了，你又快迟到了。第一步？",
+        {
+          "A": "一个房间一个房间原路返回",
+          "D": "回想最后一次看到屏幕亮是什么时候",
+          "M": "让人帮忙打电话，我继续收拾",
+          "F": "用电脑拨过去，跟着声音走"
+        }
+      ],
+      [
+        "手机开着静音。你会……",
+        {
+          "A": "想想它常待的三个地方",
+          "D": "把沙发靠垫全掀一遍",
+          "M": "发动全家一起找",
+          "F": "打开定位功能，直奔过去"
+        }
+      ],
+      [
+        "家里有人手机丢了，你的角色是：",
+        {
+          "A": "提醒他平时放哪儿",
+          "D": "审问：你刚才在哪儿？",
+          "M": "按房间分工组织搜索",
+          "F": "直接拨号，完事"
+        }
+      ],
+      [
+        "你在冰箱里找到了手机。你心想：",
+        {
+          "A": "“它需要一个固定位置”",
+          "D": "“它是怎么跑到这里的？”",
+          "M": "“既然开了，顺便拿瓶果汁”",
+          "F": "“找到就好”"
+        }
+      ],
+      [
+        "出了门你突然怀疑：我带手机了吗？",
+        {
+          "A": "我每次都检查：钥匙、钱包、手机",
+          "D": "把每个口袋拍两遍",
+          "M": "边走边问同行的人",
+          "F": "在口袋里，相信我"
+        }
+      ],
+      [
+        "你找手机时最大的毛病：",
+        {
+          "A": "系统一失灵就不开心",
+          "D": "先翻遍全家，最后才摸口袋",
+          "M": "找着找着忘了在找什么",
+          "F": "忘了它开着静音"
+        }
+      ],
+      [
+        "手机找到了。然后呢？",
+        {
+          "A": "放回固定位置，免得再丢",
+          "D": "复盘到底是哪一步出错了",
+          "M": "顺便回复找手机时收到的消息",
+          "F": "继续过日子，好像什么都没发生"
+        }
+      ]
+    ]
+  }
+}

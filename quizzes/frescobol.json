@@ -1,0 +1,384 @@
+{
+  "slug": "frescobol",
+  "criado_em": "2026-12-25",
+  "categoria": "esporte",
+  "mascote": "F",
+  "pt": {
+    "titulo": "Que bolha você é no frescobol?",
+    "lead": "Toda dupla de frescobol na praia tem um estilo. Qual bolha é você com a raquete na mão?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você escolhe o ponto da areia antes de abrir a raquete.",
+        "Pra você, frescobol bom começa antes da primeira batida: vento, sol nas costas, distância certa do mar e das cadeiras. Com tudo no lugar, a bolinha vai e volta sem parar.",
+        "Achar o lugar perfeito na praia.",
+        "Analisar o vento enquanto o parceiro espera.",
+        "Vem pra cá, aqui o sol não bate no olho."
+      ],
+      "D": [
+        "O Detetive",
+        "Você confere a bolinha, a raquete e a contagem.",
+        "Você sabe exatamente quantas batidas a dupla fez, testa o quique da bolinha e repara se a raquete está lascada. Nada passa despercebido, nem aquela batida que tocou na areia.",
+        "Manter a contagem certinha.",
+        "Parar o jogo pra discutir se aquela valeu.",
+        "Essa tocou na areia, recomeça do zero."
+      ],
+      "M": [
+        "O Maestro",
+        "Você joga, conversa e ainda cuida das coisas do grupo.",
+        "Você rebate a bolinha, segura o papo com quem está na cadeira, fica de olho nas bolsas e ainda chama mais gente pra jogar. O frescobol vira o centro da praia quando você está nele.",
+        "Transformar duas raquetes numa festa.",
+        "Conversar tanto que a bolinha cai.",
+        "Segura aí que eu já volto. Alguém quer jogar?"
+      ],
+      "F": [
+        "O Finalizador",
+        "Raquete na mão e bolinha no ar. Sem enrolação.",
+        "Você não precisa do ponto perfeito nem do vento ideal. Chegou na praia, abriu a raquete e começou. Enquanto os outros arrumam a cadeira, você já fez cem batidas.",
+        "Começar o jogo antes de todo mundo.",
+        "Esquecer o protetor na pressa de jogar.",
+        "Bora, rebate aí!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de estilo conforme a praia pede: escolhe o lugar quando o vento atrapalha, conta quando a dupla quer recorde, anima a turma quando enche e só joga quando é hora.",
+        "Ser o parceiro que a dupla precisa.",
+        "Ninguém saber se você vai contar ou só jogar.",
+        "Depende. Hoje é pra recorde ou pra relaxar?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo planejado antes de começar.",
+      "D": "você não deixa nenhuma batida passar sem conferir.",
+      "M": "você cuida de mil coisas sem largar a raquete.",
+      "F": "na hora certa, você para de falar e joga."
+    },
+    "Q": [
+      [
+        "A bolinha caiu no mar pela décima vez. Você...",
+        {
+          "A": "Mudo a dupla pra longe da água",
+          "D": "Confiro se o vento mudou",
+          "M": "Busco e já chamo mais gente",
+          "F": "Entro no mar e rebato de lá"
+        }
+      ],
+      [
+        "Chegou na praia com a raquete. Primeiro passo?",
+        {
+          "A": "Escolho o ponto com sol e vento certos",
+          "D": "Testo a bolinha pra ver se ainda quica",
+          "M": "Arrumo as cadeiras e chamo o pessoal",
+          "F": "Abro a raquete e começo na hora"
+        }
+      ],
+      [
+        "Uma pessoa passa bem no meio da jogada. Você...",
+        {
+          "A": "Já tinha deixado espaço pra isso",
+          "D": "Paro e espero ela passar inteira",
+          "M": "Aviso, rio e sigo a conversa",
+          "F": "Rebato por cima e continua"
+        }
+      ],
+      [
+        "Seu papel na dupla é...",
+        {
+          "A": "Quem decide onde jogar",
+          "D": "Quem conta as batidas",
+          "M": "Quem joga e anima a turma",
+          "F": "Quem faz a bolinha não parar"
+        }
+      ],
+      [
+        "A dupla está perto do recorde. Você pensa:",
+        {
+          "A": "\"Mantém o ritmo que a gente treinou\"",
+          "D": "\"Estamos em 98, conta direito\"",
+          "M": "\"Alguém filma isso aí!\"",
+          "F": "\"Não pensa, só rebate\""
+        }
+      ],
+      [
+        "O vento começou a atrapalhar. Você...",
+        {
+          "A": "Troco a dupla de lado",
+          "D": "Analiso de onde ele está vindo",
+          "M": "Proponho uma pausa pra água de coco",
+          "F": "Bato mais forte e sigo o jogo"
+        }
+      ],
+      [
+        "Seu maior defeito no frescobol:",
+        {
+          "A": "Demoro pra escolher o lugar",
+          "D": "Discuto se aquela batida valeu",
+          "M": "Converso tanto que a bolinha cai",
+          "F": "Esqueço o protetor na pressa"
+        }
+      ],
+      [
+        "Fim do frescobol. Você...",
+        {
+          "A": "Já penso no melhor horário pra amanhã",
+          "D": "Anuncio o recorde oficial da dupla",
+          "M": "Junto a turma pro mergulho",
+          "F": "Fecho a raquete e caio no mar"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble at beach paddleball?",
+    "lead": "Every beach paddleball pair has a style. Which bubble are you with a paddle in your hand?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You pick your spot on the sand before unpacking the paddles.",
+        "For you, a good game starts before the first hit: the wind, the sun behind you, the right distance from the sea and the deckchairs. With everything set, the ball goes back and forth forever.",
+        "Finding the perfect spot on the beach.",
+        "Studying the wind while your partner waits.",
+        "Come over here, the sun's not in our eyes."
+      ],
+      "D": [
+        "The Detective",
+        "You check the ball, the paddle and the count.",
+        "You know exactly how many hits the pair made, test how the ball bounces and spot a chipped paddle at a glance. Nothing slips past you, not even the shot that brushed the sand.",
+        "Keeping the count spot on.",
+        "Stopping the game to argue about one hit.",
+        "That one touched the sand. Back to zero."
+      ],
+      "M": [
+        "The Maestro",
+        "You play, chat and keep an eye on everyone's stuff.",
+        "You hit the ball, keep chatting to the people in the deckchairs, watch the bags and invite more people to play. When you're in, the game becomes the centre of the beach.",
+        "Turning two paddles into a party.",
+        "Chatting so much the ball drops.",
+        "Hang on, back in a sec. Anyone want a go?"
+      ],
+      "F": [
+        "The Finisher",
+        "Paddle in hand, ball in the air. No fuss.",
+        "You don't need the perfect spot or the ideal wind. You got to the beach, grabbed the paddles and started. While others set up the chairs, you've done a hundred hits.",
+        "Starting the game before anyone else.",
+        "Forgetting the sunscreen in the rush to play.",
+        "Come on, hit it back!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch styles as the beach needs: you pick the spot when the wind gets in the way, count when the pair wants a record, liven things up when it gets busy and just play when it's time.",
+        "Being the partner the pair needs.",
+        "Nobody knowing if you'll count or just play.",
+        "Depends. Are we going for a record or just chilling?"
+      ]
+    },
+    "S2": {
+      "A": "you still like everything planned before you start.",
+      "D": "you don't let a single hit go unchecked.",
+      "M": "you juggle a thousand things without dropping the paddle.",
+      "F": "when it counts, you stop talking and play."
+    },
+    "Q": [
+      [
+        "The ball's gone in the sea for the tenth time. You...",
+        {
+          "A": "Move us away from the water",
+          "D": "Check if the wind has changed",
+          "M": "Fetch it and invite more players",
+          "F": "Wade in and hit it from there"
+        }
+      ],
+      [
+        "You get to the beach with the paddles. First move?",
+        {
+          "A": "Pick a spot with the right sun and wind",
+          "D": "Test the ball to see if it still bounces",
+          "M": "Set up the chairs and call everyone over",
+          "F": "Grab a paddle and start right away"
+        }
+      ],
+      [
+        "Someone walks right through the middle of a rally. You...",
+        {
+          "A": "I'd already left room for that",
+          "D": "Stop and wait until they're fully past",
+          "M": "Warn them, laugh and keep chatting",
+          "F": "Hit it over their head and keep going"
+        }
+      ],
+      [
+        "Your role in the pair is...",
+        {
+          "A": "The one who decides where to play",
+          "D": "The one counting the hits",
+          "M": "The one playing and hyping the crowd",
+          "F": "The one who keeps the ball going"
+        }
+      ],
+      [
+        "You're close to your record. You think:",
+        {
+          "A": "\"Keep the rhythm we practised\"",
+          "D": "\"We're at 98, count properly\"",
+          "M": "\"Someone film this!\"",
+          "F": "\"Don't think, just hit\""
+        }
+      ],
+      [
+        "The wind starts getting in the way. You...",
+        {
+          "A": "Swap sides with my partner",
+          "D": "Work out which way it's coming from",
+          "M": "Suggest a coconut water break",
+          "F": "Hit harder and keep playing"
+        }
+      ],
+      [
+        "Your biggest flaw at beach paddleball:",
+        {
+          "A": "I take ages to pick a spot",
+          "D": "I argue about whether a hit counted",
+          "M": "I chat so much the ball drops",
+          "F": "I forget the sunscreen in the rush"
+        }
+      ],
+      [
+        "The game's over. You...",
+        {
+          "A": "Already think about the best time tomorrow",
+          "D": "Announce the pair's official record",
+          "M": "Round everyone up for a swim",
+          "F": "Drop the paddles and run into the sea"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "玩沙滩板球时你是哪个泡泡？",
+    "lead": "每对玩沙滩板球的搭档都有自己的风格。拿起球拍，你是哪个泡泡？",
+    "T": {
+      "A": [
+        "建筑师",
+        "还没拿出球拍，你就先选好了沙滩上的位置。",
+        "对你来说，好球局在第一拍之前就开始了：风向、背对太阳、离海和躺椅的距离都要刚好。一切就位，球就能来回不停。",
+        "在海滩上找到完美的位置。",
+        "研究风向，让搭档干等着。",
+        "来这边，这里太阳不晃眼。"
+      ],
+      "D": [
+        "侦探",
+        "你检查球、球拍，还有计数。",
+        "你清楚记得两人打了多少拍，会试球的弹性，一眼就看出球拍有没有裂。什么都逃不过你的眼睛，连擦到沙子的那一拍也不例外。",
+        "把计数记得一清二楚。",
+        "为了一拍算不算停下来争论。",
+        "那一拍碰到沙子了，从零开始。"
+      ],
+      "M": [
+        "指挥家",
+        "你一边打球，一边聊天，还照看大家的东西。",
+        "你接球、和躺椅上的人聊天、看着包，还拉更多人来玩。只要你在，这场球就成了整片海滩的中心。",
+        "把两只球拍变成一场派对。",
+        "聊得太投入，球掉了。",
+        "等我一下马上回来，有人想玩吗？"
+      ],
+      "F": [
+        "终结者",
+        "拍子在手，球在空中，不废话。",
+        "你不需要完美的位置，也不需要理想的风。到了海滩，拿起拍子就开打。别人还在摆椅子，你已经打了一百拍。",
+        "比谁都先开局。",
+        "急着打球，忘了涂防晒。",
+        "来，接住！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据海滩的情况换风格：风大时挑位置，想破纪录时负责计数，人多时活跃气氛，该打的时候就专心打。",
+        "成为搭档最需要的那个人。",
+        "别人不知道你今天是计数还是只管打。",
+        "看情况。今天是冲纪录还是放松？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢开始前就计划好一切。",
+      "D": "你不会让任何一拍不经检查就过去。",
+      "M": "你拿着球拍也能照顾一千件事。",
+      "F": "关键时刻，你少说话直接打。"
+    },
+    "Q": [
+      [
+        "球第十次掉进海里了。你会……",
+        {
+          "A": "带大家换到离水远的地方",
+          "D": "看看是不是风向变了",
+          "M": "去捡球，顺便拉人来玩",
+          "F": "直接下海，在水里接着打"
+        }
+      ],
+      [
+        "带着球拍到了海滩。第一步？",
+        {
+          "A": "挑一个阳光和风都合适的位置",
+          "D": "试试球还弹不弹",
+          "M": "摆好椅子，招呼大家过来",
+          "F": "拿起拍子马上开打"
+        }
+      ],
+      [
+        "有人正好从你们中间走过。你会……",
+        {
+          "A": "我早就留出了通道",
+          "D": "停下来，等他完全走过去",
+          "M": "提醒一声，笑笑继续聊",
+          "F": "从他头顶打过去，继续"
+        }
+      ],
+      [
+        "你在搭档里的角色是……",
+        {
+          "A": "决定在哪儿打的那个人",
+          "D": "负责计数的那个人",
+          "M": "边打边带动气氛的那个人",
+          "F": "让球一直不落地的那个人"
+        }
+      ],
+      [
+        "快破纪录了。你心想：",
+        {
+          "A": "“保持我们练过的节奏”",
+          "D": "“现在98了，好好数”",
+          "M": "“快找人录下来！”",
+          "F": "“别想，接着打”"
+        }
+      ],
+      [
+        "风开始捣乱了。你会……",
+        {
+          "A": "和搭档换个方向",
+          "D": "分析风是从哪边来的",
+          "M": "提议休息一下喝椰子水",
+          "F": "打得更用力，继续"
+        }
+      ],
+      [
+        "你玩沙滩板球最大的毛病：",
+        {
+          "A": "选位置选太久",
+          "D": "争论那一拍算不算",
+          "M": "聊太投入，球掉了",
+          "F": "急着打，忘了涂防晒"
+        }
+      ],
+      [
+        "球局结束了。你会……",
+        {
+          "A": "开始想明天几点来最好",
+          "D": "宣布两人的官方纪录",
+          "M": "招呼大家一起去游泳",
+          "F": "放下拍子，冲进海里"
+        }
+      ]
+    ]
+  }
+}

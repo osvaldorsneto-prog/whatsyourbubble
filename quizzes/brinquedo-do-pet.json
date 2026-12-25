@@ -1,0 +1,384 @@
+{
+  "slug": "brinquedo-do-pet",
+  "criado_em": "2026-12-25",
+  "categoria": "pets",
+  "mascote": "A",
+  "pt": {
+    "titulo": "Que bolha você é com o brinquedo do pet?",
+    "lead": "Todo pet tem um brinquedo favorito, e quase nunca é o que você comprou. Qual bolha é você nessa história?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você escolhe o brinquedo pensando na rotina do pet.",
+        "Você lê sobre o comportamento do pet, separa brinquedo de morder, de buscar e de pensar, e ainda reveza durante a semana pra ele não enjoar. Tem até uma cesta organizada pra isso.",
+        "Montar a rotina de brincadeira perfeita.",
+        "Ficar chateado quando o pet prefere a tampinha.",
+        "Hoje é dia do brinquedo de buscar."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhum brinquedo entra em casa sem inspeção.",
+        "Você confere costura, tamanho e se tem peça que solta. Repara qual brinquedo o pet larga e qual ele esconde embaixo do sofá. Você conhece as preferências dele melhor que ninguém.",
+        "Descobrir do que o pet gosta de verdade.",
+        "Inspecionar tanto que o pet desiste de esperar.",
+        "Peraí, deixa eu ver se isso aqui não solta."
+      ],
+      "M": [
+        "O Maestro",
+        "Você brinca com o pet, cozinha e atende a porta ao mesmo tempo.",
+        "Você joga a bolinha com uma mão, mexe a panela com a outra e ainda chama a família pra brincar junto. Perto de você, o pet nunca fica sem atenção.",
+        "Manter o pet feliz sem parar o resto da casa.",
+        "Jogar a bolinha e esquecer onde ela caiu.",
+        "Vai buscar! Alguém vê se a água ferveu?"
+      ],
+      "F": [
+        "O Finalizador",
+        "Pet entediado? Uma meia enrolada resolve.",
+        "Você não precisa do brinquedo perfeito. Pega o que estiver por perto, uma caixa, uma meia, um rolinho de papelão, e o pet já está feliz. Enquanto os outros comparam brinquedos, você já brincou.",
+        "Transformar qualquer coisa em diversão.",
+        "Usar a meia que você ia calçar.",
+        "Toma, isso serve!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de jeito conforme o pet pede: planeja quando ele anda entediado, confere quando chega brinquedo novo, envolve todo mundo quando a casa enche e improvisa quando é hora.",
+        "Ser o que o pet precisa naquele momento.",
+        "O pet nunca saber o que vem dessa vez.",
+        "Depende. Ele quer correr ou morder?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo planejado.",
+      "D": "você não deixa nada passar sem conferir.",
+      "M": "você cuida de mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você improvisa e resolve."
+    },
+    "Q": [
+      [
+        "O pet ignorou o brinquedo caro e ama a caixa. Você...",
+        {
+          "A": "Anoto: da próxima, só caixa",
+          "D": "Investigo o segredo da caixa",
+          "M": "Filmo e mando pro grupo",
+          "F": "Pronto, a caixa é o brinquedo"
+        }
+      ],
+      [
+        "Na loja de pet, procurando um brinquedo novo. Você...",
+        {
+          "A": "Já vou com a lista do que ele precisa",
+          "D": "Aperto, puxo e confiro a costura de cada um",
+          "M": "Levo um pro meu e um pro pet da vizinha",
+          "F": "Pego o primeiro que faz barulho"
+        }
+      ],
+      [
+        "O brinquedo favorito sumiu embaixo do sofá. Você...",
+        {
+          "A": "Puxo com a vassoura, centímetro por centímetro",
+          "D": "Pego a lanterna e acho mais três sumidos",
+          "M": "Peço ajuda e distraio o pet com outro",
+          "F": "Deito no chão e puxo com o braço mesmo"
+        }
+      ],
+      [
+        "Seu papel na hora da brincadeira:",
+        {
+          "A": "Quem decide o horário de brincar",
+          "D": "Quem repara do que o pet gosta",
+          "M": "Quem brinca enquanto faz outras coisas",
+          "F": "Quem improvisa o brinquedo na hora"
+        }
+      ],
+      [
+        "O pet trouxe a bolinha babada pro seu colo. Você pensa:",
+        {
+          "A": "\"Tá na hora certinha da brincadeira\"",
+          "D": "\"Essa costura já tá soltando\"",
+          "M": "\"Jogo com uma mão e respondo mensagem com a outra\"",
+          "F": "\"Bora, vai buscar!\""
+        }
+      ],
+      [
+        "O pet destruiu o brinquedo novo em dez minutos. Você...",
+        {
+          "A": "Anoto: da próxima, um mais resistente",
+          "D": "Confiro se ele não engoliu nenhum pedaço",
+          "M": "Junto os pedaços e já dou outro",
+          "F": "Faço um novo com uma meia furada"
+        }
+      ],
+      [
+        "Seu maior defeito com os brinquedos do pet:",
+        {
+          "A": "Fico chateado quando ele prefere a tampinha",
+          "D": "Inspeciono tanto que ele cansa de esperar",
+          "M": "Jogo a bolinha e esqueço onde caiu",
+          "F": "Uso as meias que eu ia calçar"
+        }
+      ],
+      [
+        "Fim do dia, brinquedos espalhados pela casa. Você...",
+        {
+          "A": "Guardo cada um na cesta, no lugar certo",
+          "D": "Conto se estão todos ali",
+          "M": "Arrumo enquanto converso com a família",
+          "F": "Deixo, amanhã ele espalha de novo"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble with your pet's toys?",
+    "lead": "Every pet has a favourite toy, and it's almost never the one you bought. Which bubble are you in this story?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You pick toys around your pet's daily routine.",
+        "You read up on how your pet behaves, keep chew toys, fetch toys and puzzle toys apart, and rotate them through the week so they never get bored. There's even an organised basket for it.",
+        "Building the perfect playtime routine.",
+        "Feeling hurt when your pet prefers a bottle cap.",
+        "Today is fetch day."
+      ],
+      "D": [
+        "The Detective",
+        "No toy enters the house without inspection.",
+        "You check the stitching, the size and whether any bit could come off. You notice which toy your pet drops and which one gets hidden under the sofa. You know their tastes better than anyone.",
+        "Working out what your pet really loves.",
+        "Inspecting so long your pet gives up waiting.",
+        "Hang on, let me check this bit doesn't come off."
+      ],
+      "M": [
+        "The Maestro",
+        "You play with your pet, cook and answer the door at once.",
+        "You throw the ball with one hand, stir the pot with the other and get the whole family joining in. Around you, your pet is never short of attention.",
+        "Keeping your pet happy without stopping the house.",
+        "Throwing the ball and forgetting where it landed.",
+        "Go fetch! Can someone check if the water's boiling?"
+      ],
+      "F": [
+        "The Finisher",
+        "Bored pet? A rolled-up sock will do.",
+        "You don't need the perfect toy. You grab whatever's nearby, a box, a sock, a cardboard tube, and your pet is happy. While others compare toys, you've already played.",
+        "Turning anything into fun.",
+        "Using the sock you were about to wear.",
+        "Here, this'll do!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You change approach as your pet needs: you plan when they're bored, check when a new toy arrives, get everyone involved when the house is full and improvise when it's time.",
+        "Being whatever your pet needs right now.",
+        "Your pet never knowing what's coming next.",
+        "Depends. Do they want to run or to chew?"
+      ]
+    },
+    "S2": {
+      "A": "you still like everything planned.",
+      "D": "you don't let anything slip past unchecked.",
+      "M": "you juggle a thousand things at once.",
+      "F": "when it counts, you improvise and get it done."
+    },
+    "Q": [
+      [
+        "Your pet ignores the pricey toy and loves the box. You...",
+        {
+          "A": "Note it: next time, just a box",
+          "D": "Investigate the box's secret",
+          "M": "Film it and send it to the group",
+          "F": "Fine, the box is the toy now"
+        }
+      ],
+      [
+        "At the pet shop looking for a new toy. You...",
+        {
+          "A": "Go in with a list of what they need",
+          "D": "Squeeze, pull and check the stitching on each one",
+          "M": "Get one for mine and one for the neighbour's pet",
+          "F": "Grab the first one that squeaks"
+        }
+      ],
+      [
+        "The favourite toy has vanished under the sofa. You...",
+        {
+          "A": "Sweep it out with a broom, inch by inch",
+          "D": "Grab a torch and find three more lost toys",
+          "M": "Ask for help while distracting the pet with another",
+          "F": "Lie on the floor and reach in with my arm"
+        }
+      ],
+      [
+        "Your role at playtime:",
+        {
+          "A": "The one who sets playtime",
+          "D": "The one who notices what they like",
+          "M": "The one playing while doing other things",
+          "F": "The one who improvises a toy on the spot"
+        }
+      ],
+      [
+        "Your pet drops a slobbery ball in your lap. You think:",
+        {
+          "A": "\"Right on time for playtime\"",
+          "D": "\"That stitching's coming loose\"",
+          "M": "\"Throw with one hand, text with the other\"",
+          "F": "\"Go on, fetch!\""
+        }
+      ],
+      [
+        "Your pet destroyed the new toy in ten minutes. You...",
+        {
+          "A": "Note it: get a tougher one next time",
+          "D": "Check they didn't swallow any bits",
+          "M": "Gather the pieces and hand over another",
+          "F": "Make a new one out of an odd sock"
+        }
+      ],
+      [
+        "Your biggest flaw with your pet's toys:",
+        {
+          "A": "I feel hurt when they prefer a bottle cap",
+          "D": "I inspect so long they get tired of waiting",
+          "M": "I throw the ball and forget where it went",
+          "F": "I use the socks I was going to wear"
+        }
+      ],
+      [
+        "End of the day, toys all over the house. You...",
+        {
+          "A": "Put each one back in the basket",
+          "D": "Count to check they're all there",
+          "M": "Tidy up while chatting with the family",
+          "F": "Leave them, they'll be everywhere again tomorrow"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "面对宠物玩具，你是哪个泡泡？",
+    "lead": "每只宠物都有最爱的玩具，而且几乎从来不是你买的那个。在这件事上，你是哪个泡泡？",
+    "T": {
+      "A": [
+        "建筑师",
+        "你按宠物的日常作息来挑玩具。",
+        "你会研究宠物的习性，把啃咬玩具、捡球玩具和益智玩具分开，还每周轮换，免得它玩腻。甚至有一个专门整理好的玩具篮。",
+        "安排完美的玩耍日程。",
+        "宠物更喜欢瓶盖时会有点受伤。",
+        "今天是捡球日。"
+      ],
+      "D": [
+        "侦探",
+        "没有一个玩具能不经检查就进家门。",
+        "你会检查缝线、大小，还有没有容易掉的小零件。你注意到宠物会丢下哪个玩具、把哪个藏到沙发底下。它的喜好你最清楚。",
+        "搞清楚宠物真正爱什么。",
+        "检查太久，宠物都不想等了。",
+        "等等，我看看这块会不会掉。"
+      ],
+      "M": [
+        "指挥家",
+        "你一边陪宠物玩，一边做饭，还顺便开门。",
+        "你一只手扔球，一只手搅锅，还招呼全家一起来玩。在你身边，宠物从来不缺关注。",
+        "让宠物开心，家里的事也不耽误。",
+        "扔了球，忘了它掉在哪儿。",
+        "去捡！谁帮我看看水开了没？"
+      ],
+      "F": [
+        "终结者",
+        "宠物无聊？一只卷起来的袜子就搞定。",
+        "你不需要完美的玩具。顺手拿个纸箱、一只袜子、一个纸筒，宠物就开心了。别人还在比较玩具，你已经陪它玩完了。",
+        "把任何东西都变成乐趣。",
+        "用了你正准备穿的那只袜子。",
+        "给，这个就行！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据宠物的需要换方式：它无聊时做计划，新玩具到了就检查，家里人多时让大家一起玩，该即兴时就即兴。",
+        "成为宠物此刻最需要的人。",
+        "宠物永远猜不到你下一次会拿出什么。",
+        "看情况。它想跑还是想咬？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢一切都有计划。",
+      "D": "你不会让任何东西不经检查就过关。",
+      "M": "你能同时照顾一千件事。",
+      "F": "关键时刻，你随手一变就搞定。"
+    },
+    "Q": [
+      [
+        "宠物不理贵玩具，却爱上了纸箱。你会……",
+        {
+          "A": "记下来：下次直接买纸箱",
+          "D": "研究纸箱到底有什么秘密",
+          "M": "拍下来发到群里",
+          "F": "行，纸箱就是新玩具了"
+        }
+      ],
+      [
+        "在宠物店挑新玩具。你会……",
+        {
+          "A": "带着需求清单进店",
+          "D": "每个都捏一捏、拉一拉，检查缝线",
+          "M": "自家买一个，也给邻居家的买一个",
+          "F": "拿第一个会吱吱叫的"
+        }
+      ],
+      [
+        "最爱的玩具滚到沙发底下了。你会……",
+        {
+          "A": "用扫帚一点一点扫出来",
+          "D": "拿手电筒照，顺便找到另外三个",
+          "M": "叫人帮忙，同时拿别的玩具哄它",
+          "F": "趴在地上直接伸手去够"
+        }
+      ],
+      [
+        "玩耍时间，你的角色是：",
+        {
+          "A": "定好几点玩的那个人",
+          "D": "观察它喜欢什么的那个人",
+          "M": "边玩边做别的事的那个人",
+          "F": "当场变出玩具的那个人"
+        }
+      ],
+      [
+        "宠物把沾满口水的球放到你腿上。你心想：",
+        {
+          "A": "“正好到玩耍时间”",
+          "D": "“这个缝线快开了”",
+          "M": "“一只手扔球，一只手回消息”",
+          "F": "“走，去捡！”"
+        }
+      ],
+      [
+        "新玩具十分钟就被拆了。你会……",
+        {
+          "A": "记下来：下次买更结实的",
+          "D": "检查它有没有吞下碎片",
+          "M": "收拾碎片，马上递上另一个",
+          "F": "拿只破袜子做个新的"
+        }
+      ],
+      [
+        "你对待宠物玩具最大的毛病：",
+        {
+          "A": "它更爱瓶盖时有点受伤",
+          "D": "检查太久，它都等烦了",
+          "M": "扔了球就忘了掉在哪儿",
+          "F": "用了我正准备穿的袜子"
+        }
+      ],
+      [
+        "一天结束，玩具扔得满屋都是。你会……",
+        {
+          "A": "每个都放回玩具篮",
+          "D": "数一数是不是都在",
+          "M": "边收拾边和家人聊天",
+          "F": "不管了，明天还会扔满地"
+        }
+      ]
+    ]
+  }
+}
