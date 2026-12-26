@@ -1,0 +1,384 @@
+{
+  "slug": "sobras-da-festa",
+  "criado_em": "2026-12-26",
+  "categoria": "comida",
+  "mascote": "F",
+  "pt": {
+    "titulo": "Que bolha você é com as sobras da festa?",
+    "lead": "A festa acabou, mas a comida não. Como você lida com as sobras?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você já sabe o cardápio da semana inteira com as sobras.",
+        "Pra você, sobra não é problema, é planejamento. Segunda é arroz, terça vira risoto, quarta vira torta. Nada se perde quando você organiza a geladeira.",
+        "Transformar sobra em cardápio da semana.",
+        "Planejar tanto que a comida passa do ponto.",
+        "Terça é dia do risoto de sobra. Tá anotado."
+      ],
+      "D": [
+        "O Detetive",
+        "Nada volta pro prato sem passar pela sua inspeção.",
+        "Você sabe exatamente de que dia é cada pote e quem fez cada coisa. Antes de esquentar, você olha, cheira e confere. Com você na cozinha, ninguém come surpresa.",
+        "Saber a idade de cada pote da geladeira.",
+        "Conferir tanto que a comida esfria de novo.",
+        "Esse pote é de quando? Deixa eu ver."
+      ],
+      "M": [
+        "O Maestro",
+        "Você distribui as sobras pra família inteira em tempo recorde.",
+        "Enquanto uns lavam a louça, você já montou marmitas, mandou mensagem pra tia e guardou o resto. A festa acaba e você ainda está cuidando de todo mundo.",
+        "Fazer a comida chegar em todas as casas.",
+        "Dar tanta marmita que não sobra pra você.",
+        "Leva esse pote, e esse, e esse também."
+      ],
+      "F": [
+        "O Finalizador",
+        "Sobra boa é sobra comida ainda hoje.",
+        "Você não perde tempo com potes e etiquetas. Abre a geladeira, esquenta o que estiver na frente e resolve. Enquanto discutem o que fazer, você já jantou.",
+        "Acabar com as sobras antes de estragarem.",
+        "Comer o pudim que era pra amanhã.",
+        "Esquenta aí que eu como."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda conforme a geladeira pede: planeja quando sobra muito, confere quando o pote é suspeito, distribui quando a família quer e come quando bate a fome.",
+        "Achar o destino certo pra cada sobra.",
+        "Ninguém saber se você vai guardar ou comer.",
+        "Depende do que sobrou."
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de um cardápio planejado.",
+      "D": "você não esquenta nada sem conferir antes.",
+      "M": "você pensa na marmita de todo mundo.",
+      "F": "na hora da fome, você resolve na hora."
+    },
+    "Q": [
+      [
+        "Sobrou comida pra um batalhão. Você...",
+        {
+          "A": "Divido em potes com etiqueta",
+          "D": "Cheiro tudo antes de guardar",
+          "M": "Mando marmita pra todo mundo",
+          "F": "Como direto da travessa"
+        }
+      ],
+      [
+        "A geladeira não fecha mais. Você...",
+        {
+          "A": "Reorganizo tudo por prateleira",
+          "D": "Descubro qual pote é o mais antigo",
+          "M": "Chamo os vizinhos pra ajudar a comer",
+          "F": "Empurro a porta até fechar"
+        }
+      ],
+      [
+        "Sobrou muito arroz. Você...",
+        {
+          "A": "Já penso em três receitas pra semana",
+          "D": "Confiro se ainda tá bom pra amanhã",
+          "M": "Faço bolinho e divido com a família",
+          "F": "Esquento e como agora mesmo"
+        }
+      ],
+      [
+        "Alguém pergunta \"isso aqui é de quando?\". Você...",
+        {
+          "A": "Mostro a etiqueta com a data",
+          "D": "Lembro o dia, a hora e quem fez",
+          "M": "Falo que tem mais três potes iguais",
+          "F": "Abro, provo e digo que tá ótimo"
+        }
+      ],
+      [
+        "Sua tia oferece mais um pote pra levar. Você...",
+        {
+          "A": "Aceito, já sei em que dia vou comer",
+          "D": "Pergunto o que tem dentro antes",
+          "M": "Aceito e já penso pra quem vou dar",
+          "F": "Aceito e como no caminho de casa"
+        }
+      ],
+      [
+        "Sobrou meio pudim. Você...",
+        {
+          "A": "Guardo pra sobremesa de quarta",
+          "D": "Confiro se ninguém já mexeu nele",
+          "M": "Divido em pedaços pra todo mundo",
+          "F": "Termino de colher ali mesmo"
+        }
+      ],
+      [
+        "Seu maior defeito com as sobras:",
+        {
+          "A": "Planejo tanto que a comida passa do ponto",
+          "D": "Confiro tanto que ela esfria de novo",
+          "M": "Distribuo tanto que não sobra pra mim",
+          "F": "Como a sobra que era de outra pessoa"
+        }
+      ],
+      [
+        "Três dias depois, a geladeira está...",
+        {
+          "A": "Organizada, com o cardápio cumprido",
+          "D": "Com todos os potes conferidos e anotados",
+          "M": "Vazia, porque a família inteira levou",
+          "F": "Vazia, porque eu comi tudo"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble with party leftovers?",
+    "lead": "The party's over, but the food isn't. How do you handle the leftovers?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You already know the whole week's menu from the leftovers.",
+        "For you, leftovers aren't a problem, they're a plan. Monday is rice, Tuesday it becomes risotto, Wednesday it turns into a pie. Nothing goes to waste when you run the fridge.",
+        "Turning leftovers into a weekly menu.",
+        "Planning so long the food goes off.",
+        "Tuesday is leftover risotto night. Noted."
+      ],
+      "D": [
+        "The Detective",
+        "Nothing goes back on a plate without your inspection.",
+        "You know exactly which day every container is from and who made what. Before reheating, you look, sniff and check. With you in the kitchen, nobody eats a surprise.",
+        "Knowing the age of every container in the fridge.",
+        "Checking so long the food gets cold again.",
+        "When is this one from? Let me see."
+      ],
+      "M": [
+        "The Maestro",
+        "You hand out leftovers to the whole family in record time.",
+        "While others wash up, you've packed takeaway boxes, texted your aunt and stored the rest. The party ends and you're still looking after everyone.",
+        "Getting the food into every household.",
+        "Giving away so much there's none left for you.",
+        "Take this one, and this, and this one too."
+      ],
+      "F": [
+        "The Finisher",
+        "Good leftovers are leftovers eaten today.",
+        "You don't waste time on containers and labels. Open the fridge, heat up whatever's at the front, done. While others debate what to do, you've had dinner.",
+        "Finishing the leftovers before they go bad.",
+        "Eating the pudding meant for tomorrow.",
+        "Heat it up, I'll eat it."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You adapt to whatever the fridge needs: you plan when there's loads, check when a container looks suspicious, share when the family wants some and eat when you're hungry.",
+        "Finding the right fate for every leftover.",
+        "Nobody knowing if you'll store it or eat it.",
+        "Depends what's left."
+      ]
+    },
+    "S2": {
+      "A": "you still like a planned menu.",
+      "D": "you never reheat anything without checking first.",
+      "M": "you think about everyone's takeaway box.",
+      "F": "when hunger hits, you sort it out on the spot."
+    },
+    "Q": [
+      [
+        "There's enough food left to feed an army. You...",
+        {
+          "A": "Split it into labelled boxes",
+          "D": "Sniff everything before storing",
+          "M": "Send everyone home with some",
+          "F": "Eat straight from the tray"
+        }
+      ],
+      [
+        "The fridge door won't close anymore. You...",
+        {
+          "A": "Reorganise it shelf by shelf",
+          "D": "Work out which box is the oldest",
+          "M": "Invite the neighbours to help eat",
+          "F": "Push the door until it shuts"
+        }
+      ],
+      [
+        "There's loads of rice left. You...",
+        {
+          "A": "Already have three recipes for the week",
+          "D": "Check it'll still be fine tomorrow",
+          "M": "Make rice balls and share them",
+          "F": "Heat it up and eat it right now"
+        }
+      ],
+      [
+        "Someone asks \"when is this from?\". You...",
+        {
+          "A": "Point to the label with the date",
+          "D": "Remember the day, the time and who made it",
+          "M": "Mention there are three more just like it",
+          "F": "Open it, taste it and say it's fine"
+        }
+      ],
+      [
+        "Your aunt offers you one more box to take home. You...",
+        {
+          "A": "Say yes, I know which day I'll eat it",
+          "D": "Ask what's inside first",
+          "M": "Say yes and think who I'll give it to",
+          "F": "Say yes and eat it on the way home"
+        }
+      ],
+      [
+        "There's half a pudding left. You...",
+        {
+          "A": "Save it for Wednesday's dessert",
+          "D": "Check nobody's already dug into it",
+          "M": "Cut it into slices for everyone",
+          "F": "Finish it off with a spoon right there"
+        }
+      ],
+      [
+        "Your biggest flaw with leftovers:",
+        {
+          "A": "I plan so much the food goes off",
+          "D": "I check so long it goes cold again",
+          "M": "I give so much away there's none for me",
+          "F": "I eat leftovers that were someone else's"
+        }
+      ],
+      [
+        "Three days later, the fridge is...",
+        {
+          "A": "Tidy, with the menu completed",
+          "D": "Full of checked and noted containers",
+          "M": "Empty, because the whole family took some",
+          "F": "Empty, because I ate everything"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "派对剩菜面前你是哪个泡泡？",
+    "lead": "派对结束了，菜还没吃完。你怎么处理剩菜？",
+    "T": {
+      "A": [
+        "建筑师",
+        "你已经用剩菜排好了整整一周的菜单。",
+        "对你来说，剩菜不是问题，而是计划。周一吃米饭，周二做成烩饭，周三变成馅饼。只要你管冰箱，什么都不会浪费。",
+        "把剩菜变成一周菜单。",
+        "规划太久，菜都放坏了。",
+        "周二是剩菜烩饭日，记下了。"
+      ],
+      "D": [
+        "侦探",
+        "没有一盘剩菜能逃过你的检查再上桌。",
+        "你清楚每个饭盒是哪天的、谁做的。加热之前，你会看一看、闻一闻、查一查。有你在厨房，谁都不会吃到“惊喜”。",
+        "记得冰箱里每个饭盒的日期。",
+        "检查太久，菜又凉了。",
+        "这盒是哪天的？让我看看。"
+      ],
+      "M": [
+        "指挥家",
+        "你以最快速度把剩菜分给全家人。",
+        "别人还在洗碗，你已经装好饭盒、给阿姨发了消息、把剩下的收好。派对结束了，你还在照顾每一个人。",
+        "让每家都带上一份。",
+        "分得太多，自己一点没留。",
+        "这盒拿着，这盒也拿着，还有这盒。"
+      ],
+      "F": [
+        "终结者",
+        "好剩菜就是今天吃掉的剩菜。",
+        "你不在饭盒和标签上浪费时间。打开冰箱，热一下最前面那盒，搞定。别人还在讨论怎么办，你已经吃完晚饭了。",
+        "在剩菜变质前把它们吃光。",
+        "把明天的布丁提前吃了。",
+        "热一下，我来吃。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据冰箱的需要切换角色：剩得多时规划，饭盒可疑时检查，家人想要时分享，饿了就直接吃。",
+        "给每份剩菜找到最好的归宿。",
+        "没人知道你是要收起来还是直接吃。",
+        "看剩了什么再说。"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢有计划的菜单。",
+      "D": "你加热任何东西之前都要先检查。",
+      "M": "你惦记着每个人的饭盒。",
+      "F": "饿的时候，你当场解决。"
+    },
+    "Q": [
+      [
+        "剩的菜够喂饱一个连。你……",
+        {
+          "A": "分装进贴好标签的饭盒",
+          "D": "先闻一遍再收起来",
+          "M": "给每个人都打包一份",
+          "F": "直接对着大盘子开吃"
+        }
+      ],
+      [
+        "冰箱门已经关不上了。你……",
+        {
+          "A": "一层一层重新整理",
+          "D": "找出哪盒放得最久",
+          "M": "叫邻居过来帮忙吃",
+          "F": "使劲推门直到关上"
+        }
+      ],
+      [
+        "剩了好多米饭。你……",
+        {
+          "A": "已经想好这周的三道菜",
+          "D": "确认明天还能不能吃",
+          "M": "做成饭团分给家人",
+          "F": "现在就热了吃掉"
+        }
+      ],
+      [
+        "有人问：“这是哪天的？”你……",
+        {
+          "A": "指给他看写着日期的标签",
+          "D": "记得哪天、几点、谁做的",
+          "M": "告诉他还有三盒一样的",
+          "F": "打开尝一口，说没问题"
+        }
+      ],
+      [
+        "阿姨又塞给你一盒带回家。你……",
+        {
+          "A": "收下，我知道哪天吃",
+          "D": "先问里面装的是什么",
+          "M": "收下，顺便想想送给谁",
+          "F": "收下，回家路上就吃了"
+        }
+      ],
+      [
+        "还剩半个布丁。你……",
+        {
+          "A": "留着当周三的甜点",
+          "D": "检查有没有人动过",
+          "M": "切成小块分给大家",
+          "F": "当场拿勺子吃完"
+        }
+      ],
+      [
+        "你处理剩菜时最大的毛病：",
+        {
+          "A": "规划太多，菜都放坏了",
+          "D": "检查太久，菜又凉了",
+          "M": "分得太多，自己没得吃",
+          "F": "吃了别人留的那份"
+        }
+      ],
+      [
+        "三天后，冰箱里……",
+        {
+          "A": "整整齐齐，菜单全部完成",
+          "D": "每个饭盒都检查过、记好了",
+          "M": "空了，因为全家都带走了",
+          "F": "空了，因为我全吃光了"
+        }
+      ]
+    ]
+  }
+}

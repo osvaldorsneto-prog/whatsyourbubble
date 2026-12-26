@@ -1,0 +1,384 @@
+{
+  "slug": "volta-das-ferias",
+  "criado_em": "2026-12-26",
+  "categoria": "trabalho",
+  "mascote": "A",
+  "pt": {
+    "titulo": "Que bolha você é na volta das férias?",
+    "lead": "As férias acabaram e o trabalho estava te esperando. Como você volta?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você planejou a volta antes mesmo de sair de férias.",
+        "Pra você, voltar bem começa antes de ir. Você deixou tudo anotado, sabe o que te espera e já tem a lista do primeiro dia. Por isso sua volta é tranquila.",
+        "Voltar com tudo no lugar desde o primeiro minuto.",
+        "Planejar tanto que a manhã passa inteira.",
+        "Primeiro dia: lista. Segundo dia: o resto."
+      ],
+      "D": [
+        "O Detetive",
+        "Você quer saber tudo o que aconteceu enquanto estava fora.",
+        "Você lê cada mensagem, cada ata e cada comentário. Ninguém te conta uma novidade que você ainda não sabe. Graças a você, nenhum detalhe importante se perde.",
+        "Descobrir o que mudou antes de todo mundo.",
+        "Ler tanto que esquece de responder.",
+        "Espera, quando foi que decidiram isso?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você volta e já está em cinco conversas ao mesmo tempo.",
+        "Você responde mensagens, conta da viagem, entra em reunião e ainda pergunta como foi o fim de ano de cada um. Em uma hora o time inteiro sabe que você voltou.",
+        "Colocar todo mundo em dia numa manhã só.",
+        "Abrir tanta frente que perde alguma.",
+        "Me conta tudo! E já me adiciona no grupo."
+      ],
+      "F": [
+        "O Finalizador",
+        "Férias acabaram? Bora resolver.",
+        "Você não perde tempo lamentando o fim das férias. Senta, pega a primeira tarefa e entrega. Enquanto os outros ainda estão no café, você já fechou três pendências.",
+        "Fazer a máquina andar de novo no primeiro dia.",
+        "Responder antes de ler o e-mail até o fim.",
+        "Voltei. O que tem pra fazer?"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda conforme a volta pede: planeja quando a semana é cheia, confere quando muita coisa mudou, conversa quando o time precisa e resolve quando é hora.",
+        "Ser o que a volta das férias precisa.",
+        "Ninguém saber em que ritmo você voltou.",
+        "Depende. O que pegou fogo enquanto eu estava fora?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de voltar com tudo planejado.",
+      "D": "você não deixa nenhuma novidade passar.",
+      "M": "você coloca todo mundo em dia ao mesmo tempo.",
+      "F": "na hora certa, você para de enrolar e entrega."
+    },
+    "Q": [
+      [
+        "Você abre o e-mail: 847 mensagens não lidas. Você...",
+        {
+          "A": "Crio pastas e um plano",
+          "D": "Leio uma por uma",
+          "M": "Respondo três ao mesmo tempo",
+          "F": "Marco tudo como lido"
+        }
+      ],
+      [
+        "Primeira hora do primeiro dia. Você...",
+        {
+          "A": "Sigo a lista que deixei antes de sair",
+          "D": "Leio tudo o que aconteceu na minha ausência",
+          "M": "Dou oi pra todo mundo e conto da viagem",
+          "F": "Pego a tarefa mais urgente e resolvo"
+        }
+      ],
+      [
+        "Você esqueceu a senha do computador. Você...",
+        {
+          "A": "Tinha anotado num lugar seguro",
+          "D": "Testo com calma cada possibilidade",
+          "M": "Chamo o suporte e enquanto isso respondo o celular",
+          "F": "Peço pra resetar e sigo em frente"
+        }
+      ],
+      [
+        "Alguém pergunta \"e aí, como foram as férias?\". Você...",
+        {
+          "A": "Conto o roteiro, dia por dia",
+          "D": "Mostro as fotos com data e local",
+          "M": "Conto e já pergunto das férias de todo mundo",
+          "F": "Digo \"foram ótimas\" e volto pro trabalho"
+        }
+      ],
+      [
+        "Tem uma reunião de \"alinhamento\" às 9h. Você...",
+        {
+          "A": "Chego com a pauta e as anotações prontas",
+          "D": "Pergunto o que mudou desde que saí",
+          "M": "Entro na reunião e respondo o chat junto",
+          "F": "Peço pra ir direto ao que precisa ser feito"
+        }
+      ],
+      [
+        "Seu chefe pergunta se você já está \"a todo vapor\". Você...",
+        {
+          "A": "Mostro o plano da semana",
+          "D": "Digo que ainda estou conferindo umas coisas",
+          "M": "Digo que sim e listo tudo que já estou tocando",
+          "F": "Mostro o que já entreguei hoje"
+        }
+      ],
+      [
+        "Seu maior defeito na volta das férias:",
+        {
+          "A": "Planejo tanto que a manhã passa",
+          "D": "Leio tanto que esqueço de responder",
+          "M": "Converso tanto que atraso as tarefas",
+          "F": "Respondo antes de ler o e-mail até o fim"
+        }
+      ],
+      [
+        "Fim da primeira semana. Você...",
+        {
+          "A": "Já marco as próximas férias no calendário",
+          "D": "Confiro se não ficou nenhuma pendência",
+          "M": "Combino um almoço com o time",
+          "F": "Comemoro: caixa de entrada zerada"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble back from holiday?",
+    "lead": "The holiday is over and work was waiting for you. How do you come back?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You planned your return before you even left.",
+        "For you, a good return starts before you go. You left notes for everything, you know what's waiting and you already have your first-day list. That's why your comeback is calm.",
+        "Coming back with everything in place from minute one.",
+        "Planning so long the whole morning disappears.",
+        "Day one: the list. Day two: everything else."
+      ],
+      "D": [
+        "The Detective",
+        "You want to know everything that happened while you were away.",
+        "You read every message, every meeting note and every comment. Nobody can tell you news you don't already know. Thanks to you, no important detail gets lost.",
+        "Finding out what changed before anyone else.",
+        "Reading so much you forget to reply.",
+        "Hang on, when did they decide that?"
+      ],
+      "M": [
+        "The Maestro",
+        "You're back and already in five conversations at once.",
+        "You answer messages, share holiday stories, join a meeting and still ask everyone about their break. Within an hour, the whole team knows you're back.",
+        "Getting everyone up to speed in one morning.",
+        "Starting so many things you drop one.",
+        "Tell me everything! And add me to the chat."
+      ],
+      "F": [
+        "The Finisher",
+        "Holiday's over? Let's get it done.",
+        "You don't waste time mourning the end of the break. You sit down, grab the first task and deliver. While others are still on their coffee, you've closed three to-dos.",
+        "Getting things moving again on day one.",
+        "Replying before reading the whole email.",
+        "I'm back. What needs doing?"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You adapt to what the comeback needs: you plan when the week is packed, check when a lot has changed, chat when the team needs it and deliver when it's time.",
+        "Being whatever your return to work needs.",
+        "Nobody knowing what pace you came back at.",
+        "Depends. What caught fire while I was gone?"
+      ]
+    },
+    "S2": {
+      "A": "you still like coming back with a plan.",
+      "D": "you never let a piece of news slip past.",
+      "M": "you get everyone up to speed at once.",
+      "F": "when it counts, you stop stalling and deliver."
+    },
+    "Q": [
+      [
+        "You open your inbox: 847 unread emails. You...",
+        {
+          "A": "Make folders and a plan",
+          "D": "Read them one by one",
+          "M": "Reply to three at once",
+          "F": "Mark all as read"
+        }
+      ],
+      [
+        "First hour of the first day. You...",
+        {
+          "A": "Follow the list I left before going",
+          "D": "Read up on everything I missed",
+          "M": "Say hi to everyone and share holiday stories",
+          "F": "Grab the most urgent task and sort it"
+        }
+      ],
+      [
+        "You've forgotten your computer password. You...",
+        {
+          "A": "I wrote it down somewhere safe",
+          "D": "Calmly try every possibility",
+          "M": "Call IT and answer my phone meanwhile",
+          "F": "Ask for a reset and move on"
+        }
+      ],
+      [
+        "Someone asks \"so, how was the holiday?\". You...",
+        {
+          "A": "Walk them through the itinerary, day by day",
+          "D": "Show photos with dates and places",
+          "M": "Tell them and ask about everyone else's",
+          "F": "Say \"great\" and get back to work"
+        }
+      ],
+      [
+        "There's a 9am \"catch-up\" meeting. You...",
+        {
+          "A": "Turn up with an agenda and notes ready",
+          "D": "Ask what changed since I left",
+          "M": "Join the call and answer the chat too",
+          "F": "Ask to skip to what needs doing"
+        }
+      ],
+      [
+        "Your boss asks if you're \"back up to speed\". You...",
+        {
+          "A": "Show my plan for the week",
+          "D": "Say I'm still checking a few things",
+          "M": "Say yes and list everything I'm juggling",
+          "F": "Show what I've already delivered today"
+        }
+      ],
+      [
+        "Your biggest flaw when coming back from holiday:",
+        {
+          "A": "I plan so much the morning goes by",
+          "D": "I read so much I forget to reply",
+          "M": "I chat so much my tasks slip",
+          "F": "I reply before reading the whole email"
+        }
+      ],
+      [
+        "End of the first week. You...",
+        {
+          "A": "Already book the next holiday in the calendar",
+          "D": "Check nothing is still pending",
+          "M": "Organise a team lunch",
+          "F": "Celebrate: inbox zero"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "休假回来上班时你是哪个泡泡？",
+    "lead": "假期结束了，工作一直在等你。你是怎么回归的？",
+    "T": {
+      "A": [
+        "建筑师",
+        "还没开始休假，你就把回来的事规划好了。",
+        "对你来说，好好回归从出发前就开始了。你把一切都记好了，知道回来要面对什么，第一天的清单也早就准备好。所以你的回归总是很从容。",
+        "从第一分钟起就一切就位。",
+        "规划太久，一上午就过去了。",
+        "第一天：清单。第二天：其他的。"
+      ],
+      "D": [
+        "侦探",
+        "你想知道自己不在时发生的每一件事。",
+        "你会看每一条消息、每一份会议纪要、每一条评论。谁也别想告诉你你还不知道的新闻。有你在，重要的细节一个都不会漏。",
+        "比所有人都先发现变化。",
+        "看得太多，忘了回复。",
+        "等等，这是什么时候决定的？"
+      ],
+      "M": [
+        "指挥家",
+        "你一回来就同时在五个对话里。",
+        "你一边回消息、讲旅行见闻、参加会议，一边还问每个人假期过得怎么样。不到一小时，整个团队都知道你回来了。",
+        "一个上午就让大家都同步。",
+        "开的头太多，漏掉一个。",
+        "快跟我说说！顺便把我拉进群。"
+      ],
+      "F": [
+        "终结者",
+        "假期结束了？那就开干。",
+        "你不浪费时间怀念假期。坐下来，拿起第一项任务，交付。别人还在喝咖啡，你已经搞定了三件待办。",
+        "第一天就让工作重新转起来。",
+        "邮件没看完就回复了。",
+        "我回来了。有什么要做的？"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据回归的需要切换角色：一周很满时就规划，变化很多时就检查，团队需要时就沟通，该交付时就交付。",
+        "成为回归工作时最需要的样子。",
+        "没人知道你是用什么节奏回来的。",
+        "看情况。我不在的时候哪里着火了？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢带着计划回来。",
+      "D": "你不会放过任何一条新消息。",
+      "M": "你能同时让所有人都同步。",
+      "F": "关键时刻，你不再拖延，直接交付。"
+    },
+    "Q": [
+      [
+        "打开邮箱：847封未读。你……",
+        {
+          "A": "建文件夹，定个计划",
+          "D": "一封一封地看",
+          "M": "同时回三封",
+          "F": "全部标为已读"
+        }
+      ],
+      [
+        "第一天的第一个小时。你……",
+        {
+          "A": "照着休假前留的清单做",
+          "D": "把错过的事情全部看一遍",
+          "M": "跟每个人打招呼，讲讲旅行",
+          "F": "抓起最急的任务马上解决"
+        }
+      ],
+      [
+        "你忘了电脑密码。你……",
+        {
+          "A": "早就记在安全的地方了",
+          "D": "冷静地一个个试",
+          "M": "找IT帮忙，同时回手机消息",
+          "F": "申请重置，继续干活"
+        }
+      ],
+      [
+        "有人问：“假期过得怎么样？”你……",
+        {
+          "A": "按天讲完整个行程",
+          "D": "给他看带日期和地点的照片",
+          "M": "讲完再问问大家的假期",
+          "F": "说“很好”，然后接着工作"
+        }
+      ],
+      [
+        "早上9点有个“对齐会”。你……",
+        {
+          "A": "带着议程和笔记准时到",
+          "D": "先问我走后有什么变化",
+          "M": "一边开会一边回群消息",
+          "F": "建议直接说要做什么"
+        }
+      ],
+      [
+        "老板问你是不是已经“全速回归”。你……",
+        {
+          "A": "给他看这周的计划",
+          "D": "说还在核对一些事情",
+          "M": "说是，然后列出手上所有的事",
+          "F": "给他看今天已经交付的东西"
+        }
+      ],
+      [
+        "你休假回来时最大的毛病：",
+        {
+          "A": "规划太多，一上午就过去了",
+          "D": "看得太多，忘了回复",
+          "M": "聊得太多，任务拖了",
+          "F": "邮件没看完就回复了"
+        }
+      ],
+      [
+        "第一周结束了。你……",
+        {
+          "A": "已经在日历上标好下次休假",
+          "D": "检查有没有遗留的待办",
+          "M": "约团队一起吃午饭",
+          "F": "庆祝：收件箱清零"
+        }
+      ]
+    ]
+  }
+}

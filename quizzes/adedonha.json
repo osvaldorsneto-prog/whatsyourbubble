@@ -1,0 +1,384 @@
+{
+  "slug": "adedonha",
+  "criado_em": "2026-12-26",
+  "categoria": "jogos",
+  "mascote": "M",
+  "pt": {
+    "titulo": "Que bolha você é na adedonha?",
+    "lead": "Letra sorteada, papel na mão, relógio correndo. Que tipo de jogador você é?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você chega na adedonha com palavras guardadas pra cada letra.",
+        "Pra você, adedonha se ganha antes de começar. Você tem uma lista mental de nomes, cidades e frutas pra cada letra, até as difíceis. Por isso raramente fica com coluna em branco.",
+        "Ter resposta pronta até pra letra Q.",
+        "Pensar tanto na estratégia que o tempo acaba.",
+        "Com essa letra eu já vim preparado."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhuma resposta passa sem a sua conferência.",
+        "Você checa se a fruta existe, se a cidade é cidade mesmo e se a palavra começa com a letra certa. Ninguém ganha ponto inventando quando você está na mesa.",
+        "Pegar a resposta inventada na hora.",
+        "Conferir tanto que a rodada não acaba.",
+        "Isso é fruta mesmo? Me mostra."
+      ],
+      "M": [
+        "O Maestro",
+        "Você preenche, sorteia a letra, conta os pontos e anima a mesa.",
+        "Você cuida de tudo ao mesmo tempo: distribui as folhas, sorteia a letra, controla o tempo e ainda escreve suas respostas. Com você, o jogo nunca para.",
+        "Fazer o jogo inteiro rodar sem pausa.",
+        "Fazer tanta coisa que esquece uma coluna.",
+        "Próxima letra! Quem tá com a caneta?"
+      ],
+      "F": [
+        "O Finalizador",
+        "Stop! Respondeu, acabou.",
+        "Você não fica caçando a palavra perfeita. Escreve a primeira que vem e grita stop antes de todo mundo. Enquanto os outros ainda pensam, você já está contando ponto.",
+        "Gritar stop antes de todo mundo.",
+        "Parar a rodada com coluna em branco.",
+        "Stop! Caneta pra baixo!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda conforme a rodada pede: se prepara quando a letra é difícil, confere quando a resposta é suspeita, organiza quando a mesa enche e grita stop quando é hora.",
+        "Ser o jogador que a rodada precisa.",
+        "Ninguém saber qual estratégia você vai usar.",
+        "Depende da letra."
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de chegar preparado.",
+      "D": "você não deixa resposta inventada passar.",
+      "M": "você cuida do jogo inteiro ao mesmo tempo.",
+      "F": "na hora certa, você grita stop."
+    },
+    "Q": [
+      [
+        "Saiu a letra Q e o tempo tá acabando. Você...",
+        {
+          "A": "Já tinha uma lista com Q",
+          "D": "Confiro se quiabo é fruta",
+          "M": "Preencho tudo ao mesmo tempo",
+          "F": "Grito stop com metade em branco"
+        }
+      ],
+      [
+        "Alguém sugere uma partida de adedonha. Você...",
+        {
+          "A": "Já penso nas categorias da rodada",
+          "D": "Pergunto quais são as regras dessa vez",
+          "M": "Pego folha e caneta pra todo mundo",
+          "F": "Digo \"bora\" e já peço a letra"
+        }
+      ],
+      [
+        "Na coluna \"cidade\", você escreve...",
+        {
+          "A": "Uma cidade que eu guardei pra essa letra",
+          "D": "Uma cidade que eu tenho certeza que existe",
+          "M": "A primeira que vem, enquanto faço outra coluna",
+          "F": "Qualquer coisa que pareça cidade"
+        }
+      ],
+      [
+        "Um amigo escreve uma fruta que ninguém conhece. Você...",
+        {
+          "A": "Anoto pra usar na próxima",
+          "D": "Peço pra ele mostrar uma foto",
+          "M": "Deixo a mesa votar e sigo o jogo",
+          "F": "Aceito, já quero a próxima rodada"
+        }
+      ],
+      [
+        "Seu papel na mesa é...",
+        {
+          "A": "Quem sugeriu as categorias",
+          "D": "Quem confere cada resposta",
+          "M": "Quem sorteia, cronometra e anima",
+          "F": "Quem grita stop primeiro"
+        }
+      ],
+      [
+        "Na hora de contar os pontos, você...",
+        {
+          "A": "Faço uma tabela com o total de cada um",
+          "D": "Confiro duas vezes a soma de todo mundo",
+          "M": "Conto, anuncio e já sorteio a próxima",
+          "F": "Falo meu total e pronto"
+        }
+      ],
+      [
+        "Seu maior defeito na adedonha:",
+        {
+          "A": "Penso tanto que o tempo acaba",
+          "D": "Confiro tanto que a rodada não termina",
+          "M": "Faço tanta coisa que esqueço uma coluna",
+          "F": "Grito stop cedo demais"
+        }
+      ],
+      [
+        "Fim do jogo. Você...",
+        {
+          "A": "Guardo minhas melhores respostas pra próxima",
+          "D": "Confiro se o placar final está certo",
+          "M": "Já marco a revanche com todo mundo",
+          "F": "Comemoro e recolho as canetas"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble in the Stop word game?",
+    "lead": "Letter drawn, pen in hand, clock ticking. What kind of player are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You turn up to the word game with answers saved for every letter.",
+        "For you, the game is won before it starts. You keep a mental list of names, cities and fruits for every letter, even the tricky ones. That's why you rarely leave a column blank.",
+        "Having an answer ready even for Q.",
+        "Thinking about strategy until time runs out.",
+        "I came prepared for this letter."
+      ],
+      "D": [
+        "The Detective",
+        "No answer gets through without your check.",
+        "You check the fruit exists, the city is really a city and the word starts with the right letter. Nobody scores by making things up while you're at the table.",
+        "Catching a made-up answer instantly.",
+        "Checking so much the round never ends.",
+        "Is that really a fruit? Show me."
+      ],
+      "M": [
+        "The Maestro",
+        "You write, draw the letter, count points and keep the table lively.",
+        "You handle everything at once: handing out paper, drawing the letter, keeping time and still writing your own answers. With you around, the game never stops.",
+        "Keeping the whole game running non-stop.",
+        "Doing so much you forget a column.",
+        "Next letter! Who's got the pen?"
+      ],
+      "F": [
+        "The Finisher",
+        "Stop! Answered, done.",
+        "You don't hunt for the perfect word. You write the first one that comes and shout stop before anyone else. While others are still thinking, you're counting points.",
+        "Shouting stop before everyone else.",
+        "Ending the round with a blank column.",
+        "Stop! Pens down!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You adapt to what the round needs: you prepare when the letter is hard, check when an answer looks fishy, organise when the table fills up and shout stop when it's time.",
+        "Being the player each round needs.",
+        "Nobody knowing which strategy you'll use.",
+        "Depends on the letter."
+      ]
+    },
+    "S2": {
+      "A": "you still like turning up prepared.",
+      "D": "you never let a made-up answer slide.",
+      "M": "you keep the whole game going at once.",
+      "F": "when it counts, you shout stop."
+    },
+    "Q": [
+      [
+        "The letter is Q and time's running out. You...",
+        {
+          "A": "Already had a Q list",
+          "D": "Check if quince is a fruit",
+          "M": "Fill every column at once",
+          "F": "Shout stop, half blank"
+        }
+      ],
+      [
+        "Someone suggests a round of Stop. You...",
+        {
+          "A": "Start thinking up the categories",
+          "D": "Ask what the rules are this time",
+          "M": "Grab paper and pens for everyone",
+          "F": "Say \"let's go\" and ask for a letter"
+        }
+      ],
+      [
+        "In the \"city\" column, you write...",
+        {
+          "A": "A city I saved for this letter",
+          "D": "A city I'm sure actually exists",
+          "M": "The first one that comes while I do another column",
+          "F": "Anything that sounds like a city"
+        }
+      ],
+      [
+        "A friend writes a fruit nobody has heard of. You...",
+        {
+          "A": "Note it down for next time",
+          "D": "Ask them to show a photo",
+          "M": "Let the table vote and keep playing",
+          "F": "Accept it, I want the next round"
+        }
+      ],
+      [
+        "Your role at the table is...",
+        {
+          "A": "The one who picked the categories",
+          "D": "The one who checks every answer",
+          "M": "The one drawing letters, timing and cheering",
+          "F": "The one who shouts stop first"
+        }
+      ],
+      [
+        "When it's time to count points, you...",
+        {
+          "A": "Make a table with everyone's total",
+          "D": "Double-check everyone's sums",
+          "M": "Count, announce and draw the next letter",
+          "F": "Say my total and that's it"
+        }
+      ],
+      [
+        "Your biggest flaw in the word game:",
+        {
+          "A": "I think so long time runs out",
+          "D": "I check so much the round never ends",
+          "M": "I do so much I forget a column",
+          "F": "I shout stop way too early"
+        }
+      ],
+      [
+        "Game over. You...",
+        {
+          "A": "Save my best answers for next time",
+          "D": "Check the final score is right",
+          "M": "Set up a rematch with everyone",
+          "F": "Celebrate and collect the pens"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "玩“Stop”填词游戏时你是哪个泡泡？",
+    "lead": "字母抽好了，笔在手里，时间在走。你是哪种玩家？",
+    "T": {
+      "A": [
+        "建筑师",
+        "你带着为每个字母准备好的答案来玩。",
+        "对你来说，游戏开始前就已经赢了。每个字母你心里都有一串人名、城市和水果，连难的字母也不例外。所以你很少留空。",
+        "连Q开头都有现成答案。",
+        "想策略想到时间用完。",
+        "这个字母我早有准备。"
+      ],
+      "D": [
+        "侦探",
+        "没有一个答案能逃过你的检查。",
+        "你会确认水果真的存在，城市真的是城市，单词真的以那个字母开头。有你在桌上，谁也别想靠瞎编得分。",
+        "当场抓住编出来的答案。",
+        "检查太久，这一轮结束不了。",
+        "这真的是水果吗？给我看看。"
+      ],
+      "M": [
+        "指挥家",
+        "你一边写一边抽字母、算分，还让全桌热闹起来。",
+        "你什么都一起管：发纸、抽字母、计时，还顺便写自己的答案。有你在，游戏从来不会停。",
+        "让整场游戏不停转起来。",
+        "事情太多，漏了一栏。",
+        "下一个字母！笔在谁那儿？"
+      ],
+      "F": [
+        "终结者",
+        "Stop！写完就结束。",
+        "你不去找最完美的词。想到第一个就写，然后第一个喊停。别人还在想，你已经在算分了。",
+        "比所有人都先喊停。",
+        "还有空栏就喊停了。",
+        "Stop！笔放下！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据这一轮的需要切换角色：字母难时提前准备，答案可疑时检查，人多时组织，该喊停时就喊停。",
+        "成为每一轮最需要的玩家。",
+        "没人知道你会用什么策略。",
+        "看是哪个字母。"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢有备而来。",
+      "D": "你不会让瞎编的答案蒙混过关。",
+      "M": "你能同时照顾整场游戏。",
+      "F": "关键时刻，你会喊停。"
+    },
+    "Q": [
+      [
+        "抽到字母Q，时间快到了。你……",
+        {
+          "A": "早就备好Q开头的词",
+          "D": "先确认它算不算水果",
+          "M": "所有栏同时填",
+          "F": "空着一半就喊停"
+        }
+      ],
+      [
+        "有人提议玩一局“Stop”。你……",
+        {
+          "A": "马上开始想分类",
+          "D": "先问这次规则是什么",
+          "M": "给每个人拿纸和笔",
+          "F": "说“来吧”，直接抽字母"
+        }
+      ],
+      [
+        "在“城市”那一栏，你写……",
+        {
+          "A": "专门为这个字母准备的城市",
+          "D": "一个我确定存在的城市",
+          "M": "边填别的栏边写第一个想到的",
+          "F": "任何听起来像城市的词"
+        }
+      ],
+      [
+        "朋友写了一种没人听说过的水果。你……",
+        {
+          "A": "记下来，下次用",
+          "D": "让他拿照片出来看看",
+          "M": "让大家投票，继续玩",
+          "F": "算他对，我只想玩下一轮"
+        }
+      ],
+      [
+        "你在桌上的角色是……",
+        {
+          "A": "定分类的那个人",
+          "D": "检查每个答案的那个人",
+          "M": "抽字母、计时、带气氛的那个人",
+          "F": "第一个喊停的那个人"
+        }
+      ],
+      [
+        "算分的时候，你……",
+        {
+          "A": "做一张表算每个人的总分",
+          "D": "把每个人的分数核对两遍",
+          "M": "算完、宣布，马上抽下一个字母",
+          "F": "报出我的总分就完事"
+        }
+      ],
+      [
+        "你玩这个游戏时最大的毛病：",
+        {
+          "A": "想太久，时间用完了",
+          "D": "检查太多，这一轮结束不了",
+          "M": "事情太多，漏了一栏",
+          "F": "喊停喊得太早"
+        }
+      ],
+      [
+        "游戏结束了。你……",
+        {
+          "A": "把最好的答案留到下次",
+          "D": "检查最终比分对不对",
+          "M": "马上约大家再来一局",
+          "F": "庆祝一下，收好所有的笔"
+        }
+      ]
+    ]
+  }
+}

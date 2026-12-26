@@ -1,6 +1,42 @@
 {
  "quizzes": [
   {
+   "slug": "volta-das-ferias",
+   "url": "/q/?s=volta-das-ferias",
+   "criado_em": "2026-12-26",
+   "categoria": "trabalho",
+   "mascote": "A",
+   "titulo": {
+    "pt": "Que bolha você é na volta das férias?",
+    "en": "What's your bubble back from holiday?",
+    "zh": "休假回来上班时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "sobras-da-festa",
+   "url": "/q/?s=sobras-da-festa",
+   "criado_em": "2026-12-26",
+   "categoria": "comida",
+   "mascote": "F",
+   "titulo": {
+    "pt": "Que bolha você é com as sobras da festa?",
+    "en": "What's your bubble with party leftovers?",
+    "zh": "派对剩菜面前你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "adedonha",
+   "url": "/q/?s=adedonha",
+   "criado_em": "2026-12-26",
+   "categoria": "jogos",
+   "mascote": "M",
+   "titulo": {
+    "pt": "Que bolha você é na adedonha?",
+    "en": "What's your bubble in the Stop word game?",
+    "zh": "玩“Stop”填词游戏时你是哪个泡泡？"
+   }
+  },
+  {
    "slug": "procurar-o-celular",
    "url": "/q/?s=procurar-o-celular",
    "criado_em": "2026-12-25",
