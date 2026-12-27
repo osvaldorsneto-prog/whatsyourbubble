@@ -1,6 +1,42 @@
 {
  "quizzes": [
   {
+   "slug": "virada-do-ano",
+   "url": "/q/?s=virada-do-ano",
+   "criado_em": "2026-12-27",
+   "categoria": "role",
+   "mascote": "D",
+   "titulo": {
+    "pt": "Que bolha você é na virada do ano?",
+    "en": "What's your bubble on New Year's Eve?",
+    "zh": "跨年夜你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "roupinha-do-pet",
+   "url": "/q/?s=roupinha-do-pet",
+   "criado_em": "2026-12-27",
+   "categoria": "pets",
+   "mascote": "A",
+   "titulo": {
+    "pt": "Que bolha você é com a roupinha do pet?",
+    "en": "What's your bubble with your pet's outfit?",
+    "zh": "给宠物穿衣服时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "mesa-de-trabalho",
+   "url": "/q/?s=mesa-de-trabalho",
+   "criado_em": "2026-12-27",
+   "categoria": "trabalho",
+   "mascote": "M",
+   "titulo": {
+    "pt": "Que bolha você é com a sua mesa de trabalho?",
+    "en": "What's your bubble with your work desk?",
+    "zh": "面对办公桌时你是哪个泡泡？"
+   }
+  },
+  {
    "slug": "volta-das-ferias",
    "url": "/q/?s=volta-das-ferias",
    "criado_em": "2026-12-26",

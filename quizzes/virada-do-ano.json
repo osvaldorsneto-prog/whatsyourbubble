@@ -1,0 +1,384 @@
+{
+  "slug": "virada-do-ano",
+  "criado_em": "2026-12-27",
+  "categoria": "role",
+  "mascote": "D",
+  "pt": {
+    "titulo": "Que bolha você é na virada do ano?",
+    "lead": "Contagem regressiva, fogos e abraços. Como você vive a virada?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você escolheu o lugar dos fogos em outubro.",
+        "Pra você, a virada começa semanas antes. Você já sabe onde vai estar, a que horas chega e de que ângulo os fogos ficam mais bonitos. Ano novo, plano pronto.",
+        "Garantir o melhor lugar pra ver os fogos.",
+        "Planejar tanto que esquece de curtir.",
+        "Meia-noite em ponto, aqui nesse canto."
+      ],
+      "D": [
+        "O Detetive",
+        "Você confere o relógio de três celulares diferentes.",
+        "Nada de gritar feliz ano novo cedo demais. Você compara os relógios, acompanha a contagem certinha e sabe exatamente quando o ano virou. Com você, ninguém se adianta.",
+        "Saber o segundo exato da meia-noite.",
+        "Conferir tanto que perde o primeiro fogo.",
+        "Calma, ainda faltam oito segundos."
+      ],
+      "M": [
+        "O Maestro",
+        "Você abraça todo mundo e ainda manda mensagem pra família.",
+        "Na virada, você está em todo lugar: junta a turma pra foto, distribui os abraços, liga pra avó e responde o grupo. O ano começa e todo mundo foi lembrado.",
+        "Fazer ninguém passar a virada sozinho.",
+        "Abraçar tanto que esquece de fazer o pedido.",
+        "Vem todo mundo pra foto, rápido!"
+      ],
+      "F": [
+        "O Finalizador",
+        "Você já começou o ano novo antes de todo mundo.",
+        "Você não espera contagem perfeita. Grita, abraça, faz o pedido e vai pra pista. Enquanto os outros ainda contam, você já está no ano que vem.",
+        "Botar a festa pra andar na hora certa.",
+        "Gritar feliz ano novo um minuto antes.",
+        "Já virou? Então bora!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda conforme a noite pede: planeja o lugar quando precisa, confere a hora quando dá dúvida, junta a turma na foto e começa a festa quando é hora.",
+        "Viver a virada do jeito que ela pedir.",
+        "Ninguém saber onde você vai estar à meia-noite.",
+        "Depende de onde der meia-noite."
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de um plano pra meia-noite.",
+      "D": "você sempre confere a hora antes de comemorar.",
+      "M": "você lembra de abraçar todo mundo.",
+      "F": "na hora H, você comemora sem esperar."
+    },
+    "Q": [
+      [
+        "Faltam 10 segundos pra meia-noite. Você...",
+        {
+          "A": "Já tô no lugar marcado",
+          "D": "Confiro se o relógio tá certo",
+          "M": "Junto todo mundo pra foto",
+          "F": "Já gritei feliz ano novo"
+        }
+      ],
+      [
+        "Às 22h, a turma ainda não decidiu onde ver os fogos. Você...",
+        {
+          "A": "Mostro o lugar que escolhi há semanas",
+          "D": "Pesquiso de onde se vê melhor",
+          "M": "Organizo a turma e o caminho",
+          "F": "Saio andando e todo mundo vem atrás"
+        }
+      ],
+      [
+        "Os relógios dos celulares mostram horas diferentes. Você...",
+        {
+          "A": "Já tinha combinado qual relógio vale",
+          "D": "Confiro a hora oficial na hora",
+          "M": "Sincronizo a contagem do grupo",
+          "F": "Começo a contar e pronto"
+        }
+      ],
+      [
+        "Na hora do pedido de ano novo, você...",
+        {
+          "A": "Leio a lista que escrevi antes",
+          "D": "Penso bem pra pedir a coisa certa",
+          "M": "Faço um pedido pra cada pessoa",
+          "F": "Peço a primeira coisa que vem na cabeça"
+        }
+      ],
+      [
+        "As mensagens de feliz ano novo começam a chegar. Você...",
+        {
+          "A": "Já deixei as minhas prontas",
+          "D": "Respondo cada uma com cuidado",
+          "M": "Respondo todas e ainda ligo pra família",
+          "F": "Mando um áudio pro grupo e pronto"
+        }
+      ],
+      [
+        "O fogo do vizinho começa cinco minutos antes. Você...",
+        {
+          "A": "Sigo no meu horário combinado",
+          "D": "Aviso que ainda não deu meia-noite",
+          "M": "Aproveito pra juntar todo mundo",
+          "F": "Comemoro junto, festa é festa"
+        }
+      ],
+      [
+        "Seu maior defeito na virada:",
+        {
+          "A": "Planejar tanto que esqueço de curtir",
+          "D": "Conferir tanto que perco o primeiro fogo",
+          "M": "Abraçar tanto que esqueço do pedido",
+          "F": "Comemorar um minuto antes da hora"
+        }
+      ],
+      [
+        "Dia 1º de manhã, você...",
+        {
+          "A": "Já abro a lista de metas do ano",
+          "D": "Confiro as fotos da noite uma por uma",
+          "M": "Mando as fotos pra todo mundo",
+          "F": "Já cumpri a primeira meta do ano"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble on New Year's Eve?",
+    "lead": "Countdown, fireworks and hugs. How do you see in the new year?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You picked your fireworks spot back in October.",
+        "For you, New Year's Eve starts weeks early. You know where you'll be, what time you'll arrive and which angle shows the fireworks best. New year, plan ready.",
+        "Securing the best spot for the fireworks.",
+        "Planning so much you forget to enjoy it.",
+        "Midnight sharp, right here in this corner."
+      ],
+      "D": [
+        "The Detective",
+        "You check the time on three different phones.",
+        "No shouting Happy New Year too early on your watch. You compare clocks, follow the countdown properly and know exactly when the year turns. With you, nobody celebrates early.",
+        "Knowing the exact second of midnight.",
+        "Checking so long you miss the first firework.",
+        "Hang on, there are still eight seconds left."
+      ],
+      "M": [
+        "The Maestro",
+        "You hug everyone and still text the whole family.",
+        "At midnight you're everywhere at once: rounding people up for the photo, handing out hugs, calling your gran and replying to the group chat. The year starts and nobody's left out.",
+        "Making sure nobody sees in the year alone.",
+        "Hugging so much you forget to make a wish.",
+        "Everyone in the photo, quick!"
+      ],
+      "F": [
+        "The Finisher",
+        "You've started the new year before everyone else.",
+        "You don't wait for a perfect countdown. You shout, hug, make your wish and hit the dance floor. While others are still counting, you're already in next year.",
+        "Getting the party going at the right moment.",
+        "Shouting Happy New Year a minute early.",
+        "Is it midnight? Then let's go!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You adapt to whatever the night needs: you plan the spot when it matters, check the time when in doubt, gather everyone for the photo and start the party when it's time.",
+        "Living the night however it turns out.",
+        "Nobody knowing where you'll be at midnight.",
+        "Depends where midnight finds me."
+      ]
+    },
+    "S2": {
+      "A": "you still like a plan for midnight.",
+      "D": "you always check the time before celebrating.",
+      "M": "you remember to hug everyone.",
+      "F": "when the moment comes, you celebrate straight away."
+    },
+    "Q": [
+      [
+        "10 seconds to midnight. You...",
+        {
+          "A": "Am already in my planned spot",
+          "D": "Check the clock is right",
+          "M": "Round everyone up for a photo",
+          "F": "Already shouted Happy New Year"
+        }
+      ],
+      [
+        "It's 10pm and the group still hasn't picked a fireworks spot. You...",
+        {
+          "A": "Show them the spot I chose weeks ago",
+          "D": "Look up where the view is best",
+          "M": "Organise the group and the route",
+          "F": "Start walking and everyone follows"
+        }
+      ],
+      [
+        "Everyone's phones show slightly different times. You...",
+        {
+          "A": "Already agreed which clock counts",
+          "D": "Check the official time right away",
+          "M": "Sync the group's countdown",
+          "F": "Start counting and that's that"
+        }
+      ],
+      [
+        "When it's time to make a wish, you...",
+        {
+          "A": "Read the list I wrote beforehand",
+          "D": "Think hard to wish for the right thing",
+          "M": "Make a wish for each person",
+          "F": "Wish for the first thing that pops up"
+        }
+      ],
+      [
+        "The Happy New Year messages start rolling in. You...",
+        {
+          "A": "Had mine ready to go",
+          "D": "Reply to each one carefully",
+          "M": "Reply to all and call the family too",
+          "F": "Send one voice note to the group"
+        }
+      ],
+      [
+        "The neighbour's fireworks go off five minutes early. You...",
+        {
+          "A": "Stick to our agreed time",
+          "D": "Point out it's not midnight yet",
+          "M": "Use it to gather everyone",
+          "F": "Celebrate anyway, a party's a party"
+        }
+      ],
+      [
+        "Your biggest New Year's Eve flaw:",
+        {
+          "A": "I plan so much I forget to enjoy it",
+          "D": "I check so long I miss the first firework",
+          "M": "I hug so much I forget my wish",
+          "F": "I celebrate a minute too early"
+        }
+      ],
+      [
+        "On the morning of the 1st, you...",
+        {
+          "A": "Open my list of goals for the year",
+          "D": "Go through last night's photos one by one",
+          "M": "Send the photos to everyone",
+          "F": "Have already ticked off my first goal"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "跨年夜你是哪个泡泡？",
+    "lead": "倒计时、烟花和拥抱。你是怎么跨年的？",
+    "T": {
+      "A": [
+        "建筑师",
+        "你十月就选好了看烟花的位置。",
+        "对你来说，跨年几周前就开始了。你知道要去哪儿、几点到、从哪个角度看烟花最美。新年还没到，计划已经好了。",
+        "抢到看烟花的最佳位置。",
+        "计划太多，忘了好好享受。",
+        "零点整，就在这个角落。"
+      ],
+      "D": [
+        "侦探",
+        "你会对比三部手机上的时间。",
+        "有你在，没人会提前喊新年快乐。你核对时间，跟着倒计时一秒一秒数，准确知道哪一刻进入新年。",
+        "掌握零点的准确那一秒。",
+        "核对太久，错过了第一朵烟花。",
+        "别急，还有八秒。"
+      ],
+      "M": [
+        "指挥家",
+        "你抱遍了所有人，还给家里人发了消息。",
+        "跨年那一刻你无处不在：招呼大家拍合照、挨个拥抱、给奶奶打电话、回家族群。新年开始，谁都没被落下。",
+        "不让任何人一个人跨年。",
+        "抱得太忙，忘了许愿。",
+        "大家快过来拍照！"
+      ],
+      "F": [
+        "终结者",
+        "你比所有人都先进入新年。",
+        "你不等完美的倒计时。喊完、抱完、许完愿，直接去跳舞。别人还在数，你已经在明年了。",
+        "在对的时刻把派对带起来。",
+        "提前一分钟喊新年快乐。",
+        "到点了？那走起！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据当晚的情况切换角色：需要时提前选位置，有疑问时核对时间，招呼大家拍合照，到点就开始狂欢。",
+        "怎么跨都能过得开心。",
+        "没人知道零点你会在哪儿。",
+        "零点在哪儿就在哪儿。"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢给零点做个计划。",
+      "D": "你庆祝前总要先看看时间。",
+      "M": "你记得拥抱每一个人。",
+      "F": "关键时刻，你说庆祝就庆祝。"
+    },
+    "Q": [
+      [
+        "离零点还有10秒。你……",
+        {
+          "A": "早就站在选好的位置",
+          "D": "确认时间准不准",
+          "M": "招呼大家拍合照",
+          "F": "已经喊完新年快乐了"
+        }
+      ],
+      [
+        "晚上十点，大家还没决定去哪儿看烟花。你……",
+        {
+          "A": "带大家去我几周前选好的地方",
+          "D": "查一下哪里视野最好",
+          "M": "安排好人员和路线",
+          "F": "直接出发，大家跟上"
+        }
+      ],
+      [
+        "每个人手机上的时间都不太一样。你……",
+        {
+          "A": "早就约好以哪个为准",
+          "D": "马上查标准时间",
+          "M": "统一大家的倒计时",
+          "F": "我开始数，就这么定了"
+        }
+      ],
+      [
+        "到了许新年愿望的时候，你……",
+        {
+          "A": "念出提前写好的清单",
+          "D": "认真想好再许愿",
+          "M": "替每个人都许一个",
+          "F": "想到什么就许什么"
+        }
+      ],
+      [
+        "新年祝福消息开始涌进来。你……",
+        {
+          "A": "我的早就准备好了",
+          "D": "一条一条认真回复",
+          "M": "全部回完还给家人打电话",
+          "F": "在群里发一条语音搞定"
+        }
+      ],
+      [
+        "邻居提前五分钟放烟花了。你……",
+        {
+          "A": "还是按我们约好的时间",
+          "D": "提醒大家还没到零点",
+          "M": "趁机把大家聚到一起",
+          "F": "一起庆祝，开心就好"
+        }
+      ],
+      [
+        "你跨年时最大的毛病：",
+        {
+          "A": "计划太多，忘了享受",
+          "D": "核对太久，错过第一朵烟花",
+          "M": "抱得太忙，忘了许愿",
+          "F": "提前一分钟就开始庆祝"
+        }
+      ],
+      [
+        "1月1日早上，你……",
+        {
+          "A": "打开今年的目标清单",
+          "D": "一张一张翻昨晚的照片",
+          "M": "把照片发给所有人",
+          "F": "已经完成了今年第一个目标"
+        }
+      ]
+    ]
+  }
+}

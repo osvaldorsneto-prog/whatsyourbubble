@@ -1,0 +1,384 @@
+{
+  "slug": "mesa-de-trabalho",
+  "criado_em": "2026-12-27",
+  "categoria": "trabalho",
+  "mascote": "M",
+  "pt": {
+    "titulo": "Que bolha você é com a sua mesa de trabalho?",
+    "lead": "Canetas, cabos, post-its e uma caneca. Como é a sua mesa?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Cada coisa na sua mesa tem um lugar marcado.",
+        "Pra você, mesa de trabalho é planta baixa. Caneta de um lado, caderno do outro, cabo preso com clipe. Você sabe onde está tudo sem nem olhar.",
+        "Achar qualquer coisa de olho fechado.",
+        "Reorganizar a mesa em vez de trabalhar.",
+        "Esse post-it mora aqui."
+      ],
+      "D": [
+        "O Detetive",
+        "Você percebe na hora quando alguém pegou sua caneta.",
+        "Nada some da sua mesa sem você notar. Você sabe quantas canetas tem, qual post-it é o mais antigo e quem usou seu grampeador. Com você, nada se perde.",
+        "Saber exatamente o que mudou de lugar.",
+        "Investigar o sumiço do clipe por meia hora.",
+        "Alguém mexeu aqui. Eu sei."
+      ],
+      "M": [
+        "O Maestro",
+        "Sua mesa tem três projetos, um lanche e uma planta.",
+        "Na sua mesa acontece de tudo ao mesmo tempo: papel de um projeto, caderno de outro, carregador emprestado pro colega e a planta do time. É uma bagunça que funciona.",
+        "Tocar vários projetos na mesma mesa.",
+        "Emprestar tanta coisa que fica sem caneta.",
+        "Pode pegar, tá aí em cima."
+      ],
+      "F": [
+        "O Finalizador",
+        "Você trabalha em qualquer cantinho livre da mesa.",
+        "Você não perde tempo arrumando. Empurra a pilha pro lado, abre espaço pro notebook e entrega. A mesa pode estar como for, o trabalho sai.",
+        "Entregar com a mesa do jeito que estiver.",
+        "Perder o documento debaixo da pilha.",
+        "Tem espaço pro notebook? Então tá bom."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda conforme o dia pede: organiza quando sobra tempo, confere quando algo some, espalha projetos quando a semana aperta e trabalha em qualquer canto quando o prazo chega.",
+        "Fazer a mesa funcionar em qualquer semana.",
+        "Ninguém saber como vai estar sua mesa amanhã.",
+        "Depende da semana."
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de um lugar pra cada coisa.",
+      "D": "você sempre nota quando algo sai do lugar.",
+      "M": "você divide a mesa com vários projetos.",
+      "F": "na hora do prazo, você entrega de qualquer jeito."
+    },
+    "Q": [
+      [
+        "Sumiu a sua caneta favorita da mesa. Você...",
+        {
+          "A": "Pego a reserva da gaveta",
+          "D": "Investigo quem passou por aqui",
+          "M": "Pego uma emprestada no caminho",
+          "F": "Escrevo com o lápis do lado"
+        }
+      ],
+      [
+        "Segunda de manhã, você chega na mesa e...",
+        {
+          "A": "Arrumo tudo antes de começar",
+          "D": "Confiro se está tudo como deixei",
+          "M": "Abro três coisas ao mesmo tempo",
+          "F": "Ligo o notebook e começo"
+        }
+      ],
+      [
+        "Os cabos viraram um ninho atrás do monitor. Você...",
+        {
+          "A": "Prendo cada um com clipe e etiqueta",
+          "D": "Descubro qual cabo é de quê",
+          "M": "Desembaraço e empresto um pro colega",
+          "F": "Puxo o que eu preciso e pronto"
+        }
+      ],
+      [
+        "A mesa está coberta de post-its. Você...",
+        {
+          "A": "Organizo por cor e prioridade",
+          "D": "Leio cada um pra ver o que falta",
+          "M": "Cuido de vários ao mesmo tempo",
+          "F": "Faço o primeiro e jogo fora"
+        }
+      ],
+      [
+        "Um colega pede seu grampeador emprestado. Você...",
+        {
+          "A": "Empresto e anoto que está com ele",
+          "D": "Confiro se voltou com grampos",
+          "M": "Empresto e ofereço o carregador também",
+          "F": "Grampeio pra ele na hora"
+        }
+      ],
+      [
+        "Sua caneca de café está na mesa desde ontem. Você...",
+        {
+          "A": "Já tenho a hora certa de lavar",
+          "D": "Confiro se é a minha mesmo",
+          "M": "Levo junto com as canecas do time",
+          "F": "Lavo agora e encho de novo"
+        }
+      ],
+      [
+        "Seu maior defeito com a mesa de trabalho:",
+        {
+          "A": "Reorganizo em vez de trabalhar",
+          "D": "Investigo cada coisa fora do lugar",
+          "M": "Empresto tanto que fico sem nada",
+          "F": "Perco papel debaixo da pilha"
+        }
+      ],
+      [
+        "Sexta à tarde, sua mesa está...",
+        {
+          "A": "Arrumada pra segunda-feira",
+          "D": "Conferida, sem nada faltando",
+          "M": "Com os projetos de todo mundo",
+          "F": "Como estiver, mas o trabalho saiu"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble with your work desk?",
+    "lead": "Pens, cables, sticky notes and a mug. What's your desk like?",
+    "T": {
+      "A": [
+        "The Architect",
+        "Everything on your desk has an assigned spot.",
+        "To you, a desk is a floor plan. Pen on one side, notebook on the other, cables clipped in place. You know where everything is without even looking.",
+        "Finding anything with your eyes closed.",
+        "Tidying the desk instead of working.",
+        "That sticky note lives here."
+      ],
+      "D": [
+        "The Detective",
+        "You notice the moment someone borrows your pen.",
+        "Nothing leaves your desk without you knowing. You know how many pens you have, which sticky note is oldest and who used your stapler. With you around, nothing goes missing.",
+        "Knowing exactly what's been moved.",
+        "Spending half an hour on the case of the missing paperclip.",
+        "Someone's touched this. I can tell."
+      ],
+      "M": [
+        "The Maestro",
+        "Your desk holds three projects, a snack and a plant.",
+        "Everything happens on your desk at once: papers for one project, a notebook for another, a charger lent to a colleague and the team's plant. It's chaos that works.",
+        "Running several projects from one desk.",
+        "Lending so much you're left without a pen.",
+        "Help yourself, it's on top."
+      ],
+      "F": [
+        "The Finisher",
+        "You work in whatever corner of the desk is free.",
+        "You don't waste time tidying. You push the pile aside, make room for the laptop and deliver. The desk can look however it likes, the work gets done.",
+        "Delivering whatever state the desk is in.",
+        "Losing the document under the pile.",
+        "Is there room for the laptop? Then we're fine."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You adapt to whatever the day needs: you tidy when there's time, investigate when something vanishes, spread out projects when the week gets busy and work in any corner when the deadline hits.",
+        "Making the desk work in any kind of week.",
+        "Nobody knowing what your desk will look like tomorrow.",
+        "Depends on the week."
+      ]
+    },
+    "S2": {
+      "A": "you still like a place for everything.",
+      "D": "you always notice when something's moved.",
+      "M": "you share your desk with several projects.",
+      "F": "when the deadline comes, you deliver regardless."
+    },
+    "Q": [
+      [
+        "Your favourite pen has vanished from your desk. You...",
+        {
+          "A": "Grab the spare from the drawer",
+          "D": "Investigate who's walked past",
+          "M": "Borrow one on my way past",
+          "F": "Use the pencil next to me"
+        }
+      ],
+      [
+        "Monday morning, you get to your desk and...",
+        {
+          "A": "Tidy everything before starting",
+          "D": "Check it's all as I left it",
+          "M": "Open three things at once",
+          "F": "Switch on the laptop and go"
+        }
+      ],
+      [
+        "The cables behind your monitor have become a nest. You...",
+        {
+          "A": "Clip and label every one",
+          "D": "Work out which cable is which",
+          "M": "Untangle them and lend one out",
+          "F": "Pull out the one I need and done"
+        }
+      ],
+      [
+        "Your desk is covered in sticky notes. You...",
+        {
+          "A": "Sort them by colour and priority",
+          "D": "Read each one to see what's left",
+          "M": "Work through several at once",
+          "F": "Do the first one and bin it"
+        }
+      ],
+      [
+        "A colleague asks to borrow your stapler. You...",
+        {
+          "A": "Lend it and note who has it",
+          "D": "Check it comes back with staples",
+          "M": "Lend it and offer my charger too",
+          "F": "Staple it for them right there"
+        }
+      ],
+      [
+        "Your coffee mug has been on your desk since yesterday. You...",
+        {
+          "A": "Already have a set time to wash it",
+          "D": "Check it's actually mine",
+          "M": "Take it with the team's mugs",
+          "F": "Wash it now and refill it"
+        }
+      ],
+      [
+        "Your biggest flaw with your work desk:",
+        {
+          "A": "I tidy instead of working",
+          "D": "I investigate everything out of place",
+          "M": "I lend so much I have nothing left",
+          "F": "I lose papers under the pile"
+        }
+      ],
+      [
+        "Friday afternoon, your desk is...",
+        {
+          "A": "Tidy and ready for Monday",
+          "D": "Checked, nothing missing",
+          "M": "Holding everyone's projects",
+          "F": "However it is, but the work's done"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "面对办公桌时你是哪个泡泡？",
+    "lead": "笔、数据线、便利贴和一个杯子。你的桌子是什么样？",
+    "T": {
+      "A": [
+        "建筑师",
+        "你桌上的每样东西都有固定位置。",
+        "在你眼里，办公桌就是一张平面图。笔在右边，本子在左边，线用夹子固定好。你闭着眼都知道东西在哪儿。",
+        "闭着眼也能找到任何东西。",
+        "整理桌子代替了干活。",
+        "这张便利贴就住在这儿。"
+      ],
+      "D": [
+        "侦探",
+        "有人拿走你的笔，你马上就发现了。",
+        "你桌上少了什么都逃不过你的眼睛。你知道有几支笔、哪张便利贴最旧、谁用过你的订书机。有你在，什么都丢不了。",
+        "准确知道什么东西被挪过。",
+        "为一枚回形针的失踪调查半小时。",
+        "有人动过这儿，我知道。"
+      ],
+      "M": [
+        "指挥家",
+        "你桌上有三个项目、一份零食和一盆植物。",
+        "你的桌上同时上演着一切：一个项目的文件、另一个项目的本子、借给同事的充电器，还有团队的那盆绿植。乱，但是好用。",
+        "在一张桌子上同时推进好几个项目。",
+        "借出去太多，自己连笔都没了。",
+        "随便拿，就在上面。"
+      ],
+      "F": [
+        "终结者",
+        "哪块地方空着，你就在哪儿干活。",
+        "你不在整理上浪费时间。把那堆东西推到一边，腾出放电脑的地方，交活。桌子乱不乱无所谓，活儿照样完成。",
+        "不管桌子什么样都能交付。",
+        "文件被压在那堆东西下面找不到了。",
+        "电脑放得下？那就行。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据当天的情况切换角色：有空就整理，东西不见了就调查，忙的时候摊开好几个项目，截止日一到就随便找个角落干活。",
+        "让桌子适应任何一周。",
+        "没人知道你的桌子明天会是什么样。",
+        "看这周忙不忙。"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢东西各归其位。",
+      "D": "东西被挪动你总能发现。",
+      "M": "你的桌子同时装着好几个项目。",
+      "F": "截止日一到，你怎样都会交付。"
+    },
+    "Q": [
+      [
+        "你最爱的那支笔从桌上消失了。你……",
+        {
+          "A": "从抽屉里拿备用的",
+          "D": "调查谁从这儿经过",
+          "M": "路过顺手借一支",
+          "F": "拿旁边的铅笔写"
+        }
+      ],
+      [
+        "周一早上，你走到桌前，然后……",
+        {
+          "A": "先把一切整理好再开工",
+          "D": "检查是不是和走时一样",
+          "M": "同时打开三样东西",
+          "F": "打开电脑直接开干"
+        }
+      ],
+      [
+        "显示器后面的线缠成了一个窝。你……",
+        {
+          "A": "每根都夹好贴上标签",
+          "D": "弄清楚哪根线是干什么的",
+          "M": "解开后顺便借同事一根",
+          "F": "抽出我要的那根就行"
+        }
+      ],
+      [
+        "桌上贴满了便利贴。你……",
+        {
+          "A": "按颜色和优先级排好",
+          "D": "一张张看还剩什么没做",
+          "M": "同时处理好几张",
+          "F": "做完第一张就扔掉"
+        }
+      ],
+      [
+        "同事想借你的订书机。你……",
+        {
+          "A": "借给他，记下在谁那儿",
+          "D": "确认还回来时还有钉",
+          "M": "借给他，顺便把充电器也借了",
+          "F": "当场帮他订好"
+        }
+      ],
+      [
+        "你的咖啡杯从昨天起就在桌上了。你……",
+        {
+          "A": "早就定好了洗杯子的时间",
+          "D": "先确认这是不是我的",
+          "M": "和团队的杯子一起拿去洗",
+          "F": "现在就洗，再倒一杯"
+        }
+      ],
+      [
+        "你对待办公桌最大的毛病：",
+        {
+          "A": "整理代替了干活",
+          "D": "每样挪动过的东西都要调查",
+          "M": "借出去太多，自己什么都没了",
+          "F": "文件被压在那堆东西下面"
+        }
+      ],
+      [
+        "周五下午，你的桌子……",
+        {
+          "A": "收拾好了，等着周一",
+          "D": "检查过了，什么都不缺",
+          "M": "摆着所有人的项目",
+          "F": "怎么样都行，反正活干完了"
+        }
+      ]
+    ]
+  }
+}

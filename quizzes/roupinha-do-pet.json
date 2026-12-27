@@ -1,0 +1,384 @@
+{
+  "slug": "roupinha-do-pet",
+  "criado_em": "2026-12-27",
+  "categoria": "pets",
+  "mascote": "A",
+  "pt": {
+    "titulo": "Que bolha você é com a roupinha do pet?",
+    "lead": "Seu pet ganhou uma roupinha nova. Como você encara essa missão?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você mediu o pet três vezes antes de comprar.",
+        "Pra você, roupinha de pet é projeto. Você mede, escolhe o tecido certo pra estação e já sabe qual vai usar em cada passeio. Nada de manga apertada na sua casa.",
+        "Acertar o tamanho de primeira.",
+        "Planejar tanto que o inverno acaba.",
+        "Essa é a do passeio de domingo."
+      ],
+      "D": [
+        "O Detetive",
+        "Você confere cada costura antes de vestir.",
+        "Antes da roupinha chegar perto do pet, você olha a etiqueta, testa o fecho e confere se nada aperta. Com você, o pet anda confortável e lindo.",
+        "Achar o botão solto antes de todo mundo.",
+        "Conferir tanto que o pet foge.",
+        "Deixa eu ver se não tá apertando."
+      ],
+      "M": [
+        "O Maestro",
+        "Você veste o pet, tira foto e manda pra família toda.",
+        "Enquanto veste a roupinha, você distrai o pet com petisco, segura o celular e já avisa o grupo. Em cinco minutos, todo mundo viu o look novo.",
+        "Vestir, fotografar e compartilhar ao mesmo tempo.",
+        "Fazer tanta foto que o pet cansa.",
+        "Olha que fofura, já mandei pra todo mundo!"
+      ],
+      "F": [
+        "O Finalizador",
+        "Uma patinha, outra patinha, pronto, tá vestido.",
+        "Você não faz cerimônia. Pega o pet, veste em dez segundos e sai pro passeio. Enquanto os outros ainda negociam com o bichinho, você já voltou.",
+        "Vestir o pet antes dele perceber.",
+        "Vestir a roupinha do avesso.",
+        "Vestiu, bora passear."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda conforme o pet pede: planeja o guarda-roupa quando dá, confere quando ele reclama, faz a sessão de fotos quando ele colabora e veste rapidinho quando é hora de sair.",
+        "Entender o humor do pet no dia.",
+        "Ninguém saber se o pet vai sair de roupa ou não.",
+        "Depende do humor dele hoje."
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de planejar o look do pet.",
+      "D": "você sempre confere se nada está apertando.",
+      "M": "você não resiste a mandar a foto pra todo mundo.",
+      "F": "na hora do passeio, você veste e vai."
+    },
+    "Q": [
+      [
+        "Seu pet travou e virou estátua de roupinha. Você...",
+        {
+          "A": "Já tinha plano B de roupinha",
+          "D": "Confiro se não tá apertando",
+          "M": "Chamo todo mundo pra ver",
+          "F": "Pego no colo e saio"
+        }
+      ],
+      [
+        "Na hora de comprar a roupinha, você...",
+        {
+          "A": "Meço o pet e anoto tudo",
+          "D": "Leio cada detalhe da etiqueta",
+          "M": "Compro uma pra cada pet da família",
+          "F": "Pego a mais bonita e pronto"
+        }
+      ],
+      [
+        "A roupinha chegou e ficou pequena. Você...",
+        {
+          "A": "Já sabia, comprei outra de reserva",
+          "D": "Descubro onde a medida falhou",
+          "M": "Dou pro pet da vizinha",
+          "F": "Corto a manga e resolvo"
+        }
+      ],
+      [
+        "O pet tenta tirar a roupinha com a boca. Você...",
+        {
+          "A": "Troco pela que ele aceita melhor",
+          "D": "Vejo o que está incomodando",
+          "M": "Distraio com petisco e brinquedo",
+          "F": "Visto de novo e vamos"
+        }
+      ],
+      [
+        "Hora da foto do look novo. Você...",
+        {
+          "A": "Já escolhi o fundo e a luz",
+          "D": "Confiro se a roupa ficou alinhada",
+          "M": "Tiro foto, vídeo e mando no grupo",
+          "F": "Uma foto só, já tá ótimo"
+        }
+      ],
+      [
+        "Começou a chover no meio do passeio. Você...",
+        {
+          "A": "Tirei a capinha de chuva da bolsa",
+          "D": "Confiro se a roupa molhou por dentro",
+          "M": "Cubro o pet e ajudo outro dono",
+          "F": "Corro pra casa com ele no colo"
+        }
+      ],
+      [
+        "Seu maior defeito com a roupinha do pet:",
+        {
+          "A": "Planejo tanto que o inverno acaba",
+          "D": "Confiro tanto que o pet foge",
+          "M": "Tiro tanta foto que o pet cansa",
+          "F": "Visto do avesso de tanta pressa"
+        }
+      ],
+      [
+        "No fim do dia, a roupinha está...",
+        {
+          "A": "Lavada e guardada no lugar dela",
+          "D": "Conferida, sem nenhum fio solto",
+          "M": "Na foto que a família toda viu",
+          "F": "Ainda no pet, ele dormiu com ela"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble with your pet's outfit?",
+    "lead": "Your pet just got a new little outfit. How do you handle the mission?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You measured your pet three times before buying.",
+        "For you, a pet outfit is a project. You measure, pick the right fabric for the season and already know which one is for which walk. No tight sleeves in your house.",
+        "Getting the size right first time.",
+        "Planning so long that winter's over.",
+        "This one's for the Sunday walk."
+      ],
+      "D": [
+        "The Detective",
+        "You check every seam before it goes on.",
+        "Before the outfit gets anywhere near your pet, you read the label, test the fastener and make sure nothing pinches. With you, the pet walks comfy and looking great.",
+        "Spotting the loose button before anyone else.",
+        "Checking so long the pet runs off.",
+        "Let me see if it's too tight."
+      ],
+      "M": [
+        "The Maestro",
+        "You dress your pet, snap a photo and send it to the whole family.",
+        "While putting the outfit on, you distract the pet with a treat, hold your phone and update the group chat. Five minutes later, everyone's seen the new look.",
+        "Dressing, snapping and sharing all at once.",
+        "Taking so many photos the pet gets bored.",
+        "Look how cute! Already sent it to everyone!"
+      ],
+      "F": [
+        "The Finisher",
+        "One paw, other paw, done, dressed.",
+        "You don't make a fuss. You pick up the pet, dress it in ten seconds and head out. While others are still negotiating with their furball, you're already back.",
+        "Dressing the pet before it even notices.",
+        "Putting the outfit on inside out.",
+        "Dressed. Walkies."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You adapt to whatever your pet needs: you plan the wardrobe when you can, check when it complains, do a photoshoot when it cooperates and dress it fast when it's time to go.",
+        "Reading your pet's mood of the day.",
+        "Nobody knowing if the pet's going out dressed or not.",
+        "Depends on its mood today."
+      ]
+    },
+    "S2": {
+      "A": "you still like planning your pet's look.",
+      "D": "you always check nothing's too tight.",
+      "M": "you can't resist sending the photo to everyone.",
+      "F": "when it's walk time, you dress and go."
+    },
+    "Q": [
+      [
+        "Your pet froze like a statue in its new outfit. You...",
+        {
+          "A": "Already had a backup outfit",
+          "D": "Check it's not too tight",
+          "M": "Call everyone over to see",
+          "F": "Pick it up and head out"
+        }
+      ],
+      [
+        "When buying the outfit, you...",
+        {
+          "A": "Measure the pet and write it all down",
+          "D": "Read every detail on the label",
+          "M": "Buy one for every pet in the family",
+          "F": "Grab the cutest one and done"
+        }
+      ],
+      [
+        "The outfit arrived and it's too small. You...",
+        {
+          "A": "Saw it coming, I bought a spare",
+          "D": "Figure out where the measuring went wrong",
+          "M": "Give it to the neighbour's pet",
+          "F": "Snip the sleeves and sort it"
+        }
+      ],
+      [
+        "Your pet tries to pull the outfit off with its teeth. You...",
+        {
+          "A": "Swap it for one it likes better",
+          "D": "Find out what's bothering it",
+          "M": "Distract it with a treat and a toy",
+          "F": "Put it back on and off we go"
+        }
+      ],
+      [
+        "Time for the new-look photo. You...",
+        {
+          "A": "Already picked the backdrop and light",
+          "D": "Make sure the outfit sits straight",
+          "M": "Take photos, a video and post to the group",
+          "F": "One photo, that's plenty"
+        }
+      ],
+      [
+        "It starts raining mid-walk. You...",
+        {
+          "A": "Pull the raincoat out of my bag",
+          "D": "Check if it's wet underneath",
+          "M": "Cover my pet and help another owner",
+          "F": "Run home carrying it"
+        }
+      ],
+      [
+        "Your biggest flaw with pet outfits:",
+        {
+          "A": "I plan so long that winter's over",
+          "D": "I check so long the pet runs off",
+          "M": "I take so many photos the pet gets bored",
+          "F": "I'm so quick I put it on inside out"
+        }
+      ],
+      [
+        "At the end of the day, the outfit is...",
+        {
+          "A": "Washed and back in its place",
+          "D": "Checked, not a single loose thread",
+          "M": "In the photo the whole family saw",
+          "F": "Still on the pet, it fell asleep in it"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "给宠物穿衣服时你是哪个泡泡？",
+    "lead": "你的宠物有了一件新衣服。这个任务你怎么完成？",
+    "T": {
+      "A": [
+        "建筑师",
+        "买之前你给宠物量了三次尺寸。",
+        "对你来说，宠物衣服是个项目。你量尺寸、按季节挑面料，还早就想好哪件配哪次散步。你家里绝不会出现勒人的袖子。",
+        "一次就买对尺码。",
+        "计划太久，冬天都过完了。",
+        "这件是周日散步穿的。"
+      ],
+      "D": [
+        "侦探",
+        "穿之前你会检查每一条缝线。",
+        "衣服靠近宠物之前，你会看标签、试扣子、确认哪里都不勒。有你在，宠物穿得又舒服又好看。",
+        "比谁都先发现松掉的扣子。",
+        "检查太久，宠物跑了。",
+        "我看看是不是太紧了。"
+      ],
+      "M": [
+        "指挥家",
+        "你给宠物穿好衣服，拍照，发给全家。",
+        "一边穿衣服，你一边用零食哄宠物、举着手机、在群里报告进度。五分钟后，所有人都看到了新造型。",
+        "穿衣、拍照、分享同时进行。",
+        "拍太多照片，宠物都累了。",
+        "看多可爱！已经发给大家了！"
+      ],
+      "F": [
+        "终结者",
+        "一只爪，另一只爪，好了，穿上了。",
+        "你不讲究仪式。抱起宠物，十秒穿好，直接出门。别人还在和小家伙讨价还价，你已经遛完回来了。",
+        "在宠物反应过来之前就穿好。",
+        "把衣服穿反了。",
+        "穿好了，出发遛弯。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据宠物的状态切换角色：有空就规划衣柜，它不舒服就检查，它配合就拍写真，要出门就飞速穿好。",
+        "读懂宠物今天的心情。",
+        "没人知道宠物今天穿不穿衣服出门。",
+        "看它今天的心情。"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢给宠物规划穿搭。",
+      "D": "你总会确认哪里都不勒。",
+      "M": "你忍不住要把照片发给所有人。",
+      "F": "到了遛弯时间，你穿好就走。"
+    },
+    "Q": [
+      [
+        "宠物穿上新衣服后僵成了雕像。你……",
+        {
+          "A": "早就备好了另一件",
+          "D": "看看是不是太紧了",
+          "M": "叫大家快来看",
+          "F": "抱起来直接出门"
+        }
+      ],
+      [
+        "买衣服的时候，你……",
+        {
+          "A": "给宠物量好尺寸记下来",
+          "D": "把标签上的每个细节看一遍",
+          "M": "给家里每只宠物各买一件",
+          "F": "挑最可爱的那件就行"
+        }
+      ],
+      [
+        "衣服到了，结果小了。你……",
+        {
+          "A": "早料到了，我买了备用的",
+          "D": "找出量错的地方",
+          "M": "送给邻居家的宠物",
+          "F": "把袖子剪掉解决"
+        }
+      ],
+      [
+        "宠物想用嘴把衣服扯下来。你……",
+        {
+          "A": "换一件它更喜欢的",
+          "D": "看看是哪里让它不舒服",
+          "M": "用零食和玩具转移注意力",
+          "F": "重新穿好，出发"
+        }
+      ],
+      [
+        "给新造型拍照了。你……",
+        {
+          "A": "背景和光线早就选好了",
+          "D": "先把衣服整理平整",
+          "M": "拍照、录视频再发到群里",
+          "F": "拍一张就够了"
+        }
+      ],
+      [
+        "散步到一半下雨了。你……",
+        {
+          "A": "从包里拿出小雨衣",
+          "D": "看看里面有没有淋湿",
+          "M": "护住宠物，顺便帮另一位主人",
+          "F": "抱着它跑回家"
+        }
+      ],
+      [
+        "你给宠物穿衣服时最大的毛病：",
+        {
+          "A": "计划太久，冬天都过完了",
+          "D": "检查太久，宠物跑了",
+          "M": "拍太多照片，宠物都累了",
+          "F": "太着急，把衣服穿反了"
+        }
+      ],
+      [
+        "一天结束时，那件衣服……",
+        {
+          "A": "洗干净放回原位了",
+          "D": "检查过了，一根线头都没有",
+          "M": "在全家都看过的照片里",
+          "F": "还穿在宠物身上，它穿着睡着了"
+        }
+      ]
+    ]
+  }
+}
