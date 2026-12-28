@@ -1,0 +1,384 @@
+{
+  "slug": "mensagem-errada",
+  "criado_em": "2026-12-28",
+  "categoria": "celular",
+  "mascote": "D",
+  "pt": {
+    "titulo": "Que bolha você é com a mensagem no grupo errado?",
+    "lead": "Enviou, olhou e gelou: foi no grupo errado. E agora, o que você faz?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você confere o grupo antes de digitar a primeira letra.",
+        "Pra você, mensagem boa é mensagem pensada. Você fixa os grupos, dá nome claro a cada um e escreve com calma. Por isso quase nunca manda nada no lugar errado.",
+        "Ter o celular organizado como uma agenda.",
+        "Pensar tanto na mensagem que a conversa já passou.",
+        "Deixa eu ver se é esse grupo mesmo."
+      ],
+      "D": [
+        "O Detetive",
+        "Você lê a mensagem três vezes antes de enviar.",
+        "Você confere o grupo, a foto, o nome e até a última mensagem antes de apertar enviar. E se algo escapa, você é o primeiro a perceber. Com você, ninguém passa vergonha.",
+        "Pegar o erro antes de qualquer um.",
+        "Conferir tanto que demora a responder.",
+        "Peraí, isso foi pra quem?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você conversa em dez grupos ao mesmo tempo.",
+        "Família, trabalho, futebol e amigos da escola: você responde todo mundo junto e mantém todas as conversas vivas. De vez em quando uma mensagem pula de grupo, mas você contorna com charme.",
+        "Manter todo mundo conectado.",
+        "Trocar de conversa tão rápido que o recado vai pro grupo vizinho.",
+        "Ops, era pro outro grupo! Mas vocês também vão gostar."
+      ],
+      "F": [
+        "O Finalizador",
+        "Você apaga, pede desculpa e segue a vida.",
+        "Você não perde tempo com vergonha. Mandou errado? Apaga, manda um \"foi mal, grupo errado\" e manda no certo. Enquanto os outros ainda tão corados, você já resolveu.",
+        "Resolver a gafe em dois segundos.",
+        "Mandar rápido demais e conferir depois.",
+        "Foi mal, grupo errado. Próximo!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a conversa pede: pensa antes quando importa, confere quando é sério, conversa com todo mundo quando o celular não para e resolve quando dá ruim.",
+        "Ser o que a conversa precisa naquele momento.",
+        "Ninguém saber em qual grupo você vai aparecer.",
+        "Depende. Qual grupo?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de pensar antes de enviar.",
+      "D": "você não envia nada sem conferir.",
+      "M": "você cuida de mil conversas ao mesmo tempo.",
+      "F": "quando dá ruim, você resolve e segue."
+    },
+    "Q": [
+      [
+        "O áudio da festa surpresa foi pro grupo do aniversariante. Você...",
+        {
+          "A": "Já tinha um plano B",
+          "D": "Confiro se alguém ouviu",
+          "M": "Mudo de assunto no grupo",
+          "F": "Apago na hora"
+        }
+      ],
+      [
+        "Antes de mandar uma mensagem importante, você...",
+        {
+          "A": "Escreve no bloco de notas primeiro",
+          "D": "Lê três vezes e confere o grupo",
+          "M": "Manda enquanto responde outras cinco conversas",
+          "F": "Digita e envia, sem drama"
+        }
+      ],
+      [
+        "Seus grupos no celular são...",
+        {
+          "A": "Fixados e com nomes bem claros",
+          "D": "Silenciados, mas eu leio tudo",
+          "M": "Muitos, e eu falo em todos",
+          "F": "Só os que eu realmente uso"
+        }
+      ],
+      [
+        "Você mandou \"tô chegando\" no grupo do trabalho. Você...",
+        {
+          "A": "Explica que era pra outro grupo",
+          "D": "Vê quem já visualizou",
+          "M": "Faz piada e todo mundo ri junto",
+          "F": "Apaga e manda no grupo certo"
+        }
+      ],
+      [
+        "Alguém manda mensagem no grupo errado. Você pensa:",
+        {
+          "A": "\"Por isso eu fixo os grupos\"",
+          "D": "\"Opa, vi antes de apagar\"",
+          "M": "\"Vou puxar papo sobre isso\"",
+          "F": "\"Acontece, bola pra frente\""
+        }
+      ],
+      [
+        "Você mandou uma foto errada pro chefe. Era do seu prato de almoço. Você...",
+        {
+          "A": "Mando a foto certa com uma legenda clara",
+          "D": "Confiro se é possível apagar pra todos",
+          "M": "Pergunto se ele já almoçou",
+          "F": "Mando \"foi mal\" e a foto certa"
+        }
+      ],
+      [
+        "Seu maior defeito no celular:",
+        {
+          "A": "Penso tanto que demoro pra responder",
+          "D": "Confiro tanto que a conversa passa",
+          "M": "Abro tantas conversas que me perco",
+          "F": "Envio antes de reler"
+        }
+      ],
+      [
+        "Depois da gafe, você...",
+        {
+          "A": "Renomeia os grupos pra não confundir",
+          "D": "Ativa a confirmação antes de enviar",
+          "M": "Conta a história pros amigos",
+          "F": "Esquece e segue a vida"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble sending to the wrong chat?",
+    "lead": "Sent, looked, froze: wrong group chat. Now what do you do?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You check the chat before typing a single letter.",
+        "For you, a good message is a thought-through message. You pin your chats, give each one a clear name and write calmly. That's why you almost never send anything to the wrong place.",
+        "Keeping your phone as tidy as a planner.",
+        "Thinking so long about a message the chat has moved on.",
+        "Let me make sure it's the right chat."
+      ],
+      "D": [
+        "The Detective",
+        "You read your message three times before sending.",
+        "You check the chat, the photo, the name and even the last message before hitting send. And if something slips through, you're the first to notice. Nobody gets embarrassed on your watch.",
+        "Catching the mistake before anyone else.",
+        "Checking so much you reply late.",
+        "Wait, who was that meant for?"
+      ],
+      "M": [
+        "The Maestro",
+        "You're chatting in ten groups at once.",
+        "Family, work, football and school friends: you answer everyone together and keep every conversation alive. Now and then a message jumps chats, but you handle it with charm.",
+        "Keeping everyone connected.",
+        "Switching so fast the message lands in the next chat.",
+        "Oops, that was for the other group! But you'll like it too."
+      ],
+      "F": [
+        "The Finisher",
+        "You delete, apologise and move on.",
+        "You don't waste time being embarrassed. Wrong chat? Delete it, send \"sorry, wrong chat\" and post it in the right one. While others are still red-faced, you've sorted it.",
+        "Fixing the slip-up in two seconds.",
+        "Sending too fast and checking after.",
+        "Sorry, wrong chat. Next!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the conversation needs: think ahead when it matters, check when it's serious, chat with everyone when the phone won't stop and fix it when it goes wrong.",
+        "Being whatever the chat needs right now.",
+        "Nobody knowing which group you'll pop up in.",
+        "Depends. Which chat?"
+      ]
+    },
+    "S2": {
+      "A": "you still like to think before you send.",
+      "D": "you send nothing without checking.",
+      "M": "you juggle a thousand chats at once.",
+      "F": "when it goes wrong, you fix it and move on."
+    },
+    "Q": [
+      [
+        "The voice note about the surprise party went to the birthday group. You...",
+        {
+          "A": "Already had a plan B",
+          "D": "Check if anyone heard it",
+          "M": "Change the subject fast",
+          "F": "Delete it instantly"
+        }
+      ],
+      [
+        "Before sending an important message, you...",
+        {
+          "A": "Draft it in notes first",
+          "D": "Read it three times and check the chat",
+          "M": "Send it while answering five other chats",
+          "F": "Type and send, no drama"
+        }
+      ],
+      [
+        "Your group chats are...",
+        {
+          "A": "Pinned with very clear names",
+          "D": "Muted, but I read everything",
+          "M": "Loads, and I talk in all of them",
+          "F": "Only the ones I actually use"
+        }
+      ],
+      [
+        "You sent \"almost there\" to the work chat. You...",
+        {
+          "A": "Explain it was meant for another chat",
+          "D": "Check who's already seen it",
+          "M": "Make a joke and everyone laughs",
+          "F": "Delete it and send it in the right chat"
+        }
+      ],
+      [
+        "Someone posts in the wrong chat. You think:",
+        {
+          "A": "\"This is why I pin my chats\"",
+          "D": "\"Ha, saw it before it was deleted\"",
+          "M": "\"I'm starting a chat about this\"",
+          "F": "\"It happens, move on\""
+        }
+      ],
+      [
+        "You sent your boss the wrong photo. It was your lunch. You...",
+        {
+          "A": "Send the right photo with a clear caption",
+          "D": "Check if I can delete it for everyone",
+          "M": "Ask if they've had lunch yet",
+          "F": "Say \"sorry\" and send the right one"
+        }
+      ],
+      [
+        "Your biggest phone flaw:",
+        {
+          "A": "I think so much I reply late",
+          "D": "I check so much the chat moves on",
+          "M": "I open so many chats I get lost",
+          "F": "I send before rereading"
+        }
+      ],
+      [
+        "After the slip-up, you...",
+        {
+          "A": "Rename the chats so it won't happen again",
+          "D": "Turn on a confirm-before-sending setting",
+          "M": "Tell the story to your friends",
+          "F": "Forget it and move on"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "消息发错群时你是哪个泡泡？",
+    "lead": "一发出去，定睛一看，愣住了：发错群了。接下来你会怎么做？",
+    "T": {
+      "A": [
+        "建筑师",
+        "还没打第一个字，你就先确认是哪个群。",
+        "对你来说，好消息是想清楚再发的消息。你会置顶群聊，给每个群起清楚的名字，慢慢地写。所以你几乎从不发错地方。",
+        "把手机整理得像日程本一样。",
+        "一条消息想太久，大家早就聊到别的了。",
+        "让我确认一下是不是这个群。"
+      ],
+      "D": [
+        "侦探",
+        "发送之前，你会把消息读三遍。",
+        "点发送前，你会检查群名、头像，甚至上一条消息。就算有什么漏掉了，你也是第一个发现的。有你在，谁都不会尴尬。",
+        "比谁都先发现错误。",
+        "检查太久，回复太慢。",
+        "等等，这条是发给谁的？"
+      ],
+      "M": [
+        "指挥家",
+        "你同时在十个群里聊天。",
+        "家人群、工作群、球友群、同学群：你同时回复所有人，让每个群都热热闹闹。偶尔有条消息跑错了群，你也能幽默化解。",
+        "让所有人都保持联系。",
+        "切换太快，消息落进了隔壁群。",
+        "哎呀，这是发给另一个群的！不过你们也会喜欢的。"
+      ],
+      "F": [
+        "终结者",
+        "撤回、道歉，继续过日子。",
+        "你不浪费时间尴尬。发错了？撤回，说一句“不好意思发错群了”，再发到对的群。别人还在脸红，你已经搞定了。",
+        "两秒钟化解尴尬。",
+        "发得太快，发完才检查。",
+        "不好意思，发错群了。下一个！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据聊天的需要切换角色：重要时先想好，严肃时仔细检查，手机响个不停时跟所有人聊，出岔子时马上解决。",
+        "成为此刻聊天最需要的人。",
+        "没人知道你会在哪个群冒出来。",
+        "看情况。哪个群？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢想好再发。",
+      "D": "你不检查就不发送。",
+      "M": "你能同时照顾一千个聊天。",
+      "F": "出岔子时，你解决完就往前走。"
+    },
+    "Q": [
+      [
+        "惊喜派对的语音发到了寿星在的群里。你……",
+        {
+          "A": "早有B计划",
+          "D": "先看有没有人听了",
+          "M": "赶紧转移话题",
+          "F": "立刻撤回"
+        }
+      ],
+      [
+        "发重要消息之前，你会……",
+        {
+          "A": "先在备忘录里写好",
+          "D": "读三遍并确认群名",
+          "M": "一边回另外五个聊天一边发",
+          "F": "打完就发，没那么多讲究"
+        }
+      ],
+      [
+        "你手机里的群聊……",
+        {
+          "A": "都置顶了，名字很清楚",
+          "D": "都免打扰，但我全都看",
+          "M": "超多，而且每个群我都说话",
+          "F": "只留真正在用的"
+        }
+      ],
+      [
+        "你把“快到了”发到了工作群。你……",
+        {
+          "A": "解释说是发给别的群的",
+          "D": "看看谁已经看到了",
+          "M": "开个玩笑，大家一起笑",
+          "F": "撤回，再发到对的群"
+        }
+      ],
+      [
+        "有人发错了群。你心想：",
+        {
+          "A": "“所以我才置顶群聊”",
+          "D": "“哈，撤回前我看到了”",
+          "M": "“我要借这个开个话题”",
+          "F": "“常有的事，翻篇吧”"
+        }
+      ],
+      [
+        "你给老板发错了照片，是你的午饭。你……",
+        {
+          "A": "发上正确的照片并写清楚说明",
+          "D": "查查能不能为所有人撤回",
+          "M": "问老板吃午饭了没",
+          "F": "说声“不好意思”，再发对的"
+        }
+      ],
+      [
+        "你玩手机最大的毛病：",
+        {
+          "A": "想太多，回得慢",
+          "D": "检查太多，话题都过去了",
+          "M": "开太多聊天，自己都乱了",
+          "F": "没重读就发了"
+        }
+      ],
+      [
+        "出了这次糗之后，你……",
+        {
+          "A": "给群改名，免得再搞混",
+          "D": "打开发送前确认的设置",
+          "M": "把这事讲给朋友听",
+          "F": "忘掉它，继续生活"
+        }
+      ]
+    ]
+  }
+}

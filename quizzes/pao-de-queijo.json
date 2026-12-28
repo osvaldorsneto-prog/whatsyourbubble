@@ -1,0 +1,384 @@
+{
+  "slug": "pao-de-queijo",
+  "criado_em": "2026-12-28",
+  "categoria": "comida",
+  "mascote": "F",
+  "pt": {
+    "titulo": "Que bolha você é fazendo pão de queijo?",
+    "lead": "Polvilho na mão, forno ligado. Que tipo de cozinheiro é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você separa os ingredientes antes de abrir o polvilho.",
+        "Pra você, pão de queijo começa na receita bem lida. Você mede tudo, preaquece o forno e já sabe quantas bolinhas cabem na assadeira. Por isso a sua fornada sai sempre igualzinha.",
+        "Acertar a receita de primeira.",
+        "Ler a receita tanto que o leite esfria.",
+        "Primeiro a gente separa tudo, depois mistura."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhuma bolinha sai do forno sem você espiar.",
+        "Você confere o ponto da massa, a cor da casquinha e se o queijo é o certo. Abre um pra ver se tá oco por dentro. É graças a você que ninguém come pão de queijo cru.",
+        "Saber a hora exata de tirar do forno.",
+        "Abrir o forno tanto que ele não esquenta.",
+        "Peraí, deixa eu abrir um pra ver por dentro."
+      ],
+      "M": [
+        "O Maestro",
+        "Você enrola a massa, faz o café e conversa com todo mundo.",
+        "Enquanto a massa descansa, você já passou o café, pôs a mesa e chamou a família. Na sua cozinha tudo acontece junto, e a fornada sai no meio do papo.",
+        "Transformar uma fornada num lanche pra todo mundo.",
+        "Esquecer o timer no meio da conversa.",
+        "Alguém liga o forno? Eu tô no café!"
+      ],
+      "F": [
+        "O Finalizador",
+        "Pão de queijo bom é pão de queijo na mesa.",
+        "Você não perde tempo com bolinha perfeita. Enrola rápido, põe no forno e serve quentinho. Enquanto os outros discutem se é com meia cura ou parmesão, você já tá na segunda fornada.",
+        "Fazer o lanche sair rapidinho.",
+        "Fazer bolinhas de todos os tamanhos.",
+        "Tá dourado? Então tá pronto!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a cozinha pede: segue a receita quando precisa, confere quando vale a pena, cuida de tudo quando a casa enche e serve quando a fome aperta.",
+        "Ser o cozinheiro que o momento precisa.",
+        "Ninguém saber se te dá a receita ou a assadeira.",
+        "Depende. Quantos vão comer?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de seguir a receita.",
+      "D": "você não tira nada do forno sem conferir.",
+      "M": "você cuida de mil coisas na cozinha.",
+      "F": "quando a fome aperta, você só serve."
+    },
+    "Q": [
+      [
+        "A massa grudou toda na sua mão. Você...",
+        {
+          "A": "Releio a receita",
+          "D": "Confiro se errei a medida",
+          "M": "Peço ajuda e sigo conversando",
+          "F": "Enrolo assim mesmo"
+        }
+      ],
+      [
+        "Antes de começar, você...",
+        {
+          "A": "Separa e mede tudo na bancada",
+          "D": "Lê o rótulo do polvilho duas vezes",
+          "M": "Põe o café pra passar e a música pra tocar",
+          "F": "Já mete a mão na massa"
+        }
+      ],
+      [
+        "Na hora de enrolar as bolinhas, você...",
+        {
+          "A": "Faz todas do mesmo tamanho",
+          "D": "Pesa uma pra ver se tá certo",
+          "M": "Chama todo mundo pra enrolar junto",
+          "F": "Faz rápido, cada uma de um jeito"
+        }
+      ],
+      [
+        "O forno tá ligado. Você...",
+        {
+          "A": "Marcou o tempo certinho no timer",
+          "D": "Fica de olho pelo vidro sem parar",
+          "M": "Aproveita pra arrumar a mesa",
+          "F": "Já tá lavando a tigela"
+        }
+      ],
+      [
+        "Saiu a primeira fornada. Você pensa:",
+        {
+          "A": "\"Exatamente como planejei\"",
+          "D": "\"Será que tá cozido por dentro?\"",
+          "M": "\"Gente, vem que tá quente!\"",
+          "F": "\"Bora, próxima fornada\""
+        }
+      ],
+      [
+        "Alguém diz \"o da minha avó era melhor\". Você...",
+        {
+          "A": "Pede a receita dela pra anotar",
+          "D": "Quer saber qual queijo ela usava",
+          "M": "Chama a avó pro próximo lanche",
+          "F": "Oferece outro, quentinho"
+        }
+      ],
+      [
+        "Seu maior defeito na cozinha:",
+        {
+          "A": "Planejo tanto que o lanche atrasa",
+          "D": "Abro o forno toda hora pra conferir",
+          "M": "Faço tanta coisa que esqueço o timer",
+          "F": "Tiro do forno um pouquinho antes"
+        }
+      ],
+      [
+        "Sobrou massa. Você...",
+        {
+          "A": "Congela em porções pra próxima vez",
+          "D": "Anota quanto rendeu a receita",
+          "M": "Já combina outro café da tarde",
+          "F": "Assa tudo e pronto"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble making cheese bread?",
+    "lead": "Dough in your hands, oven on. What kind of baker are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You lay out every ingredient before opening the flour.",
+        "For you, good cheese bread starts with reading the recipe properly. You measure everything, preheat the oven and already know how many balls fit on the tray. That's why your batches always come out identical.",
+        "Nailing the recipe first time.",
+        "Reading the recipe so long the milk goes cold.",
+        "First we lay it all out, then we mix."
+      ],
+      "D": [
+        "The Detective",
+        "No cheese ball leaves the oven without you peeking.",
+        "You check the dough, the colour of the crust and whether it's the right cheese. You break one open to see if it's hollow. You're the reason nobody eats raw dough.",
+        "Knowing the exact moment to take them out.",
+        "Opening the oven so often it never heats up.",
+        "Hang on, let me break one open."
+      ],
+      "M": [
+        "The Maestro",
+        "You roll dough, make coffee and chat with everyone.",
+        "While the dough rests, you've made coffee, set the table and called the family over. In your kitchen everything happens at once, and the batch comes out mid-conversation.",
+        "Turning one batch into a snack for everyone.",
+        "Forgetting the timer mid-chat.",
+        "Can someone turn the oven on? I'm on coffee!"
+      ],
+      "F": [
+        "The Finisher",
+        "Good cheese bread is cheese bread on the table.",
+        "You don't waste time on perfect little balls. Roll fast, into the oven, serve them hot. While others argue about which cheese to use, you're on your second batch.",
+        "Getting the snack out fast.",
+        "Making balls of every possible size.",
+        "Golden? Then it's done!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the kitchen needs: follow the recipe when it matters, check when it's worth it, juggle everything when the house fills up and serve when people are hungry.",
+        "Being the baker the moment needs.",
+        "Nobody knowing whether to hand you the recipe or the tray.",
+        "Depends. How many are eating?"
+      ]
+    },
+    "S2": {
+      "A": "you still like following the recipe.",
+      "D": "you take nothing out of the oven unchecked.",
+      "M": "you juggle a thousand things in the kitchen.",
+      "F": "when people are hungry, you just serve."
+    },
+    "Q": [
+      [
+        "The dough is stuck all over your hands. You...",
+        {
+          "A": "Reread the recipe",
+          "D": "Check what I measured wrong",
+          "M": "Ask for help, still chatting",
+          "F": "Roll them anyway"
+        }
+      ],
+      [
+        "Before you start, you...",
+        {
+          "A": "Lay out and measure everything",
+          "D": "Read the flour packet twice",
+          "M": "Put the coffee and some music on",
+          "F": "Dive straight into the dough"
+        }
+      ],
+      [
+        "Rolling the balls, you...",
+        {
+          "A": "Make them all the same size",
+          "D": "Weigh one to be sure",
+          "M": "Get everyone rolling together",
+          "F": "Go fast, each one different"
+        }
+      ],
+      [
+        "The oven's on. You...",
+        {
+          "A": "Set the timer to the minute",
+          "D": "Stare through the glass non-stop",
+          "M": "Use the time to set the table",
+          "F": "Am already washing the bowl"
+        }
+      ],
+      [
+        "First batch is out. You think:",
+        {
+          "A": "\"Exactly as planned\"",
+          "D": "\"Are they cooked inside?\"",
+          "M": "\"Come quick, they're hot!\"",
+          "F": "\"Right, next batch\""
+        }
+      ],
+      [
+        "Someone says \"my grandma's were better\". You...",
+        {
+          "A": "Ask for her recipe to write down",
+          "D": "Want to know which cheese she used",
+          "M": "Invite grandma to the next snack",
+          "F": "Offer them another, still warm"
+        }
+      ],
+      [
+        "Your biggest flaw in the kitchen:",
+        {
+          "A": "I plan so much the snack runs late",
+          "D": "I keep opening the oven to check",
+          "M": "I do so much I forget the timer",
+          "F": "I take them out a bit early"
+        }
+      ],
+      [
+        "There's dough left over. You...",
+        {
+          "A": "Freeze it in portions for next time",
+          "D": "Note how much the recipe made",
+          "M": "Already plan another coffee afternoon",
+          "F": "Bake it all and done"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "做芝士面包球时你是哪个泡泡？",
+    "lead": "面团在手，烤箱已开。你是哪种烘焙达人？",
+    "T": {
+      "A": [
+        "建筑师",
+        "还没开木薯粉，你就把材料全摆好了。",
+        "对你来说，好吃的芝士球从认真读配方开始。你称好每样材料、提前预热烤箱，连一盘能放几个都算好了。所以你烤的每一批都一模一样。",
+        "第一次就把配方做对。",
+        "配方读太久，牛奶都凉了。",
+        "先把东西摆好，再开始搅。"
+      ],
+      "D": [
+        "侦探",
+        "没有一个面包球能不被你偷看就出炉。",
+        "你会检查面团状态、外皮颜色，还有奶酪对不对。你会掰开一个看看里面是不是空心的。正因为有你，没人吃到没熟的面团。",
+        "知道出炉的精确时机。",
+        "老开烤箱门，温度一直上不去。",
+        "等等，我掰开一个看看。"
+      ],
+      "M": [
+        "指挥家",
+        "你一边揉面团，一边煮咖啡，一边跟大家聊天。",
+        "面团醒着的时候，你已经煮好咖啡、摆好桌子、叫齐了家人。你的厨房里所有事同时进行，面包球在聊天声中出炉。",
+        "把一盘面包球变成大家的下午茶。",
+        "聊着聊着忘了定时器。",
+        "谁帮我开下烤箱？我在煮咖啡！"
+      ],
+      "F": [
+        "终结者",
+        "好吃的芝士球，就是已经上桌的芝士球。",
+        "你不浪费时间搓完美的小球。快速搓好、进烤箱、趁热上桌。别人还在争用哪种奶酪，你已经烤第二盘了。",
+        "让点心快速上桌。",
+        "搓出来的球大小各不相同。",
+        "金黄了？那就好了！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据厨房的需要切换角色：该照配方时照配方，该检查时检查，家里人多时什么都管，大家饿了就直接上桌。",
+        "成为此刻厨房最需要的人。",
+        "别人不知道该给你配方还是烤盘。",
+        "看情况。几个人吃？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢照着配方来。",
+      "D": "你不检查就不让东西出炉。",
+      "M": "你在厨房能同时照顾一千件事。",
+      "F": "大家饿了，你就直接上桌。"
+    },
+    "Q": [
+      [
+        "面团全粘在手上了。你……",
+        {
+          "A": "重新读配方",
+          "D": "检查哪里量错了",
+          "M": "边聊边找人帮忙",
+          "F": "照样搓下去"
+        }
+      ],
+      [
+        "开始之前，你会……",
+        {
+          "A": "把材料全部称好摆好",
+          "D": "把木薯粉包装看两遍",
+          "M": "先煮咖啡、放音乐",
+          "F": "直接上手揉面"
+        }
+      ],
+      [
+        "搓面包球的时候，你……",
+        {
+          "A": "每个都搓得一样大",
+          "D": "称一个看看对不对",
+          "M": "叫大家一起来搓",
+          "F": "搓得飞快，个个不一样"
+        }
+      ],
+      [
+        "烤箱开着。你……",
+        {
+          "A": "定时器设得分秒不差",
+          "D": "一直隔着玻璃盯着看",
+          "M": "趁机去摆桌子",
+          "F": "已经在洗盆了"
+        }
+      ],
+      [
+        "第一盘出炉了。你心想：",
+        {
+          "A": "“和计划的一模一样”",
+          "D": "“里面熟了吗？”",
+          "M": "“快来，还热着！”",
+          "F": "“好，下一盘”"
+        }
+      ],
+      [
+        "有人说“我奶奶做的更好吃”。你……",
+        {
+          "A": "请他把奶奶的配方告诉你",
+          "D": "想知道奶奶用的哪种奶酪",
+          "M": "邀请奶奶来下次下午茶",
+          "F": "再递他一个热乎的"
+        }
+      ],
+      [
+        "你在厨房最大的毛病：",
+        {
+          "A": "计划太多，点心上得晚",
+          "D": "总开烤箱检查",
+          "M": "事情太多，忘了定时器",
+          "F": "总是早一点出炉"
+        }
+      ],
+      [
+        "面团剩下了。你……",
+        {
+          "A": "分份冷冻，下次用",
+          "D": "记下这个配方能做多少",
+          "M": "马上约下一次下午茶",
+          "F": "全烤了，完事"
+        }
+      ]
+    ]
+  }
+}

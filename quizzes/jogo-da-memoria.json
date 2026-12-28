@@ -1,0 +1,384 @@
+{
+  "slug": "jogo-da-memoria",
+  "criado_em": "2026-12-28",
+  "categoria": "jogos",
+  "mascote": "A",
+  "pt": {
+    "titulo": "Que bolha você é no jogo da memória?",
+    "lead": "Cartas viradas pra baixo, todo mundo concentrado. Como você joga?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você tem um mapa mental de cada carta da mesa.",
+        "Pra você, jogo da memória é estratégia. Você vira as cartas em ordem, guarda a posição de cada uma e só arrisca quando tem certeza. Por isso suas jogadas parecem ensaiadas.",
+        "Montar um mapa da mesa na cabeça.",
+        "Pensar tanto que o pessoal pede pra você jogar logo.",
+        "Calma, eu sei onde tá o outro gato."
+      ],
+      "D": [
+        "O Detetive",
+        "Você lembra até a carta que o outro virou sem querer.",
+        "Você presta atenção em cada carta que alguém vira, inclusive nas dos outros. Nada passa batido: você sabe quem errou, onde e quando. Com você na mesa, ninguém esconde par.",
+        "Não deixar nenhuma carta passar despercebida.",
+        "Conferir tanto que a sua vez demora.",
+        "Essa carta já saiu ali no canto, ó."
+      ],
+      "M": [
+        "O Maestro",
+        "Você joga, explica a regra e anima a mesa ao mesmo tempo.",
+        "Você embaralha, distribui, ensina o primo mais novo e ainda conta os pontos de todo mundo. Enquanto joga, mantém a mesa rindo e ninguém fica de fora.",
+        "Fazer todo mundo querer jogar mais uma.",
+        "Conversar tanto que esquece onde tava a carta.",
+        "Quem é o próximo? E quem tá ganhando?"
+      ],
+      "F": [
+        "O Finalizador",
+        "Você vira a carta sem pensar duas vezes.",
+        "Você não perde tempo calculando. Vira, arrisca, acerta ou erra, e passa a vez. O jogo anda rápido com você, e de vez em quando você acha um par por pura intuição.",
+        "Manter o jogo andando.",
+        "Arriscar antes de lembrar.",
+        "Vou nessa aqui. Achei!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de estilo conforme a partida pede: faz estratégia quando a mesa tá cheia, presta atenção quando tá apertado, anima quando o pessoal tá parado e arrisca quando é a hora.",
+        "Ser o jogador que a partida precisa.",
+        "Ninguém conseguir prever sua próxima jogada.",
+        "Depende. Quantos pares faltam?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de jogar com estratégia.",
+      "D": "você não deixa nenhuma carta passar.",
+      "M": "você cuida da mesa inteira enquanto joga.",
+      "F": "na hora certa, você arrisca e acerta."
+    },
+    "Q": [
+      [
+        "Você vira uma carta e esquece onde tava o par. Você...",
+        {
+          "A": "Recapitulo as jogadas",
+          "D": "Fico encarando a mesa",
+          "M": "Pergunto pra mesa",
+          "F": "Viro qualquer uma"
+        }
+      ],
+      [
+        "Antes de começar, você...",
+        {
+          "A": "Pensa numa ordem pra virar as cartas",
+          "D": "Confere se não tem carta marcada ou dobrada",
+          "M": "Explica as regras pra todo mundo",
+          "F": "Já quer que alguém comece"
+        }
+      ],
+      [
+        "O outro jogador virou uma carta. Você...",
+        {
+          "A": "Guardo a posição no meu mapa mental",
+          "D": "Repito baixinho onde ela tá",
+          "M": "Comento a jogada e animo a mesa",
+          "F": "Nem vi, tava pensando na minha vez"
+        }
+      ],
+      [
+        "Faltam só 4 pares. Você...",
+        {
+          "A": "Já sei exatamente a sequência",
+          "D": "Confiro mentalmente cada posição",
+          "M": "Faço suspense pra mesa toda",
+          "F": "Viro rápido e acabo logo"
+        }
+      ],
+      [
+        "Alguém acha 3 pares seguidos. Você pensa:",
+        {
+          "A": "\"Preciso ajustar minha estratégia\"",
+          "D": "\"Será que ele tava espiando?\"",
+          "M": "\"Que jogada! Aplausos!\"",
+          "F": "\"Minha vez, minha vez\""
+        }
+      ],
+      [
+        "Sua criança favorita da família te desafia. Você...",
+        {
+          "A": "Jogo sério, mas explico a estratégia",
+          "D": "Presto atenção em tudo que ela vira",
+          "M": "Transformo num campeonato da família",
+          "F": "Jogo rápido e deixo ela se divertir"
+        }
+      ],
+      [
+        "Seu maior defeito no jogo:",
+        {
+          "A": "Penso tanto que a vez demora",
+          "D": "Fico de olho nas cartas dos outros",
+          "M": "Falo tanto que esqueço a carta",
+          "F": "Arrisco antes de lembrar"
+        }
+      ],
+      [
+        "Acabou a partida. Você...",
+        {
+          "A": "Analiso onde poderia ter jogado melhor",
+          "D": "Confiro se a contagem de pares tá certa",
+          "M": "Já chamo todo mundo pra revanche",
+          "F": "Guardo as cartas e pronto"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble at a memory game?",
+    "lead": "Cards face down, everyone concentrating. How do you play?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You have a mental map of every card on the table.",
+        "For you, a memory game is pure strategy. You flip cards in order, remember where each one is and only take a risk when you're sure. That's why your moves look rehearsed.",
+        "Building a map of the table in your head.",
+        "Thinking so long everyone tells you to just go.",
+        "Relax, I know where the other cat is."
+      ],
+      "D": [
+        "The Detective",
+        "You remember even the card someone flipped by accident.",
+        "You watch every card anyone turns over, other people's included. Nothing gets past you: you know who missed, where and when. With you at the table, no pair stays hidden.",
+        "Not letting a single card go unnoticed.",
+        "Double-checking so long your turn drags.",
+        "That one already came up over in the corner."
+      ],
+      "M": [
+        "The Maestro",
+        "You play, explain the rules and liven up the table at once.",
+        "You shuffle, deal, teach your youngest cousin and keep everyone's score. While you play, the whole table is laughing and nobody feels left out.",
+        "Making everyone want one more round.",
+        "Chatting so much you forget where the card was.",
+        "Whose turn is it? And who's winning?"
+      ],
+      "F": [
+        "The Finisher",
+        "You flip the card without a second thought.",
+        "You don't waste time calculating. Flip, guess, hit or miss, next turn. The game moves fast with you, and now and then you find a pair on pure instinct.",
+        "Keeping the game moving.",
+        "Guessing before remembering.",
+        "Going with this one. Got it!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch styles as the game needs: strategy when the table's full, sharp focus when it's close, energy when things go quiet and a bold guess when it's time.",
+        "Being the player the game needs.",
+        "Nobody being able to predict your next move.",
+        "Depends. How many pairs are left?"
+      ]
+    },
+    "S2": {
+      "A": "you still like playing with a strategy.",
+      "D": "you don't let a single card slip by.",
+      "M": "you look after the whole table while you play.",
+      "F": "when it counts, you guess and get it right."
+    },
+    "Q": [
+      [
+        "You flip a card and forget where its pair was. You...",
+        {
+          "A": "Replay the moves in my head",
+          "D": "Stare hard at the table",
+          "M": "Ask the table",
+          "F": "Flip any card"
+        }
+      ],
+      [
+        "Before the game starts, you...",
+        {
+          "A": "Plan an order for flipping cards",
+          "D": "Check no cards are marked or bent",
+          "M": "Explain the rules to everyone",
+          "F": "Just want someone to start"
+        }
+      ],
+      [
+        "Another player flips a card. You...",
+        {
+          "A": "Add its spot to my mental map",
+          "D": "Whisper its position to myself",
+          "M": "Comment on the move and cheer the table",
+          "F": "Didn't see, I was planning my turn"
+        }
+      ],
+      [
+        "Only 4 pairs left. You...",
+        {
+          "A": "Already know the exact sequence",
+          "D": "Run through each position in my head",
+          "M": "Build suspense for the whole table",
+          "F": "Flip fast and finish it"
+        }
+      ],
+      [
+        "Someone finds 3 pairs in a row. You think:",
+        {
+          "A": "\"I need to adjust my strategy\"",
+          "D": "\"Were they peeking?\"",
+          "M": "\"What a move! Round of applause!\"",
+          "F": "\"My turn, my turn\""
+        }
+      ],
+      [
+        "Your favourite kid in the family challenges you. You...",
+        {
+          "A": "Play properly, but explain my strategy",
+          "D": "Watch every card they flip",
+          "M": "Turn it into a family tournament",
+          "F": "Play fast and let them have fun"
+        }
+      ],
+      [
+        "Your biggest flaw at the game:",
+        {
+          "A": "I think so long my turn drags",
+          "D": "I watch everyone else's cards",
+          "M": "I talk so much I forget the card",
+          "F": "I guess before I remember"
+        }
+      ],
+      [
+        "The game's over. You...",
+        {
+          "A": "Work out where I could have played better",
+          "D": "Check the pair count is right",
+          "M": "Call everyone for a rematch",
+          "F": "Put the cards away and that's that"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "玩记忆翻牌时你是哪个泡泡？",
+    "lead": "牌面朝下，大家都很专注。你会怎么玩？",
+    "T": {
+      "A": [
+        "建筑师",
+        "桌上每张牌的位置，你脑子里都有一张地图。",
+        "对你来说，记忆翻牌就是策略游戏。你按顺序翻牌，记住每张牌的位置，有把握才出手。所以你的每一步都像排练过。",
+        "在脑子里画出整张桌子的地图。",
+        "想太久，大家催你快点。",
+        "别急，我知道另一只猫在哪。"
+      ],
+      "D": [
+        "侦探",
+        "连别人不小心翻开的牌你都记得。",
+        "每个人翻的每张牌你都盯着，包括别人的。什么都逃不过你：谁翻错了、在哪、什么时候。有你在桌上，没有一对牌藏得住。",
+        "不放过任何一张牌。",
+        "检查太久，轮到你时拖拖拉拉。",
+        "那张牌刚才在角落出现过。"
+      ],
+      "M": [
+        "指挥家",
+        "你一边玩，一边讲规则，一边活跃气氛。",
+        "你洗牌、发牌、教最小的表弟玩，还帮所有人记分。你玩的时候，整桌人都在笑，没人被冷落。",
+        "让大家都想再来一局。",
+        "聊太多，忘了牌在哪。",
+        "轮到谁了？谁领先？"
+      ],
+      "F": [
+        "终结者",
+        "你翻牌从不犹豫。",
+        "你不浪费时间计算。翻牌、猜、对或错，下一个。有你在，游戏节奏飞快，偶尔还能凭直觉翻出一对。",
+        "让游戏一直进行下去。",
+        "还没想起来就先猜了。",
+        "就这张了。找到了！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据牌局的需要切换风格：牌多时讲策略，比分接近时全神贯注，冷场时活跃气氛，该冒险时就大胆一猜。",
+        "成为这局游戏最需要的玩家。",
+        "没人能猜到你的下一步。",
+        "看情况。还剩几对？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢有策略地玩。",
+      "D": "你不会放过任何一张牌。",
+      "M": "你边玩边照顾整桌人。",
+      "F": "关键时刻，你一猜就中。"
+    },
+    "Q": [
+      [
+        "你翻开一张牌，忘了另一张在哪。你……",
+        {
+          "A": "在脑子里回放",
+          "D": "死死盯着桌子",
+          "M": "问问大家",
+          "F": "随便翻一张"
+        }
+      ],
+      [
+        "开局之前，你会……",
+        {
+          "A": "想好翻牌的顺序",
+          "D": "检查有没有做了记号或折角的牌",
+          "M": "给大家讲规则",
+          "F": "只想赶紧有人先开始"
+        }
+      ],
+      [
+        "别的玩家翻了一张牌。你……",
+        {
+          "A": "把位置记进脑内地图",
+          "D": "小声念出它的位置",
+          "M": "点评一下，给大家打气",
+          "F": "没看见，我在想自己怎么翻"
+        }
+      ],
+      [
+        "只剩4对了。你……",
+        {
+          "A": "早就知道该怎么翻",
+          "D": "在脑子里核对每个位置",
+          "M": "给全桌制造悬念",
+          "F": "飞快翻完结束"
+        }
+      ],
+      [
+        "有人连续翻出3对。你心想：",
+        {
+          "A": "“我得调整策略了”",
+          "D": "“他是不是偷看了？”",
+          "M": "“漂亮！鼓掌！”",
+          "F": "“轮到我了，轮到我了”"
+        }
+      ],
+      [
+        "家里你最疼的小朋友向你挑战。你……",
+        {
+          "A": "认真玩，但会讲解策略",
+          "D": "盯着他翻的每张牌",
+          "M": "办成家庭锦标赛",
+          "F": "玩得快，让他玩得开心"
+        }
+      ],
+      [
+        "你玩这个游戏最大的毛病：",
+        {
+          "A": "想太久，轮到我时很慢",
+          "D": "老盯着别人的牌",
+          "M": "说太多话，忘了牌",
+          "F": "还没想起就先猜"
+        }
+      ],
+      [
+        "一局结束了。你……",
+        {
+          "A": "分析哪里能玩得更好",
+          "D": "核对配对数算得对不对",
+          "M": "马上叫大家再来一局",
+          "F": "把牌收好，完事"
+        }
+      ]
+    ]
+  }
+}

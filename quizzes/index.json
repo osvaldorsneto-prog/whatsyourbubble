@@ -1,6 +1,42 @@
 {
  "quizzes": [
   {
+   "slug": "pao-de-queijo",
+   "url": "/q/?s=pao-de-queijo",
+   "criado_em": "2026-12-28",
+   "categoria": "comida",
+   "mascote": "F",
+   "titulo": {
+    "pt": "Que bolha você é fazendo pão de queijo?",
+    "en": "What's your bubble making cheese bread?",
+    "zh": "做芝士面包球时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "mensagem-errada",
+   "url": "/q/?s=mensagem-errada",
+   "criado_em": "2026-12-28",
+   "categoria": "celular",
+   "mascote": "D",
+   "titulo": {
+    "pt": "Que bolha você é com a mensagem no grupo errado?",
+    "en": "What's your bubble sending to the wrong chat?",
+    "zh": "消息发错群时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "jogo-da-memoria",
+   "url": "/q/?s=jogo-da-memoria",
+   "criado_em": "2026-12-28",
+   "categoria": "jogos",
+   "mascote": "A",
+   "titulo": {
+    "pt": "Que bolha você é no jogo da memória?",
+    "en": "What's your bubble at a memory game?",
+    "zh": "玩记忆翻牌时你是哪个泡泡？"
+   }
+  },
+  {
    "slug": "virada-do-ano",
    "url": "/q/?s=virada-do-ano",
    "criado_em": "2026-12-27",
