@@ -1,0 +1,384 @@
+{
+  "slug": "sala-de-reuniao",
+  "criado_em": "2026-12-29",
+  "categoria": "trabalho",
+  "mascote": "A",
+  "pt": {
+    "titulo": "Que bolha você é na sala de reunião?",
+    "lead": "Toda reunião tem os mesmos 4 tipos de gente. Qual deles é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você reservou a sala, a pauta e o horário antes de todo mundo.",
+        "Pra você, reunião boa já entra na sala com pauta, tempo de cada assunto e próximo passo. Por isso as suas reuniões terminam no horário (às vezes até antes).",
+        "Transformar uma conversa solta numa reunião com começo, meio e fim.",
+        "Gastar mais tempo na pauta do que na reunião.",
+        "Item 3 de 5. Estamos no horário."
+      ],
+      "D": [
+        "O Detetive",
+        "Você lembra exatamente o que foi combinado na reunião passada.",
+        "Você confere a ata, o número e se aquele prazo faz sentido mesmo. Nenhum \"tá tudo certo\" passa sem uma pergunta sua. É por sua causa que ninguém decide nada no chute.",
+        "Achar o detalhe que muda a decisão.",
+        "Fazer tanta pergunta que a reunião ganha um segundo tempo.",
+        "Só pra confirmar: esse número é de qual mês?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você cuida do projetor, da chamada online e do café ao mesmo tempo.",
+        "Você conecta quem tá na sala com quem tá na tela, passa a palavra, segura o tempo e ainda lembra quem não falou. A reunião flui porque você tá regendo tudo.",
+        "Fazer todo mundo participar sem ninguém perceber que você está organizando.",
+        "Abrir tanta frente que a reunião vira três reuniões.",
+        "Fulano, você tá no mudo. Enquanto isso, vamos pro próximo?"
+      ],
+      "F": [
+        "O Finalizador",
+        "Reunião boa é a que termina com alguém fazendo alguma coisa.",
+        "Você não aguenta reunião pra marcar outra reunião. Quando a conversa dá voltas, você pergunta quem faz o quê e até quando. E todo mundo sai da sala com tarefa.",
+        "Transformar conversa em decisão.",
+        "Decidir antes de todo mundo terminar de falar.",
+        "Então fechou: quem faz e pra quando?"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a reunião pede: planeja quando tá bagunçado, confere quando o número parece estranho, rege quando tem gente demais e fecha quando é hora.",
+        "Ser o que a reunião precisa naquele momento.",
+        "Ninguém saber se você veio apresentar ou só ouvir.",
+        "Depende. Qual é o objetivo dessa reunião?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de uma boa pauta.",
+      "D": "você não deixa um número passar sem conferir.",
+      "M": "você cuida de mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você corta o papo e decide."
+    },
+    "Q": [
+      [
+        "A sala que você reservou tá ocupada. E agora?",
+        {
+          "A": "Mostro a reserva no calendário",
+          "D": "Confiro se reservei mesmo",
+          "M": "Acho outra sala e aviso todos",
+          "F": "Faço a reunião no corredor"
+        }
+      ],
+      [
+        "Cinco minutos antes da reunião, você...",
+        {
+          "A": "Revejo a pauta e o tempo de cada assunto",
+          "D": "Releio a ata da reunião passada",
+          "M": "Ligo o projetor, testo o som e abro a chamada",
+          "F": "Pego um café e entro na hora"
+        }
+      ],
+      [
+        "O projetor não reconhece o seu notebook. Você...",
+        {
+          "A": "Já tinha a apresentação num pendrive",
+          "D": "Testo cabo por cabo pra achar o problema",
+          "M": "Peço pra alguém compartilhar a tela e sigo",
+          "F": "Viro o notebook pra sala e apresento assim"
+        }
+      ],
+      [
+        "Seu papel na reunião é...",
+        {
+          "A": "Quem fez a pauta",
+          "D": "Quem anota e confere tudo",
+          "M": "Quem passa a palavra e cuida do tempo",
+          "F": "Quem pergunta \"e quem faz o quê?\""
+        }
+      ],
+      [
+        "Alguém fala \"isso é rapidinho\". Você pensa:",
+        {
+          "A": "\"Então tem que caber nos 5 minutos que sobraram\"",
+          "D": "\"Rapidinho mesmo? Mostra os números\"",
+          "M": "\"Beleza, já anoto e chamo quem precisa\"",
+          "F": "\"Ótimo, decide agora\""
+        }
+      ],
+      [
+        "Metade das pessoas está on-line e a internet trava. Você...",
+        {
+          "A": "Já tinha mandado o material antes por e-mail",
+          "D": "Pergunto quem ainda tá ouvindo",
+          "M": "Repito o resumo pra quem voltou e sigo",
+          "F": "Combino de mandar tudo por escrito e encerro"
+        }
+      ],
+      [
+        "Seu maior defeito em reunião:",
+        {
+          "A": "Fazer pauta até pra reunião de 10 minutos",
+          "D": "Perguntar \"mas e se...\" mais uma vez",
+          "M": "Puxar três assuntos ao mesmo tempo",
+          "F": "Encerrar antes de todo mundo falar"
+        }
+      ],
+      [
+        "A reunião acabou. Você...",
+        {
+          "A": "Mando o resumo com os próximos passos",
+          "D": "Confiro se a ata ficou igual ao que foi dito",
+          "M": "Já marco a próxima com todo mundo",
+          "F": "Saio direto pra fazer a minha parte"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble in the meeting room?",
+    "lead": "Every meeting has the same 4 kinds of people. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You booked the room, the agenda and the time before anyone else.",
+        "For you, a good meeting walks in with an agenda, a time slot for each topic and a next step. That's why your meetings finish on time (sometimes early).",
+        "Turning a loose chat into a meeting with a beginning, middle and end.",
+        "Spending longer on the agenda than on the meeting.",
+        "Item 3 of 5. We're on schedule."
+      ],
+      "D": [
+        "The Detective",
+        "You remember exactly what was agreed last time.",
+        "You check the minutes, the figures and whether that deadline really adds up. No \"it's all fine\" gets past you without a question. Thanks to you, nobody decides on a guess.",
+        "Spotting the detail that changes the decision.",
+        "Asking so many questions the meeting goes into extra time.",
+        "Just to confirm: which month is that figure from?"
+      ],
+      "M": [
+        "The Maestro",
+        "You handle the projector, the video call and the coffee at once.",
+        "You connect the people in the room with the people on screen, pass the mic, watch the clock and still notice who hasn't spoken. The meeting flows because you're conducting it.",
+        "Getting everyone involved without them noticing you're running it.",
+        "Opening so many threads one meeting turns into three.",
+        "You're on mute. Meanwhile, shall we move on?"
+      ],
+      "F": [
+        "The Finisher",
+        "A good meeting ends with someone actually doing something.",
+        "You can't stand meetings to plan more meetings. When the talk goes in circles, you ask who's doing what and by when. And everyone leaves with a task.",
+        "Turning talk into decisions.",
+        "Deciding before everyone has finished talking.",
+        "Right, done: who's doing it and by when?"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the meeting needs: you plan when it's messy, check when a number looks odd, conduct when there are too many people and wrap up when it's time.",
+        "Being whatever the meeting needs right now.",
+        "Nobody knowing whether you came to present or just listen.",
+        "Depends. What's this meeting actually for?"
+      ]
+    },
+    "S2": {
+      "A": "you still love a good agenda.",
+      "D": "you never let a number slip past unchecked.",
+      "M": "you juggle a thousand things at once.",
+      "F": "when it counts, you cut the chat and decide."
+    },
+    "Q": [
+      [
+        "Someone's in the room you booked. Now what?",
+        {
+          "A": "Show them my booking",
+          "D": "Check I really booked it",
+          "M": "Find another room, tell everyone",
+          "F": "Hold the meeting in the hallway"
+        }
+      ],
+      [
+        "Five minutes before the meeting, you...",
+        {
+          "A": "Go over the agenda and the time for each topic",
+          "D": "Reread the notes from last time",
+          "M": "Switch on the projector, test the sound, open the call",
+          "F": "Grab a coffee and walk in on the dot"
+        }
+      ],
+      [
+        "The projector won't recognise your laptop. You...",
+        {
+          "A": "Already had the slides on a USB stick",
+          "D": "Test every cable to find the problem",
+          "M": "Ask someone else to share their screen and carry on",
+          "F": "Turn the laptop round and present like that"
+        }
+      ],
+      [
+        "Your role in the meeting is...",
+        {
+          "A": "The one who wrote the agenda",
+          "D": "The one taking notes and checking everything",
+          "M": "The one passing the mic and watching the clock",
+          "F": "The one asking \"so who's doing what?\""
+        }
+      ],
+      [
+        "Someone says \"this'll be quick\". You think:",
+        {
+          "A": "\"Then it has to fit in the 5 minutes we've got left\"",
+          "D": "\"Quick? Show me the numbers\"",
+          "M": "\"Fine, I'll note it and loop in who's needed\"",
+          "F": "\"Great, decide now\""
+        }
+      ],
+      [
+        "Half the people are online and the connection freezes. You...",
+        {
+          "A": "Already emailed the material beforehand",
+          "D": "Ask who can still hear us",
+          "M": "Recap for whoever's back and keep going",
+          "F": "Agree to send it all in writing and wrap up"
+        }
+      ],
+      [
+        "Your biggest flaw in meetings:",
+        {
+          "A": "Making an agenda even for a 10-minute catch-up",
+          "D": "Asking \"but what if...\" one more time",
+          "M": "Raising three topics at once",
+          "F": "Wrapping up before everyone's had their say"
+        }
+      ],
+      [
+        "The meeting's over. You...",
+        {
+          "A": "Send a summary with the next steps",
+          "D": "Check the notes match what was actually said",
+          "M": "Book the next one with everyone",
+          "F": "Head straight off to do my part"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "在会议室里你是哪个泡泡？",
+    "lead": "每场会议都有同样的4种人。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "会议室、议程和时间，你总是第一个订好。",
+        "对你来说，好的会议一进门就有议程、每个话题的时间和下一步安排。所以你开的会总能准时结束，有时还会提前。",
+        "把随便聊聊变成有头有尾的会议。",
+        "写议程的时间比开会还长。",
+        "第3项，共5项。时间刚好。"
+      ],
+      "D": [
+        "侦探",
+        "上次会议说定了什么，你记得一清二楚。",
+        "你会核对会议纪要、数字，还有那个截止日期到底靠不靠谱。谁说一句“都没问题”，你都要问一句。有你在，没人能拍脑袋做决定。",
+        "找到能改变决定的那个细节。",
+        "问题太多，会议进入加时赛。",
+        "确认一下：这个数字是哪个月的？"
+      ],
+      "M": [
+        "指挥家",
+        "投影、线上会议和咖啡，你一个人同时搞定。",
+        "你把会议室里的人和屏幕上的人连在一起，传话筒、控时间，还记得谁还没发言。会议顺畅，是因为你在指挥。",
+        "让每个人都参与进来，还没人发现是你在安排。",
+        "话题开太多，一个会变成三个会。",
+        "你开着静音呢。我们先进入下一项？"
+      ],
+      "F": [
+        "终结者",
+        "好的会议，结束时总有人真的去做事。",
+        "你最受不了开会是为了约下一次会。话题一绕圈，你就问谁来做、什么时候交。每个人走出会议室都带着任务。",
+        "把讨论变成决定。",
+        "别人还没说完，你已经拍板了。",
+        "那就定了：谁来做，什么时候交？"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据会议的需要切换角色：乱的时候做规划，数字奇怪时去核对，人多时来指挥，该收尾时就收尾。",
+        "成为此刻会议最需要的人。",
+        "没人知道你是来汇报还是来旁听的。",
+        "看情况。这个会到底要解决什么？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢一份好议程。",
+      "D": "你不会让任何数字不经核对就过关。",
+      "M": "你能同时照顾一千件事。",
+      "F": "关键时刻，你停止闲聊直接拍板。"
+    },
+    "Q": [
+      [
+        "你订的会议室被别人占了。怎么办？",
+        {
+          "A": "给他们看我的预订",
+          "D": "先查查我是不是真订了",
+          "M": "找间新的，通知大家",
+          "F": "直接在走廊开会"
+        }
+      ],
+      [
+        "开会前五分钟，你……",
+        {
+          "A": "再过一遍议程和每项的时间",
+          "D": "重读上次的会议纪要",
+          "M": "开投影、试声音、连好线上会议",
+          "F": "端杯咖啡，准点进场"
+        }
+      ],
+      [
+        "投影仪识别不了你的电脑。你……",
+        {
+          "A": "早就把PPT存进了U盘",
+          "D": "一根线一根线地排查问题",
+          "M": "让别人共享屏幕，继续开",
+          "F": "把电脑转过来对着大家讲"
+        }
+      ],
+      [
+        "你在会议中的角色是……",
+        {
+          "A": "写议程的那个人",
+          "D": "记录并核对一切的那个人",
+          "M": "传话筒、控时间的那个人",
+          "F": "问“那谁来做什么？”的那个人"
+        }
+      ],
+      [
+        "有人说“这个很快”。你心想：",
+        {
+          "A": "“那就得在剩下的5分钟里讲完”",
+          "D": "“真的很快？把数据拿出来”",
+          "M": "“好，我记下来，叫上相关的人”",
+          "F": "“太好了，现在就定”"
+        }
+      ],
+      [
+        "一半人在线上，网络突然卡住。你……",
+        {
+          "A": "早就提前把资料发邮件了",
+          "D": "问还有谁听得见",
+          "M": "给重新连上的人简单复述，继续",
+          "F": "约好书面同步，直接散会"
+        }
+      ],
+      [
+        "你开会时最大的毛病：",
+        {
+          "A": "十分钟的小会也要写议程",
+          "D": "又问了一次“万一……呢？”",
+          "M": "同时抛出三个话题",
+          "F": "大家还没说完就宣布散会"
+        }
+      ],
+      [
+        "会议结束了。你……",
+        {
+          "A": "发一份带下一步安排的总结",
+          "D": "核对纪要和实际说的是否一致",
+          "M": "马上和大家约好下一次",
+          "F": "直接去做自己那部分"
+        }
+      ]
+    ]
+  }
+}

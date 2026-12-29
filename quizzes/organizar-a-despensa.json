@@ -1,0 +1,384 @@
+{
+  "slug": "organizar-a-despensa",
+  "criado_em": "2026-12-29",
+  "categoria": "casa",
+  "mascote": "D",
+  "pt": {
+    "titulo": "Que bolha você é ao organizar a despensa?",
+    "lead": "Toda despensa bagunçada tem os mesmos 4 tipos de gente. Qual deles é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você desenha o mapa da despensa antes de tirar o primeiro pacote.",
+        "Pra você, despensa organizada começa com um sistema: prateleira de massas, prateleira de lanches, potes iguais e etiqueta em tudo. Depois que você arruma, qualquer um acha o que precisa.",
+        "Criar uma ordem que dura meses.",
+        "Comprar potes antes de saber o que vai dentro.",
+        "Grãos em cima, molhos embaixo. Sem exceção."
+      ],
+      "D": [
+        "O Detetive",
+        "Você confere a validade de cada pacote, um por um.",
+        "Você acha o fermento vencido, o biscoito esquecido e o terceiro pacote de café aberto. Nada passa pelo seu olhar sem ser conferido. Por sua causa ninguém come nada estragado.",
+        "Descobrir o que está escondido no fundo da prateleira.",
+        "Ler tanto rótulo que a arrumação não termina hoje.",
+        "Quem abriu esse arroz e não fechou?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você arruma a despensa, faz a lista e planeja o jantar junto.",
+        "Enquanto tira tudo da prateleira, você já anota o que falta, separa o que vai virar janta e chama alguém pra ajudar. Você transforma uma arrumação numa operação completa.",
+        "Resolver três coisas da casa de uma vez.",
+        "Espalhar tanta coisa pela cozinha que ninguém consegue passar.",
+        "Já que tô aqui, alguém vê se tem ovo?"
+      ],
+      "F": [
+        "O Finalizador",
+        "Despensa arrumada é despensa com a porta fechando.",
+        "Você não perde tempo com etiqueta nem com pote combinando. Junta o que é igual, joga fora o que venceu e fecha a porta. Em vinte minutos tá resolvido.",
+        "Terminar a arrumação no mesmo dia.",
+        "Juntar três tipos de macarrão no mesmo pote.",
+        "Coube? Então tá arrumado."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a despensa pede: cria sistema quando tá um caos, confere quando tem coisa velha, organiza todo mundo quando é mutirão e fecha a porta quando cansa.",
+        "Ser o que a despensa precisa naquele momento.",
+        "Ninguém saber em que lugar você guardou o açúcar.",
+        "Depende. A gente tem quanto tempo?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo no lugar certo.",
+      "D": "você não deixa nada passar sem conferir.",
+      "M": "você cuida de mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você junta tudo e fecha a porta."
+    },
+    "Q": [
+      [
+        "Você acha 3 pacotes de café abertos na despensa. E agora?",
+        {
+          "A": "Crio potes com etiqueta",
+          "D": "Vejo qual abriu primeiro",
+          "M": "Junto tudo e faço a lista do mercado",
+          "F": "Junto num pote só e pronto"
+        }
+      ],
+      [
+        "Antes de começar a arrumar, você...",
+        {
+          "A": "Desenho onde cada coisa vai ficar",
+          "D": "Separo uma área só pra conferir validade",
+          "M": "Ponho uma música e chamo alguém pra ajudar",
+          "F": "Tiro tudo da prateleira de uma vez"
+        }
+      ],
+      [
+        "Lá no fundo aparece um pote sem rótulo. Você...",
+        {
+          "A": "Já penso em qual prateleira ele deveria estar",
+          "D": "Cheiro, olho e tento descobrir o que é",
+          "M": "Pergunto no grupo da casa quem guardou aquilo",
+          "F": "Se ninguém sabe o que é, vai embora"
+        }
+      ],
+      [
+        "Seu papel no mutirão da despensa é...",
+        {
+          "A": "Quem decide onde fica cada coisa",
+          "D": "Quem confere a validade de tudo",
+          "M": "Quem distribui as tarefas e faz a lista",
+          "F": "Quem leva o lixo e fecha a porta"
+        }
+      ],
+      [
+        "Alguém diz \"isso aqui ainda tá bom\". Você pensa:",
+        {
+          "A": "\"Tá bom, mas tá no lugar errado\"",
+          "D": "\"Deixa eu ver a data primeiro\"",
+          "M": "\"Então já vira o almoço de amanhã\"",
+          "F": "\"Ótimo, menos uma coisa pra decidir\""
+        }
+      ],
+      [
+        "Os potes acabaram no meio da arrumação. Você...",
+        {
+          "A": "Já tinha contado quantos ia precisar",
+          "D": "Vejo se dá pra reaproveitar algum vidro",
+          "M": "Mando alguém comprar enquanto sigo arrumando",
+          "F": "Uso as embalagens originais mesmo"
+        }
+      ],
+      [
+        "Seu maior defeito arrumando a despensa:",
+        {
+          "A": "Etiquetar até o pote de sal",
+          "D": "Ler o rótulo de tudo",
+          "M": "Começar a cozinhar no meio da arrumação",
+          "F": "Enfiar tudo e torcer pra porta fechar"
+        }
+      ],
+      [
+        "Despensa pronta. Você...",
+        {
+          "A": "Tiro foto pra todo mundo manter assim",
+          "D": "Faço a lista do que venceu pra não comprar demais",
+          "M": "Já planejo os jantares da semana com o que tem",
+          "F": "Fecho a porta e vou descansar"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble when sorting the pantry?",
+    "lead": "Every messy pantry has the same 4 kinds of people. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You draw a map of the pantry before taking out the first packet.",
+        "For you, an organised pantry starts with a system: a shelf for pasta, a shelf for snacks, matching jars and a label on everything. Once you've done it, anyone can find anything.",
+        "Creating an order that lasts for months.",
+        "Buying jars before knowing what goes in them.",
+        "Grains on top, sauces below. No exceptions."
+      ],
+      "D": [
+        "The Detective",
+        "You check the use-by date on every packet, one by one.",
+        "You find the expired baking powder, the forgotten biscuits and the third open bag of coffee. Nothing gets past you unchecked. Thanks to you, nobody eats anything past its best.",
+        "Uncovering what's hiding at the back of the shelf.",
+        "Reading so many labels the job won't finish today.",
+        "Who opened this rice and didn't close it?"
+      ],
+      "M": [
+        "The Maestro",
+        "You sort the pantry, write the shopping list and plan dinner at once.",
+        "While emptying the shelves, you're already noting what's missing, picking what'll become dinner and calling someone to help. You turn a tidy-up into a full operation.",
+        "Sorting three household jobs in one go.",
+        "Spreading so much across the kitchen nobody can get through.",
+        "While I'm here, can someone check if we've got eggs?"
+      ],
+      "F": [
+        "The Finisher",
+        "A tidy pantry is a pantry whose door shuts.",
+        "You don't waste time on labels or matching jars. You group what's the same, bin what's expired and shut the door. Twenty minutes and it's done.",
+        "Finishing the job the same day.",
+        "Putting three kinds of pasta in the same jar.",
+        "It fits? Then it's tidy."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the pantry needs: you build a system when it's chaos, check when there's old stuff, organise everyone when it's a team effort and shut the door when you're tired.",
+        "Being whatever the pantry needs right now.",
+        "Nobody knowing where you put the sugar.",
+        "Depends. How much time have we got?"
+      ]
+    },
+    "S2": {
+      "A": "you still like everything in its place.",
+      "D": "you never let anything slip past unchecked.",
+      "M": "you juggle a thousand things at once.",
+      "F": "when it counts, you group it all and shut the door."
+    },
+    "Q": [
+      [
+        "You find 3 open bags of coffee in the pantry. Now what?",
+        {
+          "A": "Make labelled jars",
+          "D": "Check which was opened first",
+          "M": "Combine them, start a shopping list",
+          "F": "Tip them into one jar, done"
+        }
+      ],
+      [
+        "Before you start sorting, you...",
+        {
+          "A": "Sketch where everything will go",
+          "D": "Set up a spot just for checking dates",
+          "M": "Put some music on and call someone to help",
+          "F": "Empty every shelf at once"
+        }
+      ],
+      [
+        "A jar with no label turns up at the back. You...",
+        {
+          "A": "Already think about which shelf it belongs on",
+          "D": "Sniff it, look at it and try to work out what it is",
+          "M": "Ask in the house group chat who put it there",
+          "F": "If nobody knows what it is, it goes"
+        }
+      ],
+      [
+        "Your role in the pantry clear-out is...",
+        {
+          "A": "The one deciding where everything goes",
+          "D": "The one checking every date",
+          "M": "The one handing out jobs and writing the list",
+          "F": "The one taking the bin out and shutting the door"
+        }
+      ],
+      [
+        "Someone says \"this is still fine\". You think:",
+        {
+          "A": "\"Fine, but it's on the wrong shelf\"",
+          "D": "\"Let me see the date first\"",
+          "M": "\"Then it's tomorrow's lunch\"",
+          "F": "\"Great, one less thing to decide\""
+        }
+      ],
+      [
+        "You run out of jars halfway through. You...",
+        {
+          "A": "Already counted how many I'd need",
+          "D": "See if any old glass jars can be reused",
+          "M": "Send someone to buy more while I carry on",
+          "F": "Just use the original packets"
+        }
+      ],
+      [
+        "Your biggest flaw sorting the pantry:",
+        {
+          "A": "Labelling even the salt",
+          "D": "Reading the label on everything",
+          "M": "Starting to cook halfway through",
+          "F": "Shoving it all in and hoping the door shuts"
+        }
+      ],
+      [
+        "Pantry done. You...",
+        {
+          "A": "Take a photo so everyone keeps it like that",
+          "D": "List what expired so we don't overbuy",
+          "M": "Plan the week's dinners with what we've got",
+          "F": "Shut the door and go and rest"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "整理储物柜时你是哪个泡泡？",
+    "lead": "每个乱糟糟的储物柜前都有同样的4种人。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "还没拿出第一包东西，你就画好了储物柜的布局图。",
+        "对你来说，整齐的储物柜从一套系统开始：面条一层、零食一层，统一的罐子，每样都贴标签。你整理完，谁都能马上找到要的东西。",
+        "建立一套能维持好几个月的秩序。",
+        "还不知道装什么，就先买了一堆罐子。",
+        "杂粮在上，酱料在下。没有例外。"
+      ],
+      "D": [
+        "侦探",
+        "每一包东西的保质期，你都一个一个检查。",
+        "你能找出过期的泡打粉、被遗忘的饼干，还有第三包开了口的咖啡。什么都逃不过你的眼睛。有你在，没人会吃到变质的东西。",
+        "发现藏在架子最里面的东西。",
+        "看标签看太久，今天整理不完了。",
+        "谁开了这袋米没封好？"
+      ],
+      "M": [
+        "指挥家",
+        "你一边整理储物柜，一边列购物清单，顺便把晚饭也想好了。",
+        "把东西从架子上拿下来的同时，你已经记下缺什么、挑出能做晚饭的，还叫了人来帮忙。一次整理，被你变成了一场完整行动。",
+        "一次搞定三件家务。",
+        "东西摊满整个厨房，谁都过不去。",
+        "既然我在这儿，谁帮我看看还有没有鸡蛋？"
+      ],
+      "F": [
+        "终结者",
+        "柜门能关上，储物柜就算整理好了。",
+        "你不在标签和配套罐子上浪费时间。同类放一起，过期的扔掉，关门。二十分钟搞定。",
+        "当天就把整理做完。",
+        "把三种面条装进同一个罐子。",
+        "放得下？那就算整理好了。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据储物柜的需要切换角色：乱成一团时建系统，有旧东西时去检查，大家一起干时来分工，累了就直接关门。",
+        "成为此刻储物柜最需要的人。",
+        "没人知道你把糖放哪儿了。",
+        "看情况。我们有多少时间？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢东西都放在该放的地方。",
+      "D": "你不会让任何东西不经检查就过关。",
+      "M": "你能同时照顾一千件事。",
+      "F": "关键时刻，你把东西归拢就关门。"
+    },
+    "Q": [
+      [
+        "你在储物柜里发现3包开了口的咖啡。怎么办？",
+        {
+          "A": "做一套贴标签的罐子",
+          "D": "看看哪包最先开的",
+          "M": "合在一起，顺手列购物清单",
+          "F": "全倒进一个罐子，完事"
+        }
+      ],
+      [
+        "开始整理前，你……",
+        {
+          "A": "先画好每样东西放哪儿",
+          "D": "专门腾出一块地方查保质期",
+          "M": "放点音乐，叫个人来帮忙",
+          "F": "一口气把所有架子清空"
+        }
+      ],
+      [
+        "最里面冒出一个没贴标签的罐子。你……",
+        {
+          "A": "已经在想它该放哪一层",
+          "D": "闻一闻、看一看，猜猜是什么",
+          "M": "在家庭群里问是谁放的",
+          "F": "没人知道是什么，就扔了"
+        }
+      ],
+      [
+        "在储物柜大扫除中，你的角色是……",
+        {
+          "A": "决定每样东西放哪儿的那个人",
+          "D": "检查每个日期的那个人",
+          "M": "分配任务、列清单的那个人",
+          "F": "倒垃圾、关柜门的那个人"
+        }
+      ],
+      [
+        "有人说“这个还能吃”。你心想：",
+        {
+          "A": "“能吃是能吃，但放错层了”",
+          "D": "“先让我看看日期”",
+          "M": "“那就当明天的午饭”",
+          "F": "“太好了，少一件要决定的事”"
+        }
+      ],
+      [
+        "整理到一半，罐子不够了。你……",
+        {
+          "A": "早就算好要几个了",
+          "D": "看看有没有旧玻璃瓶能用",
+          "M": "派人去买，我继续整理",
+          "F": "直接用原包装"
+        }
+      ],
+      [
+        "你整理储物柜时最大的毛病：",
+        {
+          "A": "连盐罐都要贴标签",
+          "D": "每样东西的标签都要读",
+          "M": "整理到一半开始做饭",
+          "F": "全塞进去，盼着柜门能关上"
+        }
+      ],
+      [
+        "储物柜整理好了。你……",
+        {
+          "A": "拍张照片，让大家保持这样",
+          "D": "列出过期的东西，以后别买多",
+          "M": "用现有的东西规划这周的晚饭",
+          "F": "关上门，去休息"
+        }
+      ]
+    ]
+  }
+}

@@ -1,0 +1,384 @@
+{
+  "slug": "parada-na-estrada",
+  "criado_em": "2026-12-29",
+  "categoria": "viagem",
+  "mascote": "F",
+  "pt": {
+    "titulo": "Que bolha você é na parada da estrada?",
+    "lead": "Toda parada de estrada tem os mesmos 4 tipos de gente. Qual deles é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você já sabe em qual posto vai parar antes de sair de casa.",
+        "Pra você, parada boa é parada planejada: quilômetro certo, tempo contado e lanche decidido. Por isso a viagem com você chega no horário e ninguém fica com fome.",
+        "Fazer a parada caber direitinho na viagem.",
+        "Planejar tanto a parada que ninguém pode parar fora dela.",
+        "Próxima parada no quilômetro 212. Segura aí."
+      ],
+      "D": [
+        "O Detetive",
+        "Você confere o preço, o banheiro e a fila antes de escolher.",
+        "Você compara o preço do pão de queijo, olha se o banheiro tá limpo e confere se o troco veio certo. Com você ninguém paga caro por um café morno.",
+        "Achar a melhor parada da estrada inteira.",
+        "Conferir tanto que a parada de 10 minutos vira 30.",
+        "Espera, no outro posto o café era mais barato."
+      ],
+      "M": [
+        "O Maestro",
+        "Você faz o pedido de todo mundo e ainda abastece o carro.",
+        "Enquanto um vai ao banheiro e outro escolhe o lanche, você já pediu pra todos, encheu o tanque e lembrou da água. A parada funciona porque você rege cada pedaço dela.",
+        "Resolver a parada inteira de uma vez.",
+        "Cuidar de tanta coisa que esquece o próprio lanche.",
+        "Quem queria sem cebola? Já tô no caixa!"
+      ],
+      "F": [
+        "O Finalizador",
+        "Dez minutos de parada são dez minutos, nem um a mais.",
+        "Você desce, resolve, pega um lanche e volta pro carro antes de todo mundo. Enquanto os outros ainda escolhem o salgado, você já tá com o cinto colocado.",
+        "Fazer a viagem andar.",
+        "Apressar quem ainda tá na fila do banheiro.",
+        "Bora, bora, a estrada tá esperando!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a viagem pede: planeja quando o caminho é longo, confere quando o preço é suspeito, cuida de todos quando o carro tá cheio e acelera quando tá atrasado.",
+        "Ser o que a parada precisa naquele momento.",
+        "Ninguém saber se você vai querer parar ou não.",
+        "Depende. Quanto falta pra chegar?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo planejado.",
+      "D": "você não deixa nada passar sem conferir.",
+      "M": "você cuida de mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você volta pro carro e segue."
+    },
+    "Q": [
+      [
+        "Parada de 10 minutos na estrada. Seu plano?",
+        {
+          "A": "Banheiro, lanche e volta, cronometrado",
+          "D": "Comparo o preço de tudo antes",
+          "M": "Faço o pedido de todo mundo",
+          "F": "Já tô no carro com um pastel"
+        }
+      ],
+      [
+        "Na hora de escolher onde parar, você...",
+        {
+          "A": "Já tinha marcado o posto no mapa",
+          "D": "Leio as avaliações dos próximos postos",
+          "M": "Pergunto o que cada um precisa e decido",
+          "F": "Paro no primeiro que aparecer"
+        }
+      ],
+      [
+        "A fila do banheiro está enorme. Você...",
+        {
+          "A": "Já sabia e parei antes, no posto menor",
+          "D": "Vejo se tem outro banheiro do outro lado",
+          "M": "Seguro o lugar na fila e mando alguém pegar o lanche",
+          "F": "Pego o lanche e resolvo na próxima parada"
+        }
+      ],
+      [
+        "Seu papel na parada é...",
+        {
+          "A": "Quem controla o tempo",
+          "D": "Quem confere preço e troco",
+          "M": "Quem cuida do pedido de todos",
+          "F": "Quem chama todo mundo de volta pro carro"
+        }
+      ],
+      [
+        "Alguém diz \"só vou dar uma olhadinha na loja\". Você pensa:",
+        {
+          "A": "\"Tem 4 minutos no plano\"",
+          "D": "\"Olha o preço antes de comprar, hein\"",
+          "M": "\"Beleza, enquanto isso eu abasteço\"",
+          "F": "\"Te espero no carro, ligado\""
+        }
+      ],
+      [
+        "Na volta pro carro, alguém sumiu. Você...",
+        {
+          "A": "Já tinha combinado um ponto de encontro",
+          "D": "Lembro onde vi a pessoa por último",
+          "M": "Mando mensagem, ligo e aviso o resto do grupo",
+          "F": "Buzino duas vezes e pronto, aparece"
+        }
+      ],
+      [
+        "Seu maior defeito na parada:",
+        {
+          "A": "Cronometrar até o café",
+          "D": "Comparar preço de água",
+          "M": "Pedir pra todo mundo e esquecer o meu",
+          "F": "Apressar quem tá comendo"
+        }
+      ],
+      [
+        "Chegou no destino. Você...",
+        {
+          "A": "Anoto o melhor posto pra próxima viagem",
+          "D": "Confiro quanto gastamos no caminho",
+          "M": "Já pergunto quem quer voltar junto",
+          "F": "Desço, pego a mala e pronto"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble at a road trip stop?",
+    "lead": "Every road trip stop has the same 4 kinds of people. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You know which service station you'll stop at before leaving home.",
+        "For you, a good stop is a planned stop: right exit, timed break, snack already decided. That's why trips with you arrive on time and nobody goes hungry.",
+        "Fitting the stop perfectly into the journey.",
+        "Planning the stop so well nobody's allowed to stop anywhere else.",
+        "Next stop at junction 12. Hold on till then."
+      ],
+      "D": [
+        "The Detective",
+        "You check prices, toilets and queues before choosing.",
+        "You compare the price of every snack, check the toilets are clean and count your change. With you around, nobody overpays for a lukewarm coffee.",
+        "Finding the best stop on the whole road.",
+        "Checking so much the 10-minute stop becomes 30.",
+        "Hang on, coffee was cheaper at the last one."
+      ],
+      "M": [
+        "The Maestro",
+        "You order for everyone and still fill up the tank.",
+        "While one person queues for the toilet and another picks a snack, you've ordered for everyone, filled the tank and remembered the water. The stop works because you're running every part of it.",
+        "Sorting the whole stop in one go.",
+        "Looking after so much you forget your own snack.",
+        "Who wanted no onions? I'm at the till!"
+      ],
+      "F": [
+        "The Finisher",
+        "A 10-minute stop is 10 minutes, not one more.",
+        "You hop out, sort yourself out, grab a snack and get back in before anyone else. While others are still choosing, you've already got your seatbelt on.",
+        "Keeping the trip moving.",
+        "Rushing whoever's still in the toilet queue.",
+        "Come on, come on, the road's waiting!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the trip needs: you plan when it's a long way, check when prices look suspicious, look after everyone when the car's full and speed things up when you're late.",
+        "Being whatever the stop needs right now.",
+        "Nobody knowing whether you'll want to stop or not.",
+        "Depends. How far is it now?"
+      ]
+    },
+    "S2": {
+      "A": "you still like everything planned.",
+      "D": "you never let anything slip past unchecked.",
+      "M": "you juggle a thousand things at once.",
+      "F": "when it counts, you get back in and drive."
+    },
+    "Q": [
+      [
+        "10-minute stop on the motorway. Your plan?",
+        {
+          "A": "Toilet, snack, back. Timed.",
+          "D": "Compare all the prices first",
+          "M": "Order for everyone",
+          "F": "Already in the car with a pastry"
+        }
+      ],
+      [
+        "When choosing where to stop, you...",
+        {
+          "A": "Already marked the station on the map",
+          "D": "Read the reviews of the next few stops",
+          "M": "Ask what everyone needs, then decide",
+          "F": "Pull into the first one I see"
+        }
+      ],
+      [
+        "The toilet queue is huge. You...",
+        {
+          "A": "Saw it coming and stopped earlier, at the small one",
+          "D": "Check if there's another toilet on the other side",
+          "M": "Hold the spot and send someone for snacks",
+          "F": "Grab a snack and wait for the next stop"
+        }
+      ],
+      [
+        "Your role at the stop is...",
+        {
+          "A": "The one keeping time",
+          "D": "The one checking prices and change",
+          "M": "The one handling everyone's order",
+          "F": "The one calling everyone back to the car"
+        }
+      ],
+      [
+        "Someone says \"I'll just have a quick look in the shop\". You think:",
+        {
+          "A": "\"There are 4 minutes for that in the plan\"",
+          "D": "\"Check the price before you buy, yeah?\"",
+          "M": "\"Fine, I'll fill up meanwhile\"",
+          "F": "\"I'll be in the car, engine running\""
+        }
+      ],
+      [
+        "Back at the car, someone's missing. You...",
+        {
+          "A": "Already agreed on a meeting point",
+          "D": "Remember where I last saw them",
+          "M": "Text, call and tell the rest of the group",
+          "F": "Two beeps of the horn and they'll appear"
+        }
+      ],
+      [
+        "Your biggest flaw at a stop:",
+        {
+          "A": "Timing even the coffee",
+          "D": "Comparing the price of water",
+          "M": "Ordering for everyone and forgetting mine",
+          "F": "Rushing people while they eat"
+        }
+      ],
+      [
+        "You've arrived. You...",
+        {
+          "A": "Note the best stop for next time",
+          "D": "Check how much we spent on the way",
+          "M": "Ask who wants to drive back together",
+          "F": "Get out, grab my bag, done"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "在高速服务区你是哪个泡泡？",
+    "lead": "每次在服务区停车都有同样的4种人。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "还没出门，你就知道要在哪个服务区停。",
+        "对你来说，好的停靠就是计划好的停靠：哪个出口、停多久、吃什么，早就定好了。所以跟你出门总能准时到，也没人饿肚子。",
+        "让每次停车都刚好嵌进行程里。",
+        "计划得太好，别的地方谁也不许停。",
+        "下一站在212公里处，再忍一会儿。"
+      ],
+      "D": [
+        "侦探",
+        "选之前，你会先比价格、看厕所、看排队。",
+        "你会比较每样零食的价格，看看厕所干不干净，再数一遍找零。有你在，没人会花大价钱买一杯温咖啡。",
+        "找到整条路上最好的服务区。",
+        "检查太久，十分钟的停车变成半小时。",
+        "等等，上一个服务区的咖啡更便宜。"
+      ],
+      "M": [
+        "指挥家",
+        "你帮所有人点好吃的，顺便把油也加了。",
+        "有人在排厕所，有人在挑零食，你已经帮大家点好餐、加满油，还记得买水。这一站这么顺，是因为每个环节都在你的指挥下。",
+        "一次搞定整个停车环节。",
+        "照顾太多人，忘了自己的那份。",
+        "谁说不要洋葱的？我在收银台了！"
+      ],
+      "F": [
+        "终结者",
+        "说停十分钟，就是十分钟，一分钟都不多。",
+        "你下车、办完事、拿个零食，第一个回到车上。别人还在挑吃的，你已经系好安全带了。",
+        "让旅程一直往前走。",
+        "催还在排厕所的人。",
+        "快快快，路在等我们！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据旅程的需要切换角色：路远时做规划，价格可疑时去核对，车上人多时照顾大家，快迟到时就加速。",
+        "成为此刻这一站最需要的人。",
+        "没人知道你到底想不想停车。",
+        "看情况。还有多远？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢一切都有计划。",
+      "D": "你不会让任何东西不经检查就过关。",
+      "M": "你能同时照顾一千件事。",
+      "F": "关键时刻，你直接上车出发。"
+    },
+    "Q": [
+      [
+        "服务区只停10分钟。你的计划？",
+        {
+          "A": "厕所、零食、回车，全程计时",
+          "D": "先把所有价格比一遍",
+          "M": "帮所有人点好吃的",
+          "F": "我已经拿着包子回车上了"
+        }
+      ],
+      [
+        "选在哪儿停的时候，你……",
+        {
+          "A": "早就在地图上标好了",
+          "D": "看看前面几个服务区的评价",
+          "M": "问问大家需要什么再决定",
+          "F": "看到第一个就进"
+        }
+      ],
+      [
+        "厕所排队排得老长。你……",
+        {
+          "A": "早料到了，在前面小一点的那个停过",
+          "D": "看看另一边有没有别的厕所",
+          "M": "帮大家占位，派人去买吃的",
+          "F": "先买零食，下一站再说"
+        }
+      ],
+      [
+        "你在服务区的角色是……",
+        {
+          "A": "掐时间的那个人",
+          "D": "核对价格和找零的那个人",
+          "M": "负责大家点餐的那个人",
+          "F": "喊大家回车上的那个人"
+        }
+      ],
+      [
+        "有人说“我就去商店看一眼”。你心想：",
+        {
+          "A": "“计划里给这个留了4分钟”",
+          "D": "“买之前先看看价格啊”",
+          "M": "“好，那我趁机去加油”",
+          "F": "“我在车上等你，火都没熄”"
+        }
+      ],
+      [
+        "回到车上，发现少了一个人。你……",
+        {
+          "A": "早就约好了集合点",
+          "D": "回想最后在哪儿看到他",
+          "M": "发消息、打电话、通知其他人",
+          "F": "按两下喇叭，人自然就出来了"
+        }
+      ],
+      [
+        "你在服务区最大的毛病：",
+        {
+          "A": "连喝咖啡都要计时",
+          "D": "连矿泉水都要比价",
+          "M": "帮大家都点了，忘了自己",
+          "F": "别人还在吃就开始催"
+        }
+      ],
+      [
+        "到目的地了。你……",
+        {
+          "A": "记下最好的服务区，下次用",
+          "D": "算算路上一共花了多少",
+          "M": "问问谁要一起回来",
+          "F": "下车、拿行李、完事"
+        }
+      ]
+    ]
+  }
+}

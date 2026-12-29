@@ -1,6 +1,42 @@
 {
  "quizzes": [
   {
+   "slug": "sala-de-reuniao",
+   "url": "/q/?s=sala-de-reuniao",
+   "criado_em": "2026-12-29",
+   "categoria": "trabalho",
+   "mascote": "A",
+   "titulo": {
+    "pt": "Que bolha você é na sala de reunião?",
+    "en": "What's your bubble in the meeting room?",
+    "zh": "在会议室里你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "parada-na-estrada",
+   "url": "/q/?s=parada-na-estrada",
+   "criado_em": "2026-12-29",
+   "categoria": "viagem",
+   "mascote": "F",
+   "titulo": {
+    "pt": "Que bolha você é na parada da estrada?",
+    "en": "What's your bubble at a road trip stop?",
+    "zh": "在高速服务区你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "organizar-a-despensa",
+   "url": "/q/?s=organizar-a-despensa",
+   "criado_em": "2026-12-29",
+   "categoria": "casa",
+   "mascote": "D",
+   "titulo": {
+    "pt": "Que bolha você é ao organizar a despensa?",
+    "en": "What's your bubble when sorting the pantry?",
+    "zh": "整理储物柜时你是哪个泡泡？"
+   }
+  },
+  {
    "slug": "pao-de-queijo",
    "url": "/q/?s=pao-de-queijo",
    "criado_em": "2026-12-28",
