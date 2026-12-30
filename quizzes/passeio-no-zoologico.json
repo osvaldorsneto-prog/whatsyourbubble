@@ -1,0 +1,384 @@
+{
+  "slug": "passeio-no-zoologico",
+  "criado_em": "2026-12-30",
+  "categoria": "familia",
+  "mascote": "M",
+  "pt": {
+    "titulo": "Que bolha você é no passeio ao zoológico?",
+    "lead": "Todo passeio ao zoológico tem os mesmos 4 tipos de gente. Qual deles é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você já sabe a hora que cada bicho come.",
+        "Pra você, zoológico bom começa no mapa. Você sabe a ordem dos recintos, a hora do almoço dos pinguins e onde fica o banheiro mais perto. Por isso ninguém anda à toa quando você guia.",
+        "Montar o roteiro que pega todos os bichos acordados.",
+        "Seguir o mapa tão à risca que perde a girafa passando.",
+        "Primeiro os leões, que às 11h eles dormem."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhuma placa do zoológico fica sem ser lida.",
+        "Você lê cada placa, confere de onde vem cada bicho e acha o camaleão que ninguém viu. É você quem descobre que aquela pedra, na verdade, é uma tartaruga.",
+        "Achar o bicho escondido que todo mundo perdeu.",
+        "Ler tanta placa que o grupo já tá no outro recinto.",
+        "Espera, aquilo ali não é pedra não."
+      ],
+      "M": [
+        "O Maestro",
+        "Você cuida do grupo, do lanche e das fotos ao mesmo tempo.",
+        "Você leva a família inteira: conta as cabeças, distribui o lanche, tira as fotos e ainda lembra quem queria ver o elefante. Com você, ninguém se perde e todo mundo se diverte.",
+        "Fazer o passeio funcionar pra todo mundo junto.",
+        "Cuidar de todos e esquecer de olhar os bichos.",
+        "Todo mundo aqui? Então bora pros macacos."
+      ],
+      "F": [
+        "O Finalizador",
+        "Viu o leão? Então o passeio valeu.",
+        "Você não precisa de roteiro nem de placa. Vai direto aos bichos que importam, tira a foto e chega no sorvete antes de todo mundo. Passeio com você rende e não cansa.",
+        "Ver o melhor do zoológico sem enrolação.",
+        "Passar tão rápido que pula o recinto das lontras.",
+        "Já vi. Próximo bicho!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme o passeio pede: planeja quando o zoológico é enorme, lê a placa quando o bicho é estranho, cuida do grupo quando a família cresce e acelera quando bate o cansaço.",
+        "Ser o que o passeio precisa naquele momento.",
+        "Ninguém saber se você é o guia ou o turista.",
+        "Depende. Qual bicho tá acordado agora?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de um roteiro na mão.",
+      "D": "você não deixa nenhuma placa sem ler.",
+      "M": "você cuida de todo mundo ao mesmo tempo.",
+      "F": "na hora certa, você vai direto ao leão."
+    },
+    "Q": [
+      [
+        "Um macaco tá te imitando. Sua reação?",
+        {
+          "A": "Ele tava no roteiro das 10h",
+          "D": "Leio a placa pra saber o porquê",
+          "M": "Chamo a família toda pra ver",
+          "F": "Imito de volta e sigo pro leão"
+        }
+      ],
+      [
+        "Na entrada, pegam o mapa do zoológico. Você...",
+        {
+          "A": "Traço a rota que passa por tudo sem voltar",
+          "D": "Confiro se o mapa tá atualizado com os recintos",
+          "M": "Divido: uns veem os répteis, outros as aves",
+          "F": "Guardo o mapa no bolso e vou pela placa do leão"
+        }
+      ],
+      [
+        "O recinto da onça parece vazio. Você...",
+        {
+          "A": "Volto depois, no horário que ela come",
+          "D": "Procuro até achar ela escondida na sombra",
+          "M": "Aviso o grupo e aproveito pra distribuir o lanche",
+          "F": "Digo que ela tá de folga e vou pro próximo"
+        }
+      ],
+      [
+        "Seu papel no passeio é...",
+        {
+          "A": "Quem fez o roteiro",
+          "D": "Quem lê todas as placas",
+          "M": "Quem cuida do grupo, do lanche e das fotos",
+          "F": "Quem garante que deu tempo de ver tudo"
+        }
+      ],
+      [
+        "Alguém diz \"aquilo é um jacaré\". Você pensa:",
+        {
+          "A": "\"Claro, o lago dele era o próximo\"",
+          "D": "\"Pelo focinho, é crocodilo\"",
+          "M": "\"Ótimo, juntem todos pra foto\"",
+          "F": "\"Jacaré ou não, já vi, vamos\""
+        }
+      ],
+      [
+        "Bate a fome no meio do zoológico. Você...",
+        {
+          "A": "Já tinha marcado a parada do lanche no mapa",
+          "D": "Comparo os preços das lanchonetes antes",
+          "M": "Pego o pedido de todo mundo de uma vez",
+          "F": "Compro o primeiro pacote de pipoca que aparece"
+        }
+      ],
+      [
+        "Seu maior defeito no zoológico:",
+        {
+          "A": "Sigo tanto o roteiro que perco o improviso",
+          "D": "Leio tanta placa que o grupo me deixa pra trás",
+          "M": "Cuido de todos e mal olho pros bichos",
+          "F": "Passo tão rápido que pulo uns recintos"
+        }
+      ],
+      [
+        "Fim do passeio. Você...",
+        {
+          "A": "Anoto o que faltou ver pra próxima vez",
+          "D": "Confiro se todo mundo voltou com a mochila",
+          "M": "Já combino o próximo passeio da família",
+          "F": "Vou direto pro carro com o sorvete na mão"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble at the zoo?",
+    "lead": "Every trip to the zoo has the same 4 kinds of people. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You already know when every animal gets fed.",
+        "For you, a good zoo day starts with the map. You know the order of the enclosures, when the penguins have lunch and where the nearest toilet is. That's why nobody wanders aimlessly when you're leading.",
+        "Planning a route that catches every animal awake.",
+        "Following the map so closely you miss the giraffe walking by.",
+        "Lions first, they nap at eleven."
+      ],
+      "D": [
+        "The Detective",
+        "No sign at the zoo goes unread.",
+        "You read every sign, check where each animal comes from and spot the chameleon nobody else saw. You're the one who works out that the rock is actually a tortoise.",
+        "Finding the hidden animal everyone else missed.",
+        "Reading so many signs the group's already at the next one.",
+        "Hang on, that's not a rock."
+      ],
+      "M": [
+        "The Maestro",
+        "You handle the group, the snacks and the photos at once.",
+        "You bring the whole family along: you count heads, hand out snacks, take the photos and still remember who wanted to see the elephant. With you, nobody gets lost and everyone has fun.",
+        "Making the day work for everyone together.",
+        "Looking after everyone and forgetting to see the animals.",
+        "Everyone here? Right, monkeys next."
+      ],
+      "F": [
+        "The Finisher",
+        "Saw the lion? Then the trip was worth it.",
+        "You don't need a route or a sign. You go straight to the animals that matter, take the photo and reach the ice cream stand first. A zoo day with you gets a lot done without wearing anyone out.",
+        "Seeing the best of the zoo with no faffing about.",
+        "Moving so fast you skip the otters.",
+        "Seen it. Next animal!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the day needs: you plan when the zoo is huge, read the sign when the animal is odd, look after the group when the family is big and speed up when everyone's tired.",
+        "Being whatever the zoo trip needs right now.",
+        "Nobody knowing if you're the guide or the tourist.",
+        "Depends. Which animal is awake right now?"
+      ]
+    },
+    "S2": {
+      "A": "you still like a route in your hand.",
+      "D": "you don't leave a single sign unread.",
+      "M": "you look after everyone at once.",
+      "F": "when it counts, you head straight for the lion."
+    },
+    "Q": [
+      [
+        "A monkey is copying you. Your move?",
+        {
+          "A": "He was on my 10am list",
+          "D": "I read the sign to find out why",
+          "M": "I call the whole family over",
+          "F": "I copy him back and head to the lions"
+        }
+      ],
+      [
+        "You grab the zoo map at the entrance. You...",
+        {
+          "A": "Plot a route that covers everything with no doubling back",
+          "D": "Check the map is up to date with the enclosures",
+          "M": "Split up: some do reptiles, some do birds",
+          "F": "Pocket the map and follow the signs to the lions"
+        }
+      ],
+      [
+        "The jaguar enclosure looks empty. You...",
+        {
+          "A": "Come back later, at feeding time",
+          "D": "Search until you spot it hiding in the shade",
+          "M": "Tell the group and use the moment to hand out snacks",
+          "F": "Say it's on its day off and move on"
+        }
+      ],
+      [
+        "Your role on the zoo trip is...",
+        {
+          "A": "The one who made the route",
+          "D": "The one who reads every sign",
+          "M": "The one handling the group, snacks and photos",
+          "F": "The one making sure we saw it all in time"
+        }
+      ],
+      [
+        "Someone says \"that's an alligator\". You think:",
+        {
+          "A": "\"Of course, its pond was next\"",
+          "D": "\"From the snout, it's a crocodile\"",
+          "M": "\"Great, everyone in for a photo\"",
+          "F": "\"Alligator or not, seen it, let's go\""
+        }
+      ],
+      [
+        "Everyone gets hungry halfway round. You...",
+        {
+          "A": "Already marked the snack stop on the map",
+          "D": "Compare the café prices first",
+          "M": "Take everyone's order in one go",
+          "F": "Buy the first bag of popcorn you see"
+        }
+      ],
+      [
+        "Your biggest flaw at the zoo:",
+        {
+          "A": "I stick to the route so hard there's no room to wander",
+          "D": "I read so many signs the group leaves me behind",
+          "M": "I look after everyone and barely see the animals",
+          "F": "I go so fast I skip a few enclosures"
+        }
+      ],
+      [
+        "The trip's over. You...",
+        {
+          "A": "Note what we missed for next time",
+          "D": "Check everyone came back with their bags",
+          "M": "Already plan the next family day out",
+          "F": "Head straight to the car, ice cream in hand"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "逛动物园时你是哪个泡泡？",
+    "lead": "每次逛动物园都有同样的4种人。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "你早就知道每种动物几点吃饭。",
+        "对你来说，逛动物园从地图开始。你知道场馆的顺序、企鹅几点开饭、最近的厕所在哪。所以有你带路，谁都不会白走冤枉路。",
+        "规划一条能看到所有动物醒着的路线。",
+        "太照着地图走，错过了路过的长颈鹿。",
+        "先看狮子，它们十一点就睡了。"
+      ],
+      "D": [
+        "侦探",
+        "动物园里没有一块牌子你没读过。",
+        "你会读每一块介绍牌，查每种动物来自哪里，还能找到谁都没看见的变色龙。就是你发现那块石头其实是只乌龟。",
+        "找到大家都错过的隐藏动物。",
+        "读牌子太久，大家已经去下一个馆了。",
+        "等等，那不是石头。"
+      ],
+      "M": [
+        "指挥家",
+        "你同时照顾大家、零食和拍照。",
+        "你带着全家一起逛：数人头、分零食、拍照片，还记得谁想看大象。有你在，没人走丢，大家都玩得开心。",
+        "让这一天对所有人都顺利。",
+        "照顾所有人，自己忘了看动物。",
+        "人都齐了吗？好，下一站猴子。"
+      ],
+      "F": [
+        "终结者",
+        "看到狮子了？那这趟就值了。",
+        "你不需要路线，也不需要牌子。直奔最值得看的动物，拍完照，第一个到冰淇淋店。和你一起逛，效率高还不累。",
+        "不绕弯子，看到动物园的精华。",
+        "走得太快，跳过了水獭馆。",
+        "看过了，下一个！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据需要切换角色：动物园太大时你来规划，动物奇怪时你去读牌子，家人多时你照顾大家，大家累了你就加快脚步。",
+        "成为这趟动物园之旅此刻最需要的人。",
+        "没人知道你是导游还是游客。",
+        "看情况。现在哪个动物醒着？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢手里有条路线。",
+      "D": "你不会放过任何一块介绍牌。",
+      "M": "你能同时照顾所有人。",
+      "F": "关键时刻，你直奔狮子。"
+    },
+    "Q": [
+      [
+        "一只猴子在模仿你。你怎么办？",
+        {
+          "A": "它本来就在我十点的计划里",
+          "D": "读牌子搞清楚它为什么这样",
+          "M": "把全家都叫过来看",
+          "F": "学它一下，然后去看狮子"
+        }
+      ],
+      [
+        "在门口拿了动物园地图。你……",
+        {
+          "A": "规划一条不走回头路的路线",
+          "D": "确认地图上的场馆是不是最新的",
+          "M": "分头行动：一组看爬行馆，一组看鸟",
+          "F": "把地图塞进口袋，跟着狮子的路牌走"
+        }
+      ],
+      [
+        "美洲豹的场馆看起来空空的。你……",
+        {
+          "A": "等它喂食时间再回来",
+          "D": "一直找，直到发现它躲在阴影里",
+          "M": "告诉大家，顺便分一下零食",
+          "F": "说它今天休假，去下一个"
+        }
+      ],
+      [
+        "你在这趟出游中的角色是……",
+        {
+          "A": "做路线的那个人",
+          "D": "读完所有牌子的那个人",
+          "M": "管大家、零食和拍照的那个人",
+          "F": "确保时间够看完一切的那个人"
+        }
+      ],
+      [
+        "有人说“那是只短吻鳄”。你心想：",
+        {
+          "A": "“当然，下一个就是它的池子”",
+          "D": "“看嘴巴，那是鳄鱼”",
+          "M": "“好，大家过来合个影”",
+          "F": "“管它是什么，看过了，走”"
+        }
+      ],
+      [
+        "逛到一半大家饿了。你……",
+        {
+          "A": "早在地图上标好了吃东西的地方",
+          "D": "先比较几家小吃店的价格",
+          "M": "一次收齐所有人要点的东西",
+          "F": "看到第一包爆米花就买"
+        }
+      ],
+      [
+        "你逛动物园时最大的毛病：",
+        {
+          "A": "太照计划走，完全不随意逛",
+          "D": "读牌子太久，被大家落下",
+          "M": "照顾所有人，自己几乎没看动物",
+          "F": "走太快，跳过了好几个馆"
+        }
+      ],
+      [
+        "逛完了。你……",
+        {
+          "A": "记下没看到的，下次再来",
+          "D": "确认每个人都带回了自己的包",
+          "M": "马上约好下一次家庭出游",
+          "F": "拿着冰淇淋直奔停车场"
+        }
+      ]
+    ]
+  }
+}

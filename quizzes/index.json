@@ -1,6 +1,42 @@
 {
  "quizzes": [
   {
+   "slug": "passeio-no-zoologico",
+   "url": "/q/?s=passeio-no-zoologico",
+   "criado_em": "2026-12-30",
+   "categoria": "familia",
+   "mascote": "M",
+   "titulo": {
+    "pt": "Que bolha você é no passeio ao zoológico?",
+    "en": "What's your bubble at the zoo?",
+    "zh": "逛动物园时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "caminha-do-pet",
+   "url": "/q/?s=caminha-do-pet",
+   "criado_em": "2026-12-30",
+   "categoria": "pets",
+   "mascote": "F",
+   "titulo": {
+    "pt": "Que bolha você é com a caminha do pet?",
+    "en": "What's your bubble with your pet's new bed?",
+    "zh": "面对宠物新窝，你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "aula-de-surfe",
+   "url": "/q/?s=aula-de-surfe",
+   "criado_em": "2026-12-30",
+   "categoria": "esporte",
+   "mascote": "A",
+   "titulo": {
+    "pt": "Que bolha você é na aula de surfe?",
+    "en": "What's your bubble at a surf lesson?",
+    "zh": "上冲浪课时你是哪个泡泡？"
+   }
+  },
+  {
    "slug": "sala-de-reuniao",
    "url": "/q/?s=sala-de-reuniao",
    "criado_em": "2026-12-29",

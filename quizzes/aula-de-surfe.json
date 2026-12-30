@@ -1,0 +1,384 @@
+{
+  "slug": "aula-de-surfe",
+  "criado_em": "2026-12-30",
+  "categoria": "esporte",
+  "mascote": "A",
+  "pt": {
+    "titulo": "Que bolha você é na aula de surfe?",
+    "lead": "Toda aula de surfe tem os mesmos 4 tipos de gente. Qual deles é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você estudou a maré antes de pisar na areia.",
+        "Pra você, aula de surfe boa começa na previsão. Você sabe o horário da maré, o tamanho da onda e qual prancha pegar. Por isso, quando você entra no mar, já sabe exatamente o que esperar.",
+        "Escolher o dia e a hora certos pra cair na água.",
+        "Planejar tanto que a onda boa passa.",
+        "Maré enchendo às 9h. Bora às 8h40."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhuma onda passa sem ser analisada.",
+        "Você confere a cordinha, a parafina e o jeito que a onda quebra. Observa o instrutor e repara no detalhe que faz a diferença. É graças a você que a turma entende por que todo mundo cai no mesmo lugar.",
+        "Descobrir o detalhe que faz ficar de pé.",
+        "Analisar tanto a onda que ela já quebrou.",
+        "Reparou que ela quebra sempre no mesmo ponto?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você cuida da prancha, da turma e das fotos ao mesmo tempo.",
+        "Você leva tudo junto: protetor pra todo mundo, água, a câmera à prova d'água e ainda anima quem caiu dez vezes. Com você, a aula vira um rolê de praia.",
+        "Fazer a turma inteira se divertir junta.",
+        "Cuidar de todo mundo e esquecer de remar.",
+        "Todo mundo passou protetor? Então bora!"
+      ],
+      "F": [
+        "O Finalizador",
+        "Ficou de pé um segundo? Conta como surfe.",
+        "Você não fica na areia esperando a onda perfeita. Rema, tenta, cai, tenta de novo. Enquanto os outros ainda tão treinando na areia, você já pegou sua primeira espuma.",
+        "Fazer a primeira onda acontecer de verdade.",
+        "Ir na onda antes de ouvir a explicação toda.",
+        "Vem onda? Vou nela!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme o mar pede: planeja quando a maré tá difícil, observa quando a onda é nova, cuida da turma quando a praia enche e vai com tudo quando a onda chega.",
+        "Ser o que a aula precisa naquele momento.",
+        "Ninguém saber se você é aluno ou monitor.",
+        "Depende. Como tá o mar hoje?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de checar a previsão antes.",
+      "D": "você não deixa nenhum detalhe da onda passar.",
+      "M": "você cuida de mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você para de pensar e rema."
+    },
+    "Q": [
+      [
+        "Você caiu da prancha pela 10ª vez. E agora?",
+        {
+          "A": "Reviso a técnica passo a passo",
+          "D": "Analiso onde exatamente eu caí",
+          "M": "Rio e animo quem caiu junto",
+          "F": "Subo de novo sem pensar"
+        }
+      ],
+      [
+        "Na véspera da aula, você...",
+        {
+          "A": "Confere a previsão da maré e do vento",
+          "D": "Pesquisa a escola e lê as avaliações",
+          "M": "Organiza carona, lanche e protetor da turma",
+          "F": "Separa a sunga ou o biquíni e dorme"
+        }
+      ],
+      [
+        "O instrutor explica na areia como ficar de pé. Você...",
+        {
+          "A": "Repete o movimento mentalmente, em etapas",
+          "D": "Pergunta onde exatamente vão os pés",
+          "M": "Ajuda o colega do lado a acertar a posição",
+          "F": "Já tá olhando pro mar, louco pra entrar"
+        }
+      ],
+      [
+        "Seu papel na turma de surfe é...",
+        {
+          "A": "Quem sabe a hora da maré",
+          "D": "Quem repara no detalhe da técnica",
+          "M": "Quem cuida da turma, da água e das fotos",
+          "F": "Quem pega a primeira onda"
+        }
+      ],
+      [
+        "O instrutor grita \"rema, rema, rema!\". Você pensa:",
+        {
+          "A": "\"Essa era a onda que eu tava esperando\"",
+          "D": "\"Será que é essa mesmo?\"",
+          "M": "\"Vai, gente, todo mundo junto!\"",
+          "F": "\"Já tô remando\""
+        }
+      ],
+      [
+        "Vem uma série de ondas maiores. Você...",
+        {
+          "A": "Já tinha previsto e espera a calmaria",
+          "D": "Observa onde elas quebram antes de ir",
+          "M": "Junta a turma num lugar mais tranquilo",
+          "F": "Fura a onda e vai pro fundo"
+        }
+      ],
+      [
+        "Seu maior defeito na aula de surfe:",
+        {
+          "A": "Planejo tanto que a melhor onda passa",
+          "D": "Analiso tanto que a onda quebra antes",
+          "M": "Cuido de todo mundo e esqueço de surfar",
+          "F": "Vou na onda antes de ouvir a explicação"
+        }
+      ],
+      [
+        "Fim da aula. Você...",
+        {
+          "A": "Anoto o que preciso treinar na próxima",
+          "D": "Confiro as fotos pra ver minha postura",
+          "M": "Já marco a próxima aula com a turma",
+          "F": "Vou direto pra barraca comer um pastel"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble at a surf lesson?",
+    "lead": "Every surf lesson has the same 4 kinds of people. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You studied the tide before setting foot on the sand.",
+        "For you, a good surf lesson starts with the forecast. You know the tide times, the wave height and which board to grab. That's why, when you paddle out, you already know what to expect.",
+        "Picking the right day and time to get in the water.",
+        "Planning so long the good wave goes by.",
+        "High tide at nine. We go at 8:40."
+      ],
+      "D": [
+        "The Detective",
+        "No wave goes by without being analysed.",
+        "You check the leash, the wax and the way the wave breaks. You watch the instructor and spot the tiny detail that makes all the difference. You're the reason the group works out why everyone falls in the same spot.",
+        "Finding the detail that gets you standing up.",
+        "Studying the wave so long it's already broken.",
+        "Notice how it always breaks in the same spot?"
+      ],
+      "M": [
+        "The Maestro",
+        "You handle the board, the group and the photos at once.",
+        "You bring it all: sunscreen for everyone, water, the waterproof camera, and you still cheer on whoever's fallen ten times. With you, the lesson turns into a beach day out.",
+        "Getting the whole group having fun together.",
+        "Looking after everyone and forgetting to paddle.",
+        "Everyone got sunscreen on? Let's go!"
+      ],
+      "F": [
+        "The Finisher",
+        "Stood up for one second? That counts as surfing.",
+        "You don't wait on the sand for the perfect wave. Paddle, try, fall, try again. While everyone else is still practising on the sand, you've already caught your first bit of whitewater.",
+        "Actually catching that first wave.",
+        "Going for it before hearing the whole explanation.",
+        "Wave coming? I'm on it!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the sea needs: you plan when the tide is tricky, watch when the wave is new, look after the group when the beach is busy and go all in when the wave arrives.",
+        "Being whatever the lesson needs right now.",
+        "Nobody knowing if you're a student or the assistant.",
+        "Depends. How's the sea today?"
+      ]
+    },
+    "S2": {
+      "A": "you still like to check the forecast first.",
+      "D": "you don't let a single detail of the wave slip by.",
+      "M": "you juggle a thousand things at once.",
+      "F": "when it counts, you stop thinking and paddle."
+    },
+    "Q": [
+      [
+        "You've fallen off the board for the 10th time. Now what?",
+        {
+          "A": "I go over the technique step by step",
+          "D": "I work out exactly where I fell",
+          "M": "I laugh and cheer on whoever fell too",
+          "F": "I climb back on without thinking"
+        }
+      ],
+      [
+        "The night before the lesson, you...",
+        {
+          "A": "Check the tide and wind forecast",
+          "D": "Look up the surf school and read the reviews",
+          "M": "Sort out lifts, snacks and sunscreen for the group",
+          "F": "Put your swimsuit out and go to sleep"
+        }
+      ],
+      [
+        "On the sand, the instructor explains how to stand up. You...",
+        {
+          "A": "Run through the move in your head, step by step",
+          "D": "Ask exactly where your feet should go",
+          "M": "Help the person next to you get the position right",
+          "F": "Already staring at the sea, dying to get in"
+        }
+      ],
+      [
+        "Your role in the surf group is...",
+        {
+          "A": "The one who knows the tide times",
+          "D": "The one who spots the technique details",
+          "M": "The one handling the group, the water and the photos",
+          "F": "The one who catches the first wave"
+        }
+      ],
+      [
+        "The instructor shouts \"paddle, paddle, paddle!\". You think:",
+        {
+          "A": "\"This is the wave I was waiting for\"",
+          "D": "\"Is it really this one?\"",
+          "M": "\"Come on, everyone together!\"",
+          "F": "\"Already paddling\""
+        }
+      ],
+      [
+        "A set of bigger waves rolls in. You...",
+        {
+          "A": "Saw it coming and wait for the lull",
+          "D": "Watch where they break before going",
+          "M": "Gather the group in a calmer spot",
+          "F": "Duck under and head out back"
+        }
+      ],
+      [
+        "Your biggest flaw at a surf lesson:",
+        {
+          "A": "I plan so much the best wave goes by",
+          "D": "I analyse so much the wave breaks first",
+          "M": "I look after everyone and forget to surf",
+          "F": "I go for it before hearing the explanation"
+        }
+      ],
+      [
+        "The lesson's over. You...",
+        {
+          "A": "Note what to practise next time",
+          "D": "Check the photos to see your stance",
+          "M": "Book the next lesson with the group",
+          "F": "Head straight to the beach café for a snack"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "上冲浪课时你是哪个泡泡？",
+    "lead": "每节冲浪课都有同样的4种人。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "还没踩上沙滩，你就研究好了潮汐。",
+        "对你来说，好的冲浪课从天气预报开始。你知道几点涨潮、浪有多高、该拿哪块板。所以你一下水，就已经知道会遇到什么。",
+        "挑对下水的日子和时间。",
+        "规划太久，好浪都过去了。",
+        "九点涨潮，我们八点四十出发。"
+      ],
+      "D": [
+        "侦探",
+        "没有一道浪能逃过你的分析。",
+        "你会检查脚绳、板蜡，还有浪是怎么破的。你观察教练，发现决定成败的小细节。正因为有你，大家才明白为什么所有人都在同一个地方摔。",
+        "找到让人站起来的那个细节。",
+        "分析太久，浪已经破了。",
+        "注意到了吗？它总在同一个地方破。"
+      ],
+      "M": [
+        "指挥家",
+        "你同时照顾冲浪板、同伴和拍照。",
+        "你什么都带上：大家的防晒霜、水、防水相机，还会给摔了十次的人加油。有你在，冲浪课变成了一场海边聚会。",
+        "让整组人一起玩得开心。",
+        "照顾所有人，自己忘了划水。",
+        "大家都涂防晒了吗？出发！"
+      ],
+      "F": [
+        "终结者",
+        "站起来一秒？那也算冲浪。",
+        "你不会在沙滩上等完美的浪。划水、尝试、摔下来、再来。别人还在沙滩上练习，你已经冲上了第一道白浪。",
+        "真正冲上第一道浪。",
+        "还没听完讲解就冲出去了。",
+        "浪来了？我上！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据大海的需要切换角色：潮汐难搞时你来规划，浪型陌生时你去观察，沙滩人多时你照顾大家，浪一来就全力以赴。",
+        "成为这节课此刻最需要的人。",
+        "没人知道你是学员还是助教。",
+        "看情况。今天海况怎么样？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢先看预报。",
+      "D": "你不会放过浪的任何细节。",
+      "M": "你能同时照顾一千件事。",
+      "F": "关键时刻，你不再多想，直接划水。"
+    },
+    "Q": [
+      [
+        "你第十次从板上摔下来了。怎么办？",
+        {
+          "A": "一步一步复盘动作",
+          "D": "分析自己到底在哪摔的",
+          "M": "笑一笑，给一起摔的人加油",
+          "F": "想都不想，再爬上去"
+        }
+      ],
+      [
+        "上课前一晚，你……",
+        {
+          "A": "查好潮汐和风的预报",
+          "D": "搜冲浪学校，看完所有评价",
+          "M": "安排好大家的车、零食和防晒霜",
+          "F": "把泳衣拿出来，然后睡觉"
+        }
+      ],
+      [
+        "教练在沙滩上讲怎么站起来。你……",
+        {
+          "A": "在脑子里一步一步过一遍动作",
+          "D": "问清楚脚到底要放哪",
+          "M": "帮旁边的人调整姿势",
+          "F": "眼睛早就盯着大海，等不及下水"
+        }
+      ],
+      [
+        "你在冲浪小组里的角色是……",
+        {
+          "A": "知道几点涨潮的那个人",
+          "D": "发现技术细节的那个人",
+          "M": "照顾大家、水和拍照的那个人",
+          "F": "第一个冲上浪的那个人"
+        }
+      ],
+      [
+        "教练大喊“划！划！划！”。你心想：",
+        {
+          "A": "“这就是我在等的那道浪”",
+          "D": "“真的是这道吗？”",
+          "M": "“来，大家一起！”",
+          "F": "“我已经在划了”"
+        }
+      ],
+      [
+        "一组更大的浪来了。你……",
+        {
+          "A": "早就料到了，等平静期",
+          "D": "先看清它们在哪破再出发",
+          "M": "把大家带到更平静的地方",
+          "F": "钻过浪，划到外面去"
+        }
+      ],
+      [
+        "你上冲浪课时最大的毛病：",
+        {
+          "A": "计划太多，最好的浪过去了",
+          "D": "分析太久，浪先破了",
+          "M": "照顾所有人，自己忘了冲浪",
+          "F": "没听完讲解就冲出去"
+        }
+      ],
+      [
+        "下课了。你……",
+        {
+          "A": "记下下次要练的地方",
+          "D": "翻照片看看自己的姿势",
+          "M": "马上和大家约好下一节课",
+          "F": "直奔海边小店吃东西"
+        }
+      ]
+    ]
+  }
+}

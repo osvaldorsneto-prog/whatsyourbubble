@@ -1,0 +1,384 @@
+{
+  "slug": "caminha-do-pet",
+  "criado_em": "2026-12-30",
+  "categoria": "pets",
+  "mascote": "F",
+  "pt": {
+    "titulo": "Que bolha você é com a caminha do pet?",
+    "lead": "Você comprou a caminha perfeita e o pet foi dormir na caixa. Qual bolha você é nessa?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você mediu o pet antes de escolher a caminha.",
+        "Pra você, caminha boa começa na fita métrica. Você pensa no tamanho, no canto mais quentinho da casa e na época do ano. Por isso, quando você escolhe, o pet acaba aprovando.",
+        "Escolher a caminha certa no lugar certo.",
+        "Planejar tanto que o pet já adotou o sofá.",
+        "Ele dorme enrolado, então é a redonda."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhuma caminha entra em casa sem investigação.",
+        "Você lê o tecido, aperta o enchimento e observa onde o pet gosta de dormir. É você quem descobre por que ele trocou a caminha nova pela caixa de papelão.",
+        "Entender o que o pet realmente quer.",
+        "Investigar tanto que a caminha fica no plástico.",
+        "Ele prefere a caixa. Interessante..."
+      ],
+      "M": [
+        "O Maestro",
+        "Você ajeita a caminha, o brinquedo e o cobertor ao mesmo tempo.",
+        "Você cuida do conjunto: caminha, mantinha, brinquedo favorito e até a camiseta com o seu cheiro. Enquanto ajeita tudo, ainda filma a primeira soneca pra família.",
+        "Transformar um canto qualquer num quarto de hotel pro pet.",
+        "Montar tanta coisa que o pet não acha onde deitar.",
+        "Põe a mantinha, que eu filmo."
+      ],
+      "F": [
+        "O Finalizador",
+        "Ele dormiu? Então a caminha funcionou.",
+        "Você não perde tempo comparando modelo. Compra, coloca no chão e pronto. Se o pet preferir a caixa, a caixa vira a caminha e todo mundo dorme feliz.",
+        "Resolver a hora de dormir sem drama.",
+        "Comprar a primeira que aparece.",
+        "Gostou da caixa? Fica com a caixa."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme o pet pede: planeja quando a casa muda, investiga quando ele estranha, capricha quando dá vontade e resolve rapidinho quando o sono bate.",
+        "Ser o que o pet precisa naquele momento.",
+        "Ninguém saber se você é tutor ou decorador.",
+        "Depende. Onde ele quis dormir hoje?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo medido antes.",
+      "D": "você observa cada detalhe do pet.",
+      "M": "você cuida de mil detalhes ao mesmo tempo.",
+      "F": "na hora certa, você aceita a caixa e pronto."
+    },
+    "Q": [
+      [
+        "O pet trocou a caminha nova pela caixa. E aí?",
+        {
+          "A": "Ponho a caminha dentro da caixa",
+          "D": "Investigo o charme da caixa",
+          "M": "Filmo e mando pra família",
+          "F": "A caixa virou a caminha oficial"
+        }
+      ],
+      [
+        "Na hora de escolher a caminha, você...",
+        {
+          "A": "Mede o pet dormindo antes de comprar",
+          "D": "Lê todas as avaliações e confere o tecido",
+          "M": "Já pega a mantinha e o brinquedo que combinam",
+          "F": "Leva a que estiver mais perto do caixa"
+        }
+      ],
+      [
+        "Onde a caminha vai ficar?",
+        {
+          "A": "No canto que pega sol de manhã, já pensado",
+          "D": "Onde eu reparei que ele mais cochila",
+          "M": "Perto da família, pra ele ver todo mundo",
+          "F": "Onde tiver espaço no chão"
+        }
+      ],
+      [
+        "Seu papel na adaptação do pet é...",
+        {
+          "A": "Quem pensou em cada detalhe antes",
+          "D": "Quem observa se ele tá gostando mesmo",
+          "M": "Quem ajeita a mantinha, o brinquedo e o cheiro",
+          "F": "Quem garante que ele dorme, onde for"
+        }
+      ],
+      [
+        "O pet dá três voltas e deita fora da caminha. Você pensa:",
+        {
+          "A": "\"Faltou ajustar o tamanho\"",
+          "D": "\"Por que será? Vou observar\"",
+          "M": "\"Vou pôr o brinquedo dele lá dentro\"",
+          "F": "\"Tá dormindo, tá ótimo\""
+        }
+      ],
+      [
+        "O pet mastigou a ponta da caminha. Você...",
+        {
+          "A": "Já pesquiso um modelo mais resistente",
+          "D": "Confiro se ele não engoliu nenhum pedaço",
+          "M": "Troco a capa, dou um brinquedo e distraio ele",
+          "F": "Viro o lado mastigado pra parede"
+        }
+      ],
+      [
+        "Seu maior defeito com a caminha:",
+        {
+          "A": "Planejo tanto que demoro a comprar",
+          "D": "Investigo tanto que a caminha fica no plástico",
+          "M": "Ponho tanta coisa que falta espaço pro pet",
+          "F": "Compro qualquer uma e vejo depois"
+        }
+      ],
+      [
+        "Uma semana depois, o pet finalmente usa a caminha. Você...",
+        {
+          "A": "Anoto o que funcionou pra próxima",
+          "D": "Confiro se ele dorme lá todo dia mesmo",
+          "M": "Tiro mil fotos e mostro pra todo mundo",
+          "F": "Comemoro e nunca mais penso nisso"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble with your pet's new bed?",
+    "lead": "You bought the perfect pet bed and they went to sleep in the box. Which bubble are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You measured your pet before choosing the bed.",
+        "For you, a good pet bed starts with a tape measure. You think about the size, the warmest corner of the house and the time of year. That's why, when you pick, your pet ends up approving.",
+        "Choosing the right bed for the right spot.",
+        "Planning so long your pet has already claimed the sofa.",
+        "He sleeps curled up, so it's the round one."
+      ],
+      "D": [
+        "The Detective",
+        "No pet bed comes home without an investigation.",
+        "You read the fabric label, squeeze the filling and watch where your pet likes to sleep. You're the one who figures out why they swapped the new bed for a cardboard box.",
+        "Understanding what your pet actually wants.",
+        "Investigating so long the bed stays in its wrapping.",
+        "She prefers the box. Interesting..."
+      ],
+      "M": [
+        "The Maestro",
+        "You sort the bed, the toy and the blanket all at once.",
+        "You handle the whole setup: bed, blanket, favourite toy and even a T-shirt that smells of you. While you arrange it all, you're also filming the first nap for the family.",
+        "Turning any corner into a pet hotel suite.",
+        "Adding so much stuff your pet can't find room to lie down.",
+        "Blanket in, I'll film."
+      ],
+      "F": [
+        "The Finisher",
+        "They fell asleep? Then the bed works.",
+        "You don't waste time comparing models. Buy it, put it down, done. If your pet prefers the box, the box becomes the bed and everyone sleeps happy.",
+        "Sorting out bedtime with zero drama.",
+        "Buying the first one you see.",
+        "Like the box? Keep the box."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as your pet needs: you plan when you move house, investigate when they're unsure, go all out when you feel like it and sort it fast when it's nap time.",
+        "Being whatever your pet needs right now.",
+        "Nobody knowing if you're the owner or the interior designer.",
+        "Depends. Where did they sleep today?"
+      ]
+    },
+    "S2": {
+      "A": "you still like everything measured first.",
+      "D": "you notice every little thing about your pet.",
+      "M": "you juggle a thousand details at once.",
+      "F": "when it counts, you accept the box and move on."
+    },
+    "Q": [
+      [
+        "New bed, and your pet sleeps in the box. Now what?",
+        {
+          "A": "I put the bed inside the box",
+          "D": "I investigate what's so great about the box",
+          "M": "I film it and send it to the family chat",
+          "F": "The box is now the official bed"
+        }
+      ],
+      [
+        "When choosing the bed, you...",
+        {
+          "A": "Measure your pet while they sleep before buying",
+          "D": "Read every review and check the fabric",
+          "M": "Grab the matching blanket and toy too",
+          "F": "Take whichever one is closest to the till"
+        }
+      ],
+      [
+        "Where's the bed going?",
+        {
+          "A": "The corner that gets morning sun, all planned",
+          "D": "Where I've noticed they nap the most",
+          "M": "Near the family, so they can see everyone",
+          "F": "Wherever there's floor space"
+        }
+      ],
+      [
+        "Your role in getting your pet used to it is...",
+        {
+          "A": "The one who thought through every detail",
+          "D": "The one checking they actually like it",
+          "M": "The one sorting the blanket, the toy and the smell",
+          "F": "The one making sure they sleep, wherever it is"
+        }
+      ],
+      [
+        "Your pet turns around three times and lies down next to the bed. You think:",
+        {
+          "A": "\"The size needs adjusting\"",
+          "D": "\"Why, though? I'll keep watching\"",
+          "M": "\"I'll put their toy in there\"",
+          "F": "\"They're asleep, that's fine\""
+        }
+      ],
+      [
+        "Your pet chewed the corner of the bed. You...",
+        {
+          "A": "Start looking up a tougher model",
+          "D": "Check they didn't swallow any bits",
+          "M": "Swap the cover, hand over a toy and distract them",
+          "F": "Turn the chewed side to the wall"
+        }
+      ],
+      [
+        "Your biggest flaw with the pet bed:",
+        {
+          "A": "I plan so much it takes ages to buy",
+          "D": "I investigate so much it stays in the wrapping",
+          "M": "I add so much stuff there's no room for the pet",
+          "F": "I buy any old one and figure it out later"
+        }
+      ],
+      [
+        "A week later, your pet finally uses the bed. You...",
+        {
+          "A": "Note what worked for next time",
+          "D": "Check they really sleep there every day",
+          "M": "Take a thousand photos and show everyone",
+          "F": "Celebrate and never think about it again"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "面对宠物新窝，你是哪个泡泡？",
+    "lead": "你买了完美的宠物窝，它却跑去纸箱里睡了。你是哪个泡泡？",
+    "T": {
+      "A": [
+        "建筑师",
+        "挑窝之前，你先量了宠物的尺寸。",
+        "对你来说，好的宠物窝从卷尺开始。你会考虑大小、家里最暖和的角落，还有季节。所以只要是你挑的，宠物最后都会认可。",
+        "在对的位置放对的窝。",
+        "规划太久，宠物已经霸占了沙发。",
+        "它是蜷着睡的，所以选圆的。"
+      ],
+      "D": [
+        "侦探",
+        "没有一个宠物窝能不经调查就进家门。",
+        "你会看面料标签、捏一捏填充物，还会观察宠物喜欢在哪睡。就是你搞清楚了它为什么不睡新窝，偏要睡纸箱。",
+        "搞懂宠物真正想要什么。",
+        "调查太久，窝还裹在包装里。",
+        "它更喜欢纸箱。有意思……"
+      ],
+      "M": [
+        "指挥家",
+        "你同时摆好窝、玩具和小毯子。",
+        "你负责整套布置：窝、小毯子、最爱的玩具，甚至一件有你味道的T恤。一边布置，一边还给家人拍下它的第一次午睡。",
+        "把随便一个角落变成宠物的酒店套房。",
+        "东西放太多，宠物都找不到地方躺。",
+        "毯子放好，我来拍。"
+      ],
+      "F": [
+        "终结者",
+        "它睡着了？那这个窝就有用。",
+        "你不浪费时间比较款式。买回来、放地上，搞定。如果宠物更爱纸箱，那纸箱就是新窝，大家都睡得香。",
+        "不折腾地解决睡觉问题。",
+        "看到第一个就买。",
+        "喜欢纸箱？那就留着纸箱。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据宠物的需要切换角色：搬家时你来规划，它不习惯时你去调查，有兴致时精心布置，困了就快速搞定。",
+        "成为宠物此刻最需要的人。",
+        "没人知道你是主人还是室内设计师。",
+        "看情况。它今天睡在哪？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢先量好再说。",
+      "D": "你会注意宠物的每个小细节。",
+      "M": "你能同时照顾一千个细节。",
+      "F": "关键时刻，你接受纸箱，继续生活。"
+    },
+    "Q": [
+      [
+        "新窝买了，宠物却睡在纸箱里。怎么办？",
+        {
+          "A": "把窝放进纸箱里",
+          "D": "研究纸箱到底好在哪",
+          "M": "拍下来发到家庭群",
+          "F": "纸箱正式成为新窝"
+        }
+      ],
+      [
+        "挑宠物窝的时候，你……",
+        {
+          "A": "趁它睡觉量好尺寸再买",
+          "D": "看完所有评价，检查面料",
+          "M": "顺手拿上配套的毯子和玩具",
+          "F": "拿离收银台最近的那个"
+        }
+      ],
+      [
+        "窝要放在哪？",
+        {
+          "A": "早上有阳光的角落，早就想好了",
+          "D": "我观察到它最常打盹的地方",
+          "M": "靠近家人，让它看得到大家",
+          "F": "地上哪有空就放哪"
+        }
+      ],
+      [
+        "在让宠物适应新窝这件事上，你是……",
+        {
+          "A": "提前想好每个细节的人",
+          "D": "观察它是不是真的喜欢的人",
+          "M": "负责毯子、玩具和气味的人",
+          "F": "确保它能睡着、睡哪都行的人"
+        }
+      ],
+      [
+        "宠物转了三圈，躺在了窝旁边。你心想：",
+        {
+          "A": "“尺寸还得调整”",
+          "D": "“为什么呢？我再观察观察”",
+          "M": "“把它的玩具放进去”",
+          "F": "“睡着了就好”"
+        }
+      ],
+      [
+        "宠物把窝的一角咬坏了。你……",
+        {
+          "A": "开始查更耐咬的款式",
+          "D": "检查它有没有吞下碎片",
+          "M": "换个套子，给个玩具转移注意力",
+          "F": "把咬坏的那面转向墙"
+        }
+      ],
+      [
+        "你对宠物窝最大的毛病：",
+        {
+          "A": "计划太多，迟迟不买",
+          "D": "调查太久，窝一直没拆包装",
+          "M": "放了太多东西，宠物没地方躺",
+          "F": "随便买一个，之后再说"
+        }
+      ],
+      [
+        "一周后，宠物终于开始睡新窝了。你……",
+        {
+          "A": "记下有用的方法，下次参考",
+          "D": "确认它是不是真的每天都睡那",
+          "M": "拍一千张照片给所有人看",
+          "F": "庆祝一下，然后再也不想这事"
+        }
+      ]
+    ]
+  }
+}
