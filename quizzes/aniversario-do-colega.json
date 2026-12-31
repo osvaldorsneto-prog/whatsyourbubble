@@ -1,0 +1,384 @@
+{
+  "slug": "aniversario-do-colega",
+  "criado_em": "2026-12-31",
+  "categoria": "trabalho",
+  "mascote": "A",
+  "pt": {
+    "titulo": "Que bolha você é no aniversário do colega?",
+    "lead": "Todo aniversário no trabalho tem os mesmos 4 tipos de gente. Qual é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você sabe o aniversário de todo mundo desde janeiro.",
+        "Pra você, aniversário no trabalho começa no calendário. Você combina a vaquinha, o bolo e o horário com antecedência. Por isso ninguém fica sem parabéns.",
+        "Lembrar de todo mundo, no dia certo.",
+        "Planejar tanto que a surpresa vaza.",
+        "Bolo às 16h, depois da reunião. Combinado?"
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhuma vaquinha fecha errado com você.",
+        "Você confere quem pagou, quem assinou o cartão e se o aniversariante tá mesmo vindo. Graças a você a surpresa sai certinha.",
+        "Descobrir tudo antes de todo mundo.",
+        "Investigar tanto que a cobertura do bolo derrete.",
+        "Ele tá vindo mesmo? Confere aí."
+      ],
+      "M": [
+        "O Maestro",
+        "Você apaga a luz, acende a vela e puxa o parabéns.",
+        "Você cuida de tudo junto: bolo, cartão, música e o pessoal escondido na copa. Enquanto os outros fazem uma coisa, você faz a festa acontecer.",
+        "Transformar a copa numa festa.",
+        "Organizar tudo e esquecer de pegar o seu pedaço.",
+        "Todo mundo pronto? Apaga a luz!"
+      ],
+      "F": [
+        "O Finalizador",
+        "Bolo cortado é melhor que bolo esperando.",
+        "Você não espera o momento perfeito nem todo mundo chegar. Canta, corta e serve. Enquanto discutem o horário, o bolo já tá nos pratinhos.",
+        "Fazer o parabéns acontecer de verdade.",
+        "Cortar o bolo um pouquinho antes de cantar.",
+        "Parabéns! Quem quer o primeiro pedaço?"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a festa pede: planeja quando precisa, confere quando vale a pena, cuida de tudo quando a copa enche e corta o bolo quando é hora.",
+        "Ser o que a festa precisa naquele momento.",
+        "Ninguém saber se você vai organizar ou só aparecer.",
+        "Depende. O que falta pro parabéns?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo combinado antes.",
+      "D": "você não deixa nada passar sem conferir.",
+      "M": "você cuida de mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você pega a faca e corta o bolo."
+    },
+    "Q": [
+      [
+        "Tem bolo na copa e ninguém sabe de quem é. Você...",
+        {
+          "A": "Abro a lista de aniversários",
+          "D": "Investigo até achar o dono",
+          "M": "Junto o pessoal pra cantar",
+          "F": "Corto uma fatia e dou parabéns geral"
+        }
+      ],
+      [
+        "Começou a vaquinha do presente. Você...",
+        {
+          "A": "Monta uma planilha com quem já pagou",
+          "D": "Confere se o valor fechou certinho",
+          "M": "Cobra todo mundo e ainda escolhe o presente",
+          "F": "Paga na hora e manda o comprovante"
+        }
+      ],
+      [
+        "O cartão coletivo chegou na sua mesa. Você escreve...",
+        {
+          "A": "Um texto que já tinha rascunhado",
+          "D": "Só depois de ler o que todo mundo escreveu",
+          "M": "Rapidinho, e já leva pra quem falta assinar",
+          "F": "\"Parabéns! Sucesso!\" e pronto"
+        }
+      ],
+      [
+        "Na hora do parabéns, seu papel é...",
+        {
+          "A": "Quem combinou o horário com todo mundo",
+          "D": "Quem confere se o aniversariante tá vindo",
+          "M": "Quem apaga a luz, acende a vela e puxa o canto",
+          "F": "Quem corta o bolo"
+        }
+      ],
+      [
+        "O aniversariante tá preso numa reunião na hora do bolo. Você...",
+        {
+          "A": "Já tinha um plano B pro fim da tarde",
+          "D": "Olha a agenda dele pra achar uma brecha",
+          "M": "Segura o bolo e mantém o pessoal animado",
+          "F": "Leva uma fatia até a porta da sala"
+        }
+      ],
+      [
+        "Sobrou bolo. Você...",
+        {
+          "A": "Divide em pedaços iguais pra cada equipe",
+          "D": "Confere se todo mundo já pegou o seu",
+          "M": "Avisa no grupo e organiza a fila",
+          "F": "Embrulha um pedaço pra amanhã"
+        }
+      ],
+      [
+        "Seu maior defeito em aniversário no trabalho:",
+        {
+          "A": "Planejo tanto que a surpresa vaza",
+          "D": "Confiro tanto que a cobertura derrete",
+          "M": "Organizo tudo e esqueço de comer",
+          "F": "Corto o bolo antes de cantar"
+        }
+      ],
+      [
+        "Quando é o SEU aniversário, você...",
+        {
+          "A": "Já avisei a data com antecedência",
+          "D": "Percebo quem tá cochichando no corredor",
+          "M": "Organizo meu próprio bolo e o lanche de todos",
+          "F": "Trago o bolo e falo: \"Hoje é por minha conta\""
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble at a coworker's birthday?",
+    "lead": "Every office birthday has the same 4 kinds of people. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You've known everyone's birthday since January.",
+        "For you, an office birthday starts in the calendar. You sort out the collection, the cake and the time well in advance. That's why nobody ever gets forgotten.",
+        "Remembering everyone, on the right day.",
+        "Planning so much the surprise leaks out.",
+        "Cake at 4, after the meeting. Deal?"
+      ],
+      "D": [
+        "The Detective",
+        "No collection ever comes up short with you around.",
+        "You check who's paid, who's signed the card and whether the birthday person is really on their way. Thanks to you, the surprise goes off perfectly.",
+        "Finding out everything before anyone else.",
+        "Investigating so long the icing melts.",
+        "Is he actually coming? Double-check."
+      ],
+      "M": [
+        "The Maestro",
+        "You switch off the lights, light the candle and start the singing.",
+        "You handle it all together: cake, card, music and the people hiding in the kitchen. While others do one thing, you make the party happen.",
+        "Turning the office kitchen into a party.",
+        "Organising everything and forgetting your own slice.",
+        "Everyone ready? Lights off!"
+      ],
+      "F": [
+        "The Finisher",
+        "Cut cake beats waiting cake.",
+        "You don't wait for the perfect moment or for everyone to show up. Sing, cut, serve. While others debate the timing, the cake's already on plates.",
+        "Actually making the celebration happen.",
+        "Cutting the cake just before the singing.",
+        "Happy birthday! Who wants the first slice?"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the party needs: plan when it matters, check when it's worth it, juggle it all when the kitchen fills up and cut the cake when it's time.",
+        "Being whatever the party needs right now.",
+        "Nobody knowing if you'll organise or just turn up.",
+        "Depends. What's still missing?"
+      ]
+    },
+    "S2": {
+      "A": "you still like everything agreed in advance.",
+      "D": "you don't let anything slip past unchecked.",
+      "M": "you juggle a thousand things at once.",
+      "F": "when it counts, you grab the knife and cut."
+    },
+    "Q": [
+      [
+        "There's cake in the kitchen and no one knows whose. You...",
+        {
+          "A": "Check the birthday list",
+          "D": "Investigate until I find the owner",
+          "M": "Round people up to sing",
+          "F": "Take a slice and say happy birthday to all"
+        }
+      ],
+      [
+        "The gift collection starts. You...",
+        {
+          "A": "Make a spreadsheet of who's paid",
+          "D": "Check the total adds up exactly",
+          "M": "Chase everyone and choose the gift too",
+          "F": "Pay straight away and send proof"
+        }
+      ],
+      [
+        "The group card lands on your desk. You write...",
+        {
+          "A": "Something I'd already drafted",
+          "D": "Only after reading what everyone else wrote",
+          "M": "Quickly, then take it to whoever's left",
+          "F": "\"Happy birthday! All the best!\" Done"
+        }
+      ],
+      [
+        "When it's time to sing, your role is...",
+        {
+          "A": "The one who agreed the time with everyone",
+          "D": "The one checking the birthday person is coming",
+          "M": "The one doing lights, candle and the first note",
+          "F": "The one cutting the cake"
+        }
+      ],
+      [
+        "The birthday person is stuck in a meeting at cake time. You...",
+        {
+          "A": "Already had a plan B for later that afternoon",
+          "D": "Check their calendar for a gap",
+          "M": "Hold the cake and keep everyone in the mood",
+          "F": "Take a slice to the meeting room door"
+        }
+      ],
+      [
+        "There's cake left over. You...",
+        {
+          "A": "Split it into equal pieces for each team",
+          "D": "Check everyone has had theirs",
+          "M": "Post in the group chat and organise a queue",
+          "F": "Wrap a piece for tomorrow"
+        }
+      ],
+      [
+        "Your biggest flaw at office birthdays:",
+        {
+          "A": "I plan so much the surprise leaks",
+          "D": "I check so much the icing melts",
+          "M": "I organise it all and forget to eat",
+          "F": "I cut the cake before the singing"
+        }
+      ],
+      [
+        "When it's YOUR birthday, you...",
+        {
+          "A": "Announced the date well in advance",
+          "D": "Notice who's whispering in the corridor",
+          "M": "Organise my own cake and everyone's snacks",
+          "F": "Bring the cake and say \"today's on me\""
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "同事过生日时你是哪个泡泡？",
+    "lead": "办公室里的每次生日都有同样的4种人。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "从一月开始，你就知道每个人的生日。",
+        "对你来说，办公室生日会从日历开始。你提前安排好凑份子、蛋糕和时间。所以从来没有人被落下。",
+        "在对的日子记住每一个人。",
+        "规划太多，惊喜提前泄露了。",
+        "开完会，下午四点吃蛋糕。说好了？"
+      ],
+      "D": [
+        "侦探",
+        "有你在，份子钱从来不会算错。",
+        "你会核对谁交了钱、谁签了贺卡、寿星是不是真的在路上。多亏有你，惊喜才能刚刚好。",
+        "比别人先知道所有事。",
+        "调查太久，蛋糕上的奶油都化了。",
+        "他真的要来了吗？再确认一下。"
+      ],
+      "M": [
+        "指挥家",
+        "你关灯、点蜡烛、带头唱生日歌。",
+        "你什么都一起管：蛋糕、贺卡、音乐，还有躲在茶水间的同事们。别人只做一件事，你让整场庆祝动起来。",
+        "把茶水间变成派对现场。",
+        "什么都安排好了，却忘了拿自己那块。",
+        "大家准备好了吗？关灯！"
+      ],
+      "F": [
+        "终结者",
+        "切开的蛋糕胜过等待的蛋糕。",
+        "你不等完美的时机，也不等所有人到齐。唱歌、切蛋糕、分盘子。别人还在讨论时间，蛋糕已经分完了。",
+        "真正让庆祝发生。",
+        "生日歌还没唱就切了蛋糕。",
+        "生日快乐！谁要第一块？"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据庆祝的需要切换角色：该规划时规划，值得检查时检查，人多时什么都管，到时候就切蛋糕。",
+        "成为此刻庆祝最需要的人。",
+        "别人不知道你是来组织的还是来吃的。",
+        "看情况。还缺什么？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢一切提前说好。",
+      "D": "你不会让任何东西不经检查就过关。",
+      "M": "你能同时照顾一千件事。",
+      "F": "关键时刻，你拿起刀就切。"
+    },
+    "Q": [
+      [
+        "茶水间有个蛋糕，没人知道是谁的。你……",
+        {
+          "A": "翻一下生日名单",
+          "D": "一路调查找到主人",
+          "M": "叫上大家一起唱歌",
+          "F": "切一块，对所有人说生日快乐"
+        }
+      ],
+      [
+        "给寿星凑份子买礼物开始了。你……",
+        {
+          "A": "做个表格记下谁交了钱",
+          "D": "核对总数对不对",
+          "M": "催所有人交钱，顺便挑礼物",
+          "F": "马上交钱，发截图"
+        }
+      ],
+      [
+        "集体贺卡传到你桌上。你写……",
+        {
+          "A": "一段早就打好草稿的话",
+          "D": "先看完别人写的再写",
+          "M": "写得飞快，马上送给还没签的人",
+          "F": "“生日快乐！万事如意！”完事"
+        }
+      ],
+      [
+        "唱生日歌的时候，你的角色是……",
+        {
+          "A": "跟所有人约好时间的那个人",
+          "D": "确认寿星正在过来的那个人",
+          "M": "关灯、点蜡烛、起头唱歌的那个人",
+          "F": "切蛋糕的那个人"
+        }
+      ],
+      [
+        "吃蛋糕的时候，寿星被困在会议里。你……",
+        {
+          "A": "早就准备了傍晚的B计划",
+          "D": "看他的日程找个空档",
+          "M": "守着蛋糕，让大家保持兴致",
+          "F": "端一块送到会议室门口"
+        }
+      ],
+      [
+        "蛋糕剩下了。你……",
+        {
+          "A": "给每个组平均分好",
+          "D": "确认每个人都拿到了",
+          "M": "在群里通知，安排排队",
+          "F": "包一块明天吃"
+        }
+      ],
+      [
+        "你在办公室生日会上最大的毛病：",
+        {
+          "A": "规划太多，惊喜泄露了",
+          "D": "检查太多，奶油都化了",
+          "M": "什么都安排好，却忘了吃",
+          "F": "还没唱歌就切了蛋糕"
+        }
+      ],
+      [
+        "轮到“你”过生日时，你……",
+        {
+          "A": "早就提前告诉大家日期了",
+          "D": "注意到谁在走廊里窃窃私语",
+          "M": "自己安排蛋糕，还给大家准备零食",
+          "F": "带着蛋糕来，说“今天我请”"
+        }
+      ]
+    ]
+  }
+}

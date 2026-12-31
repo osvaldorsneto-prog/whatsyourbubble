@@ -1,6 +1,42 @@
 {
  "quizzes": [
   {
+   "slug": "salada-de-frutas",
+   "url": "/q/?s=salada-de-frutas",
+   "criado_em": "2026-12-31",
+   "categoria": "comida",
+   "mascote": "M",
+   "titulo": {
+    "pt": "Que bolha você é na salada de frutas?",
+    "en": "What's your bubble making fruit salad?",
+    "zh": "做水果沙拉时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "celular-novo",
+   "url": "/q/?s=celular-novo",
+   "criado_em": "2026-12-31",
+   "categoria": "celular",
+   "mascote": "D",
+   "titulo": {
+    "pt": "Que bolha você é com o celular novo?",
+    "en": "What's your bubble with a new phone?",
+    "zh": "拿到新手机时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "aniversario-do-colega",
+   "url": "/q/?s=aniversario-do-colega",
+   "criado_em": "2026-12-31",
+   "categoria": "trabalho",
+   "mascote": "A",
+   "titulo": {
+    "pt": "Que bolha você é no aniversário do colega?",
+    "en": "What's your bubble at a coworker's birthday?",
+    "zh": "同事过生日时你是哪个泡泡？"
+   }
+  },
+  {
    "slug": "passeio-no-zoologico",
    "url": "/q/?s=passeio-no-zoologico",
    "criado_em": "2026-12-30",

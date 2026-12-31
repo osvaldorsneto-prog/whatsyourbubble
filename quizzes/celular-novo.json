@@ -1,0 +1,384 @@
+{
+  "slug": "celular-novo",
+  "criado_em": "2026-12-31",
+  "categoria": "celular",
+  "mascote": "D",
+  "pt": {
+    "titulo": "Que bolha você é com o celular novo?",
+    "lead": "Celular novo na mão revela quem você é. Qual dos 4 tipos é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você planejou o celular novo antes de ele chegar.",
+        "Pra você, celular novo começa com um plano: backup feito, pastas pensadas e capinha escolhida. Quando liga, tudo já tem lugar.",
+        "Deixar tudo organizado desde o primeiro dia.",
+        "Planejar tanto que o celular fica dias na caixa.",
+        "Calma. Primeiro o backup."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhuma foto fica pra trás com você.",
+        "Você confere se veio cada foto, cada contato e cada conversa. Lê as permissões e testa a câmera em três luzes diferentes. Nada passa despercebido.",
+        "Perceber o que faltou antes de todo mundo.",
+        "Testar tanto que a bateria acaba no primeiro dia.",
+        "Peraí, cadê as fotos daquela viagem?"
+      ],
+      "M": [
+        "O Maestro",
+        "Você configura, responde o grupo e mostra a câmera ao mesmo tempo.",
+        "Você transfere os apps, ajusta os widgets e ainda mostra o celular pra todo mundo. Tudo acontece junto, e o celular ganha vida rapidinho.",
+        "Deixar o celular pronto em tempo recorde.",
+        "Abrir tanta coisa junto que esquece uma senha.",
+        "Olha essa câmera! Peraí que tô instalando."
+      ],
+      "F": [
+        "O Finalizador",
+        "Ligou, funcionou, tá usando.",
+        "Você não perde tempo com configuração perfeita. Pula o que dá, instala o essencial e já tá mandando mensagem. O resto se ajeita no caminho.",
+        "Usar o celular novo no mesmo minuto.",
+        "Pular uma etapa que depois faz falta.",
+        "Pular, pular, concluir. Pronto!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de jeito conforme o celular pede: planeja quando vale a pena, confere quando importa, faz tudo junto quando dá e pula etapa quando precisa.",
+        "Ser o que o momento pede.",
+        "Ninguém saber se você vai ler o manual.",
+        "Depende. O que falta configurar?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo no lugar.",
+      "D": "você não deixa nada passar sem conferir.",
+      "M": "você faz mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você aperta \"concluir\"."
+    },
+    "Q": [
+      [
+        "Celular novo chegou. E o plástico da tela?",
+        {
+          "A": "Só tiro depois da película",
+          "D": "Fica até eu conferir tudo",
+          "M": "Tiro gravando pros amigos",
+          "F": "Arranco no primeiro segundo"
+        }
+      ],
+      [
+        "Hora de passar as coisas do celular antigo. Você...",
+        {
+          "A": "Faz backup e segue um passo a passo",
+          "D": "Confere se veio cada foto e cada conversa",
+          "M": "Transfere tudo enquanto responde o grupo",
+          "F": "Instala o essencial e o resto vem depois"
+        }
+      ],
+      [
+        "A tela inicial do celular novo fica...",
+        {
+          "A": "Com pastas por assunto desde o primeiro dia",
+          "D": "Igualzinha à antiga, pra não estranhar",
+          "M": "Cheia de widgets: clima, agenda, música",
+          "F": "Do jeito que veio. Tá ótimo"
+        }
+      ],
+      [
+        "Na hora de escolher a capinha, você...",
+        {
+          "A": "Já tinha pesquisado antes do celular chegar",
+          "D": "Lê todas as avaliações sobre queda",
+          "M": "Pede opinião no grupo e compra duas",
+          "F": "Pega a primeira que serve"
+        }
+      ],
+      [
+        "Aparece uma tela de configuração atrás da outra. Você...",
+        {
+          "A": "Ajusta uma por uma, na ordem",
+          "D": "Lê cada permissão antes de aceitar",
+          "M": "Ajusta tudo enquanto assiste a uma série",
+          "F": "Aperta \"pular\" até acabar"
+        }
+      ],
+      [
+        "Alguém pergunta: \"E aí, valeu a pena?\"",
+        {
+          "A": "Explico tudo o que planejei fazer com ele",
+          "D": "Listo os prós e contras que já testei",
+          "M": "Mostro a câmera, os jogos e o modo escuro",
+          "F": "\"Valeu. Liga, funciona, pronto.\""
+        }
+      ],
+      [
+        "Seu maior defeito com celular novo:",
+        {
+          "A": "Planejo tanto que demoro pra usar",
+          "D": "Testo tanto que a bateria não aguenta",
+          "M": "Instalo mil apps e esqueço metade",
+          "F": "Pulo uma etapa e depois caço a senha"
+        }
+      ],
+      [
+        "E o celular antigo, vai pra onde?",
+        {
+          "A": "Já tem destino: vira despertador da casa",
+          "D": "Antes, confiro se apaguei tudo",
+          "M": "Vira câmera, controle e rádio da cozinha",
+          "F": "Gaveta. Resolvido."
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble with a new phone?",
+    "lead": "A brand-new phone shows who you really are. Which of the 4 are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You planned the new phone before it even arrived.",
+        "For you, a new phone starts with a plan: backup done, folders mapped out, case already picked. By the time it turns on, everything has a home.",
+        "Having everything organised from day one.",
+        "Planning so long the phone stays in the box for days.",
+        "Hold on. Backup first."
+      ],
+      "D": [
+        "The Detective",
+        "No photo gets left behind on your watch.",
+        "You check that every photo, contact and chat made it across. You read the permissions and test the camera in three kinds of light. Nothing slips by.",
+        "Noticing what's missing before anyone else.",
+        "Testing so much the battery's flat on day one.",
+        "Wait, where are the photos from that trip?"
+      ],
+      "M": [
+        "The Maestro",
+        "You set it up, answer the group chat and show off the camera at once.",
+        "You move the apps, arrange the widgets and still show the phone to everyone in the room. It all happens together, and the phone comes alive in no time.",
+        "Getting the phone ready in record time.",
+        "Opening so much at once you forget a password.",
+        "Look at this camera! Hang on, still installing."
+      ],
+      "F": [
+        "The Finisher",
+        "Switched on, working, in use.",
+        "You don't waste time on the perfect setup. Skip what you can, install the essentials and you're already texting. The rest sorts itself out.",
+        "Using the new phone within a minute.",
+        "Skipping a step you'll miss later.",
+        "Skip, skip, done. Sorted!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You change approach as the phone needs: plan when it's worth it, check when it matters, juggle it all when you can and skip steps when you have to.",
+        "Being whatever the moment needs.",
+        "Nobody knowing if you'll read the manual.",
+        "Depends. What's left to set up?"
+      ]
+    },
+    "S2": {
+      "A": "you still like everything in its place.",
+      "D": "you don't let anything slip past unchecked.",
+      "M": "you juggle a thousand things at once.",
+      "F": "when it counts, you just hit \"done\"."
+    },
+    "Q": [
+      [
+        "New phone's here. What about the screen film?",
+        {
+          "A": "Stays on until the screen protector's ready",
+          "D": "Stays on until I've checked everything",
+          "M": "I peel it on video for my friends",
+          "F": "Gone in the first second"
+        }
+      ],
+      [
+        "Time to move everything off the old phone. You...",
+        {
+          "A": "Back up and follow a step-by-step guide",
+          "D": "Check every photo and chat came across",
+          "M": "Transfer it all while replying to the group",
+          "F": "Install the essentials, the rest can wait"
+        }
+      ],
+      [
+        "Your new home screen ends up...",
+        {
+          "A": "Sorted into folders from day one",
+          "D": "Exactly like the old one, so nothing feels weird",
+          "M": "Packed with widgets: weather, calendar, music",
+          "F": "Just as it came. It's fine"
+        }
+      ],
+      [
+        "Picking a phone case, you...",
+        {
+          "A": "Had researched it before the phone arrived",
+          "D": "Read every review about drops",
+          "M": "Ask the group chat and buy two",
+          "F": "Grab the first one that fits"
+        }
+      ],
+      [
+        "Setup screens keep coming one after another. You...",
+        {
+          "A": "Go through each one, in order",
+          "D": "Read every permission before accepting",
+          "M": "Tweak it all while watching a show",
+          "F": "Tap \"skip\" until it stops"
+        }
+      ],
+      [
+        "Someone asks: \"So, was it worth it?\"",
+        {
+          "A": "I explain everything I've planned to use it for",
+          "D": "I list the pros and cons I've tested",
+          "M": "I show off the camera, the games and dark mode",
+          "F": "\"Yep. Turns on, works, done.\""
+        }
+      ],
+      [
+        "Your biggest flaw with a new phone:",
+        {
+          "A": "I plan so much I'm slow to use it",
+          "D": "I test so much the battery gives up",
+          "M": "I install loads of apps and forget half",
+          "F": "I skip a step and then hunt for a password"
+        }
+      ],
+      [
+        "And the old phone ends up...",
+        {
+          "A": "Already has a job: the house alarm clock",
+          "D": "Only after I've checked it's wiped",
+          "M": "As a camera, remote and kitchen radio",
+          "F": "In a drawer. Done."
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "拿到新手机时你是哪个泡泡？",
+    "lead": "一部新手机就能看出你是谁。你是这4种人里的哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "新手机还没到，你就已经规划好了。",
+        "对你来说，新手机从计划开始：备份做好，文件夹想好，手机壳也选好了。一开机，所有东西都有自己的位置。",
+        "从第一天起就把一切整理好。",
+        "规划太久，手机在盒子里躺了好几天。",
+        "别急，先备份。"
+      ],
+      "D": [
+        "侦探",
+        "有你在，一张照片都不会落下。",
+        "你会检查每张照片、每个联系人、每段聊天记录是不是都过来了。你会细读每个权限，还在三种光线下测试相机。什么都逃不过你的眼睛。",
+        "比别人先发现少了什么。",
+        "测试太多，第一天电就用光了。",
+        "等等，那次旅行的照片呢？"
+      ],
+      "M": [
+        "指挥家",
+        "你一边设置、一边回群消息、一边炫相机。",
+        "你一边迁移应用、一边摆小组件，还顺便给所有人展示新手机。所有事一起进行，手机很快就“活”过来了。",
+        "用最快速度把手机弄好。",
+        "同时开太多东西，忘了一个密码。",
+        "快看这相机！等等，我还在装。"
+      ],
+      "F": [
+        "终结者",
+        "开机，能用，用上了。",
+        "你不会在完美设置上浪费时间。能跳就跳，装好必需的，马上就开始发消息。剩下的边用边说。",
+        "一分钟内就用上新手机。",
+        "跳过了一个后来才发现需要的步骤。",
+        "跳过，跳过，完成。搞定！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据手机的需要切换方式：值得时就规划，重要时就检查，能同时做就一起做，必要时就跳过。",
+        "成为此刻最需要的那个人。",
+        "别人猜不到你会不会看说明书。",
+        "看情况。还有什么没设置？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢一切井井有条。",
+      "D": "你不会让任何东西不经检查就过关。",
+      "M": "你能同时照顾一千件事。",
+      "F": "关键时刻，你直接点“完成”。"
+    },
+    "Q": [
+      [
+        "新手机到了。屏幕上那层膜呢？",
+        {
+          "A": "等贴好钢化膜再撕",
+          "D": "检查完一切再撕",
+          "M": "撕的过程录给朋友看",
+          "F": "第一秒就撕掉"
+        }
+      ],
+      [
+        "要把旧手机的东西转过来了。你……",
+        {
+          "A": "先备份，再按步骤一步步来",
+          "D": "检查每张照片和每段聊天都过来了",
+          "M": "一边转移一边回群消息",
+          "F": "先装必需的，剩下以后再说"
+        }
+      ],
+      [
+        "新手机的主屏幕最后变成……",
+        {
+          "A": "第一天就按类别分好文件夹",
+          "D": "和旧手机一模一样，免得不习惯",
+          "M": "放满小组件：天气、日程、音乐",
+          "F": "原样不动，挺好的"
+        }
+      ],
+      [
+        "挑手机壳的时候，你……",
+        {
+          "A": "手机还没到就已经研究好了",
+          "D": "把关于防摔的评价全看一遍",
+          "M": "在群里问意见，然后买了两个",
+          "F": "拿第一个合适的"
+        }
+      ],
+      [
+        "设置界面一个接一个地弹出来。你……",
+        {
+          "A": "按顺序一个一个调好",
+          "D": "每个权限都看完才同意",
+          "M": "一边追剧一边全部调好",
+          "F": "一直点“跳过”直到结束"
+        }
+      ],
+      [
+        "有人问：“怎么样，值吗？”",
+        {
+          "A": "讲一遍我打算用它做的所有事",
+          "D": "列出我测过的优点和缺点",
+          "M": "展示相机、游戏和深色模式",
+          "F": "“值。能开机，能用，就行。”"
+        }
+      ],
+      [
+        "你用新手机时最大的毛病：",
+        {
+          "A": "规划太多，迟迟用不上",
+          "D": "测试太多，电池撑不住",
+          "M": "装了一堆应用，忘了一半",
+          "F": "跳过一步，后来到处找密码"
+        }
+      ],
+      [
+        "那旧手机最后去哪了？",
+        {
+          "A": "早就安排好了：当家里的闹钟",
+          "D": "先确认数据都删干净",
+          "M": "变成相机、遥控器和厨房收音机",
+          "F": "抽屉。解决。"
+        }
+      ]
+    ]
+  }
+}

@@ -1,0 +1,384 @@
+{
+  "slug": "salada-de-frutas",
+  "criado_em": "2026-12-31",
+  "categoria": "comida",
+  "mascote": "M",
+  "pt": {
+    "titulo": "Que bolha você é na salada de frutas?",
+    "lead": "Toda salada de frutas tem os mesmos 4 tipos de cozinheiro. Qual é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você planeja a salada antes de pegar a faca.",
+        "Pra você, salada boa começa na lista: quais frutas, quanto de cada e a que horas serve. Por isso a sua nunca vira só banana.",
+        "Equilibrar as frutas na medida certa.",
+        "Planejar tanto que a manga passa do ponto.",
+        "Duas mangas, um mamão e nada de exagero."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhuma semente escapa de você.",
+        "Você confere se a fruta tá madura, tira caroço por caroço e prova antes de servir. Graças a você ninguém morde uma surpresa.",
+        "Achar a fruta passada antes de todo mundo.",
+        "Conferir tanto que a salada esquenta.",
+        "Essa uva tem semente? Deixa eu ver."
+      ],
+      "M": [
+        "O Maestro",
+        "Você corta, mistura e organiza a mesa ao mesmo tempo.",
+        "Você cuida de tudo junto: frutas, tigela, pratinhos e quem acabou de chegar. Enquanto os outros cortam uma fruta, você monta a mesa inteira.",
+        "Fazer a salada e a festa acontecerem juntas.",
+        "Abrir mil frentes e esquecer a laranja na fruteira.",
+        "Alguém lava as uvas? Já tô na manga."
+      ],
+      "F": [
+        "O Finalizador",
+        "Salada servida é melhor que salada perfeita.",
+        "Você não espera a fruta ideal nem o corte perfeito. Pica, mistura e serve. Enquanto discutem se vai kiwi, todo mundo já tá comendo.",
+        "Fazer a sobremesa chegar na mesa.",
+        "Cortar uns pedaços grandes demais.",
+        "Tá ótimo assim. Pega a colher!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a salada pede: planeja quando precisa, confere quando vale a pena, cuida de tudo quando a cozinha enche e serve quando é hora.",
+        "Ser o que a cozinha precisa naquele momento.",
+        "Ninguém saber que fruta te entregar.",
+        "Depende. Que fruta tá faltando?"
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo na medida.",
+      "D": "você não deixa nada passar sem conferir.",
+      "M": "você cuida de mil coisas ao mesmo tempo.",
+      "F": "na hora certa, você para de picar e serve."
+    },
+    "Q": [
+      [
+        "A salada de frutas ficou 90% banana. Você...",
+        {
+          "A": "Eu tinha feito uma lista!",
+          "D": "Conto quantas frutas de cada",
+          "M": "Corro pra cortar mais manga",
+          "F": "Banana é fruta. Serve!"
+        }
+      ],
+      [
+        "Comprando as frutas, você...",
+        {
+          "A": "Leva a lista com a quantidade de cada uma",
+          "D": "Aperta, cheira e confere cada fruta",
+          "M": "Compra enquanto pergunta no grupo quem quer o quê",
+          "F": "Pega o que tá bonito e vai"
+        }
+      ],
+      [
+        "Hora de cortar. Seu método:",
+        {
+          "A": "Cada fruta no tamanho certinho",
+          "D": "Tiro toda semente e todo caroço",
+          "M": "Corto enquanto lavo a louça e escolho a música",
+          "F": "Picou, caiu na tigela, foi"
+        }
+      ],
+      [
+        "Leite condensado: vai ou não vai?",
+        {
+          "A": "Já estava na lista, na medida",
+          "D": "Primeiro pergunto quem prefere sem",
+          "M": "Faço metade com, metade sem",
+          "F": "Despejo e pronto"
+        }
+      ],
+      [
+        "Alguém tá pescando só os morangos. Você...",
+        {
+          "A": "Já tinha separado morango extra pra isso",
+          "D": "Fico de olho em quantos a pessoa pegou",
+          "M": "Dou outra tarefa pra pessoa",
+          "F": "Deixo. Salada é pra ser comida"
+        }
+      ],
+      [
+        "A salada vai pra uma festa. Você...",
+        {
+          "A": "Penso no pote, na tampa e no horário de sair",
+          "D": "Confiro se nada vai escurecer no caminho",
+          "M": "Levo a salada e ainda organizo os pratinhos",
+          "F": "Vou com a tigela no colo"
+        }
+      ],
+      [
+        "Seu maior defeito na salada de frutas:",
+        {
+          "A": "Planejo tanto que a fruta amadurece demais",
+          "D": "Confiro tanto que demoro pra servir",
+          "M": "Faço mil coisas e esqueço a laranja",
+          "F": "Corto pedaços do tamanho de uma mão"
+        }
+      ],
+      [
+        "Sobrou salada. Você...",
+        {
+          "A": "Anoto a quantidade certa pra próxima",
+          "D": "Vejo qual fruta sobrou mais pra entender o gosto da galera",
+          "M": "Divido em potinhos pra todo mundo levar",
+          "F": "Como direto da tigela"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble making fruit salad?",
+    "lead": "Every fruit salad has the same 4 kinds of cook. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You plan the salad before picking up the knife.",
+        "For you, a good fruit salad starts with a list: which fruit, how much of each and when it's served. That's why yours never turns into just bananas.",
+        "Getting the balance of fruit just right.",
+        "Planning so long the mango goes too soft.",
+        "Two mangoes, one papaya, no overdoing it."
+      ],
+      "D": [
+        "The Detective",
+        "Not a single seed gets past you.",
+        "You check the fruit is ripe, remove every pip and taste before serving. Thanks to you, nobody bites into a surprise.",
+        "Spotting the bruised fruit before anyone else.",
+        "Checking so long the salad gets warm.",
+        "Do these grapes have seeds? Let me look."
+      ],
+      "M": [
+        "The Maestro",
+        "You chop, mix and set the table all at once.",
+        "You handle it all together: fruit, bowl, little plates and whoever just walked in. While others cut one apple, you've set up the whole table.",
+        "Making the salad and the party happen together.",
+        "Starting too many things and leaving the orange in the bowl.",
+        "Can someone wash the grapes? I'm on the mango."
+      ],
+      "F": [
+        "The Finisher",
+        "Served beats perfect.",
+        "You don't wait for the ideal fruit or the perfect cut. Chop, mix, serve. While others debate kiwi or no kiwi, everyone's already eating.",
+        "Actually getting dessert on the table.",
+        "Cutting a few chunks way too big.",
+        "Looks great. Grab a spoon!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the salad needs: plan when it matters, check when it's worth it, juggle it all when the kitchen fills up and serve when it's time.",
+        "Being whatever the kitchen needs right now.",
+        "Nobody knowing which fruit to hand you.",
+        "Depends. What fruit are we missing?"
+      ]
+    },
+    "S2": {
+      "A": "you still like everything in the right amount.",
+      "D": "you don't let anything slip past unchecked.",
+      "M": "you juggle a thousand things at once.",
+      "F": "when it counts, you stop chopping and serve."
+    },
+    "Q": [
+      [
+        "The fruit salad is 90% banana. You...",
+        {
+          "A": "I made a list for this!",
+          "D": "Count how much of each fruit",
+          "M": "Rush to cut more mango",
+          "F": "Bananas are fruit. Serve it!"
+        }
+      ],
+      [
+        "Buying the fruit, you...",
+        {
+          "A": "Bring a list with how much of each",
+          "D": "Squeeze, sniff and inspect every piece",
+          "M": "Shop while asking the group chat who wants what",
+          "F": "Grab whatever looks good and go"
+        }
+      ],
+      [
+        "Time to chop. Your method:",
+        {
+          "A": "Every fruit cut to the same neat size",
+          "D": "Every seed and stone removed",
+          "M": "Chop while washing up and picking the music",
+          "F": "Chopped, in the bowl, done"
+        }
+      ],
+      [
+        "Sweet cream on top: yes or no?",
+        {
+          "A": "It was on the list, measured out",
+          "D": "First I ask who'd rather go without",
+          "M": "Half with, half without",
+          "F": "Pour it on and that's that"
+        }
+      ],
+      [
+        "Someone keeps fishing out the strawberries. You...",
+        {
+          "A": "I'd set aside extra strawberries for this",
+          "D": "Keep count of how many they've taken",
+          "M": "Give them another job to do",
+          "F": "Let them. Salad's for eating"
+        }
+      ],
+      [
+        "The salad's going to a party. You...",
+        {
+          "A": "Think about the tub, the lid and when to leave",
+          "D": "Check nothing will brown on the way",
+          "M": "Bring the salad and organise the plates too",
+          "F": "Ride there with the bowl on my lap"
+        }
+      ],
+      [
+        "Your biggest fruit salad flaw:",
+        {
+          "A": "I plan so long the fruit gets overripe",
+          "D": "I check so much it takes ages to serve",
+          "M": "I do a hundred things and forget the orange",
+          "F": "I cut chunks the size of a hand"
+        }
+      ],
+      [
+        "There's salad left over. You...",
+        {
+          "A": "Note the right amount for next time",
+          "D": "See which fruit was left most to learn what people like",
+          "M": "Split it into tubs for everyone to take",
+          "F": "Eat it straight from the bowl"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "做水果沙拉时你是哪个泡泡？",
+    "lead": "每碗水果沙拉背后都有同样的4种人。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "还没拿刀，你就已经规划好这碗沙拉了。",
+        "对你来说，好的水果沙拉从清单开始：放哪些水果、每种多少、几点上桌。所以你做的沙拉从来不会变成一碗香蕉。",
+        "把各种水果搭配得刚刚好。",
+        "规划太久，芒果都熟过头了。",
+        "两个芒果，一个木瓜，别放太多。"
+      ],
+      "D": [
+        "侦探",
+        "一颗籽都逃不过你的眼睛。",
+        "你会检查水果熟没熟，一颗一颗去籽，上桌前还要先尝。多亏有你，谁都不会咬到“惊喜”。",
+        "比别人先发现坏掉的水果。",
+        "检查太久，沙拉都不凉了。",
+        "这葡萄有籽吗？让我看看。"
+      ],
+      "M": [
+        "指挥家",
+        "你一边切、一边拌、一边摆桌子。",
+        "你什么都一起管：水果、大碗、小盘子，还有刚进门的朋友。别人切一个苹果的时间，你已经把整张桌子摆好了。",
+        "让沙拉和聚会同时到位。",
+        "开的头太多，橙子还留在果盘里。",
+        "谁去洗一下葡萄？我在切芒果。"
+      ],
+      "F": [
+        "终结者",
+        "端上桌胜过做得完美。",
+        "你不等最完美的水果，也不追求最完美的刀工。切好、拌匀、上桌。别人还在争要不要放猕猴桃，大家已经吃上了。",
+        "真正把甜点端上桌。",
+        "有几块切得太大了。",
+        "这样就很好，拿勺子吧！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据沙拉的需要切换角色：该规划时规划，值得检查时检查，厨房人多时什么都管，该上桌时就上桌。",
+        "成为此刻厨房最需要的人。",
+        "别人不知道该递给你哪种水果。",
+        "看情况。还缺什么水果？"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢一切刚刚好。",
+      "D": "你不会让任何东西不经检查就过关。",
+      "M": "你能同时照顾一千件事。",
+      "F": "关键时刻，你放下刀直接上桌。"
+    },
+    "Q": [
+      [
+        "水果沙拉里90%都是香蕉。你……",
+        {
+          "A": "我明明列了清单！",
+          "D": "数一数每种水果有多少",
+          "M": "赶紧再切点芒果",
+          "F": "香蕉也是水果，开吃！"
+        }
+      ],
+      [
+        "买水果的时候，你……",
+        {
+          "A": "带着写好每种数量的清单",
+          "D": "每个都捏一捏、闻一闻、看一看",
+          "M": "一边买一边在群里问谁想吃什么",
+          "F": "看着好看就拿，走人"
+        }
+      ],
+      [
+        "开始切了。你的方法是：",
+        {
+          "A": "每种水果切成一样大小",
+          "D": "把所有籽和核都去掉",
+          "M": "一边切一边洗碗一边选歌",
+          "F": "切好，进碗，完事"
+        }
+      ],
+      [
+        "要不要淋炼乳？",
+        {
+          "A": "早就写在清单上了，按量放",
+          "D": "先问谁不想要",
+          "M": "一半加，一半不加",
+          "F": "直接倒，搞定"
+        }
+      ],
+      [
+        "有人专门挑草莓吃。你……",
+        {
+          "A": "我早就多准备了草莓",
+          "D": "盯着看他拿了几个",
+          "M": "给他安排点别的活",
+          "F": "随他吧，沙拉就是用来吃的"
+        }
+      ],
+      [
+        "沙拉要带去聚会。你……",
+        {
+          "A": "想好用什么盒子、盖子和几点出发",
+          "D": "检查路上会不会有水果变黑",
+          "M": "带上沙拉，顺便把盘子也安排好",
+          "F": "一路把大碗抱在腿上"
+        }
+      ],
+      [
+        "你做水果沙拉最大的毛病：",
+        {
+          "A": "规划太久，水果都熟过头了",
+          "D": "检查太多，迟迟上不了桌",
+          "M": "同时做太多事，忘了放橙子",
+          "F": "切的块有手掌那么大"
+        }
+      ],
+      [
+        "沙拉剩下了。你……",
+        {
+          "A": "记下正确的分量，下次用",
+          "D": "看看哪种水果剩得最多，了解大家口味",
+          "M": "分装成小盒让大家带走",
+          "F": "直接抱着碗吃"
+        }
+      ]
+    ]
+  }
+}
