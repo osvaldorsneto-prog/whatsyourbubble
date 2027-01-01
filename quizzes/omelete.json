@@ -1,0 +1,384 @@
+{
+  "slug": "omelete",
+  "criado_em": "2027-01-01",
+  "categoria": "comida",
+  "mascote": "D",
+  "pt": {
+    "titulo": "Que bolha você é fazendo omelete?",
+    "lead": "Dois ovos e uma frigideira já mostram quem você é. Qual dos 4 é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você separa tudo antes de quebrar o primeiro ovo.",
+        "Pra você, omelete boa começa antes do fogo. Queijo ralado, tomate picado, frigideira certa e fogo baixo. Quando você cozinha, a omelete sai redondinha e sem susto.",
+        "Deixar tudo pronto antes de começar.",
+        "Picar tanta coisa que a fome aperta antes do ovo.",
+        "Primeiro o recheio, depois o fogo."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhuma casca de ovo escapa de você.",
+        "Você confere se o ovo tá bom, pesca cada pedacinho de casca e levanta a borda pra ver se já dourou. Com você, ninguém morde casca nem come omelete crua por dentro.",
+        "Pegar o detalhe que estragaria tudo.",
+        "Levantar a borda tantas vezes que a omelete rasga.",
+        "Peraí, tem uma casquinha aqui."
+      ],
+      "M": [
+        "O Maestro",
+        "Você faz a omelete, o café e a torrada ao mesmo tempo.",
+        "Você nunca cozinha uma coisa só. Enquanto o ovo firma, o café passa, o pão tosta e você já perguntou quem quer queijo. O café da manhã inteiro sai junto com você.",
+        "Pôr a mesa toda pronta ao mesmo tempo.",
+        "Cuidar de tanta coisa que a omelete passa do ponto.",
+        "Quem quer com queijo? Já vai!"
+      ],
+      "F": [
+        "O Finalizador",
+        "Omelete no prato é melhor que omelete perfeita.",
+        "Você não fica procurando receita nem esperando o fogo ideal. Bate, joga na frigideira, vira e serve. Se rasgar, vira mexido e tudo bem. Enquanto os outros planejam, você já tá comendo.",
+        "Fazer a comida chegar ao prato.",
+        "Servir um pouco antes de firmar.",
+        "Rasgou? Virou mexido. Serve!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de jeito conforme a cozinha pede: organiza quando tem visita, confere quando o ovo é duvidoso, faz tudo junto no café da família e resolve rápido quando a fome bate.",
+        "Ser o que a cozinha precisa naquele momento.",
+        "Ninguém saber que omelete vai sair hoje.",
+        "Depende da fome. E da geladeira."
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo separado antes.",
+      "D": "você não deixa nenhuma casca passar.",
+      "M": "você cuida de várias coisas ao mesmo tempo.",
+      "F": "na hora certa, você para de pensar e serve."
+    },
+    "Q": [
+      [
+        "A omelete rasgou na hora de virar. Você...",
+        {
+          "A": "Eu devia ter usado a tampa",
+          "D": "Analiso onde foi que errei",
+          "M": "Junto com pão e ninguém nota",
+          "F": "Virou mexido. Serve!"
+        }
+      ],
+      [
+        "Antes de acender o fogo, você...",
+        {
+          "A": "Já deixo o recheio todo picado",
+          "D": "Confiro a validade dos ovos",
+          "M": "Ligo a cafeteira e ponho o pão",
+          "F": "Já quebro os ovos direto"
+        }
+      ],
+      [
+        "Caiu um pedaço de casca no ovo batido. Você...",
+        {
+          "A": "Por isso quebro cada um num pote",
+          "D": "Caço até tirar o último pedacinho",
+          "M": "Tiro enquanto mexo o café",
+          "F": "Tiro o maior e segue o jogo"
+        }
+      ],
+      [
+        "O recheio ideal da omelete é...",
+        {
+          "A": "O que eu planejei desde ontem",
+          "D": "Só o que eu conferi que tá bom",
+          "M": "Um pouco de tudo, pra todo mundo",
+          "F": "O que tiver na geladeira"
+        }
+      ],
+      [
+        "Alguém diz \"acho que já tá pronta\". Você...",
+        {
+          "A": "Olho o relógio: faltam 30 segundos",
+          "D": "Levanto a borda pra ver por baixo",
+          "M": "Peço pra pôr a mesa enquanto isso",
+          "F": "Dobro ao meio e ponho no prato"
+        }
+      ],
+      [
+        "Só tem um ovo na geladeira. Você...",
+        {
+          "A": "Já ponho ovos na lista de compras",
+          "D": "Confiro se não tem outro escondido",
+          "M": "Pergunto no grupo se alguém tem ovo",
+          "F": "Faço uma mini-omelete e pronto"
+        }
+      ],
+      [
+        "Seu maior defeito fazendo omelete:",
+        {
+          "A": "Demoro tanto picando que a fome aperta",
+          "D": "Mexo na borda até rasgar",
+          "M": "Faço mil coisas e ela passa do ponto",
+          "F": "Sirvo antes de firmar"
+        }
+      ],
+      [
+        "Acabou o café da manhã. Você...",
+        {
+          "A": "Anoto o recheio que deu certo",
+          "D": "Confiro se o fogão ficou desligado",
+          "M": "Já combino quem lava a louça",
+          "F": "Deixo a frigideira de molho e vou"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble making an omelette?",
+    "lead": "Two eggs and a frying pan are enough to show who you are. Which of the 4 are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You prep everything before cracking the first egg.",
+        "For you, a good omelette starts before the heat goes on. Cheese grated, tomato chopped, right pan, low flame. When you cook, the omelette comes out perfectly round with no drama.",
+        "Having everything ready before starting.",
+        "Chopping so much you're starving before the eggs go in.",
+        "Filling first, then the heat."
+      ],
+      "D": [
+        "The Detective",
+        "No bit of eggshell gets past you.",
+        "You check the eggs are fresh, fish out every speck of shell and lift the edge to see if it's golden. With you around, nobody bites on shell or gets a runny middle.",
+        "Catching the detail that would ruin it.",
+        "Lifting the edge so often the omelette tears.",
+        "Hang on, there's a bit of shell here."
+      ],
+      "M": [
+        "The Maestro",
+        "You make the omelette, the coffee and the toast at once.",
+        "You never cook just one thing. While the egg sets, the coffee's brewing, the bread's toasting and you've already asked who wants cheese. The whole breakfast lands with you.",
+        "Getting the whole table ready at the same time.",
+        "Juggling so much the omelette overcooks.",
+        "Who wants cheese? Coming right up!"
+      ],
+      "F": [
+        "The Finisher",
+        "An omelette on the plate beats a perfect one.",
+        "You don't look up recipes or wait for the ideal heat. Whisk, pour, flip, serve. If it tears, it's scrambled eggs now, and that's fine. While others plan, you're already eating.",
+        "Actually getting food on the plate.",
+        "Serving it a little before it's set.",
+        "It tore? Scrambled it is. Let's eat!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch styles as the kitchen needs: you prep when there are guests, check when the eggs look dodgy, juggle it all at family breakfast and just get it done when you're hungry.",
+        "Being whatever the kitchen needs right now.",
+        "Nobody knowing what omelette they'll get today.",
+        "Depends how hungry I am. And what's in the fridge."
+      ]
+    },
+    "S2": {
+      "A": "you still like everything prepped first.",
+      "D": "you don't let a single bit of shell slip by.",
+      "M": "you juggle several things at once.",
+      "F": "when it counts, you stop thinking and serve."
+    },
+    "Q": [
+      [
+        "The omelette tore when you flipped it. You...",
+        {
+          "A": "Should've used the lid trick",
+          "D": "Work out exactly what went wrong",
+          "M": "Serve it with toast, nobody notices",
+          "F": "Scrambled now. Serve it!"
+        }
+      ],
+      [
+        "Before turning on the hob, you...",
+        {
+          "A": "Have all the filling chopped",
+          "D": "Check the eggs' use-by date",
+          "M": "Start the coffee and put bread in",
+          "F": "Crack the eggs straight in"
+        }
+      ],
+      [
+        "A bit of shell falls into the whisked eggs. You...",
+        {
+          "A": "This is why I crack each into a cup",
+          "D": "Hunt it down to the last tiny piece",
+          "M": "Fish it out while stirring the coffee",
+          "F": "Grab the big bit and carry on"
+        }
+      ],
+      [
+        "The ideal omelette filling is...",
+        {
+          "A": "The one I planned yesterday",
+          "D": "Only what I've checked is still good",
+          "M": "A bit of everything, for everyone",
+          "F": "Whatever's in the fridge"
+        }
+      ],
+      [
+        "Someone says \"I think it's ready\". You...",
+        {
+          "A": "Check the clock: 30 seconds to go",
+          "D": "Lift the edge to look underneath",
+          "M": "Ask them to set the table meanwhile",
+          "F": "Fold it in half and plate it"
+        }
+      ],
+      [
+        "There's only one egg in the fridge. You...",
+        {
+          "A": "Add eggs to the shopping list",
+          "D": "Check there isn't one hiding",
+          "M": "Ask the group chat if anyone has eggs",
+          "F": "Make a mini omelette and that's that"
+        }
+      ],
+      [
+        "Your biggest flaw making an omelette:",
+        {
+          "A": "I chop for so long I get hangry",
+          "D": "I poke the edge until it tears",
+          "M": "I do a hundred things and it overcooks",
+          "F": "I serve it before it's set"
+        }
+      ],
+      [
+        "Breakfast is over. You...",
+        {
+          "A": "Note down the filling that worked",
+          "D": "Check the hob is really off",
+          "M": "Sort out who's washing up",
+          "F": "Leave the pan to soak and go"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "做煎蛋卷时你是哪个泡泡？",
+    "lead": "两个鸡蛋加一口平底锅，就能看出你是谁。4种里你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "打第一个蛋之前，你已经把一切准备好了。",
+        "对你来说，好的煎蛋卷在开火前就开始了。奶酪擦好、番茄切好、锅选对、小火慢煎。你做的蛋卷又圆又漂亮，从不手忙脚乱。",
+        "开始前把一切准备到位。",
+        "切菜切太久，还没下蛋就饿了。",
+        "先备料，再开火。"
+      ],
+      "D": [
+        "侦探",
+        "没有一片蛋壳能逃过你的眼睛。",
+        "你会检查鸡蛋新不新鲜，把每一小片蛋壳挑出来，还会掀起边看看有没有煎黄。有你在，谁也不会咬到蛋壳，也不会吃到没熟的中间。",
+        "抓住会毁掉一切的小细节。",
+        "掀边掀太多次，蛋卷破了。",
+        "等等，这里有一小片蛋壳。"
+      ],
+      "M": [
+        "指挥家",
+        "你同时做蛋卷、煮咖啡、烤吐司。",
+        "你从来不只做一道菜。蛋液凝固的时候，咖啡在煮，面包在烤，你还问了一圈谁要加奶酪。整顿早餐都跟着你一起上桌。",
+        "让整桌早餐同时准备好。",
+        "同时管太多，蛋卷煎过头了。",
+        "谁要加奶酪？马上来！"
+      ],
+      "F": [
+        "终结者",
+        "端上桌的蛋卷胜过完美的蛋卷。",
+        "你不查食谱，也不等完美的火候。打蛋、下锅、翻面、装盘。破了就变炒蛋，也没关系。别人还在计划，你已经吃上了。",
+        "真正把吃的端上桌。",
+        "还没完全凝固就装盘。",
+        "破了？那就是炒蛋，开吃！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你会根据厨房的情况切换方式：有客人就提前备好，鸡蛋可疑就仔细检查，家庭早餐就一起搞定，饿了就快速解决。",
+        "成为此刻厨房最需要的人。",
+        "别人猜不到今天会吃到什么蛋卷。",
+        "看我多饿，也看冰箱里有什么。"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢先把一切备好。",
+      "D": "你不放过任何一片蛋壳。",
+      "M": "你能同时照顾好几件事。",
+      "F": "关键时刻，你不多想直接装盘。"
+    },
+    "Q": [
+      [
+        "翻面时蛋卷破了。你……",
+        {
+          "A": "早该用锅盖那招",
+          "D": "分析到底哪里出错",
+          "M": "配上吐司，没人发现",
+          "F": "变炒蛋了，开吃！"
+        }
+      ],
+      [
+        "开火之前，你会……",
+        {
+          "A": "把馅料全部切好",
+          "D": "检查鸡蛋保质期",
+          "M": "先煮咖啡、放面包",
+          "F": "直接把蛋打进锅"
+        }
+      ],
+      [
+        "一小片蛋壳掉进了蛋液里。你……",
+        {
+          "A": "所以我都先打在小碗里",
+          "D": "一直挑到最后一点点",
+          "M": "一边搅咖啡一边挑出来",
+          "F": "挑掉大块，继续"
+        }
+      ],
+      [
+        "理想的蛋卷馅料是……",
+        {
+          "A": "我昨天就想好的那种",
+          "D": "只放我确认过还新鲜的",
+          "M": "每样来一点，照顾所有人",
+          "F": "冰箱里有什么就放什么"
+        }
+      ],
+      [
+        "有人说“我觉得好了”。你……",
+        {
+          "A": "看表：还差30秒",
+          "D": "掀起边看看底下",
+          "M": "请对方先去摆桌子",
+          "F": "对折，装盘"
+        }
+      ],
+      [
+        "冰箱里只剩一个鸡蛋。你……",
+        {
+          "A": "马上把鸡蛋写进购物清单",
+          "D": "确认是不是还藏着一个",
+          "M": "在群里问谁家有鸡蛋",
+          "F": "做个迷你蛋卷，搞定"
+        }
+      ],
+      [
+        "你做蛋卷时最大的毛病：",
+        {
+          "A": "切菜切太久，饿到发慌",
+          "D": "老去掀边，最后掀破",
+          "M": "同时做太多事，煎过头",
+          "F": "还没凝固就装盘"
+        }
+      ],
+      [
+        "早餐吃完了。你……",
+        {
+          "A": "记下这次成功的馅料",
+          "D": "确认灶台真的关了",
+          "M": "安排好谁来洗碗",
+          "F": "锅泡上水，走人"
+        }
+      ]
+    ]
+  }
+}

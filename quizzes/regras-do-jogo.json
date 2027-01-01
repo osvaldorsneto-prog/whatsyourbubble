@@ -1,0 +1,384 @@
+{
+  "slug": "regras-do-jogo",
+  "criado_em": "2027-01-01",
+  "categoria": "jogos",
+  "mascote": "M",
+  "pt": {
+    "titulo": "Que bolha você é com as regras do jogo novo?",
+    "lead": "Jogo novo na mesa, manual na caixa. Qual dos 4 tipos de jogador é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você lê o manual inteiro antes de abrir as peças.",
+        "Pra você, jogo novo começa no manual. Você entende a estratégia, separa as peças por cor e monta o tabuleiro certinho. Quando você explica, todo mundo joga direito desde a primeira rodada.",
+        "Entender o jogo antes de todo mundo.",
+        "Ler tanto que o pessoal começa a bocejar.",
+        "Calma, tem uma regra na página 12."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhuma jogada passa sem você conferir a regra.",
+        "Você confere cada lance no manual, conta as peças da caixa e percebe quando alguém pula uma regra. Com você na mesa, o jogo é justo do começo ao fim.",
+        "Pegar a regra que todo mundo esqueceu.",
+        "Parar o jogo tantas vezes que ninguém lembra de quem é a vez.",
+        "Peraí, isso pode mesmo? Deixa eu ver."
+      ],
+      "M": [
+        "O Maestro",
+        "Você explica as regras, serve o lanche e cuida da vez de todo mundo.",
+        "Você faz o jogo acontecer pra todos. Monta a mesa, distribui as peças, ajuda quem tá perdido e ainda lembra de quem é a vez. A noite inteira gira em torno de você.",
+        "Fazer todo mundo se divertir junto.",
+        "Cuidar tanto da mesa que esquece a própria jogada.",
+        "Sua vez! E alguém quer mais pipoca?"
+      ],
+      "F": [
+        "O Finalizador",
+        "Jogar é melhor que ler sobre jogar.",
+        "Você não espera ninguém terminar o manual. Distribui as peças, começa e aprende no caminho. Enquanto os outros ainda leem a página 3, você já tá na terceira rodada.",
+        "Fazer o jogo começar de verdade.",
+        "Descobrir uma regra importante só no final.",
+        "Bora jogar, a gente aprende jogando!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a mesa pede: lê o manual quando ninguém quer, confere quando surge briga, organiza quando tem muita gente e apressa quando o jogo emperra.",
+        "Ser o jogador que a mesa precisa naquele momento.",
+        "Ninguém saber que tipo de jogador vai aparecer.",
+        "Depende do jogo. E de quem tá na mesa."
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de entender tudo antes.",
+      "D": "você não deixa nenhuma regra passar.",
+      "M": "você cuida de várias coisas ao mesmo tempo.",
+      "F": "na hora certa, você para de ler e joga."
+    },
+    "Q": [
+      [
+        "O jogo novo tem um manual de 40 páginas. Você...",
+        {
+          "A": "Leio tudo antes de abrir",
+          "D": "Confiro cada regra na hora",
+          "M": "Explico enquanto monto tudo",
+          "F": "Bora jogar e aprender"
+        }
+      ],
+      [
+        "Abrindo a caixa pela primeira vez, você...",
+        {
+          "A": "Separo as peças por cor e tipo",
+          "D": "Conto se veio tudo que tá na lista",
+          "M": "Chamo o pessoal e já distribuo as peças",
+          "F": "Jogo tudo na mesa e começo"
+        }
+      ],
+      [
+        "Ninguém entendeu a regra dos pontos. Você...",
+        {
+          "A": "Faço um resumo e explico de novo",
+          "D": "Acho a página exata no manual",
+          "M": "Faço uma rodada de teste com todo mundo",
+          "F": "Digo \"a gente vê quando chegar lá\""
+        }
+      ],
+      [
+        "Seu papel na mesa é...",
+        {
+          "A": "Quem explica a estratégia",
+          "D": "Quem resolve as dúvidas de regra",
+          "M": "Quem lembra de quem é a vez",
+          "F": "Quem faz o jogo andar"
+        }
+      ],
+      [
+        "Alguém faz uma jogada meio suspeita. Você pensa:",
+        {
+          "A": "\"Isso não tava no meu plano\"",
+          "D": "\"Deixa eu conferir no manual\"",
+          "M": "\"Vale, pra ninguém ficar chateado\"",
+          "F": "\"Tanto faz, próxima jogada\""
+        }
+      ],
+      [
+        "Faltou uma peça na caixa. Você...",
+        {
+          "A": "Já penso numa regra alternativa",
+          "D": "Procuro embaixo do sofá até achar",
+          "M": "Improviso com uma tampinha",
+          "F": "Joga sem ela mesmo"
+        }
+      ],
+      [
+        "Seu maior defeito com jogo novo:",
+        {
+          "A": "Explico tanto que todo mundo boceja",
+          "D": "Paro o jogo pra conferir toda hora",
+          "M": "Cuido da mesa e esqueço minha vez",
+          "F": "Descubro as regras só no final"
+        }
+      ],
+      [
+        "Fim da primeira partida. Você...",
+        {
+          "A": "Já penso numa estratégia melhor",
+          "D": "Confiro se a contagem de pontos bateu",
+          "M": "Pergunto quem topa a revanche",
+          "F": "Guardo tudo e vou comemorar"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble with a new game's rules?",
+    "lead": "New game on the table, rulebook in the box. Which of the 4 players are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You read the whole rulebook before opening the pieces.",
+        "For you, a new game starts with the rulebook. You get the strategy, sort the pieces by colour and set up the board just right. When you explain it, everyone plays properly from round one.",
+        "Understanding the game before anyone else.",
+        "Reading so long that everyone starts yawning.",
+        "Hold on, there's a rule on page 12."
+      ],
+      "D": [
+        "The Detective",
+        "No move goes by without you checking the rules.",
+        "You check every move against the rulebook, count the pieces in the box and notice when someone skips a rule. With you at the table, the game is fair from start to finish.",
+        "Catching the rule everyone forgot.",
+        "Pausing so often nobody remembers whose turn it is.",
+        "Wait, is that actually allowed? Let me look."
+      ],
+      "M": [
+        "The Maestro",
+        "You explain the rules, serve snacks and track everyone's turn.",
+        "You make the game work for everyone. You set up the table, hand out the pieces, help whoever's lost and still remember whose turn it is. The whole night revolves around you.",
+        "Making sure everyone has fun together.",
+        "Looking after the table so much you forget your own move.",
+        "Your turn! And does anyone want more popcorn?"
+      ],
+      "F": [
+        "The Finisher",
+        "Playing beats reading about playing.",
+        "You don't wait for anyone to finish the rulebook. Deal the pieces, start, learn as you go. While others are still on page 3, you're already in round three.",
+        "Actually getting the game started.",
+        "Discovering a key rule only at the very end.",
+        "Let's just play, we'll figure it out!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the table needs: you read the rules when no one else will, check them when there's an argument, organise when there's a crowd and speed things up when the game stalls.",
+        "Being the player the table needs right now.",
+        "Nobody knowing which kind of player will show up.",
+        "Depends on the game. And who's playing."
+      ]
+    },
+    "S2": {
+      "A": "you still like to understand everything first.",
+      "D": "you don't let a single rule slide.",
+      "M": "you juggle several things at once.",
+      "F": "when it counts, you stop reading and play."
+    },
+    "Q": [
+      [
+        "The new game has a 40-page rulebook. You...",
+        {
+          "A": "Read it all before opening",
+          "D": "Check each rule as we go",
+          "M": "Explain while I set it up",
+          "F": "Just play and learn"
+        }
+      ],
+      [
+        "Opening the box for the first time, you...",
+        {
+          "A": "Sort the pieces by colour and type",
+          "D": "Count that everything on the list is there",
+          "M": "Call everyone over and hand out pieces",
+          "F": "Tip it all on the table and start"
+        }
+      ],
+      [
+        "Nobody gets the scoring rule. You...",
+        {
+          "A": "Make a summary and explain again",
+          "D": "Find the exact page in the rulebook",
+          "M": "Run a practice round with everyone",
+          "F": "Say \"we'll see when we get there\""
+        }
+      ],
+      [
+        "Your role at the table is...",
+        {
+          "A": "The one explaining the strategy",
+          "D": "The one settling rule questions",
+          "M": "The one who remembers whose turn it is",
+          "F": "The one keeping the game moving"
+        }
+      ],
+      [
+        "Someone makes a slightly dodgy move. You think:",
+        {
+          "A": "\"That wasn't in my plan\"",
+          "D": "\"Let me check the rulebook\"",
+          "M": "\"Let it go, so nobody's upset\"",
+          "F": "\"Whatever, next move\""
+        }
+      ],
+      [
+        "A piece is missing from the box. You...",
+        {
+          "A": "Come up with a workaround rule",
+          "D": "Search under the sofa until I find it",
+          "M": "Improvise with a bottle cap",
+          "F": "Play without it"
+        }
+      ],
+      [
+        "Your biggest flaw with a new game:",
+        {
+          "A": "I explain so long everyone yawns",
+          "D": "I pause the game to check all the time",
+          "M": "I look after the table and miss my turn",
+          "F": "I only learn the rules at the end"
+        }
+      ],
+      [
+        "The first game is over. You...",
+        {
+          "A": "Already plan a better strategy",
+          "D": "Check the scores really added up",
+          "M": "Ask who's up for a rematch",
+          "F": "Pack it away and go celebrate"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "面对新桌游规则时你是哪个泡泡？",
+    "lead": "新游戏摆上桌，说明书还在盒子里。4种玩家里你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "拆开配件之前，你先把整本说明书读完。",
+        "对你来说，新游戏从说明书开始。你弄懂策略，把配件按颜色分好，把版图摆得整整齐齐。你一讲解，大家从第一轮就玩得明明白白。",
+        "比所有人都先搞懂游戏。",
+        "读太久，大家都开始打哈欠。",
+        "等等，第12页还有一条规则。"
+      ],
+      "D": [
+        "侦探",
+        "每一步都要先对照规则。",
+        "你会拿说明书核对每一步，清点盒子里的配件，谁跳过了规则你一眼就看出来。有你在桌上，游戏从头到尾都公平。",
+        "找出大家都忘了的那条规则。",
+        "暂停太多次，没人记得轮到谁了。",
+        "等等，这样真的可以吗？我查一下。"
+      ],
+      "M": [
+        "指挥家",
+        "你一边讲规则，一边上零食，还记着轮到谁。",
+        "你让每个人都玩得起来。摆好桌子、发配件、帮看不懂的人，还记得轮到谁了。整晚都围着你转。",
+        "让大家一起玩得开心。",
+        "太照顾全桌，忘了自己该出手。",
+        "轮到你了！还有谁要爆米花？"
+      ],
+      "F": [
+        "终结者",
+        "玩起来胜过读怎么玩。",
+        "你不等任何人读完说明书。发牌、开局，边玩边学。别人还在看第3页，你已经玩到第三轮了。",
+        "真正让游戏开始。",
+        "到最后才发现一条关键规则。",
+        "先玩再说，玩着玩着就会了！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你会根据牌桌的需要切换角色：没人读规则时你来读，起争执时你来查，人多时你来组织，游戏卡住时你来推进。",
+        "成为此刻牌桌最需要的玩家。",
+        "别人猜不到今天来的是哪种玩家。",
+        "看游戏，也看跟谁玩。"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢先把一切弄懂。",
+      "D": "你不放过任何一条规则。",
+      "M": "你能同时照顾好几件事。",
+      "F": "关键时刻，你不再读直接开玩。"
+    },
+    "Q": [
+      [
+        "新游戏的说明书有40页。你……",
+        {
+          "A": "拆封前全部读完",
+          "D": "边玩边核对规则",
+          "M": "边摆边给大家讲",
+          "F": "先玩，边玩边学"
+        }
+      ],
+      [
+        "第一次打开盒子，你……",
+        {
+          "A": "把配件按颜色和种类分好",
+          "D": "对照清单清点配件",
+          "M": "叫大家过来，顺手发配件",
+          "F": "全倒在桌上，直接开始"
+        }
+      ],
+      [
+        "没人看懂计分规则。你……",
+        {
+          "A": "写个总结再讲一遍",
+          "D": "翻到说明书上那一页",
+          "M": "带大家先玩一轮试试",
+          "F": "说“到时候再说”"
+        }
+      ],
+      [
+        "你在牌桌上的角色是……",
+        {
+          "A": "讲解策略的那个人",
+          "D": "解决规则争议的那个人",
+          "M": "记得轮到谁的那个人",
+          "F": "推动游戏往前走的那个人"
+        }
+      ],
+      [
+        "有人走了一步有点可疑的棋。你心想：",
+        {
+          "A": "“这不在我的计划里”",
+          "D": "“我查一下说明书”",
+          "M": "“算了，别让谁不开心”",
+          "F": "“无所谓，下一步”"
+        }
+      ],
+      [
+        "盒子里少了一个配件。你……",
+        {
+          "A": "想一条替代规则",
+          "D": "趴到沙发底下找到为止",
+          "M": "拿个瓶盖临时顶上",
+          "F": "没有就不用了"
+        }
+      ],
+      [
+        "你玩新游戏时最大的毛病：",
+        {
+          "A": "讲太久，大家都打哈欠",
+          "D": "动不动暂停查规则",
+          "M": "照顾全桌，错过自己的回合",
+          "F": "玩到最后才搞懂规则"
+        }
+      ],
+      [
+        "第一局结束了。你……",
+        {
+          "A": "已经在想更好的策略",
+          "D": "核对分数算得对不对",
+          "M": "问谁要再来一局",
+          "F": "收好盒子，去庆祝"
+        }
+      ]
+    ]
+  }
+}

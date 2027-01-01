@@ -1,6 +1,42 @@
 {
  "quizzes": [
   {
+   "slug": "regras-do-jogo",
+   "url": "/q/?s=regras-do-jogo",
+   "criado_em": "2027-01-01",
+   "categoria": "jogos",
+   "mascote": "M",
+   "titulo": {
+    "pt": "Que bolha você é com as regras do jogo novo?",
+    "en": "What's your bubble with a new game's rules?",
+    "zh": "面对新桌游规则时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "omelete",
+   "url": "/q/?s=omelete",
+   "criado_em": "2027-01-01",
+   "categoria": "comida",
+   "mascote": "D",
+   "titulo": {
+    "pt": "Que bolha você é fazendo omelete?",
+    "en": "What's your bubble making an omelette?",
+    "zh": "做煎蛋卷时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "lencol-de-elastico",
+   "url": "/q/?s=lencol-de-elastico",
+   "criado_em": "2027-01-01",
+   "categoria": "casa",
+   "mascote": "F",
+   "titulo": {
+    "pt": "Que bolha você é com o lençol de elástico?",
+    "en": "What's your bubble with a fitted sheet?",
+    "zh": "面对床笠时你是哪个泡泡？"
+   }
+  },
+  {
    "slug": "salada-de-frutas",
    "url": "/q/?s=salada-de-frutas",
    "criado_em": "2026-12-31",

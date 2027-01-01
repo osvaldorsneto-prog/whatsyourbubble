@@ -1,0 +1,384 @@
+{
+  "slug": "lencol-de-elastico",
+  "criado_em": "2027-01-01",
+  "categoria": "casa",
+  "mascote": "F",
+  "pt": {
+    "titulo": "Que bolha você é com o lençol de elástico?",
+    "lead": "Arrumar a cama com lençol de elástico revela quem você é. Qual dos 4 é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você estuda o lençol antes de chegar perto do colchão.",
+        "Pra você, lençol de elástico é um projeto. Você acha a etiqueta, descobre qual lado é o comprido e encaixa as pontas na ordem certa. Sua cama fica lisa como de hotel.",
+        "Encaixar de primeira, sem sofrimento.",
+        "Passar tanto tempo estudando que a cama fica pra depois.",
+        "Etiqueta no pé da cama. Sempre."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhuma ruga escapa do seu olhar.",
+        "Você confere se o lençol é mesmo desse colchão, se as pontas estão iguais e se o elástico não cansou. Se tiver uma dobra torta, você acha. A cama fica impecável graças a você.",
+        "Achar o problema que ninguém viu.",
+        "Refazer a cama inteira por causa de uma rugazinha.",
+        "Peraí, esse lado tá mais curto."
+      ],
+      "M": [
+        "O Maestro",
+        "Você arruma a cama, dobra a roupa e responde mensagem junto.",
+        "Você nunca faz uma coisa só. Enquanto briga com o lençol, já separou as fronhas, pôs roupa pra lavar e chamou alguém pra segurar a outra ponta. A casa toda anda com você.",
+        "Transformar a arrumação em trabalho de equipe.",
+        "Começar tantas tarefas que o travesseiro fica sem fronha.",
+        "Segura essa ponta que eu pego a outra!"
+      ],
+      "F": [
+        "O Finalizador",
+        "Lençol no colchão é melhor que lençol perfeito.",
+        "Você não fica lendo etiqueta nem procurando tutorial. Puxa, encaixa, dá um tapinha e a cama tá pronta. Enquanto os outros ainda procuram a ponta certa, você já deitou.",
+        "Fazer a cama ficar pronta de verdade.",
+        "Deixar uma ponta meio solta pra resolver amanhã.",
+        "Encaixou? Então tá feito."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de jeito conforme o lençol pede: estuda quando ele é novo, confere quando sobra ruga, chama ajuda quando é cama de casal e resolve quando bate o sono.",
+        "Ser o que a cama precisa naquele momento.",
+        "Ninguém saber qual vai ser seu método hoje.",
+        "Depende do lençol. E do sono."
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo pensado antes.",
+      "D": "você não deixa nenhuma ruga passar.",
+      "M": "você cuida de várias coisas ao mesmo tempo.",
+      "F": "na hora certa, você encaixa e deita."
+    },
+    "Q": [
+      [
+        "O lençol de elástico não encaixa no último canto. Você...",
+        {
+          "A": "Vejo o tutorial que salvei",
+          "D": "Confiro se é o lençol certo",
+          "M": "Chamo reforço pras pontas",
+          "F": "Deito em cima e pronto"
+        }
+      ],
+      [
+        "Na hora de tirar o lençol do armário, você...",
+        {
+          "A": "Já sei qual é, guardo tudo em jogo",
+          "D": "Abro pra ver se é de solteiro ou casal",
+          "M": "Pego lençol, fronha e toalha de uma vez",
+          "F": "Pego o primeiro que aparecer"
+        }
+      ],
+      [
+        "Qual é o lado comprido do lençol?",
+        {
+          "A": "O da etiqueta, eu decorei",
+          "D": "Meço com a mão os dois lados",
+          "M": "Pergunto pra quem estiver por perto",
+          "F": "Tanto faz, uma hora encaixa"
+        }
+      ],
+      [
+        "A cama é de casal e você está sozinho. Você...",
+        {
+          "A": "Faço na ordem: cabeceira, depois o pé",
+          "D": "Dou a volta na cama mil vezes conferindo",
+          "M": "Ligo uma música e vou no ritmo",
+          "F": "Subo na cama e encaixo de cima"
+        }
+      ],
+      [
+        "A cama ficou pronta. Seu primeiro pensamento:",
+        {
+          "A": "\"Exatamente como planejei\"",
+          "D": "\"Essa ponta ainda tá estranha\"",
+          "M": "\"Agora a roupa da máquina\"",
+          "F": "\"Hora do cochilo\""
+        }
+      ],
+      [
+        "Alguém te ensina a dobrar lençol de elástico. Você...",
+        {
+          "A": "Anoto o passo a passo",
+          "D": "Peço pra fazer de novo, devagar",
+          "M": "Aprendo e já ensino pro resto da casa",
+          "F": "Embolo e guardo do mesmo jeito"
+        }
+      ],
+      [
+        "Seu maior defeito arrumando a cama:",
+        {
+          "A": "Demoro estudando antes de começar",
+          "D": "Refaço tudo por causa de uma ruga",
+          "M": "Começo mil coisas e esqueço a fronha",
+          "F": "Deixo uma ponta meio solta"
+        }
+      ],
+      [
+        "No dia seguinte, o lençol escapou de um canto. Você...",
+        {
+          "A": "Penso num jeito de isso não repetir",
+          "D": "Investigo qual ponta cedeu e por quê",
+          "M": "Arrumo enquanto abro a janela e faço o café",
+          "F": "Puxo de volta e sigo o dia"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble with a fitted sheet?",
+    "lead": "Making the bed with a fitted sheet says a lot about you. Which of the 4 are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You study the sheet before going near the mattress.",
+        "To you, a fitted sheet is a project. You find the tag, work out which side is the long one and tuck the corners in the right order. Your bed ends up hotel-smooth.",
+        "Getting it on first try, no drama.",
+        "Studying so long the bed gets made later.",
+        "Tag goes at the foot of the bed. Always."
+      ],
+      "D": [
+        "The Detective",
+        "No wrinkle escapes your eye.",
+        "You check the sheet is actually for this mattress, the corners match and the elastic isn't worn out. If there's a crooked fold, you'll find it. The bed is spotless thanks to you.",
+        "Spotting the problem nobody else saw.",
+        "Remaking the whole bed over one tiny wrinkle.",
+        "Hang on, this side's shorter."
+      ],
+      "M": [
+        "The Maestro",
+        "You make the bed, fold laundry and reply to texts at once.",
+        "You never do just one thing. While wrestling the sheet, you've sorted the pillowcases, started a wash and got someone to hold the other corner. The whole house moves with you.",
+        "Turning chores into teamwork.",
+        "Starting so many jobs the pillow ends up bare.",
+        "Grab that corner, I've got this one!"
+      ],
+      "F": [
+        "The Finisher",
+        "A sheet on the bed beats a perfect sheet.",
+        "You don't read tags or look up tutorials. Pull, tuck, pat it down and the bed's done. While others are still hunting for the right corner, you're already lying down.",
+        "Actually getting the bed made.",
+        "Leaving one corner loose for tomorrow.",
+        "It's on? Then it's done."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch styles as the sheet demands: you study it when it's new, check it when it wrinkles, call for help on a double bed and just finish it when you're sleepy.",
+        "Being whatever the bed needs right now.",
+        "Nobody knowing which method you'll use today.",
+        "Depends on the sheet. And how tired I am."
+      ]
+    },
+    "S2": {
+      "A": "you still like thinking things through first.",
+      "D": "you don't let a single wrinkle slide.",
+      "M": "you juggle several things at once.",
+      "F": "when it counts, you tuck it in and lie down."
+    },
+    "Q": [
+      [
+        "The fitted sheet won't go on the last corner. You...",
+        {
+          "A": "Watch the tutorial I saved",
+          "D": "Check it's even the right sheet",
+          "M": "Call for backup on the corners",
+          "F": "Lie on it and call it done"
+        }
+      ],
+      [
+        "Getting a sheet out of the cupboard, you...",
+        {
+          "A": "Know which one, I store them in sets",
+          "D": "Unfold it to check single or double",
+          "M": "Grab sheet, pillowcase and towel at once",
+          "F": "Take whichever's on top"
+        }
+      ],
+      [
+        "Which is the long side of the sheet?",
+        {
+          "A": "The tag side, I memorised it",
+          "D": "I measure both sides with my hands",
+          "M": "I ask whoever's nearby",
+          "F": "Doesn't matter, it'll fit eventually"
+        }
+      ],
+      [
+        "It's a double bed and you're on your own. You...",
+        {
+          "A": "Go in order: head end, then foot",
+          "D": "Walk round the bed a hundred times checking",
+          "M": "Put music on and work to the beat",
+          "F": "Climb on the bed and tuck from above"
+        }
+      ],
+      [
+        "The bed's made. Your first thought:",
+        {
+          "A": "\"Exactly as planned\"",
+          "D": "\"That corner still looks off\"",
+          "M": "\"Now the washing machine\"",
+          "F": "\"Nap time\""
+        }
+      ],
+      [
+        "Someone shows you how to fold a fitted sheet. You...",
+        {
+          "A": "Write down the steps",
+          "D": "Ask them to do it again, slowly",
+          "M": "Learn it and teach the whole house",
+          "F": "Scrunch it up and put it away anyway"
+        }
+      ],
+      [
+        "Your biggest flaw making the bed:",
+        {
+          "A": "I study too long before starting",
+          "D": "I redo it all over one wrinkle",
+          "M": "I start a hundred things and forget the pillowcase",
+          "F": "I leave one corner a bit loose"
+        }
+      ],
+      [
+        "Next morning, one corner has popped off. You...",
+        {
+          "A": "Work out how to stop it happening again",
+          "D": "Investigate which corner gave way and why",
+          "M": "Fix it while opening the window and making coffee",
+          "F": "Tug it back and get on with my day"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "面对床笠时你是哪个泡泡？",
+    "lead": "铺床笠最能看出一个人。4种里你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "还没靠近床垫，你就先把床笠研究透了。",
+        "对你来说，铺床笠是个工程。你先找标签，分清哪边是长边，再按顺序套好四个角。你的床平整得像酒店一样。",
+        "一次就套好，毫不费劲。",
+        "研究太久，床反而铺晚了。",
+        "标签永远朝床尾。"
+      ],
+      "D": [
+        "侦探",
+        "没有一道褶皱能逃过你的眼睛。",
+        "你会检查床笠是不是这张床的、四个角是否对齐、松紧带有没有松。哪里有一道歪褶，你一定能找到。床这么整齐全靠你。",
+        "发现别人没看到的问题。",
+        "为了一道小褶皱把整张床重铺。",
+        "等等，这边短了一点。"
+      ],
+      "M": [
+        "指挥家",
+        "你一边铺床，一边叠衣服，还一边回消息。",
+        "你从来不只做一件事。跟床笠搏斗的同时，你已经分好枕套、开了洗衣机，还叫人来帮你拉另一个角。整个家都跟着你转。",
+        "把家务变成团队合作。",
+        "同时开太多头，枕头最后没套枕套。",
+        "你拉那个角，我拉这个！"
+      ],
+      "F": [
+        "终结者",
+        "铺上就好，不用完美。",
+        "你不看标签，也不搜教程。一拉、一塞、拍两下，床就铺好了。别人还在找对的角，你已经躺下了。",
+        "真正把床铺好。",
+        "留一个角松松的，明天再说。",
+        "套上了？那就完事了。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你会根据床笠切换方式：新床笠就研究，起褶就检查，双人床就叫帮手，困了就直接搞定。",
+        "成为此刻这张床最需要的人。",
+        "别人猜不到你今天用哪种方法。",
+        "看床笠，也看我有多困。"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢先想好再动手。",
+      "D": "你不放过任何一道褶皱。",
+      "M": "你能同时照顾好几件事。",
+      "F": "关键时刻，你套好就躺下。"
+    },
+    "Q": [
+      [
+        "床笠最后一个角怎么都套不上。你……",
+        {
+          "A": "看我收藏的教程",
+          "D": "先确认是不是这张床的",
+          "M": "叫人来帮忙拉角",
+          "F": "直接躺上去，搞定"
+        }
+      ],
+      [
+        "从柜子里拿床单时，你……",
+        {
+          "A": "我知道是哪套，都是成套收好的",
+          "D": "打开看看是单人还是双人",
+          "M": "床笠、枕套、毛巾一次拿齐",
+          "F": "拿最上面那条"
+        }
+      ],
+      [
+        "床笠哪边是长边？",
+        {
+          "A": "有标签那边，我记住了",
+          "D": "用手把两边都量一遍",
+          "M": "问问旁边的人",
+          "F": "无所谓，总能套上"
+        }
+      ],
+      [
+        "双人床，只有你一个人铺。你……",
+        {
+          "A": "按顺序来：先床头，再床尾",
+          "D": "绕着床走一百圈检查",
+          "M": "放首歌，跟着节奏铺",
+          "F": "站到床上从上面套"
+        }
+      ],
+      [
+        "床铺好了。你的第一个念头：",
+        {
+          "A": "“完全按计划来”",
+          "D": "“那个角还是怪怪的”",
+          "M": "“接下来是洗衣机”",
+          "F": "“该午睡了”"
+        }
+      ],
+      [
+        "有人教你怎么叠床笠。你……",
+        {
+          "A": "把步骤记下来",
+          "D": "请对方慢慢再做一遍",
+          "M": "学会了马上教全家",
+          "F": "照样揉成一团收起来"
+        }
+      ],
+      [
+        "你铺床时最大的毛病：",
+        {
+          "A": "开始前研究太久",
+          "D": "为了一道褶重铺全部",
+          "M": "同时做一堆事，忘了套枕套",
+          "F": "总留一个角松松的"
+        }
+      ],
+      [
+        "第二天，床笠有一个角弹开了。你……",
+        {
+          "A": "想个办法别再发生",
+          "D": "调查是哪个角、为什么松",
+          "M": "一边开窗煮咖啡一边顺手弄好",
+          "F": "拉回去，继续过我的一天"
+        }
+      ]
+    ]
+  }
+}
