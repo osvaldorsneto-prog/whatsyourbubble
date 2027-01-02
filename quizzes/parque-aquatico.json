@@ -1,0 +1,384 @@
+{
+  "slug": "parque-aquatico",
+  "criado_em": "2027-01-02",
+  "categoria": "role",
+  "mascote": "F",
+  "pt": {
+    "titulo": "Que bolha você é no parque aquático?",
+    "lead": "Todo grupo no parque aquático tem os mesmos 4 tipos de gente. Qual deles é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você chega no parque com o mapa dos toboáguas já decorado.",
+        "Pra você, dia de parque bom tem ordem: primeiro os brinquedos que lotam, depois a piscina de ondas, almoço antes da fila. Enquanto os outros procuram o mapa, você já desceu três vezes.",
+        "Aproveitar o parque inteiro sem fila.",
+        "Seguir o plano mesmo quando todo mundo quer ficar na piscina.",
+        "Primeiro o toboágua grande, antes de encher."
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhum toboágua passa sem você ler a placa.",
+        "Você confere a altura mínima, o protetor solar de todo mundo e onde fica o salva-vidas. Sabe qual brinquedo molha mais e qual tem fila escondida. Com você, ninguém volta pra casa vermelho feito camarão.",
+        "Perceber o problema antes de ele aparecer.",
+        "Ler tanta placa que a fila anda sem você.",
+        "Passou protetor nas costas? Deixa eu ver."
+      ],
+      "M": [
+        "O Maestro",
+        "Você cuida das toalhas, do lanche e de onde está cada um.",
+        "Você mantém o grupo inteiro funcionando: guarda o lugar na sombra, segura as toalhas, sabe quem foi pra qual brinquedo e marca o ponto de encontro. Sem você, o grupo se espalhava em dez minutos.",
+        "Manter o grupo junto e feliz o dia todo.",
+        "Cuidar tanto de todo mundo que quase não entra na água.",
+        "Encontro às três na frente da piscina de ondas!"
+      ],
+      "F": [
+        "O Finalizador",
+        "Você já tá na fila do toboágua antes de guardar a mochila.",
+        "Você não perde tempo decidindo. Vê o brinquedo, entra na fila, desce e parte pro próximo. Enquanto o grupo ainda passa protetor, você já desceu no maior toboágua do parque.",
+        "Transformar o dia em mil descidas.",
+        "Esquecer onde deixou o chinelo.",
+        "Bora descer. Pensa depois!"
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme o dia pede: planeja quando o parque é grande, confere quando o sol tá forte, cuida do grupo quando tem criança junto e pula na fila quando a coragem bate.",
+        "Ser o que o dia precisa naquele momento.",
+        "Ninguém saber se você vai planejar ou pular primeiro.",
+        "Depende da fila. E do sol."
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de uma ordem pros brinquedos.",
+      "D": "você não deixa ninguém sem protetor.",
+      "M": "você sabe onde está cada pessoa do grupo.",
+      "F": "na hora certa, você para de pensar e desce."
+    },
+    "Q": [
+      [
+        "Chegou no alto do toboágua gigante e bateu o medo. Você...",
+        {
+          "A": "Já tinha visto o vídeo dele",
+          "D": "Leio a placa de novo",
+          "M": "Deixo o grupo ir na frente",
+          "F": "Fecho o olho e me jogo"
+        }
+      ],
+      [
+        "O grupo escolhe o parque aquático pro sábado. Primeira reação?",
+        {
+          "A": "Vejo o mapa e monto a ordem dos brinquedos",
+          "D": "Confiro a previsão do tempo e o preço",
+          "M": "Organizo a carona, o lanche e as toalhas",
+          "F": "Pego a toalha e pergunto que horas sai"
+        }
+      ],
+      [
+        "Chegando no parque, a primeira coisa que você faz é...",
+        {
+          "A": "Ir direto no brinquedo que mais lota",
+          "D": "Passar protetor e ver onde fica o salva-vidas",
+          "M": "Achar um lugar na sombra pro grupo todo",
+          "F": "Entrar na primeira fila que aparece"
+        }
+      ],
+      [
+        "A fila do maior toboágua tá em 50 minutos. Você...",
+        {
+          "A": "Já sabia, por isso vim cedo",
+          "D": "Vejo se a fila do outro lado anda mais rápido",
+          "M": "Um guarda o lugar e o resto vai pegar lanche",
+          "F": "Vou em outro e volto quando esvaziar"
+        }
+      ],
+      [
+        "Seu papel no grupo é...",
+        {
+          "A": "Quem sabe a ordem dos brinquedos",
+          "D": "Quem lembra todo mundo do protetor",
+          "M": "Quem segura as toalhas e marca o ponto de encontro",
+          "F": "Quem desce primeiro em tudo"
+        }
+      ],
+      [
+        "Alguém do grupo se perdeu no parque. Você...",
+        {
+          "A": "Vou pro ponto de encontro combinado",
+          "D": "Lembro onde vi a pessoa pela última vez",
+          "M": "Mando mensagem pra todos e divido a busca",
+          "F": "Saio procurando pelos toboáguas"
+        }
+      ],
+      [
+        "Seu maior defeito no parque aquático:",
+        {
+          "A": "Sigo o plano mesmo quando todo mundo quer descansar",
+          "D": "Leio tanta placa que a fila anda sem mim",
+          "M": "Cuido tanto do grupo que quase não entro na água",
+          "F": "Esqueço onde deixei o chinelo"
+        }
+      ],
+      [
+        "Fim do dia no parque. Você...",
+        {
+          "A": "Confiro se deu pra ir em tudo da lista",
+          "D": "Vejo se ninguém esqueceu nada no armário",
+          "M": "Junto o grupo pra foto e organizo a volta",
+          "F": "Corro pra última descida antes de fechar"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble at a water park?",
+    "lead": "Every group at a water park has the same 4 kinds of people. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You arrive with the slide map already memorised.",
+        "For you, a great water park day has an order: the busiest slides first, then the wave pool, lunch before the queues. While others hunt for the map, you've already been down three times.",
+        "Doing the whole park without queuing.",
+        "Sticking to the plan when everyone wants to stay in the pool.",
+        "Big slide first, before it fills up."
+      ],
+      "D": [
+        "The Detective",
+        "No slide goes by without you reading the sign.",
+        "You check the height limit, everyone's sunscreen and where the lifeguard is. You know which ride soaks you most and which one has a hidden queue. With you around, nobody goes home red as a lobster.",
+        "Spotting trouble before it shows up.",
+        "Reading so many signs the queue moves on without you.",
+        "Did you do your back? Let me see."
+      ],
+      "M": [
+        "The Maestro",
+        "You handle the towels, the snacks and where everyone is.",
+        "You keep the whole group running: you save the shady spot, mind the towels, know who's on which ride and set the meeting point. Without you, the group would be scattered in ten minutes.",
+        "Keeping the group together and happy all day.",
+        "Looking after everyone so much you barely get wet.",
+        "Meet at three by the wave pool!"
+      ],
+      "F": [
+        "The Finisher",
+        "You're in the slide queue before your bag is in the locker.",
+        "You don't waste time deciding. You see a ride, join the queue, go down and head to the next. While the group is still putting on sunscreen, you've done the biggest slide in the park.",
+        "Turning the day into a hundred rides.",
+        "Forgetting where you left your flip-flops.",
+        "Let's go down. Think later!"
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the day needs: you plan when the park is huge, check when the sun is strong, look after the group when kids come along and jump in the queue when the courage kicks in.",
+        "Being whatever the day needs right now.",
+        "Nobody knowing if you'll plan or jump in first.",
+        "Depends on the queue. And the sun."
+      ]
+    },
+    "S2": {
+      "A": "you still like a game plan for the rides.",
+      "D": "you never let anyone skip sunscreen.",
+      "M": "you know where everyone in the group is.",
+      "F": "when it counts, you stop thinking and slide."
+    },
+    "Q": [
+      [
+        "You reach the top of the giant slide and freeze. You...",
+        {
+          "A": "I'd watched a video of it",
+          "D": "Read the sign again",
+          "M": "Let the others go first",
+          "F": "Close my eyes and go"
+        }
+      ],
+      [
+        "The group picks the water park for Saturday. First reaction?",
+        {
+          "A": "I check the map and plan the ride order",
+          "D": "I check the forecast and the ticket price",
+          "M": "I sort out lifts, snacks and towels",
+          "F": "I grab a towel and ask what time we leave"
+        }
+      ],
+      [
+        "First thing you do at the park:",
+        {
+          "A": "Head straight for the busiest ride",
+          "D": "Put on sunscreen and find the lifeguard",
+          "M": "Find a shady spot for the whole group",
+          "F": "Join the first queue I see"
+        }
+      ],
+      [
+        "The queue for the biggest slide is 50 minutes. You...",
+        {
+          "A": "Knew it, that's why I came early",
+          "D": "Check if the other queue moves faster",
+          "M": "One saves the spot while the rest get snacks",
+          "F": "Do another ride and come back when it's quieter"
+        }
+      ],
+      [
+        "Your role in the group is...",
+        {
+          "A": "The one who knows the ride order",
+          "D": "The one reminding everyone about sunscreen",
+          "M": "The one minding towels and setting the meeting point",
+          "F": "The one who goes first on everything"
+        }
+      ],
+      [
+        "Someone in the group has wandered off. You...",
+        {
+          "A": "Go to the meeting point we agreed on",
+          "D": "Remember where I last saw them",
+          "M": "Text everyone and split up the search",
+          "F": "Go and look around the slides"
+        }
+      ],
+      [
+        "Your biggest flaw at a water park:",
+        {
+          "A": "I stick to the plan when everyone wants a break",
+          "D": "I read so many signs the queue leaves me behind",
+          "M": "I look after the group so much I barely get wet",
+          "F": "I forget where I left my flip-flops"
+        }
+      ],
+      [
+        "End of the day at the park. You...",
+        {
+          "A": "Check we did everything on the list",
+          "D": "Make sure nobody left anything in the locker",
+          "M": "Gather everyone for a photo and sort the trip home",
+          "F": "Run for one last slide before it closes"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "在水上乐园你是哪个泡泡？",
+    "lead": "每群去水上乐园的朋友里都有同样的4种人。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "你到乐园时，滑道地图已经背熟了。",
+        "对你来说，完美的水上乐园一天是有顺序的：先玩最热门的滑道，再去造浪池，排队高峰前吃午饭。别人还在找地图，你已经滑了三趟。",
+        "不排长队就玩遍整个乐园。",
+        "大家都想泡在池子里，你还在按计划走。",
+        "先玩大滑道，趁人还少。"
+      ],
+      "D": [
+        "侦探",
+        "每条滑道前的告示牌你都要读一遍。",
+        "你会确认身高限制、每个人的防晒霜，还有救生员在哪。你知道哪个项目最湿、哪个有隐藏的队伍。有你在，没人会晒成小龙虾回家。",
+        "在问题出现之前就发现它。",
+        "告示牌读太久，队伍都往前走了。",
+        "后背涂防晒了吗？我看看。"
+      ],
+      "M": [
+        "指挥家",
+        "毛巾、零食、每个人在哪，你全都管着。",
+        "你让整个团队运转起来：占好阴凉的位置，看着毛巾，知道谁去了哪个项目，还定好集合点。没有你，大家十分钟就走散了。",
+        "一整天让大家聚在一起、玩得开心。",
+        "照顾大家太多，自己都没怎么下水。",
+        "三点在造浪池前面集合！"
+      ],
+      "F": [
+        "终结者",
+        "包还没放进柜子，你已经在滑道排队了。",
+        "你不浪费时间犹豫。看到项目就排队，滑下来再冲下一个。大家还在涂防晒，你已经滑完了乐园最大的滑道。",
+        "把一天变成无数次滑行。",
+        "忘了拖鞋放哪儿了。",
+        "先滑了再说！"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据当天的需要切换角色：乐园很大时好好规划，太阳很晒时仔细检查，带着小朋友时照顾大家，勇气上来时第一个冲。",
+        "成为那一天最需要的人。",
+        "没人知道你是先做计划还是先冲。",
+        "看排队情况，也看太阳。"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢给项目排个顺序。",
+      "D": "你不会让任何人忘记涂防晒。",
+      "M": "你知道每个人在哪儿。",
+      "F": "关键时刻，你不再多想，直接滑下去。"
+    },
+    "Q": [
+      [
+        "爬到巨型滑道顶端，突然腿软了。你……",
+        {
+          "A": "我早就看过它的视频了",
+          "D": "再读一遍告示牌",
+          "M": "让朋友先滑",
+          "F": "闭上眼睛冲下去"
+        }
+      ],
+      [
+        "大家决定周六去水上乐园。你的第一反应？",
+        {
+          "A": "看地图，排好项目顺序",
+          "D": "查天气预报和门票价格",
+          "M": "安排车、零食和毛巾",
+          "F": "拿上毛巾，问几点出发"
+        }
+      ],
+      [
+        "到了乐园，你做的第一件事是……",
+        {
+          "A": "直奔最热门的项目",
+          "D": "涂防晒，找救生员在哪",
+          "M": "给大家找个阴凉的地方",
+          "F": "排进看到的第一个队"
+        }
+      ],
+      [
+        "最大滑道要排50分钟。你……",
+        {
+          "A": "早知道了，所以我才来这么早",
+          "D": "看看另一边的队是不是更快",
+          "M": "一个人占位，其他人去买零食",
+          "F": "先玩别的，人少了再回来"
+        }
+      ],
+      [
+        "你在团队里的角色是……",
+        {
+          "A": "知道项目顺序的那个人",
+          "D": "提醒大家涂防晒的那个人",
+          "M": "看毛巾、定集合点的那个人",
+          "F": "每个项目都第一个上的那个人"
+        }
+      ],
+      [
+        "有个朋友走散了。你……",
+        {
+          "A": "去我们约好的集合点",
+          "D": "回想最后一次在哪看到他",
+          "M": "给大家发消息，分头找",
+          "F": "直接去滑道那边找"
+        }
+      ],
+      [
+        "你在水上乐园最大的毛病：",
+        {
+          "A": "大家想休息，我还在按计划走",
+          "D": "告示牌读太久，队伍把我甩下了",
+          "M": "照顾大家太多，自己几乎没下水",
+          "F": "忘了拖鞋放哪儿了"
+        }
+      ],
+      [
+        "乐园一天结束了。你……",
+        {
+          "A": "检查清单上的项目是不是都玩了",
+          "D": "确认没人把东西落在柜子里",
+          "M": "召集大家拍合照，安排回家",
+          "F": "关门前冲去滑最后一趟"
+        }
+      ]
+    ]
+  }
+}

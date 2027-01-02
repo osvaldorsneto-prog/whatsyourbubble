@@ -1,6 +1,42 @@
 {
  "quizzes": [
   {
+   "slug": "roteiro-de-viagem",
+   "url": "/q/?s=roteiro-de-viagem",
+   "criado_em": "2027-01-02",
+   "categoria": "viagem",
+   "mascote": "A",
+   "titulo": {
+    "pt": "Que bolha você é montando o roteiro da viagem?",
+    "en": "What's your bubble planning a trip itinerary?",
+    "zh": "规划旅行路线时你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "parque-aquatico",
+   "url": "/q/?s=parque-aquatico",
+   "criado_em": "2027-01-02",
+   "categoria": "role",
+   "mascote": "F",
+   "titulo": {
+    "pt": "Que bolha você é no parque aquático?",
+    "en": "What's your bubble at a water park?",
+    "zh": "在水上乐园你是哪个泡泡？"
+   }
+  },
+  {
+   "slug": "lista-de-contatos",
+   "url": "/q/?s=lista-de-contatos",
+   "criado_em": "2027-01-02",
+   "categoria": "celular",
+   "mascote": "D",
+   "titulo": {
+    "pt": "Que bolha você é com a lista de contatos do celular?",
+    "en": "What's your bubble with your phone contacts?",
+    "zh": "面对手机通讯录时你是哪个泡泡？"
+   }
+  },
+  {
    "slug": "regras-do-jogo",
    "url": "/q/?s=regras-do-jogo",
    "criado_em": "2027-01-01",

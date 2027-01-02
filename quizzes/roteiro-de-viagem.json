@@ -1,0 +1,384 @@
+{
+  "slug": "roteiro-de-viagem",
+  "criado_em": "2027-01-02",
+  "categoria": "viagem",
+  "mascote": "A",
+  "pt": {
+    "titulo": "Que bolha você é montando o roteiro da viagem?",
+    "lead": "Todo grupo de viagem tem os mesmos 4 tipos de gente na hora do roteiro. Qual é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Você tem o roteiro da viagem antes de ter a passagem.",
+        "Pra você, viagem boa começa numa planilha: dia, horário, trajeto e plano B. Você sabe quanto tempo leva do hotel ao museu e onde almoçar no caminho. Com você, ninguém fica parado na calçada sem saber o próximo passo.",
+        "Transformar 5 dias em 5 dias bem aproveitados.",
+        "Planejar tanto que não sobra hora pra se perder.",
+        "Às 14h15 a gente pega o trem. Anotado?"
+      ],
+      "D": [
+        "O Detetive",
+        "Nenhum restaurante entra no roteiro sem você ler as avaliações.",
+        "Você confere horário de funcionamento, dia de folga do museu e se o hotel é perto mesmo ou só na foto. Já salvou o grupo de dar com a cara na porta mais de uma vez.",
+        "Descobrir o detalhe que ia estragar o passeio.",
+        "Ler tanta avaliação que outro grupo pega a mesa.",
+        "Peraí, fecha às segundas. Deixa eu ver."
+      ],
+      "M": [
+        "O Maestro",
+        "Você monta o roteiro, o grupo e a divisão dos gastos ao mesmo tempo.",
+        "Você cuida de tudo junto: reserva, transporte, o que cada um quer ver e quem acorda cedo. Enquanto os outros discutem um dia, você já encaixou a semana inteira e ainda criou o álbum compartilhado.",
+        "Fazer o gosto de todo mundo caber no mesmo roteiro.",
+        "Abrir tantas abas que esquece de reservar o hotel.",
+        "Quem quer praia e quem quer museu? Dá pra fazer os dois."
+      ],
+      "F": [
+        "O Finalizador",
+        "Roteiro bom é o que sai do papel.",
+        "Você não passa semanas comparando opções. Escolhe três lugares que valem a pena, compra a passagem e o resto resolve lá. Enquanto o grupo ainda vota, você já tá com a mala pronta.",
+        "Fazer a viagem acontecer de verdade.",
+        "Descobrir lá que precisava reservar antes.",
+        "Compra a passagem. O resto a gente vê."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de papel conforme a viagem pede: planeja quando o destino é longe, confere quando o dinheiro é curto, organiza quando o grupo é grande e decide rápido quando ninguém decide.",
+        "Ser o que a viagem precisa naquele momento.",
+        "Ninguém saber se você vem de planilha ou de improviso.",
+        "Depende do destino. E de quem vai."
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de saber o horário de tudo.",
+      "D": "você não reserva nada sem conferir antes.",
+      "M": "você encaixa o gosto de todo mundo no mesmo dia.",
+      "F": "na hora certa, você para de pesquisar e compra."
+    },
+    "Q": [
+      [
+        "O voo atrasou 4 horas e o primeiro dia já era. Você...",
+        {
+          "A": "Refaço o roteiro no portão",
+          "D": "Vejo o que ainda abre à noite",
+          "M": "Remarco tudo e aviso o grupo",
+          "F": "Pulo o museu e vou jantar"
+        }
+      ],
+      [
+        "Alguém sugere 5 dias de viagem com os amigos. Primeira reação?",
+        {
+          "A": "Já abro uma planilha com um dia por aba",
+          "D": "Pergunto quem vai mesmo antes de reservar",
+          "M": "Crio o grupo e pergunto o que cada um quer ver",
+          "F": "Mando o link da passagem barata e pronto"
+        }
+      ],
+      [
+        "Na hora de escolher o hotel, você...",
+        {
+          "A": "Vejo a distância dele até cada passeio",
+          "D": "Leio as avaliações ruins primeiro",
+          "M": "Separo três opções e ponho pra votação",
+          "F": "Fico com o que tem cama e café da manhã"
+        }
+      ],
+      [
+        "Metade do grupo quer praia, a outra metade quer museu. Você...",
+        {
+          "A": "Monto dias alternados e deixo tudo escrito",
+          "D": "Confiro a previsão pra ver que dia chove",
+          "M": "Divido o grupo de manhã e junto todo mundo no almoço",
+          "F": "Tiro no par ou ímpar e segue o jogo"
+        }
+      ],
+      [
+        "Seu roteiro é...",
+        {
+          "A": "Uma planilha com horário até pro sorvete",
+          "D": "Cheio de notas tipo \"fecha às segundas\"",
+          "M": "Um documento que o grupo inteiro edita",
+          "F": "Três lugares escritos no bloco de notas"
+        }
+      ],
+      [
+        "O restaurante famoso tem fila de 1 hora. Você...",
+        {
+          "A": "Já tinha um plano B a duas quadras",
+          "D": "Pergunto quanto tempo falta de verdade",
+          "M": "Ponho o nome na lista e levo o grupo pra ver a praça",
+          "F": "Entro no primeiro lugar que tiver mesa"
+        }
+      ],
+      [
+        "Seu maior defeito montando roteiro:",
+        {
+          "A": "Planejo tanto que não sobra tempo livre",
+          "D": "Pesquiso tanto que a reserva esgota",
+          "M": "Encaixo tanta coisa que o dia fica corrido",
+          "F": "Descubro lá que precisava reservar antes"
+        }
+      ],
+      [
+        "Fim da viagem. Você...",
+        {
+          "A": "Anoto o que funcionou pra próxima",
+          "D": "Confiro se a divisão dos gastos fechou",
+          "M": "Organizo o álbum de fotos do grupo",
+          "F": "Já tô olhando passagem pra próxima"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble planning a trip itinerary?",
+    "lead": "Every travel group has the same 4 kinds of people when it's time to plan. Which one are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "You have the itinerary before you have the tickets.",
+        "For you, a good trip starts with a spreadsheet: day, time, route and a plan B. You know how long it takes from the hotel to the museum and where to grab lunch on the way. With you around, nobody stands on a corner wondering what's next.",
+        "Turning 5 days into 5 well-spent days.",
+        "Planning so much there's no time left to wander.",
+        "Train's at 2:15. Everyone got that?"
+      ],
+      "D": [
+        "The Detective",
+        "No restaurant makes the list until you've read the reviews.",
+        "You check opening hours, which day the museum is closed and whether the hotel is really central or just looks it in the photos. You've saved the group from a locked door more than once.",
+        "Finding the detail that would've ruined the day.",
+        "Reading so many reviews someone else gets the table.",
+        "Hang on, it's closed on Mondays. Let me check."
+      ],
+      "M": [
+        "The Maestro",
+        "You build the itinerary, the group chat and the cost split at once.",
+        "You handle it all together: bookings, transport, what everyone wants to see and who's an early riser. While the others argue about one day, you've fitted in the whole week and set up the shared album.",
+        "Making everyone's wish list fit into one trip.",
+        "Opening so many tabs you forget to book the hotel.",
+        "Beach people, museum people? We can do both."
+      ],
+      "F": [
+        "The Finisher",
+        "The best itinerary is the one that actually happens.",
+        "You don't spend weeks comparing options. You pick three places worth seeing, buy the tickets and sort the rest out there. While the group is still voting, your bag is already packed.",
+        "Actually getting the trip to happen.",
+        "Finding out on arrival that you needed to book.",
+        "Buy the tickets. We'll figure out the rest."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You switch roles as the trip needs: you plan when it's far away, check when money's tight, organise when the group is big and decide fast when nobody else will.",
+        "Being whatever the trip needs right now.",
+        "Nobody knowing if you'll show up with a spreadsheet or a shrug.",
+        "Depends on where. And who's coming."
+      ]
+    },
+    "S2": {
+      "A": "you still like knowing the time of everything.",
+      "D": "you never book anything without checking first.",
+      "M": "you fit everyone's wishes into the same day.",
+      "F": "when it counts, you stop researching and buy."
+    },
+    "Q": [
+      [
+        "Your flight's 4 hours late and day one is gone. You...",
+        {
+          "A": "Redo the plan at the gate",
+          "D": "Check what's open tonight",
+          "M": "Rebook and tell the group",
+          "F": "Skip the museum, go eat"
+        }
+      ],
+      [
+        "Someone suggests a 5-day trip with friends. First reaction?",
+        {
+          "A": "I open a spreadsheet with one tab per day",
+          "D": "I ask who's really coming before booking",
+          "M": "I start the group chat and ask what everyone wants to see",
+          "F": "I send the link to the cheap flight. Done."
+        }
+      ],
+      [
+        "Choosing the hotel, you...",
+        {
+          "A": "Check how far it is from every stop",
+          "D": "Read the bad reviews first",
+          "M": "Shortlist three and put it to a vote",
+          "F": "Take the one with a bed and breakfast"
+        }
+      ],
+      [
+        "Half the group wants the beach, half wants museums. You...",
+        {
+          "A": "Alternate days and write it all down",
+          "D": "Check the forecast to see which day it rains",
+          "M": "Split up in the morning and regroup for lunch",
+          "F": "Settle it with a coin toss and move on"
+        }
+      ],
+      [
+        "Your itinerary is...",
+        {
+          "A": "A spreadsheet with a time slot for ice cream",
+          "D": "Full of notes like \"closed on Mondays\"",
+          "M": "A doc the whole group edits",
+          "F": "Three places typed into my notes app"
+        }
+      ],
+      [
+        "The famous restaurant has an hour-long queue. You...",
+        {
+          "A": "Already had a plan B two streets away",
+          "D": "Ask how long it'll really be",
+          "M": "Put our name down and take everyone to see the square",
+          "F": "Walk into the first place with a free table"
+        }
+      ],
+      [
+        "Your biggest flaw planning a trip:",
+        {
+          "A": "I plan so much there's no free time",
+          "D": "I research so long the booking sells out",
+          "M": "I cram in so much the day gets rushed",
+          "F": "I find out there that I needed to book"
+        }
+      ],
+      [
+        "The trip's over. You...",
+        {
+          "A": "Note what worked for next time",
+          "D": "Check the cost split added up",
+          "M": "Put together the group photo album",
+          "F": "Already looking at flights for the next one"
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "规划旅行路线时你是哪个泡泡？",
+    "lead": "每个旅行小团体做攻略时都有同样的4种人。你是哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "机票还没买，你的行程表已经做好了。",
+        "对你来说，好的旅行从一张表格开始：日期、时间、路线，外加B计划。你知道从酒店到博物馆要多久，顺路在哪吃午饭。有你在，没人会站在路边发呆，不知道下一站去哪。",
+        "把5天玩成充实的5天。",
+        "计划太满，没时间随便逛逛。",
+        "两点一刻坐火车，大家都记住了吗？"
+      ],
+      "D": [
+        "侦探",
+        "没看过评价的餐厅，休想进你的行程。",
+        "你会查营业时间、博物馆哪天闭馆，还有酒店是真的在市中心，还是只是照片上看着近。你不止一次让大家免于吃闭门羹。",
+        "发现那个会毁掉一天的小细节。",
+        "评价看太久，位子被别人订走了。",
+        "等等，这家周一不开门，我再查查。"
+      ],
+      "M": [
+        "指挥家",
+        "你同时搞定行程、群聊和费用分摊。",
+        "你什么都一起管：订房、交通、每个人想去哪、谁起得早。别人还在为一天吵，你已经把整周排好，还建了共享相册。",
+        "让每个人的心愿都塞进同一趟旅行。",
+        "开了太多网页，忘了订酒店。",
+        "想去海边的、想去博物馆的？两个都能去。"
+      ],
+      "F": [
+        "终结者",
+        "能真正出发的行程才是好行程。",
+        "你不会花几周比来比去。挑三个值得去的地方，买好票，剩下的到了再说。大家还在投票，你的行李已经收拾好了。",
+        "让旅行真的成行。",
+        "到了才发现要提前预约。",
+        "先买票，其他的再说。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据旅行的需要切换角色：去远方时好好规划，预算紧时仔细核对，人多时统筹安排，没人拍板时你果断决定。",
+        "成为此刻旅行最需要的人。",
+        "没人知道你这次是带着表格来，还是说走就走。",
+        "看去哪儿，也看跟谁去。"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢知道每件事的时间。",
+      "D": "你不核对清楚绝不预订。",
+      "M": "你能把所有人的愿望排进同一天。",
+      "F": "关键时刻，你不再查攻略，直接下单。"
+    },
+    "Q": [
+      [
+        "航班晚点4小时，第一天泡汤了。你……",
+        {
+          "A": "在登机口当场重排行程",
+          "D": "查查今晚还有哪里开门",
+          "M": "改约行程，通知大家",
+          "F": "不去博物馆，直接吃饭"
+        }
+      ],
+      [
+        "有人提议和朋友出去玩5天。你的第一反应？",
+        {
+          "A": "马上建表，一天一个分页",
+          "D": "先问清楚到底谁去，再订",
+          "M": "建群，问每个人想去哪",
+          "F": "直接甩出特价机票链接"
+        }
+      ],
+      [
+        "选酒店的时候，你……",
+        {
+          "A": "看它离每个景点有多远",
+          "D": "先看差评",
+          "M": "挑三家让大家投票",
+          "F": "有床有早餐就行"
+        }
+      ],
+      [
+        "一半人想去海边，一半人想逛博物馆。你……",
+        {
+          "A": "隔天轮流，全部写下来",
+          "D": "看天气预报，找出哪天下雨",
+          "M": "上午分头行动，中午集合吃饭",
+          "F": "猜拳决定，继续前进"
+        }
+      ],
+      [
+        "你的行程表是……",
+        {
+          "A": "连吃冰淇淋都有时间段的表格",
+          "D": "写满“周一闭馆”这类备注",
+          "M": "全组一起编辑的文档",
+          "F": "备忘录里的三个地名"
+        }
+      ],
+      [
+        "网红餐厅门口要排1小时。你……",
+        {
+          "A": "早就在两条街外准备了B计划",
+          "D": "问问到底还要等多久",
+          "M": "先取号，带大家去广场逛逛",
+          "F": "随便进一家有空位的"
+        }
+      ],
+      [
+        "你做攻略时最大的毛病：",
+        {
+          "A": "计划太满，没有自由时间",
+          "D": "查太久，预约都满了",
+          "M": "塞太多行程，一天跑得很累",
+          "F": "到了才发现要提前预约"
+        }
+      ],
+      [
+        "旅行结束了。你……",
+        {
+          "A": "记下哪些安排好用，下次参考",
+          "D": "核对费用分摊有没有算对",
+          "M": "整理大家的共享相册",
+          "F": "已经在看下一趟的机票了"
+        }
+      ]
+    ]
+  }
+}

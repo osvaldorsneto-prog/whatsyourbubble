@@ -1,0 +1,384 @@
+{
+  "slug": "lista-de-contatos",
+  "criado_em": "2027-01-02",
+  "categoria": "celular",
+  "mascote": "D",
+  "pt": {
+    "titulo": "Que bolha você é com a lista de contatos do celular?",
+    "lead": "Tem gente salva como \"Carlos Pedreiro\" e \"Não Atender\". Como é a sua lista? Qual dos 4 é você?",
+    "T": {
+      "A": [
+        "O Arquiteto",
+        "Seus contatos têm nome, sobrenome, empresa e foto.",
+        "Pra você, lista de contatos é um arquivo organizado. Cada pessoa tem nome completo, de onde você conhece e até aniversário. Quando alguém pede um telefone, você acha em dois segundos.",
+        "Achar qualquer contato na hora.",
+        "Passar a tarde padronizando nome de contato.",
+        "Salvei como \"Ana - Academia\", pra não confundir."
+      ],
+      "D": [
+        "O Detetive",
+        "Você sempre descobre quem é o \"Número desconhecido\".",
+        "Você confere o número antes de salvar, desconfia de mensagem sem foto e descobre quem é pelo DDD. Ninguém te engana com \"oi, troquei de número\".",
+        "Saber quem é antes de atender.",
+        "Investigar tanto que a pessoa desiste de ligar.",
+        "Quem é esse? Deixa eu ver no grupo."
+      ],
+      "M": [
+        "O Maestro",
+        "Você salva por função: \"Zé Encanador\", \"Tia do Bolo\".",
+        "Você conhece gente de tudo que é lugar e sabe quem chamar pra cada coisa. Precisa de eletricista, bolo ou carona? Você manda o contato em segundos e ainda apresenta um pro outro.",
+        "Conectar a pessoa certa com o problema certo.",
+        "Ter três \"Marcos\" e não saber qual é qual.",
+        "Tenho o contato de alguém que resolve isso."
+      ],
+      "F": [
+        "O Finalizador",
+        "Metade da sua lista é \"Ana\", \"Ana 2\" e \"Ana nova\".",
+        "Você não perde tempo organizando: salvou, tá salvo. Precisou, procura pela conversa e pronto. Pode não ser bonito, mas você sempre acha quem precisa e resolve o que tem que resolver.",
+        "Salvar rápido e seguir a vida.",
+        "Ligar pra Ana errada.",
+        "Salvei como \"Moço do Sofá\". Funciona."
+      ],
+      "S": [
+        "A Bolha Secreta",
+        "Você não cabe numa bolha só.",
+        "Você muda de jeito conforme a situação: organiza quando é trabalho, confere quando o número é estranho, conecta quando alguém precisa e salva no improviso quando tá com pressa.",
+        "Ser o que a situação precisa naquele momento.",
+        "Ninguém entender como você salva os contatos.",
+        "Depende. Às vezes é \"Carlos\", às vezes \"Carlos Pizza\"."
+      ]
+    },
+    "S2": {
+      "A": "você ainda gosta de tudo com nome e sobrenome.",
+      "D": "você não atende sem saber quem é.",
+      "M": "você sempre tem o contato de alguém.",
+      "F": "na hora da pressa, você salva e segue."
+    },
+    "Q": [
+      [
+        "Você tem 3 contatos salvos como \"Ana\". Qual é qual?",
+        {
+          "A": "Nenhum, todos têm sobrenome",
+          "D": "Descubro pela foto",
+          "M": "Ana Pilates, Ana Bolo...",
+          "F": "Ligo pra uma e vejo"
+        }
+      ],
+      [
+        "Número desconhecido ligando. Você...",
+        {
+          "A": "Nunca acontece, salvo todo mundo",
+          "D": "Pesquiso o número antes de atender",
+          "M": "Atendo, pode ser alguém que indiquei",
+          "F": "Atendo logo e resolvo na hora"
+        }
+      ],
+      [
+        "Como você salva o moço que consertou a geladeira?",
+        {
+          "A": "Nome, sobrenome e \"Técnico de geladeira\"",
+          "D": "Só salvo depois de ver se o conserto ficou bom",
+          "M": "\"Nilton Geladeira\", e já passo pra vizinha",
+          "F": "\"Geladeira\". Só isso."
+        }
+      ],
+      [
+        "Alguém pede o telefone de um bom eletricista. Você...",
+        {
+          "A": "Acho em dois segundos pela busca",
+          "D": "Confiro se ele ainda usa esse número",
+          "M": "Mando o contato e já apresento os dois",
+          "F": "Mando o primeiro que aparece com \"luz\""
+        }
+      ],
+      [
+        "Sua lista de contatos é...",
+        {
+          "A": "Organizada, com foto e empresa",
+          "D": "Cheia de notas tipo \"não é o do banco\"",
+          "M": "Enorme, com gente de todo lugar",
+          "F": "Um monte de \"Ana 2\" e \"Moço do Sofá\""
+        }
+      ],
+      [
+        "Chegou: \"Oi, sou eu, troquei de número\". Você...",
+        {
+          "A": "Atualizo o contato antigo certinho",
+          "D": "Pergunto algo que só a pessoa saberia",
+          "M": "Pergunto no grupo quem trocou de número",
+          "F": "Respondo \"oi, quem?\" e já salvo"
+        }
+      ],
+      [
+        "Seu maior defeito com os contatos:",
+        {
+          "A": "Passo horas padronizando os nomes",
+          "D": "Desconfio até de quem eu conheço",
+          "M": "Tenho tanto contato que esqueço quem é quem",
+          "F": "Ligo pra pessoa errada de vez em quando"
+        }
+      ],
+      [
+        "Trocou de celular. Você...",
+        {
+          "A": "Faço backup e confiro se veio tudo organizado",
+          "D": "Comparo o celular antigo com o novo, um por um",
+          "M": "Aproveito pra mandar mensagem pra quem sumiu",
+          "F": "Passo tudo do jeito que tá e pronto"
+        }
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "What's your bubble with your phone contacts?",
+    "lead": "Some people have contacts saved as \"Dave Plumber\" and \"Don't Answer\". What's your list like? Which of the 4 are you?",
+    "T": {
+      "A": [
+        "The Architect",
+        "Your contacts have full names, companies and photos.",
+        "For you, a contact list is a tidy archive. Everyone has a full name, where you know them from and even a birthday. When someone asks for a number, you find it in two seconds.",
+        "Finding any contact instantly.",
+        "Spending an afternoon renaming contacts.",
+        "Saved as \"Anna - Gym\", so there's no mix-up."
+      ],
+      "D": [
+        "The Detective",
+        "You always work out who \"Unknown number\" really is.",
+        "You double-check numbers before saving, distrust messages with no photo and guess who it is from the area code. Nobody fools you with \"hi, it's me, new number\".",
+        "Knowing who it is before you pick up.",
+        "Investigating so long they stop calling.",
+        "Who's this? Let me check the group chat."
+      ],
+      "M": [
+        "The Maestro",
+        "You save people by job: \"Dave Plumber\", \"Cake Lady\".",
+        "You know people from everywhere and who to call for anything. Need an electrician, a cake or a lift? You send the contact in seconds and introduce them to each other.",
+        "Connecting the right person with the right problem.",
+        "Having three Marks and no idea which is which.",
+        "I know someone who can sort that."
+      ],
+      "F": [
+        "The Finisher",
+        "Half your contacts are \"Anna\", \"Anna 2\" and \"Anna new\".",
+        "You don't waste time organising: saved is saved. When you need someone, you search the chat and that's it. It's not pretty, but you always find who you need and get it sorted.",
+        "Saving fast and getting on with life.",
+        "Calling the wrong Anna.",
+        "Saved as \"Sofa Guy\". It works."
+      ],
+      "S": [
+        "The Secret Bubble",
+        "You don't fit in just one bubble.",
+        "You change your style with the situation: tidy for work, careful with strange numbers, connecting people when someone needs help and saving on the fly when you're in a hurry.",
+        "Being whatever the moment needs.",
+        "Nobody understanding how you save contacts.",
+        "Depends. Sometimes it's \"Carl\", sometimes \"Carl Pizza\"."
+      ]
+    },
+    "S2": {
+      "A": "you still like everyone with a surname.",
+      "D": "you never pick up without knowing who it is.",
+      "M": "you always know someone who knows someone.",
+      "F": "when you're in a hurry, you save and move on."
+    },
+    "Q": [
+      [
+        "You've got 3 contacts saved as \"Anna\". Which is which?",
+        {
+          "A": "None, they all have surnames",
+          "D": "I can tell from the photo",
+          "M": "Anna Pilates, Anna Cake...",
+          "F": "I call one and see"
+        }
+      ],
+      [
+        "An unknown number is calling. You...",
+        {
+          "A": "Never happens, I save everyone",
+          "D": "Look the number up before answering",
+          "M": "Pick up, might be someone I recommended",
+          "F": "Just answer and deal with it"
+        }
+      ],
+      [
+        "How do you save the guy who fixed your fridge?",
+        {
+          "A": "Full name and \"Fridge repair\"",
+          "D": "I only save him once the fix has held",
+          "M": "\"Nigel Fridge\", then pass him to my neighbour",
+          "F": "\"Fridge\". That's it."
+        }
+      ],
+      [
+        "Someone asks for a good electrician's number. You...",
+        {
+          "A": "Find it in two seconds with search",
+          "D": "Check he still uses that number",
+          "M": "Send it and introduce them to each other",
+          "F": "Send the first contact with \"lights\" in it"
+        }
+      ],
+      [
+        "Your contact list is...",
+        {
+          "A": "Tidy, with photos and companies",
+          "D": "Full of notes like \"not the bank one\"",
+          "M": "Huge, with people from everywhere",
+          "F": "A pile of \"Anna 2\" and \"Sofa Guy\""
+        }
+      ],
+      [
+        "A text: \"Hi, it's me, new number\". You...",
+        {
+          "A": "Update the old contact properly",
+          "D": "Ask something only they would know",
+          "M": "Ask the group chat who changed number",
+          "F": "Reply \"hi, who's this?\" and save it"
+        }
+      ],
+      [
+        "Your biggest flaw with contacts:",
+        {
+          "A": "I spend hours renaming them",
+          "D": "I'm suspicious even of people I know",
+          "M": "I have so many I forget who's who",
+          "F": "I call the wrong person now and then"
+        }
+      ],
+      [
+        "You got a new phone. You...",
+        {
+          "A": "Back up and check it all came across tidy",
+          "D": "Compare the old and new phones one by one",
+          "M": "Use it as an excuse to text people I've lost touch with",
+          "F": "Move everything across as it is. Done."
+        }
+      ]
+    ]
+  },
+  "zh": {
+    "titulo": "面对手机通讯录时你是哪个泡泡？",
+    "lead": "有人把联系人存成“修水管老王”和“别接”。你的通讯录长什么样？你是4种人里的哪一种？",
+    "T": {
+      "A": [
+        "建筑师",
+        "你的联系人都有全名、公司和头像。",
+        "对你来说，通讯录就是一份整齐的档案。每个人都有全名、怎么认识的，甚至还有生日。有人要电话，你两秒就能找到。",
+        "瞬间找到任何联系人。",
+        "花一下午统一联系人的名字。",
+        "存成“小安-健身房”，免得搞混。"
+      ],
+      "D": [
+        "侦探",
+        "每个“未知号码”是谁，你都能查出来。",
+        "你保存前会核对号码，对没有头像的消息保持警惕，还能从区号猜出是谁。谁也别想用“我换号了”骗到你。",
+        "接电话前就知道是谁。",
+        "查得太久，对方都不打了。",
+        "这是谁？我去群里看看。"
+      ],
+      "M": [
+        "指挥家",
+        "你按用途存联系人：“修水管老王”“做蛋糕阿姨”。",
+        "你认识各路朋友，知道什么事该找谁。要电工、蛋糕还是搭车？你几秒就把联系人推过去，还顺便把两边介绍认识。",
+        "把对的人和对的问题连起来。",
+        "存了三个“小李”，分不清谁是谁。",
+        "我认识一个人能搞定这个。"
+      ],
+      "F": [
+        "终结者",
+        "你的通讯录一半是“小安”“小安2”“新小安”。",
+        "你不花时间整理：存了就行。需要找人时，翻聊天记录就搞定。不好看，但你总能找到要找的人，把事办了。",
+        "快速保存，继续过日子。",
+        "打给了另一个小安。",
+        "存成“沙发师傅”，管用就行。"
+      ],
+      "S": [
+        "秘密泡泡",
+        "一个泡泡装不下你。",
+        "你根据情况切换方式：工作联系人整整齐齐，陌生号码仔细核对，有人求助时帮忙牵线，赶时间时随手一存。",
+        "成为此刻最需要的那种人。",
+        "没人看得懂你是怎么存联系人的。",
+        "看情况。有时是“老张”，有时是“披萨老张”。"
+      ]
+    },
+    "S2": {
+      "A": "你还是喜欢每个人都有全名。",
+      "D": "不知道是谁，你就不接。",
+      "M": "你总能找到认识某人的人。",
+      "F": "赶时间时，你随手一存就继续。"
+    },
+    "Q": [
+      [
+        "你存了3个都叫“小安”的联系人。谁是谁？",
+        {
+          "A": "不会的，我都存了全名",
+          "D": "看头像就能认出来",
+          "M": "普拉提小安、蛋糕小安……",
+          "F": "随便打一个试试"
+        }
+      ],
+      [
+        "陌生号码打来了。你……",
+        {
+          "A": "不存在的，我谁都存了",
+          "D": "先查号码再决定接不接",
+          "M": "接，可能是我介绍过的人",
+          "F": "直接接，当场解决"
+        }
+      ],
+      [
+        "帮你修冰箱的师傅，你怎么存？",
+        {
+          "A": "全名加“冰箱维修”",
+          "D": "等确认修好了再存",
+          "M": "“冰箱刘师傅”，顺手推给邻居",
+          "F": "“冰箱”。就这样。"
+        }
+      ],
+      [
+        "有人问你要靠谱电工的电话。你……",
+        {
+          "A": "一搜，两秒找到",
+          "D": "先确认他还在用这个号",
+          "M": "推过去，顺便把两边拉个群",
+          "F": "发第一个带“电”字的联系人"
+        }
+      ],
+      [
+        "你的通讯录是……",
+        {
+          "A": "整整齐齐，有头像有公司",
+          "D": "写满“不是银行那个”之类的备注",
+          "M": "超大，各路朋友都有",
+          "F": "一堆“小安2”和“沙发师傅”"
+        }
+      ],
+      [
+        "收到消息：“是我，我换号了”。你……",
+        {
+          "A": "马上规范地更新旧联系人",
+          "D": "问一个只有本人知道的问题",
+          "M": "去群里问谁换号了",
+          "F": "回“你好，哪位？”然后存上"
+        }
+      ],
+      [
+        "你管理通讯录最大的毛病：",
+        {
+          "A": "花好几个小时统一名字",
+          "D": "连熟人都要怀疑一下",
+          "M": "联系人太多，忘了谁是谁",
+          "F": "偶尔打错人"
+        }
+      ],
+      [
+        "换了新手机。你……",
+        {
+          "A": "先备份，再检查是不是都整齐导过来了",
+          "D": "新旧手机逐个对比",
+          "M": "顺便给好久没联系的人发消息",
+          "F": "原样全部导过去，完事"
+        }
+      ]
+    ]
+  }
+}
